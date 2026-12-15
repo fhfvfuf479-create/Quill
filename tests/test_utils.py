@@ -1,1 +1,155 @@
-IiIiClVuaXQgdGVzdHMgZm9yIHF1aWxsLnV0aWxzCkNvdmVycyBVUkwgZXh0cmFjdGlvbiwgcGxhdGZvcm0gZGV0ZWN0aW9uLCBJRCBleHRyYWN0aW9uLCBhbmQgc2hhcmUgdGV4dCBjbGVhbmluZy4KIiIiCgppbXBvcnQgcHl0ZXN0Cgpmcm9tIHF1aWxsLnV0aWxzIGltcG9ydCAoCiAgICBleHRyYWN0X3VybCwKICAgIGRldGVjdF9wbGF0Zm9ybSwKICAgIGV4dHJhY3RfYnZfaWQsCiAgICBleHRyYWN0X2RvdXlpbl9pZCwKICAgIGNsZWFuX3NoYXJlX3RleHQsCikKCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIGV4dHJhY3RfdXJsCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCgpjbGFzcyBUZXN0RXh0cmFjdFVybDoKICAgIGRlZiB0ZXN0X3BsYWluX3VybChzZWxmKToKICAgICAgICBhc3NlcnQgZXh0cmFjdF91cmwoImh0dHBzOi8vZXhhbXBsZS5jb20iKSA9PSAiaHR0cHM6Ly9leGFtcGxlLmNvbSIKCiAgICBkZWYgdGVzdF91cmxfd2l0aF90cmFpbGluZ19wdW5jdHVhdGlvbihzZWxmKToKICAgICAgICBhc3NlcnQgZXh0cmFjdF91cmwoIlNlZSBodHRwczovL2V4YW1wbGUuY29tLiIpID09ICJodHRwczovL2V4YW1wbGUuY29tIgogICAgICAgIGFzc2VydCBleHRyYWN0X3VybCgiKGh0dHBzOi8vZXhhbXBsZS5jb20pIikgPT0gImh0dHBzOi8vZXhhbXBsZS5jb20iCgogICAgZGVmIHRlc3RfZG91eWluX3NoYXJlX3RleHQoc2VsZik6CiAgICAgICAgdGV4dCA9ICI1LjY0IG5kTjovIDA2LzE1IGh0dHBzOi8vdi5kb3V5aW4uY29tL2FiYzEyMy8g5aSN5Yi25q2k6ZO+5o6l77yM5omT5byARG916Z+z5pCc57Si77yM55u05o6l6KeC55yL6KeG6aKR77yBIgogICAgICAgIHJlc3VsdCA9IGV4dHJhY3RfdXJsKHRleHQpCiAgICAgICAgYXNzZXJ0IHJlc3VsdCA9PSAiaHR0cHM6Ly92LmRvdXlpbi5jb20vYWJjMTIzLyIKCiAgICBkZWYgdGVzdF9iaWxpYmlsaV9zaGFyZV90ZXh0KHNlbGYpOgogICAgICAgIHRleHQgPSAi44CQ5qCH6aKY44CRaHR0cHM6Ly93d3cuYmlsaWJpbGkuY29tL3ZpZGVvL0JWMXh4NDExYzdtRD92ZF9zb3VyY2U9YWJjIOWkjeWItuatpOmTvuaOpSIKICAgICAgICByZXN1bHQgPSBleHRyYWN0X3VybCh0ZXh0KQogICAgICAgIGFzc2VydCByZXN1bHQgPT0gImh0dHBzOi8vd3d3LmJpbGliaWxpLmNvbS92aWRlby9CVjF4eDQxMWM3bUQ/dmRfc291cmNlPWFiYyIKCiAgICBkZWYgdGVzdF9yZXR1cm5zX2ZpcnN0X3VybF93aGVuX211bHRpcGxlKHNlbGYpOgogICAgICAgIHRleHQgPSAiZmlyc3QgaHR0cHM6Ly9hLmNvbSBzZWNvbmQgaHR0cHM6Ly9iLmNvbSIKICAgICAgICBhc3NlcnQgZXh0cmFjdF91cmwodGV4dCkgPT0gImh0dHBzOi8vYS5jb20iCgogICAgZGVmIHRlc3RfZW1wdHlfc3RyaW5nX3JldHVybnNfbm9uZShzZWxmKToKICAgICAgICBhc3NlcnQgZXh0cmFjdF91cmwoIiIpIGlzIE5vbmUKCiAgICBkZWYgdGVzdF9ub25lX3JldHVybnNfbm9uZShzZWxmKToKICAgICAgICBhc3NlcnQgZXh0cmFjdF91cmwoTm9uZSkgaXMgTm9uZSAgIyB0eXBlOiBpZ25vcmVbYXJnLXR5cGVdCgogICAgZGVmIHRlc3Rfbm9fdXJsX3JldHVybnNfbm9uZShzZWxmKToKICAgICAgICBhc3NlcnQgZXh0cmFjdF91cmwoImp1c3Qgc29tZSB0ZXh0IHdpdGhvdXQgdXJsIikgaXMgTm9uZQoKICAgIGRlZiB0ZXN0X2h0dHBfc2NoZW1lKHNlbGYpOgogICAgICAgIGFzc2VydCBleHRyYWN0X3VybCgiaHR0cDovL2V4YW1wbGUuY29tIikgPT0gImh0dHA6Ly9leGFtcGxlLmNvbSIKCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIGRldGVjdF9wbGF0Zm9ybQojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKY2xhc3MgVGVzdERldGVjdFBsYXRmb3JtOgogICAgQHB5dGVzdC5tYXJrLnBhcmFtZXRyaXplKCJ1cmwsZXhwZWN0ZWQiLCBbCiAgICAgICAgKCJodHRwczovL3d3dy5kb3V5aW4uY29tL3ZpZGVvLzEyMyIsICJkb3V5aW4iKSwKICAgICAgICAoImh0dHBzOi8vdi5kb3V5aW4uY29tL2FiYy8iLCAiZG91eWluIiksCiAgICAgICAgKCJodHRwczovL3d3dy5pZXNkb3V5aW4uY29tL3NoYXJlL3giLCAiZG91eWluIiksCiAgICAgICAgKCJodHRwczovL3d3dy5iaWxpYmlsaS5jb20vdmlkZW8vQlYxeHgiLCAiYmlsaWJpbGkiKSwKICAgICAgICAoImh0dHBzOi8vYjIzLnR2L2FiYyIsICJiaWxpYmlsaSIpLAogICAgICAgICgiaHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g/dj1hYmMiLCAieW91dHViZSIpLAogICAgICAgICgiaHR0cHM6Ly95b3V0dS5iZS9hYmMiLCAieW91dHViZSIpLAogICAgICAgICgiaHR0cHM6Ly93d3cueGlhb2hvbmdzaHUuY29tL2V4cGxvcmUvMTIzIiwgInhpYW9ob25nc2h1IiksCiAgICAgICAgKCJodHRwczovL3hoc2xpbmsuY29tL2FiYyIsICJ4aWFvaG9uZ3NodSIpLAogICAgICAgICgiaHR0cHM6Ly96aHVhbmxhbi56aGlodS5jb20vcC8xMjMiLCAiemhpaHUiKSwKICAgICAgICAoImh0dHBzOi8vbXAud2VpeGluLnFxLmNvbS9zL2FiYyIsICJ3ZWl4aW4iKSwKICAgICAgICAoImh0dHBzOi8vZXhhbXBsZS5jb20vYmxvZy9wb3N0IiwgImFydGljbGUiKSwKICAgICAgICAoImh0dHBzOi8vbWVkaXVtLmNvbS9zb21lLXBvc3QiLCAiYXJ0aWNsZSIpLAogICAgXSkKICAgIGRlZiB0ZXN0X3BsYXRmb3JtX2RldGVjdGlvbihzZWxmLCB1cmwsIGV4cGVjdGVkKToKICAgICAgICBhc3NlcnQgZGV0ZWN0X3BsYXRmb3JtKHVybCkgPT0gZXhwZWN0ZWQKCiAgICBkZWYgdGVzdF9lbXB0eV91cmwoc2VsZik6CiAgICAgICAgYXNzZXJ0IGRldGVjdF9wbGF0Zm9ybSgiIikgPT0gInVua25vd24iCgogICAgZGVmIHRlc3Rfbm9uZV91cmwoc2VsZik6CiAgICAgICAgYXNzZXJ0IGRldGVjdF9wbGF0Zm9ybShOb25lKSA9PSAidW5rbm93biIgICMgdHlwZTogaWdub3JlW2FyZy10eXBlXQoKICAgIGRlZiB0ZXN0X2Nhc2VfaW5zZW5zaXRpdmUoc2VsZik6CiAgICAgICAgYXNzZXJ0IGRldGVjdF9wbGF0Zm9ybSgiSFRUUFM6Ly9XV1cuQklMSUJJTEkuQ09NL1ZJREVPL1giKSA9PSAiYmlsaWJpbGkiCgoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KIyBleHRyYWN0X2J2X2lkCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCgpjbGFzcyBUZXN0RXh0cmFjdEJ2SWQ6CiAgICBkZWYgdGVzdF9zdGFuZGFyZF9iaWxpYmlsaV91cmwoc2VsZik6CiAgICAgICAgdXJsID0gImh0dHBzOi8vd3d3LmJpbGliaWxpLmNvbS92aWRlby9CVjF4eDQxMWM3bUQiCiAgICAgICAgYXNzZXJ0IGV4dHJhY3RfYnZfaWQodXJsKSA9PSAiQlYxeHg0MTFjN21EIgoKICAgIGRlZiB0ZXN0X2JpbGliaWxpX3VybF93aXRoX3F1ZXJ5KHNlbGYpOgogICAgICAgIHVybCA9ICJodHRwczovL3d3dy5iaWxpYmlsaS5jb20vdmlkZW8vQlYxeHg0MTFjN21EP3ZkX3NvdXJjZT1hYmMmdD0zMCIKICAgICAgICBhc3NlcnQgZXh0cmFjdF9idl9pZCh1cmwpID09ICJCVjF4eDQxMWM3bUQiCgogICAgZGVmIHRlc3Rfbm9fYnZfaWQoc2VsZik6CiAgICAgICAgYXNzZXJ0IGV4dHJhY3RfYnZfaWQoImh0dHBzOi8vZXhhbXBsZS5jb20iKSBpcyBOb25lCgogICAgZGVmIHRlc3RfYjIzX3Nob3J0X2xpbmsoc2VsZik6CiAgICAgICAgIyBiMjMudHYgc2hvcnQgbGlua3MgZG9uJ3QgaGF2ZSBCViBpZCBpbiBVUkwKICAgICAgICBhc3NlcnQgZXh0cmFjdF9idl9pZCgiaHR0cHM6Ly9iMjMudHYvYWJjIikgaXMgTm9uZQoKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiMgZXh0cmFjdF9kb3V5aW5faWQKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KCmNsYXNzIFRlc3RFeHRyYWN0RG91eWluSWQ6CiAgICBkZWYgdGVzdF92aWRlb19wYXRoKHNlbGYpOgogICAgICAgIHVybCA9ICJodHRwczovL3d3dy5kb3V5aW4uY29tL3ZpZGVvLzcxMjM0NTY3ODkwMTIzNDU2NzgiCiAgICAgICAgYXNzZXJ0IGV4dHJhY3RfZG91eWluX2lkKHVybCkgPT0gIjcxMjM0NTY3ODkwMTIzNDU2NzgiCgogICAgZGVmIHRlc3RfbW9kYWxfaWRfcGFyYW0oc2VsZik6CiAgICAgICAgdXJsID0gImh0dHBzOi8vd3d3LmRvdXlpbi5jb20vZGlzY292ZXI/bW9kYWxfaWQ9NzEyMzQ1Njc4OTAxMjM0NTY3OCIKICAgICAgICBhc3NlcnQgZXh0cmFjdF9kb3V5aW5faWQodXJsKSA9PSAiNzEyMzQ1Njc4OTAxMjM0NTY3OCIKCiAgICBkZWYgdGVzdF9ub19pZChzZWxmKToKICAgICAgICBhc3NlcnQgZXh0cmFjdF9kb3V5aW5faWQoImh0dHBzOi8vZXhhbXBsZS5jb20iKSBpcyBOb25lCgoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KIyBjbGVhbl9zaGFyZV90ZXh0CiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCgpjbGFzcyBUZXN0Q2xlYW5TaGFyZVRleHQ6CiAgICBkZWYgdGVzdF9yZW1vdmVzX2RvdXlpbl9wcmVmaXgoc2VsZik6CiAgICAgICAgIyBUaGUgcmVnZXggc3RyaXBzIHRoZSBsZWFkaW5nICI8ZGlnaXRzPiA8d29yZD46IiBzaGFyZSBwcmVmaXg7CiAgICAgICAgIyBhbnkgdHJhaWxpbmcgZGF0ZS9jb250ZW50IGFmdGVyIHRoZSBjb2xvbiBpcyBwcmVzZXJ2ZWQuCiAgICAgICAgdGV4dCA9ICI1LjY0IG5kTjovIDA2LzE1IOi/meaYr+WGheWuuSIKICAgICAgICByZXN1bHQgPSBjbGVhbl9zaGFyZV90ZXh0KHRleHQpCiAgICAgICAgYXNzZXJ0ICLov5nmmK/lhoXlrrkiIGluIHJlc3VsdAogICAgICAgIGFzc2VydCAiNS42NCIgbm90IGluIHJlc3VsdAogICAgICAgIGFzc2VydCAibmROOiIgbm90IGluIHJlc3VsdAoKICAgIGRlZiB0ZXN0X3JlbW92ZXNfdHJhaWxpbmdfc2hhcmVfaW5zdHJ1Y3Rpb25zKHNlbGYpOgogICAgICAgIHRleHQgPSAi5YaF5a65IOWkjeWItuatpOmTvuaOpe+8jOaJk+W8gERvdemfs+aQnOe0oiIKICAgICAgICByZXN1bHQgPSBjbGVhbl9zaGFyZV90ZXh0KHRleHQpCiAgICAgICAgYXNzZXJ0ICLlpI3liLbmraTpk77mjqUiIG5vdCBpbiByZXN1bHQKICAgICAgICBhc3NlcnQgIuWGheWuuSIgaW4gcmVzdWx0CgogICAgZGVmIHRlc3RfZW1wdHlfc3RyaW5nKHNlbGYpOgogICAgICAgIGFzc2VydCBjbGVhbl9zaGFyZV90ZXh0KCIiKSA9PSAiIgoKICAgIGRlZiB0ZXN0X25vbmUoc2VsZik6CiAgICAgICAgYXNzZXJ0IGNsZWFuX3NoYXJlX3RleHQoTm9uZSkgPT0gIiIgICMgdHlwZTogaWdub3JlW2FyZy10eXBlXQoKICAgIGRlZiB0ZXN0X25vcm1hbF90ZXh0X3VuY2hhbmdlZChzZWxmKToKICAgICAgICB0ZXh0ID0gIui/meaYr+S4gOauteato+W4uOeahOaWh+WtlyIKICAgICAgICBhc3NlcnQgY2xlYW5fc2hhcmVfdGV4dCh0ZXh0KSA9PSAi6L+Z5piv5LiA5q615q2j5bi455qE5paH5a2XIgo=
+"""
+Unit tests for quill.utils
+Covers URL extraction, platform detection, ID extraction, and share text cleaning.
+"""
+
+import pytest
+
+from quill.utils import (
+    extract_url,
+    detect_platform,
+    extract_bv_id,
+    extract_douyin_id,
+    clean_share_text,
+)
+
+
+# ---------------------------------------------------------------------------
+# extract_url
+# ---------------------------------------------------------------------------
+
+class TestExtractUrl:
+    def test_plain_url(self):
+        assert extract_url("https://example.com") == "https://example.com"
+
+    def test_url_with_trailing_punctuation(self):
+        assert extract_url("See https://example.com.") == "https://example.com"
+        assert extract_url("(https://example.com)") == "https://example.com"
+
+    def test_douyin_share_text(self):
+        text = "5.64 ndN:/ 06/15 https://v.douyin.com/abc123/ 复制此链接，打开Dou音搜索，直接观看视频！"
+        result = extract_url(text)
+        assert result == "https://v.douyin.com/abc123/"
+
+    def test_bilibili_share_text(self):
+        text = "【标题】https://www.bilibili.com/video/BV1xx411c7mD?vd_source=abc 复制此链接"
+        result = extract_url(text)
+        assert result == "https://www.bilibili.com/video/BV1xx411c7mD?vd_source=abc"
+
+    def test_returns_first_url_when_multiple(self):
+        text = "first https://a.com second https://b.com"
+        assert extract_url(text) == "https://a.com"
+
+    def test_empty_string_returns_none(self):
+        assert extract_url("") is None
+
+    def test_none_returns_none(self):
+        assert extract_url(None) is None  # type: ignore[arg-type]
+
+    def test_no_url_returns_none(self):
+        assert extract_url("just some text without url") is None
+
+    def test_http_scheme(self):
+        assert extract_url("http://example.com") == "http://example.com"
+
+
+# ---------------------------------------------------------------------------
+# detect_platform
+# ---------------------------------------------------------------------------
+
+class TestDetectPlatform:
+    @pytest.mark.parametrize("url,expected", [
+        ("https://www.douyin.com/video/123", "douyin"),
+        ("https://v.douyin.com/abc/", "douyin"),
+        ("https://www.iesdouyin.com/share/x", "douyin"),
+        ("https://www.bilibili.com/video/BV1xx", "bilibili"),
+        ("https://b23.tv/abc", "bilibili"),
+        ("https://www.youtube.com/watch?v=abc", "youtube"),
+        ("https://youtu.be/abc", "youtube"),
+        ("https://www.xiaohongshu.com/explore/123", "xiaohongshu"),
+        ("https://xhslink.com/abc", "xiaohongshu"),
+        ("https://zhuanlan.zhihu.com/p/123", "zhihu"),
+        ("https://mp.weixin.qq.com/s/abc", "weixin"),
+        ("https://example.com/blog/post", "article"),
+        ("https://medium.com/some-post", "article"),
+    ])
+    def test_platform_detection(self, url, expected):
+        assert detect_platform(url) == expected
+
+    def test_empty_url(self):
+        assert detect_platform("") == "unknown"
+
+    def test_none_url(self):
+        assert detect_platform(None) == "unknown"  # type: ignore[arg-type]
+
+    def test_case_insensitive(self):
+        assert detect_platform("HTTPS://WWW.BILIBILI.COM/VIDEO/X") == "bilibili"
+
+
+# ---------------------------------------------------------------------------
+# extract_bv_id
+# ---------------------------------------------------------------------------
+
+class TestExtractBvId:
+    def test_standard_bilibili_url(self):
+        url = "https://www.bilibili.com/video/BV1xx411c7mD"
+        assert extract_bv_id(url) == "BV1xx411c7mD"
+
+    def test_bilibili_url_with_query(self):
+        url = "https://www.bilibili.com/video/BV1xx411c7mD?vd_source=abc&t=30"
+        assert extract_bv_id(url) == "BV1xx411c7mD"
+
+    def test_no_bv_id(self):
+        assert extract_bv_id("https://example.com") is None
+
+    def test_b23_short_link(self):
+        # b23.tv short links don't have BV id in URL
+        assert extract_bv_id("https://b23.tv/abc") is None
+
+
+# ---------------------------------------------------------------------------
+# extract_douyin_id
+# ---------------------------------------------------------------------------
+
+class TestExtractDouyinId:
+    def test_video_path(self):
+        url = "https://www.douyin.com/video/7123456789012345678"
+        assert extract_douyin_id(url) == "7123456789012345678"
+
+    def test_modal_id_param(self):
+        url = "https://www.douyin.com/discover?modal_id=7123456789012345678"
+        assert extract_douyin_id(url) == "7123456789012345678"
+
+    def test_no_id(self):
+        assert extract_douyin_id("https://example.com") is None
+
+
+# ---------------------------------------------------------------------------
+# clean_share_text
+# ---------------------------------------------------------------------------
+
+class TestCleanShareText:
+    def test_removes_douyin_prefix(self):
+        # The regex strips the leading "<digits> <word>:" share prefix;
+        # any trailing date/content after the colon is preserved.
+        text = "5.64 ndN:/ 06/15 这是内容"
+        result = clean_share_text(text)
+        assert "这是内容" in result
+        assert "5.64" not in result
+        assert "ndN:" not in result
+
+    def test_removes_trailing_share_instructions(self):
+        text = "内容 复制此链接，打开Dou音搜索"
+        result = clean_share_text(text)
+        assert "复制此链接" not in result
+        assert "内容" in result
+
+    def test_empty_string(self):
+        assert clean_share_text("") == ""
+
+    def test_none(self):
+        assert clean_share_text(None) == ""  # type: ignore[arg-type]
+
+    def test_normal_text_unchanged(self):
+        text = "这是一段正常的文字"
+        assert clean_share_text(text) == "这是一段正常的文字"

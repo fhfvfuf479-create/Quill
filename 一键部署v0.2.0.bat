@@ -1,1 +1,86 @@
-QGVjaG8gb2ZmCmNoY3AgNjUwMDEgPm51bApzZXRsb2NhbCBlbmFibGVkZWxheWVkZXhwYW5zaW9uCgpzZXQgIlBST0pFQ1Q9JX5kcDAiCnNldCAiUFlUSE9OPUM6XFVzZXJzXExlbm92b1wud29ya2J1ZGR5XGJpbmFyaWVzXHB5dGhvblx2ZXJzaW9uc1wzLjEzLjEyXHB5dGhvbi5leGUiCnNldCAiRElTVD0lUFJPSkVDVCVkaXN0XFF1aWxsIgpzZXQgIlRBUkdFVD1EOlxBSVNvZnR3YXJlXFF1aWxsXHYwLjIuMCIKCmVjaG8uCmVjaG8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KZWNobyAgIFF1aWxsIHYwLjIuMCAtIE9uZS1DbGljayBEZXBsb3kKZWNobyAgIChEb3dubG9hZCBGRm1wZWcgKyB5dC1kbHAgXj4gQ29weSB0byB0YXJnZXQpCmVjaG8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KZWNoby4KCmlmIG5vdCBleGlzdCAiJURJU1QlXFF1aWxsLmV4ZSIgKAogICAgZWNobyBbRVJST1JdIGRpc3RcUXVpbGxcUXVpbGwuZXhlIG5vdCBmb3VuZCEKICAgIGVjaG8gUGxlYXNlIHJ1biBidWlsZC1leGUuYmF0IGZpcnN0LgogICAgcGF1c2UKICAgIGV4aXQgL2IgMQopCgplY2hvIFsxLzNdIERvd25sb2FkaW5nIEZGbXBlZyArIHl0LWRscCBpbnRvIGRpc3RcUXVpbGxcX2ludGVybmFsXHRvb2xzXCAuLi4KIiVQWVRIT04lIiAiJVBST0pFQ1QlX2Rvd25sb2FkX2FuZF9idW5kbGUucHkiCmlmIGVycm9ybGV2ZWwgMSAoCiAgICBlY2hvIFtXQVJOXSBEb3dubG9hZCBoYWQgaXNzdWVzLCBidXQgY29udGludWluZy4uLgopCgplY2hvLgplY2hvIFsyLzNdIENsZWFuaW5nIG9sZCB0YXJnZXQgZGlyZWN0b3J5Li4uCmlmIGV4aXN0ICIlVEFSR0VUJSIgKAogICAgZWNobyAgIFJlbW92aW5nIG9sZCBmaWxlcy4uLgogICAgcm1kaXIgL3MgL3EgIiVUQVJHRVQlIiAyPm51bAogICAgaWYgZXhpc3QgIiVUQVJHRVQlIiAoCiAgICAgICAgZWNobyAgIFtXQVJOXSBTb21lIGZpbGVzIG1heSBiZSBsb2NrZWQuIENsb3NlIFF1aWxsLmV4ZSBpZiBydW5uaW5nLCB0aGVuIHJldHJ5LgogICAgKQopCgplY2hvLgplY2hvIFszLzNdIENvcHlpbmcgZGlzdFxRdWlsbCB0byAlVEFSR0VUJSAuLi4KZWNobyAgIChUaGlzIG1heSB0YWtlIDMwLTYwIHNlY29uZHMgZm9yIGxhcmdlIGZpbGVzIGxpa2UgdG9yY2guZGxsKQpyb2JvY29weSAiJURJU1QlIiAiJVRBUkdFVCUiIC9FIC9ORkwgL05ETCAvTkpIIC9OSlMgL05DIC9OUyAvTlAKc2V0ICJSQz0lRVJST1JMRVZFTCUiCgppZiAlUkMlIEdFUSA4ICgKICAgIGVjaG8gW0VSUk9SXSBDb3B5IGZhaWxlZCEgcm9ib2NvcHkgZXhpdCBjb2RlOiAlUkMlCiAgICBwYXVzZQogICAgZXhpdCAvYiAxCikKCmVjaG8uCmVjaG8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KZWNobyAgIFZlcmlmaWNhdGlvbjoKaWYgZXhpc3QgIiVUQVJHRVQlXFF1aWxsLmV4ZSIgKAogICAgZWNobyAgIFF1aWxsLmV4ZSAgICAgICAgICBPSwopIGVsc2UgKAogICAgZWNobyAgIFF1aWxsLmV4ZSAgICAgICAgICBNSVNTSU5HIQopCmlmIGV4aXN0ICIlVEFSR0VUJVxfaW50ZXJuYWxcdG9vbHNcZmZtcGVnXGZmbXBlZy5leGUiICgKICAgIGVjaG8gICBGRm1wZWcgICAgICAgICAgICAgT0sKKSBlbHNlICgKICAgIGVjaG8gICBGRm1wZWcgICAgICAgICAgICAgTUlTU0lORyEKKQppZiBleGlzdCAiJVRBUkdFVCVcX2ludGVybmFsXHRvb2xzXHl0ZGxwXHl0LWRscC5leGUiICgKICAgIGVjaG8gICB5dC1kbHAgICAgICAgICAgICAgT0sKKSBlbHNlICgKICAgIGVjaG8gICB5dC1kbHAgICAgICAgICAgICAgTUlTU0lORyEKKQppZiBleGlzdCAiJVRBUkdFVCVcX2ludGVybmFsXGZyb250ZW5kXGRpc3RcaW5kZXguaHRtbCIgKAogICAgZWNobyAgIEZyb250ZW5kICAgICAgICAgICBPSwopIGVsc2UgKAogICAgZWNobyAgIEZyb250ZW5kICAgICAgICAgICBNSVNTSU5HIQopCmlmIGV4aXN0ICIlVEFSR0VUJVxfaW50ZXJuYWxcUHlRdDZcUXRXZWJFbmdpbmVDb3JlLnB5ZCIgKAogICAgZWNobyAgIFF0V2ViRW5naW5lICAgICAgICBPSwopIGVsc2UgKAogICAgZWNobyAgIFF0V2ViRW5naW5lICAgICAgICBNSVNTSU5HIQopCmVjaG8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KZWNoby4KZWNobyBEb25lISBZb3UgY2FuIG5vdyBnbyB0bzoKZWNobyAgICVUQVJHRVQlCmVjaG8gYW5kIGRvdWJsZS1jbGljayBRdWlsbC5leGUgdG8gcnVuLgplY2hvLgpwYXVzZQo=
+@echo off
+chcp 65001 >nul
+setlocal enabledelayedexpansion
+
+set "PROJECT=%~dp0"
+set "PYTHON=C:\Users\Lenovo\.workbuddy\binaries\python\versions\3.13.12\python.exe"
+set "DIST=%PROJECT%dist\Quill"
+set "TARGET=D:\AISoftware\Quill\v0.2.0"
+
+echo.
+echo ============================================
+echo   Quill v0.2.0 - One-Click Deploy
+echo   (Download FFmpeg + yt-dlp ^> Copy to target)
+echo ============================================
+echo.
+
+if not exist "%DIST%\Quill.exe" (
+    echo [ERROR] dist\Quill\Quill.exe not found!
+    echo Please run build-exe.bat first.
+    pause
+    exit /b 1
+)
+
+echo [1/3] Downloading FFmpeg + yt-dlp into dist\Quill\_internal\tools\ ...
+"%PYTHON%" "%PROJECT%_download_and_bundle.py"
+if errorlevel 1 (
+    echo [WARN] Download had issues, but continuing...
+)
+
+echo.
+echo [2/3] Cleaning old target directory...
+if exist "%TARGET%" (
+    echo   Removing old files...
+    rmdir /s /q "%TARGET%" 2>nul
+    if exist "%TARGET%" (
+        echo   [WARN] Some files may be locked. Close Quill.exe if running, then retry.
+    )
+)
+
+echo.
+echo [3/3] Copying dist\Quill to %TARGET% ...
+echo   (This may take 30-60 seconds for large files like torch.dll)
+robocopy "%DIST%" "%TARGET%" /E /NFL /NDL /NJH /NJS /NC /NS /NP
+set "RC=%ERRORLEVEL%"
+
+if %RC% GEQ 8 (
+    echo [ERROR] Copy failed! robocopy exit code: %RC%
+    pause
+    exit /b 1
+)
+
+echo.
+echo ============================================
+echo   Verification:
+if exist "%TARGET%\Quill.exe" (
+    echo   Quill.exe          OK
+) else (
+    echo   Quill.exe          MISSING!
+)
+if exist "%TARGET%\_internal\tools\ffmpeg\ffmpeg.exe" (
+    echo   FFmpeg             OK
+) else (
+    echo   FFmpeg             MISSING!
+)
+if exist "%TARGET%\_internal\tools\ytdlp\yt-dlp.exe" (
+    echo   yt-dlp             OK
+) else (
+    echo   yt-dlp             MISSING!
+)
+if exist "%TARGET%\_internal\frontend\dist\index.html" (
+    echo   Frontend           OK
+) else (
+    echo   Frontend           MISSING!
+)
+if exist "%TARGET%\_internal\PyQt6\QtWebEngineCore.pyd" (
+    echo   QtWebEngine        OK
+) else (
+    echo   QtWebEngine        MISSING!
+)
+echo ============================================
+echo.
+echo Done! You can now go to:
+echo   %TARGET%
+echo and double-click Quill.exe to run.
+echo.
+pause

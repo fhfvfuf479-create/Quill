@@ -1,1 +1,104 @@
-LS0tCm5hbWU6IHZlcmNlbC1yZWFjdC1iZXN0LXByYWN0aWNlcwpkZXNjcmlwdGlvbjogUmVhY3QgYW5kIE5leHQuanMgcGVyZm9ybWFuY2Ugb3B0aW1pemF0aW9uIGd1aWRlbGluZXMgZnJvbSBWZXJjZWwgRW5naW5lZXJpbmcuIFRoaXMgc2tpbGwgc2hvdWxkIGJlIHVzZWQgd2hlbiB3cml0aW5nLCByZXZpZXdpbmcsIG9yIHJlZmFjdG9yaW5nIFJlYWN0L05leHQuanMgY29kZSB0byBlbnN1cmUgb3B0aW1hbCBwZXJmb3JtYW5jZSBwYXR0ZXJucy4gVHJpZ2dlcnMgb24gdGFza3MgaW52b2x2aW5nIFJlYWN0IGNvbXBvbmVudHMsIE5leHQuanMgcGFnZXMsIGRhdGEgZmV0Y2hpbmcsIGJ1bmRsZSBvcHRpbWl6YXRpb24sIG9yIHBlcmZvcm1hbmNlIGltcHJvdmVtZW50cy4KbGljZW5zZTogTUlUCm1ldGFkYXRhOgogYXV0aG9yOiB2ZXJjZWwKIHZlcnNpb246ICIxLjAuMCIKLS0tCgojIFZlcmNlbCBSZWFjdCBCZXN0IFByYWN0aWNlcwoKQ29tcHJlaGVuc2l2ZSBwZXJmb3JtYW5jZSBvcHRpbWl6YXRpb24gZ3VpZGUgZm9yIFJlYWN0IGFuZCBOZXh0LmpzIGFwcGxpY2F0aW9ucywgbWFpbnRhaW5lZCBieSBWZXJjZWwuIENvbnRhaW5zIDcwIHJ1bGVzIGFjcm9zcyA4IGNhdGVnb3JpZXMsIHByaW9yaXRpemVkIGJ5IGltcGFjdCB0byBndWlkZSBhdXRvbWF0ZWQgcmVmYWN0b3JpbmcgYW5kIGNvZGUgZ2VuZXJhdGlvbi4KCiMjIFdoZW4gdG8gQXBwbHkKClJlZmVyZW5jZSB0aGVzZSBndWlkZWxpbmVzIHdoZW46Ci0gV3JpdGluZyBuZXcgUmVhY3QgY29tcG9uZW50cyBvciBOZXh0LmpzIHBhZ2VzCi0gSW1wbGVtZW50aW5nIGRhdGEgZmV0Y2hpbmcgKGNsaWVudCBvciBzZXJ2ZXItc2lkZSkKLSBSZXZpZXdpbmcgY29kZSBmb3IgcGVyZm9ybWFuY2UgaXNzdWVzCi0gUmVmYWN0b3JpbmcgZXhpc3RpbmcgUmVhY3QvTmV4dC5qcyBjb2RlCi0gT3B0aW1pemluZyBidW5kbGUgc2l6ZSBvciBsb2FkIHRpbWVzCgojIyBSdWxlIENhdGVnb3JpZXMgYnkgUHJpb3JpdHkKCnwgUHJpb3JpdHkgfCBDYXRlZ29yeSB8IEltcGFjdCB8IFByZWZpeCB8CnwtLS0tLS0tLS0tfC0tLS0tLS0tLS18LS0tLS0tLS18LS0tLS0tLS18CnwgMSB8IEVsaW1pbmF0aW5nIFdhdGVyZmFsbHMgfCBDUklUSUNBTCB8IGFzeW5jLSB8CnwgMiB8IEJ1bmRsZSBTaXplIE9wdGltaXphdGlvbiB8IENSSVRJQ0FMIHwgYnVuZGxlLSB8CnwgMyB8IFNlcnZlci1TaWRlIFBlcmZvcm1hbmNlIHwgSElHSCB8IHNlcnZlci0gfAp8IDQgfCBDbGllbnQtU2lkZSBEYXRhIEZldGNoaW5nIHwgTUVESVVNLUhJR0ggfCBjbGllbnQtIHwKfCA1IHwgUmUtcmVuZGVyIE9wdGltaXphdGlvbiB8IE1FRElVTSB8IHJlcmVuZGVyLSB8CnwgNiB8IFJlbmRlcmluZyBQZXJmb3JtYW5jZSB8IE1FRElVTSB8IHJlbmRlcmluZy0gfAp8IDcgfCBKYXZhU2NyaXB0IFBlcmZvcm1hbmNlIHwgTE9XLU1FRElVTSB8IGpzLSB8CnwgOCB8IEFkdmFuY2VkIFBhdHRlcm5zIHwgTE9XIHwgYWR2YW5jZWQtIHwKCiMjIFF1aWNrIFJlZmVyZW5jZQoKIyMjIDEuIEVsaW1pbmF0aW5nIFdhdGVyZmFsbHMgKENSSVRJQ0FMKQotIGFzeW5jLWNoZWFwLWNvbmRpdGlvbi1iZWZvcmUtYXdhaXQgLSBDaGVjayBjaGVhcCBzeW5jIGNvbmRpdGlvbnMgYmVmb3JlIGF3YWl0aW5nIGZsYWdzIG9yIHJlbW90ZSB2YWx1ZXMKLSBhc3luYy1kZWZlci1hd2FpdCAtIE1vdmUgYXdhaXQgaW50byBicmFuY2hlcyB3aGVyZSBhY3R1YWxseSB1c2VkCi0gYXN5bmMtcGFyYWxsZWwgLSBVc2UgUHJvbWlzZS5hbGwoKSBmb3IgaW5kZXBlbmRlbnQgb3BlcmF0aW9ucwotIGFzeW5jLWRlcGVuZGVuY2llcyAtIFVzZSBiZXR0ZXItYWxsIGZvciBwYXJ0aWFsIGRlcGVuZGVuY2llcwotIGFzeW5jLWFwaS1yb3V0ZXMgLSBTdGFydCBwcm9taXNlcyBlYXJseSwgYXdhaXQgbGF0ZSBpbiBBUEkgcm91dGVzCi0gYXN5bmMtc3VzcGVuc2UtYm91bmRhcmllcyAtIFVzZSBTdXNwZW5zZSB0byBzdHJlYW0gY29udGVudAoKIyMjIDIuIEJ1bmRsZSBTaXplIE9wdGltaXphdGlvbiAoQ1JJVElDQUwpCi0gYnVuZGxlLWJhcnJlbC1pbXBvcnRzIC0gSW1wb3J0IGRpcmVjdGx5LCBhdm9pZCBiYXJyZWwgZmlsZXMKLSBidW5kbGUtYW5hbHl6YWJsZS1wYXRocyAtIFByZWZlciBzdGF0aWNhbGx5IGFuYWx5emFibGUgaW1wb3J0IGFuZCBmaWxlLXN5c3RlbSBwYXRocyB0byBhdm9pZCBicm9hZCBidW5kbGVzIGFuZCB0cmFjZXMKLSBidW5kbGUtZHluYW1pYy1pbXBvcnRzIC0gVXNlIG5leHQvZHluYW1pYyBmb3IgaGVhdnkgY29tcG9uZW50cwotIGJ1bmRsZS1kZWZlci10aGlyZC1wYXJ0eSAtIExvYWQgYW5hbHl0aWNzL2xvZ2dpbmcgYWZ0ZXIgaHlkcmF0aW9uCi0gYnVuZGxlLWNvbmRpdGlvbmFsIC0gTG9hZCBtb2R1bGVzIG9ubHkgd2hlbiBmZWF0dXJlIGlzIGFjdGl2YXRlZAotIGJ1bmRsZS1wcmVsb2FkIC0gUHJlbG9hZCBvbiBob3Zlci9mb2N1cyBmb3IgcGVyY2VpdmVkIHNwZWVkCgojIyMgMy4gU2VydmVyLVNpZGUgUGVyZm9ybWFuY2UgKEhJR0gpCi0gc2VydmVyLWF1dGgtYWN0aW9ucyAtIEF1dGhlbnRpY2F0ZSBzZXJ2ZXIgYWN0aW9ucyBsaWtlIEFQSSByb3V0ZXMKLSBzZXJ2ZXItY2FjaGUtcmVhY3QgLSBVc2UgUmVhY3QuY2FjaGUoKSBmb3IgcGVyLXJlcXVlc3QgZGVkdXBsaWNhdGlvbgotIHNlcnZlci1jYWNoZS1scnUgLSBVc2UgTFJVIGNhY2hlIGZvciBjcm9zcy1yZXF1ZXN0IGNhY2hpbmcKLSBzZXJ2ZXItZGVkdXAtcHJvcHMgLSBBdm9pZCBkdXBsaWNhdGUgc2VyaWFsaXphdGlvbiBpbiBSU0MgcHJvcHMKLSBzZXJ2ZXItaG9pc3Qtc3RhdGljLWlvIC0gSG9pc3Qgc3RhdGljIEkvTyAoZm9udHMsIGxvZ29zKSB0byBtb2R1bGUgbGV2ZWwKLSBzZXJ2ZXItbm8tc2hhcmVkLW1vZHVsZS1zdGF0ZSAtIEF2b2lkIG1vZHVsZS1sZXZlbCBtdXRhYmxlIHJlcXVlc3Qgc3RhdGUgaW4gUlNDL1NTUgotIHNlcnZlci1zZXJpYWxpemF0aW9uIC0gTWluaW1pemUgZGF0YSBwYXNzZWQgdG8gY2xpZW50IGNvbXBvbmVudHMKLSBzZXJ2ZXItcGFyYWxsZWwtZmV0Y2hpbmcgLSBSZXN0cnVjdHVyZSBjb21wb25lbnRzIHRvIHBhcmFsbGVsaXplIGZldGNoZXMKLSBzZXJ2ZXItcGFyYWxsZWwtbmVzdGVkLWZldGNoaW5nIC0gQ2hhaW4gbmVzdGVkIGZldGNoZXMgcGVyIGl0ZW0gaW4gUHJvbWlzZS5hbGwKLSBzZXJ2ZXItYWZ0ZXItbm9uYmxvY2tpbmcgLSBVc2UgYWZ0ZXIoKSBmb3Igbm9uLWJsb2NraW5nIG9wZXJhdGlvbnMKCiMjIyA0LiBDbGllbnQtU2lkZSBEYXRhIEZldGNoaW5nIChNRURJVU0tSElHSCkKLSBjbGllbnQtc3dyLWRlZHVwIC0gVXNlIFNXUiBmb3IgYXV0b21hdGljIHJlcXVlc3QgZGVkdXBsaWNhdGlvbgotIGNsaWVudC1ldmVudC1saXN0ZW5lcnMgLSBEZWR1cGxpY2F0ZSBnbG9iYWwgZXZlbnQgbGlzdGVuZXJzCi0gY2xpZW50LXBhc3NpdmUtZXZlbnQtbGlzdGVuZXJzIC0gVXNlIHBhc3NpdmUgbGlzdGVuZXJzIGZvciBzY3JvbGwKLSBjbGllbnQtbG9jYWxzdG9yYWdlLXNjaGVtYSAtIFZlcnNpb24gYW5kIG1pbmltaXplIGxvY2FsU3RvcmFnZSBkYXRhCgojIyMgNS4gUmUtcmVuZGVyIE9wdGltaXphdGlvbiAoTUVESVVNKQotIHJlcmVuZGVyLWRlZmVyLXJlYWRzIC0gRG9uJ3Qgc3Vic2NyaWJlIHRvIHN0YXRlIG9ubHkgdXNlZCBpbiBjYWxsYmFja3MKLSByZXJlbmRlci1tZW1vIC0gRXh0cmFjdCBleHBlbnNpdmUgd29yayBpbnRvIG1lbW9pemVkIGNvbXBvbmVudHMKLSByZXJlbmRlci1tZW1vLXdpdGgtZGVmYXVsdC12YWx1ZSAtIEhvaXN0IGRlZmF1bHQgbm9uLXByaW1pdGl2ZSBwcm9wcwotIHJlcmVuZGVyLWRlcGVuZGVuY2llcyAtIFVzZSBwcmltaXRpdmUgZGVwZW5kZW5jaWVzIGluIGVmZmVjdHMKLSByZXJlbmRlci1kZXJpdmVkLXN0YXRlIC0gU3Vic2NyaWJlIHRvIGRlcml2ZWQgYm9vbGVhbnMsIG5vdCByYXcgdmFsdWVzCi0gcmVyZW5kZXItZnVuY3Rpb25hbC1zZXRzdGF0ZSAtIFVzZSBmdW5jdGlvbmFsIHNldFN0YXRlIGZvciBzdGFibGUgY2FsbGJhY2tzCi0gcmVyZW5kZXItbGF6eS1zdGF0ZS1pbml0IC0gUGFzcyBmdW5jdGlvbiB0byB1c2VTdGF0ZSBmb3IgZXhwZW5zaXZlIHZhbHVlcwotIHJlcmVuZGVyLW5vLWlubGluZS1jb21wb25lbnRzIC0gRG9uJ3QgZGVmaW5lIGNvbXBvbmVudHMgaW5zaWRlIGNvbXBvbmVudHMKCiMjIyA2LiBSZW5kZXJpbmcgUGVyZm9ybWFuY2UgKE1FRElVTSkKLSByZW5kZXJpbmctY29udGVudC12aXNpYmlsaXR5IC0gVXNlIGNvbnRlbnQtdmlzaWJpbGl0eSBmb3IgbG9uZyBsaXN0cwotIHJlbmRlcmluZy1ob2lzdC1qc3ggLSBFeHRyYWN0IHN0YXRpYyBKU1ggb3V0c2lkZSBjb21wb25lbnRzCi0gcmVuZGVyaW5nLWh5ZHJhdGlvbi1uby1mbGlja2VyIC0gVXNlIGlubGluZSBzY3JpcHQgZm9yIGNsaWVudC1vbmx5IGRhdGEKLSByZW5kZXJpbmctY29uZGl0aW9uYWwtcmVuZGVyIC0gVXNlIHRlcm5hcnksIG5vdCAmJiBmb3IgY29uZGl0aW9uYWxzCi0gcmVuZGVyaW5nLXVzZXRyYW5zaXRpb24tbG9hZGluZyAtIFByZWZlciB1c2VUcmFuc2l0aW9uIGZvciBsb2FkaW5nIHN0YXRlCi0gcmVuZGVyaW5nLXNjcmlwdC1kZWZlci1hc3luYyAtIFVzZSBkZWZlciBvciBhc3luYyBvbiBzY3JpcHQgdGFncwoKIyMjIDcuIEphdmFTY3JpcHQgUGVyZm9ybWFuY2UgKExPVy1NRURJVU0pCi0ganMtYmF0Y2gtZG9tLWNzcyAtIEdyb3VwIENTUyBjaGFuZ2VzIHZpYSBjbGFzc2VzIG9yIGNzc1RleHQKLSBqcy1pbmRleC1tYXBzIC0gQnVpbGQgTWFwIGZvciByZXBlYXRlZCBsb29rdXBzCi0ganMtY2FjaGUtcHJvcGVydHktYWNjZXNzIC0gQ2FjaGUgb2JqZWN0IHByb3BlcnRpZXMgaW4gbG9vcHMKLSBqcy1jb21iaW5lLWl0ZXJhdGlvbnMgLSBDb21iaW5lIG11bHRpcGxlIGZpbHRlci9tYXAgaW50byBvbmUgbG9vcAotIGpzLWVhcmx5LWV4aXQgLSBSZXR1cm4gZWFybHkgZnJvbSBmdW5jdGlvbnMKLSBqcy1ob2lzdC1yZWdleHAgLSBIb2lzdCBSZWdFeHAgY3JlYXRpb24gb3V0c2lkZSBsb29wcwotIGpzLXNldC1tYXAtbG9va3VwcyAtIFVzZSBTZXQvTWFwIGZvciBPKDEpIGxvb2t1cHMKLSBqcy1yZXF1ZXN0LWlkbGUtY2FsbGJhY2sgLSBEZWZlciBub24tY3JpdGljYWwgd29yayB0byBicm93c2VyIGlkbGUgdGltZQoKIyMjIDguIEFkdmFuY2VkIFBhdHRlcm5zIChMT1cpCi0gYWR2YW5jZWQtZWZmZWN0LWV2ZW50LWRlcHMgLSBEb24ndCBwdXQgdXNlRWZmZWN0RXZlbnQgcmVzdWx0cyBpbiBlZmZlY3QgZGVwcwotIGFkdmFuY2VkLWV2ZW50LWhhbmRsZXItcmVmcyAtIFN0b3JlIGV2ZW50IGhhbmRsZXJzIGluIHJlZnMKLSBhZHZhbmNlZC1pbml0LW9uY2UgLSBJbml0aWFsaXplIGFwcCBvbmNlIHBlciBhcHAgbG9hZAotIGFkdmFuY2VkLXVzZS1sYXRlc3QgLSB1c2VMYXRlc3QgZm9yIHN0YWJsZSBjYWxsYmFjayByZWZzCg==
+---
+name: vercel-react-best-practices
+description: React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle optimization, or performance improvements.
+license: MIT
+metadata:
+ author: vercel
+ version: "1.0.0"
+---
+
+# Vercel React Best Practices
+
+Comprehensive performance optimization guide for React and Next.js applications, maintained by Vercel. Contains 70 rules across 8 categories, prioritized by impact to guide automated refactoring and code generation.
+
+## When to Apply
+
+Reference these guidelines when:
+- Writing new React components or Next.js pages
+- Implementing data fetching (client or server-side)
+- Reviewing code for performance issues
+- Refactoring existing React/Next.js code
+- Optimizing bundle size or load times
+
+## Rule Categories by Priority
+
+| Priority | Category | Impact | Prefix |
+|----------|----------|--------|--------|
+| 1 | Eliminating Waterfalls | CRITICAL | async- |
+| 2 | Bundle Size Optimization | CRITICAL | bundle- |
+| 3 | Server-Side Performance | HIGH | server- |
+| 4 | Client-Side Data Fetching | MEDIUM-HIGH | client- |
+| 5 | Re-render Optimization | MEDIUM | rerender- |
+| 6 | Rendering Performance | MEDIUM | rendering- |
+| 7 | JavaScript Performance | LOW-MEDIUM | js- |
+| 8 | Advanced Patterns | LOW | advanced- |
+
+## Quick Reference
+
+### 1. Eliminating Waterfalls (CRITICAL)
+- async-cheap-condition-before-await - Check cheap sync conditions before awaiting flags or remote values
+- async-defer-await - Move await into branches where actually used
+- async-parallel - Use Promise.all() for independent operations
+- async-dependencies - Use better-all for partial dependencies
+- async-api-routes - Start promises early, await late in API routes
+- async-suspense-boundaries - Use Suspense to stream content
+
+### 2. Bundle Size Optimization (CRITICAL)
+- bundle-barrel-imports - Import directly, avoid barrel files
+- bundle-analyzable-paths - Prefer statically analyzable import and file-system paths to avoid broad bundles and traces
+- bundle-dynamic-imports - Use next/dynamic for heavy components
+- bundle-defer-third-party - Load analytics/logging after hydration
+- bundle-conditional - Load modules only when feature is activated
+- bundle-preload - Preload on hover/focus for perceived speed
+
+### 3. Server-Side Performance (HIGH)
+- server-auth-actions - Authenticate server actions like API routes
+- server-cache-react - Use React.cache() for per-request deduplication
+- server-cache-lru - Use LRU cache for cross-request caching
+- server-dedup-props - Avoid duplicate serialization in RSC props
+- server-hoist-static-io - Hoist static I/O (fonts, logos) to module level
+- server-no-shared-module-state - Avoid module-level mutable request state in RSC/SSR
+- server-serialization - Minimize data passed to client components
+- server-parallel-fetching - Restructure components to parallelize fetches
+- server-parallel-nested-fetching - Chain nested fetches per item in Promise.all
+- server-after-nonblocking - Use after() for non-blocking operations
+
+### 4. Client-Side Data Fetching (MEDIUM-HIGH)
+- client-swr-dedup - Use SWR for automatic request deduplication
+- client-event-listeners - Deduplicate global event listeners
+- client-passive-event-listeners - Use passive listeners for scroll
+- client-localstorage-schema - Version and minimize localStorage data
+
+### 5. Re-render Optimization (MEDIUM)
+- rerender-defer-reads - Don't subscribe to state only used in callbacks
+- rerender-memo - Extract expensive work into memoized components
+- rerender-memo-with-default-value - Hoist default non-primitive props
+- rerender-dependencies - Use primitive dependencies in effects
+- rerender-derived-state - Subscribe to derived booleans, not raw values
+- rerender-functional-setstate - Use functional setState for stable callbacks
+- rerender-lazy-state-init - Pass function to useState for expensive values
+- rerender-no-inline-components - Don't define components inside components
+
+### 6. Rendering Performance (MEDIUM)
+- rendering-content-visibility - Use content-visibility for long lists
+- rendering-hoist-jsx - Extract static JSX outside components
+- rendering-hydration-no-flicker - Use inline script for client-only data
+- rendering-conditional-render - Use ternary, not && for conditionals
+- rendering-usetransition-loading - Prefer useTransition for loading state
+- rendering-script-defer-async - Use defer or async on script tags
+
+### 7. JavaScript Performance (LOW-MEDIUM)
+- js-batch-dom-css - Group CSS changes via classes or cssText
+- js-index-maps - Build Map for repeated lookups
+- js-cache-property-access - Cache object properties in loops
+- js-combine-iterations - Combine multiple filter/map into one loop
+- js-early-exit - Return early from functions
+- js-hoist-regexp - Hoist RegExp creation outside loops
+- js-set-map-lookups - Use Set/Map for O(1) lookups
+- js-request-idle-callback - Defer non-critical work to browser idle time
+
+### 8. Advanced Patterns (LOW)
+- advanced-effect-event-deps - Don't put useEffectEvent results in effect deps
+- advanced-event-handler-refs - Store event handlers in refs
+- advanced-init-once - Initialize app once per app load
+- advanced-use-latest - useLatest for stable callback refs

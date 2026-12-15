@@ -1,1 +1,364 @@
-IiIiClF1aWxsIENMSSAtIENvbW1hbmQgTGluZSBJbnRlcmZhY2UKRW5oYW5jZWQgdmVyc2lvbiB3aXRoIGJhdGNoIHByb2Nlc3NpbmcsIHByb2dyZXNzIGRpc3BsYXksIGFuZCBoaXN0b3J5CiIiIgoKaW1wb3J0IGFzeW5jaW8KaW1wb3J0IGpzb24KaW1wb3J0IG9zCmltcG9ydCBzeXMKZnJvbSBkYXRldGltZSBpbXBvcnQgZGF0ZXRpbWUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgppbXBvcnQgcHlwZXJjbGlwCmZyb20gcmljaC5jb25zb2xlIGltcG9ydCBDb25zb2xlCmZyb20gcmljaC5wYW5lbCBpbXBvcnQgUGFuZWwKZnJvbSByaWNoLnByb21wdCBpbXBvcnQgUHJvbXB0LCBDb25maXJtCmZyb20gcmljaC50YWJsZSBpbXBvcnQgVGFibGUKZnJvbSByaWNoLnByb2dyZXNzIGltcG9ydCBQcm9ncmVzcywgU3Bpbm5lckNvbHVtbiwgVGV4dENvbHVtbgoKIyBBZGQgZmZtcGVnIHRvIFBBVEgKRkZNUEVHX1BBVEggPSByIkM6XFVzZXJzXGxlbm92b1xBcHBEYXRhXExvY2FsXE1pY3Jvc29mdFxXaW5HZXRcUGFja2FnZXNcR3lhbi5GRm1wZWdfTWljcm9zb2Z0LldpbmdldC5Tb3VyY2VfOHdla3liM2Q4YmJ3ZVxmZm1wZWctOC4xLjItZnVsbF9idWlsZFxiaW4iCmlmIEZGTVBFR19QQVRIIG5vdCBpbiBvcy5lbnZpcm9uLmdldCgiUEFUSCIsICIiKToKICAgIG9zLmVudmlyb25bIlBBVEgiXSA9IEZGTVBFR19QQVRIICsgb3MucGF0aHNlcCArIG9zLmVudmlyb24uZ2V0KCJQQVRIIiwgIiIpCgpjb25zb2xlID0gQ29uc29sZSgpCgoKZGVmIHNob3dfYmFubmVyKCk6CiAgICAiIiJTaG93IGFwcGxpY2F0aW9uIGJhbm5lciIiIgogICAgY29uc29sZS5wcmludChQYW5lbC5maXQoCiAgICAgICAgIltib2xkIGN5YW5dUXVpbGxbL2JvbGQgY3lhbl0gLSDnn6Xor4bokIPlj5blt6XlhbcgdjAuMS4wXG4iCiAgICAgICAgIuS7juinhumikeWSjOaWh+eroOS4reaPkOWPluWFs+mUruefpeivhu+8jOWGmeWFpSBPYnNpZGlhbiIsCiAgICAgICAgYm9yZGVyX3N0eWxlPSJjeWFuIgogICAgKSkKCgpkZWYgc2hvd19tZW51KCk6CiAgICAiIiJTaG93IG1haW4gbWVudSIiIgogICAgY29uc29sZS5wcmludCgiXG5bYm9sZF3or7fpgInmi6nmk43kvZzvvJpbL2JvbGRdIikKICAgIGNvbnNvbGUucHJpbnQoIiAgW2N5YW5dMVsvY3lhbl0uIOWkhOeQhuWNleS4qumTvuaOpSIpCiAgICBjb25zb2xlLnByaW50KCIgIFtjeWFuXTJbL2N5YW5dLiDmibnph4/lpITnkIbvvIjku47mlofku7blr7zlhaXvvIkiKQogICAgY29uc29sZS5wcmludCgiICBbY3lhbl0zWy9jeWFuXS4g5om56YeP5aSE55CG77yI5LuO5Ymq6LS05p2/77yJIikKICAgIGNvbnNvbGUucHJpbnQoIiAgW2N5YW5dNFsvY3lhbl0uIOafpeeci+WOhuWPsuiusOW9lSIpCiAgICBjb25zb2xlLnByaW50KCIgIFtjeWFuXTVbL2N5YW5dLiDphY3nva7orr7nva4iKQogICAgY29uc29sZS5wcmludCgiICBbY3lhbl02Wy9jeWFuXS4g5p+l55yL5bey55Sf5oiQ56yU6K6wIikKICAgIGNvbnNvbGUucHJpbnQoIiAgW2N5YW5dMFsvY3lhbl0uIOmAgOWHuiIpCgoKYXN5bmMgZGVmIHByb2Nlc3Nfc2luZ2xlKHVybDogc3RyLCBjb25maWdfbWFuYWdlcik6CiAgICAiIiJQcm9jZXNzIGEgc2luZ2xlIFVSTCIiIgogICAgZnJvbSBxdWlsbC5hZGFwdGVycy5yZWdpc3RyeSBpbXBvcnQgQWRhcHRlclJlZ2lzdHJ5CiAgICBmcm9tIHF1aWxsLmV4dHJhY3RvciBpbXBvcnQgS25vd2xlZGdlRXh0cmFjdG9yCiAgICBmcm9tIHF1aWxsLnN0b3JlIGltcG9ydCBPYnNpZGlhblN0b3JlCiAgICBmcm9tIHF1aWxsLm1vZGVscyBpbXBvcnQgUHJvdmlkZXJDb25maWcsIEV4dHJhY3Rpb25Db25maWcKICAgIGZyb20gcXVpbGwuY29uZmlnIGltcG9ydCBDb25maWdNYW5hZ2VyCgogICAgY29uZmlnID0gY29uZmlnX21hbmFnZXIubG9hZCgpCgogICAgIyBTZXR1cCBzcGVlY2ggcHJvdmlkZXIKICAgIHNwZWVjaF9wcm92aWRlciA9IE5vbmUKICAgIGlmIGNvbmZpZy5zcGVlY2hfcHJvdmlkZXIgPT0gIndoaXNwZXIiOgogICAgICAgIGZyb20gcXVpbGwucHJvdmlkZXJzLnNwZWVjaCBpbXBvcnQgV2hpc3BlclByb3ZpZGVyCiAgICAgICAgc3BlZWNoX3Byb3ZpZGVyID0gV2hpc3BlclByb3ZpZGVyKG1vZGVsX3NpemU9Y29uZmlnLndoaXNwZXJfbW9kZWwpCiAgICBlbGlmIGNvbmZpZy5zcGVlY2hfcHJvdmlkZXIgPT0gInNpbGljb25mbG93IjoKICAgICAgICBmcm9tIHF1aWxsLnByb3ZpZGVycy5zcGVlY2ggaW1wb3J0IFNpbGljb25GbG93UHJvdmlkZXIKICAgICAgICBzcGVlY2hfcHJvdmlkZXIgPSBTaWxpY29uRmxvd1Byb3ZpZGVyKGFwaV9rZXk9Y29uZmlnLnNpbGljb25mbG93X2FwaV9rZXkpCgogICAgIyBTZXR1cCBjb21wb25lbnRzCiAgICBhZGFwdGVyX3JlZ2lzdHJ5ID0gQWRhcHRlclJlZ2lzdHJ5KAogICAgICAgIHNwZWVjaF9wcm92aWRlcj1zcGVlY2hfcHJvdmlkZXIsCiAgICAgICAgYmlsaWJpbGlfc2Vzc2RhdGE9Y29uZmlnLmJpbGliaWxpX3Nlc3NkYXRhCiAgICApCgogICAgcHJvdmlkZXJfY29uZmlnID0gUHJvdmlkZXJDb25maWcoCiAgICAgICAgbmFtZT1jb25maWcubGxtX3Byb3ZpZGVyLAogICAgICAgIGFwaV9rZXk9Y29uZmlnLmRlZXBzZWVrX2FwaV9rZXksCiAgICAgICAgYmFzZV91cmw9Y29uZmlnLmRlZXBzZWVrX2Jhc2VfdXJsLAogICAgICAgIG1vZGVsPWNvbmZpZy5kZWVwc2Vla19tb2RlbAogICAgKQoKICAgIGV4dHJhY3Rpb25fY29uZmlnID0gRXh0cmFjdGlvbkNvbmZpZygKICAgICAgICBlbmFibGVfdG9kb3M9Y29uZmlnLmVuYWJsZV90b2RvcywKICAgICAgICBpbmNsdWRlX3Jhd190cmFuc2NyaXB0PWNvbmZpZy5pbmNsdWRlX3Jhd190cmFuc2NyaXB0LAogICAgICAgIG1heF9rZXlfcG9pbnRzPWNvbmZpZy5tYXhfa2V5X3BvaW50cywKICAgICAgICBtYXhfcXVvdGVzPWNvbmZpZy5tYXhfcXVvdGVzLAogICAgICAgIG1heF90YWdzPWNvbmZpZy5tYXhfdGFncwogICAgKQoKICAgIGV4dHJhY3RvciA9IEtub3dsZWRnZUV4dHJhY3Rvcihwcm92aWRlcl9jb25maWcsIGV4dHJhY3Rpb25fY29uZmlnKQogICAgc3RvcmUgPSBPYnNpZGlhblN0b3JlKGNvbmZpZy5vYnNpZGlhbl92YXVsdF9wYXRoKQoKICAgICMgUHJvY2VzcwogICAgY29uc29sZS5wcmludChmIlxuW2N5YW5d5q2j5Zyo5aSE55CGOlsvY3lhbl0ge3VybH0iKQoKICAgIHdpdGggUHJvZ3Jlc3MoCiAgICAgICAgU3Bpbm5lckNvbHVtbigpLAogICAgICAgIFRleHRDb2x1bW4oIltwcm9ncmVzcy5kZXNjcmlwdGlvbl17dGFzay5kZXNjcmlwdGlvbn0iKSwKICAgICAgICBjb25zb2xlPWNvbnNvbGUsCiAgICApIGFzIHByb2dyZXNzOgogICAgICAgIHRhc2sgPSBwcm9ncmVzcy5hZGRfdGFzaygi6Kej5p6Q5YaF5a655LitLi4uIiwgdG90YWw9Tm9uZSkKCiAgICAgICAgIyBFeHRyYWN0IGNvbnRlbnQKICAgICAgICBjb250ZW50LCBzb3VyY2VfaW5mbyA9IGF3YWl0IGFkYXB0ZXJfcmVnaXN0cnkuZXh0cmFjdCh1cmwpCiAgICAgICAgcHJvZ3Jlc3MudXBkYXRlKHRhc2ssIGRlc2NyaXB0aW9uPSJBSeaPkOWPluefpeivhuS4rS4uLiIpCgogICAgICAgIGlmIGxlbihjb250ZW50KSA8IDUwOgogICAgICAgICAgICBjb25zb2xlLnByaW50KGYiW3JlZF3inJcg5YaF5a655aSq55+tICh7bGVuKGNvbnRlbnQpfSDlrZfnrKYp77yM5Y+v6IO95o+Q5Y+W5aSx6LSlWy9yZWRdIikKICAgICAgICAgICAgcmV0dXJuCgogICAgICAgICMgQUkgZXh0cmFjdAogICAgICAgIG5vdGUgPSBhd2FpdCBleHRyYWN0b3IuZXh0cmFjdChjb250ZW50LCBzb3VyY2VfaW5mbykKCiAgICAgICAgIyBTYXZlCiAgICAgICAgcHJvZ3Jlc3MudXBkYXRlKHRhc2ssIGRlc2NyaXB0aW9uPSLkv53lrZjliLBPYnNpZGlhbi4uLiIpCiAgICAgICAgZmlsZV9wYXRoID0gc3RvcmUud3JpdGVfbm90ZShub3RlKQoKICAgICMgU2hvdyByZXN1bHQKICAgIGNvbnNvbGUucHJpbnQoZiJcbltncmVlbl3inJMg5aSE55CG5a6M5oiQ77yBWy9ncmVlbl0iKQogICAgY29uc29sZS5wcmludChmIiAg5qCH6aKYOiB7bm90ZS5zb3VyY2UudGl0bGV9IikKICAgIGNvbnNvbGUucHJpbnQoZiIgIOaRmOimgToge25vdGUuc3VtbWFyeVs6MTAwXX0uLi4iKQogICAgY29uc29sZS5wcmludChmIiAg6KaB54K5OiB7bGVuKG5vdGUua2V5X3BvaW50cyl9IOadoSIpCiAgICBjb25zb2xlLnByaW50KGYiICDph5Hlj6U6IHtsZW4obm90ZS5xdW90ZXMpfSDmnaEiKQogICAgY29uc29sZS5wcmludChmIiAg5qCH562+OiB7JyAnLmpvaW4oZicje3R9JyBmb3IgdCBpbiBub3RlLnRhZ3MpfSIpCiAgICBjb25zb2xlLnByaW50KGYiICDmlofku7Y6IHtmaWxlX3BhdGh9IikKCiAgICAjIFNhdmUgaGlzdG9yeQogICAgaWYgY29uZmlnLnNhdmVfaGlzdG9yeToKICAgICAgICBzYXZlX2hpc3RvcnkoY29uZmlnX21hbmFnZXIsIHVybCwgbm90ZS5zb3VyY2UudGl0bGUsIHN0cihmaWxlX3BhdGgpKQoKICAgIHJldHVybiBmaWxlX3BhdGgKCgpkZWYgc2F2ZV9oaXN0b3J5KGNvbmZpZ19tYW5hZ2VyLCB1cmw6IHN0ciwgdGl0bGU6IHN0ciwgZmlsZV9wYXRoOiBzdHIpOgogICAgIiIiU2F2ZSBwcm9jZXNzaW5nIGhpc3RvcnkiIiIKICAgIGZyb20gcXVpbGwucGF0aHMgaW1wb3J0IGRhdGFfZGlyCiAgICBoaXN0b3J5X3BhdGggPSBkYXRhX2RpcigpIC8gInF1aWxsX2hpc3RvcnkuanNvbiIKICAgIGhpc3RvcnkgPSBbXQoKICAgIGlmIGhpc3RvcnlfcGF0aC5leGlzdHMoKToKICAgICAgICB0cnk6CiAgICAgICAgICAgIHdpdGggb3BlbihoaXN0b3J5X3BhdGgsICJyIiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICAgICAgICAgIGhpc3RvcnkgPSBqc29uLmxvYWQoZikKICAgICAgICBleGNlcHQ6CiAgICAgICAgICAgIGhpc3RvcnkgPSBbXQoKICAgIGhpc3RvcnkuYXBwZW5kKHsKICAgICAgICAidXJsIjogdXJsLAogICAgICAgICJ0aXRsZSI6IHRpdGxlLAogICAgICAgICJmaWxlX3BhdGgiOiBmaWxlX3BhdGgsCiAgICAgICAgInRpbWVzdGFtcCI6IGRhdGV0aW1lLm5vdygpLmlzb2Zvcm1hdCgpCiAgICB9KQoKICAgIHdpdGggb3BlbihoaXN0b3J5X3BhdGgsICJ3IiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICBqc29uLmR1bXAoaGlzdG9yeSwgZiwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MikKCgpkZWYgc2hvd19oaXN0b3J5KCk6CiAgICAiIiJTaG93IHByb2Nlc3NpbmcgaGlzdG9yeSIiIgogICAgZnJvbSBxdWlsbC5wYXRocyBpbXBvcnQgZGF0YV9kaXIKICAgIGhpc3RvcnlfcGF0aCA9IGRhdGFfZGlyKCkgLyAicXVpbGxfaGlzdG9yeS5qc29uIgoKICAgIGlmIG5vdCBoaXN0b3J5X3BhdGguZXhpc3RzKCk6CiAgICAgICAgY29uc29sZS5wcmludCgiW3llbGxvd13mmoLml6Dljoblj7LorrDlvZVbL3llbGxvd10iKQogICAgICAgIHJldHVybgoKICAgIHRyeToKICAgICAgICB3aXRoIG9wZW4oaGlzdG9yeV9wYXRoLCAiciIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgICAgIGhpc3RvcnkgPSBqc29uLmxvYWQoZikKICAgIGV4Y2VwdDoKICAgICAgICBjb25zb2xlLnByaW50KCJbcmVkXeWOhuWPsuiusOW9leivu+WPluWksei0pVsvcmVkXSIpCiAgICAgICAgcmV0dXJuCgogICAgaWYgbm90IGhpc3Rvcnk6CiAgICAgICAgY29uc29sZS5wcmludCgiW3llbGxvd13mmoLml6Dljoblj7LorrDlvZVbL3llbGxvd10iKQogICAgICAgIHJldHVybgoKICAgIHRhYmxlID0gVGFibGUodGl0bGU9IuWkhOeQhuWOhuWPsiIpCiAgICB0YWJsZS5hZGRfY29sdW1uKCIjIiwgc3R5bGU9ImN5YW4iLCB3aWR0aD00KQogICAgdGFibGUuYWRkX2NvbHVtbigi5qCH6aKYIiwgc3R5bGU9IndoaXRlIiwgd2lkdGg9NDApCiAgICB0YWJsZS5hZGRfY29sdW1uKCLml7bpl7QiLCBzdHlsZT0ieWVsbG93Iiwgd2lkdGg9MjApCiAgICB0YWJsZS5hZGRfY29sdW1uKCLmlofku7YiLCB3aWR0aD00MCkKCiAgICBmb3IgaSwgaXRlbSBpbiBlbnVtZXJhdGUoaGlzdG9yeVstMjA6XSwgMSk6ICAjIFNob3cgbGFzdCAyMAogICAgICAgIHRpdGxlID0gaXRlbS5nZXQoInRpdGxlIiwgIuacquefpSIpWzo0MF0KICAgICAgICB0aW1lc3RhbXAgPSBpdGVtLmdldCgidGltZXN0YW1wIiwgIiIpWzoxOV0KICAgICAgICBmaWxlX3BhdGggPSBQYXRoKGl0ZW0uZ2V0KCJmaWxlX3BhdGgiLCAiIikpLm5hbWUKICAgICAgICB0YWJsZS5hZGRfcm93KHN0cihpKSwgdGl0bGUsIHRpbWVzdGFtcCwgZmlsZV9wYXRoKQoKICAgIGNvbnNvbGUucHJpbnQodGFibGUpCgoKZGVmIHNob3dfY29uZmlnKGNvbmZpZ19tYW5hZ2VyKToKICAgICIiIlNob3cgY3VycmVudCBjb25maWd1cmF0aW9uIiIiCiAgICBjb25maWcgPSBjb25maWdfbWFuYWdlci5sb2FkKCkKCiAgICB0YWJsZSA9IFRhYmxlKHRpdGxlPSLlvZPliY3phY3nva4iKQogICAgdGFibGUuYWRkX2NvbHVtbigi6YWN572u6aG5Iiwgc3R5bGU9ImN5YW4iLCB3aWR0aD0yNSkKICAgIHRhYmxlLmFkZF9jb2x1bW4oIuWAvCIsIHN0eWxlPSJ3aGl0ZSIsIHdpZHRoPTUwKQoKICAgIHRhYmxlLmFkZF9yb3coIk9ic2lkaWFuIFZhdWx0IiwgY29uZmlnLm9ic2lkaWFuX3ZhdWx0X3BhdGgpCiAgICB0YWJsZS5hZGRfcm93KCJMTE0gUHJvdmlkZXIiLCBjb25maWcubGxtX3Byb3ZpZGVyKQogICAgdGFibGUuYWRkX3JvdygiRGVlcFNlZWsgTW9kZWwiLCBjb25maWcuZGVlcHNlZWtfbW9kZWwpCiAgICB0YWJsZS5hZGRfcm93KCJBUEkgS2V5IiwgZiJ7JyonICogMjB9e2NvbmZpZy5kZWVwc2Vla19hcGlfa2V5Wy00Ol19IikKICAgIHRhYmxlLmFkZF9yb3coIlNwZWVjaCBQcm92aWRlciIsIGNvbmZpZy5zcGVlY2hfcHJvdmlkZXIpCiAgICB0YWJsZS5hZGRfcm93KCJXaGlzcGVyIE1vZGVsIiwgY29uZmlnLndoaXNwZXJfbW9kZWwpCiAgICB0YWJsZS5hZGRfcm93KCJCaWxpYmlsaSBDb29raWUiLCAi5bey6YWN572uIiBpZiBjb25maWcuYmlsaWJpbGlfc2Vzc2RhdGEgZWxzZSAi5pyq6YWN572uIikKICAgIHRhYmxlLmFkZF9yb3coIuW+heWKnuaPkOWPliIsICLlvIDlkK8iIGlmIGNvbmZpZy5lbmFibGVfdG9kb3MgZWxzZSAi5YWz6ZetIikKICAgIHRhYmxlLmFkZF9yb3coIuacgOWkp+imgeeCueaVsCIsIHN0cihjb25maWcubWF4X2tleV9wb2ludHMpKQoKICAgIGNvbnNvbGUucHJpbnQodGFibGUpCgogICAgY29uc29sZS5wcmludChmIlxuW2RpbV3phY3nva7mlofku7Y6IHtjb25maWdfbWFuYWdlci5jb25maWdfcGF0aH1bL2RpbV0iKQoKCmRlZiBzaG93X25vdGVzKGNvbmZpZ19tYW5hZ2VyKToKICAgICIiIlNob3cgbm90ZXMgaW4gT2JzaWRpYW4gdmF1bHQiIiIKICAgIGZyb20gcXVpbGwuc3RvcmUgaW1wb3J0IE9ic2lkaWFuU3RvcmUKCiAgICBjb25maWcgPSBjb25maWdfbWFuYWdlci5sb2FkKCkKICAgIHN0b3JlID0gT2JzaWRpYW5TdG9yZShjb25maWcub2JzaWRpYW5fdmF1bHRfcGF0aCkKCiAgICBub3RlcyA9IHN0b3JlLmxpc3Rfbm90ZXMoKQoKICAgIGlmIG5vdCBub3RlczoKICAgICAgICBjb25zb2xlLnByaW50KCJbeWVsbG93XVZhdWx05Lit5pqC5peg56yU6K6wWy95ZWxsb3ddIikKICAgICAgICByZXR1cm4KCiAgICB0YWJsZSA9IFRhYmxlKHRpdGxlPWYiT2JzaWRpYW7nrJTorrAgKHtsZW4obm90ZXMpfSDkuKopIikKICAgIHRhYmxlLmFkZF9jb2x1bW4oIiMiLCBzdHlsZT0iY3lhbiIsIHdpZHRoPTQpCiAgICB0YWJsZS5hZGRfY29sdW1uKCLmlofku7blkI0iLCBzdHlsZT0id2hpdGUiLCB3aWR0aD02MCkKICAgIHRhYmxlLmFkZF9jb2x1bW4oIuWkp+WwjyIsIHN0eWxlPSJncmVlbiIsIHdpZHRoPTEwKQoKICAgIGZvciBpLCBub3RlX3BhdGggaW4gZW51bWVyYXRlKHNvcnRlZChub3RlcywgcmV2ZXJzZT1UcnVlKVs6MjBdLCAxKToKICAgICAgICBzaXplID0gbm90ZV9wYXRoLnN0YXQoKS5zdF9zaXplCiAgICAgICAgc2l6ZV9zdHIgPSBmIntzaXplLzEwMjQ6LjFmfUtCIiBpZiBzaXplID4gMTAyNCBlbHNlIGYie3NpemV9QiIKICAgICAgICB0YWJsZS5hZGRfcm93KHN0cihpKSwgbm90ZV9wYXRoLm5hbWUsIHNpemVfc3RyKQoKICAgIGNvbnNvbGUucHJpbnQodGFibGUpCgoKYXN5bmMgZGVmIG1haW4oKToKICAgICIiIk1haW4gQ0xJIGVudHJ5IHBvaW50IiIiCiAgICBmcm9tIHF1aWxsLmNvbmZpZyBpbXBvcnQgQ29uZmlnTWFuYWdlcgogICAgZnJvbSBxdWlsbC51dGlscyBpbXBvcnQgZXh0cmFjdF91cmwKICAgIGZyb20gcXVpbGwuYmF0Y2ggaW1wb3J0IEJhdGNoUHJvY2Vzc29yCgogICAgc2hvd19iYW5uZXIoKQoKICAgICMgTG9hZCBjb25maWcKICAgIGNvbmZpZ19tYW5hZ2VyID0gQ29uZmlnTWFuYWdlcigpCiAgICBjb25maWcgPSBjb25maWdfbWFuYWdlci5sb2FkKCkKCiAgICAjIENoZWNrIHZhdWx0CiAgICBmcm9tIHF1aWxsLnN0b3JlIGltcG9ydCBPYnNpZGlhblN0b3JlCiAgICBzdG9yZSA9IE9ic2lkaWFuU3RvcmUoY29uZmlnLm9ic2lkaWFuX3ZhdWx0X3BhdGgpCgogICAgaWYgbm90IHN0b3JlLmNoZWNrX3ZhdWx0X2V4aXN0cygpOgogICAgICAgIGNvbnNvbGUucHJpbnQoZiJbcmVkXemUmeivr++8mk9ic2lkaWFuIFZhdWx0IOS4jeWtmOWcqO+8mntjb25maWcub2JzaWRpYW5fdmF1bHRfcGF0aH1bL3JlZF0iKQogICAgICAgIGNvbnNvbGUucHJpbnQoIuivt+S/ruaUuSBjb25maWcuanNvbiDkuK3nmoQgb2JzaWRpYW5fdmF1bHRfcGF0aCIpCiAgICAgICAgc3lzLmV4aXQoMSkKCiAgICBjb25zb2xlLnByaW50KGYiW2dyZWVuXeKck1svZ3JlZW5dIE9ic2lkaWFuIFZhdWx0OiB7Y29uZmlnLm9ic2lkaWFuX3ZhdWx0X3BhdGh9IikKCiAgICB3aGlsZSBUcnVlOgogICAgICAgIHNob3dfbWVudSgpCiAgICAgICAgY2hvaWNlID0gUHJvbXB0LmFzaygiXG7pgInmi6kiLCBjaG9pY2VzPVsiMCIsICIxIiwgIjIiLCAiMyIsICI0IiwgIjUiLCAiNiJdLCBkZWZhdWx0PSIxIikKCiAgICAgICAgaWYgY2hvaWNlID09ICIwIjoKICAgICAgICAgICAgY29uc29sZS5wcmludCgiW2N5YW5d5YaN6KeB77yBWy9jeWFuXSIpCiAgICAgICAgICAgIGJyZWFrCgogICAgICAgIGVsaWYgY2hvaWNlID09ICIxIjoKICAgICAgICAgICAgIyBTaW5nbGUgVVJMCiAgICAgICAgICAgIGNvbnNvbGUucHJpbnQoIlxuW2JvbGRd5aSE55CG5Y2V5Liq6ZO+5o6lWy9ib2xkXSIpCiAgICAgICAgICAgIGNvbnNvbGUucHJpbnQoIltkaW1d57KY6LS05YiG5Lqr5paH5pys5oiW6ZO+5o6l77yI5pSv5oyB5oqW6Z+zL0Lnq5kv5paH56ug77yJWy9kaW1dIikKCiAgICAgICAgICAgICMgQ2hlY2sgY2xpcGJvYXJkCiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIGNsaXBib2FyZCA9IHB5cGVyY2xpcC5wYXN0ZSgpCiAgICAgICAgICAgICAgICBpZiAiaHR0cCIgaW4gY2xpcGJvYXJkOgogICAgICAgICAgICAgICAgICAgIGNvbnNvbGUucHJpbnQoZiJcbltkaW1d5Ymq6LS05p2/5YaF5a65OiB7Y2xpcGJvYXJkWzo2MF19Li4uWy9kaW1dIikKICAgICAgICAgICAgICAgICAgICB1c2VfY2IgPSBDb25maXJtLmFzaygi5L2/55So5Ymq6LS05p2/5YaF5a6577yfIiwgZGVmYXVsdD1UcnVlKQogICAgICAgICAgICAgICAgICAgIGlmIHVzZV9jYjoKICAgICAgICAgICAgICAgICAgICAgICAgaW5wdXRfdGV4dCA9IGNsaXBib2FyZAogICAgICAgICAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICAgICAgICAgIGlucHV0X3RleHQgPSBQcm9tcHQuYXNrKCLor7fovpPlhaXpk77mjqUiKQogICAgICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgICAgICBpbnB1dF90ZXh0ID0gUHJvbXB0LmFzaygi6K+36L6T5YWl6ZO+5o6lIikKICAgICAgICAgICAgZXhjZXB0OgogICAgICAgICAgICAgICAgaW5wdXRfdGV4dCA9IFByb21wdC5hc2soIuivt+i+k+WFpemTvuaOpSIpCgogICAgICAgICAgICAjIEV4dHJhY3QgVVJMCiAgICAgICAgICAgIHVybCA9IGV4dHJhY3RfdXJsKGlucHV0X3RleHQpCiAgICAgICAgICAgIGlmIG5vdCB1cmw6CiAgICAgICAgICAgICAgICBjb25zb2xlLnByaW50KCJbcmVkXeacquaJvuWIsOacieaViOmTvuaOpVsvcmVkXSIpCiAgICAgICAgICAgICAgICBjb250aW51ZQoKICAgICAgICAgICAgY29uc29sZS5wcmludChmIlxuW2RpbV3mj5Dlj5bnmoRVUkw6IHt1cmx9Wy9kaW1dIikKCiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIGF3YWl0IHByb2Nlc3Nfc2luZ2xlKHVybCwgY29uZmlnX21hbmFnZXIpCiAgICAgICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICAgICAgICAgIGNvbnNvbGUucHJpbnQoZiJcbltyZWRd5aSE55CG5aSx6LSlOiB7ZX1bL3JlZF0iKQoKICAgICAgICBlbGlmIGNob2ljZSA9PSAiMiI6CiAgICAgICAgICAgICMgQmF0Y2ggZnJvbSBmaWxlCiAgICAgICAgICAgIGZpbGVfcGF0aCA9IFByb21wdC5hc2soIui+k+WFpeaWh+S7tui3r+W+hO+8iOavj+ihjOS4gOS4qumTvuaOpe+8iSIpCgogICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICB1cmxzID0gQmF0Y2hQcm9jZXNzb3IubG9hZF91cmxzX2Zyb21fZmlsZShmaWxlX3BhdGgpCiAgICAgICAgICAgICAgICBpZiBub3QgdXJsczoKICAgICAgICAgICAgICAgICAgICBjb25zb2xlLnByaW50KCJbeWVsbG93XeaWh+S7tuS4reacquaJvuWIsOacieaViOmTvuaOpVsveWVsbG93XSIpCiAgICAgICAgICAgICAgICAgICAgY29udGludWUKCiAgICAgICAgICAgICAgICBjb25zb2xlLnByaW50KGYiXG5bZ3JlZW5d5om+5YiwIHtsZW4odXJscyl9IOS4qumTvuaOpVsvZ3JlZW5dIikKICAgICAgICAgICAgICAgIHByb2Nlc3NvciA9IEJhdGNoUHJvY2Vzc29yKGNvbmZpZ19tYW5hZ2VyKQogICAgICAgICAgICAgICAgYXdhaXQgcHJvY2Vzc29yLnByb2Nlc3NfdXJscyh1cmxzKQoKICAgICAgICAgICAgZXhjZXB0IEZpbGVOb3RGb3VuZEVycm9yIGFzIGU6CiAgICAgICAgICAgICAgICBjb25zb2xlLnByaW50KGYiW3JlZF17ZX1bL3JlZF0iKQoKICAgICAgICBlbGlmIGNob2ljZSA9PSAiMyI6CiAgICAgICAgICAgICMgQmF0Y2ggZnJvbSBjbGlwYm9hcmQKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgdGV4dCA9IHB5cGVyY2xpcC5wYXN0ZSgpCiAgICAgICAgICAgICAgICB1cmxzID0gQmF0Y2hQcm9jZXNzb3IubG9hZF91cmxzX2Zyb21fdGV4dCh0ZXh0KQoKICAgICAgICAgICAgICAgIGlmIG5vdCB1cmxzOgogICAgICAgICAgICAgICAgICAgIGNvbnNvbGUucHJpbnQoIlt5ZWxsb3dd5Ymq6LS05p2/5Lit5pyq5om+5Yiw6ZO+5o6lWy95ZWxsb3ddIikKICAgICAgICAgICAgICAgICAgICBjb250aW51ZQoKICAgICAgICAgICAgICAgIGNvbnNvbGUucHJpbnQoZiJcbltncmVlbl3mib7liLAge2xlbih1cmxzKX0g5Liq6ZO+5o6lWy9ncmVlbl0iKQogICAgICAgICAgICAgICAgZm9yIGksIHVybCBpbiBlbnVtZXJhdGUodXJscywgMSk6CiAgICAgICAgICAgICAgICAgICAgY29uc29sZS5wcmludChmIiAge2l9LiB7dXJsWzo2MF19Li4uIikKCiAgICAgICAgICAgICAgICBpZiBDb25maXJtLmFzaygiXG7lvIDlp4vmibnph4/lpITnkIbvvJ8iLCBkZWZhdWx0PVRydWUpOgogICAgICAgICAgICAgICAgICAgIHByb2Nlc3NvciA9IEJhdGNoUHJvY2Vzc29yKGNvbmZpZ19tYW5hZ2VyKQogICAgICAgICAgICAgICAgICAgIGF3YWl0IHByb2Nlc3Nvci5wcm9jZXNzX3VybHModXJscykKCiAgICAgICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICAgICAgICAgIGNvbnNvbGUucHJpbnQoZiJbcmVkXemUmeivrzoge2V9Wy9yZWRdIikKCiAgICAgICAgZWxpZiBjaG9pY2UgPT0gIjQiOgogICAgICAgICAgICBzaG93X2hpc3RvcnkoKQoKICAgICAgICBlbGlmIGNob2ljZSA9PSAiNSI6CiAgICAgICAgICAgIHNob3dfY29uZmlnKGNvbmZpZ19tYW5hZ2VyKQoKICAgICAgICBlbGlmIGNob2ljZSA9PSAiNiI6CiAgICAgICAgICAgIHNob3dfbm90ZXMoY29uZmlnX21hbmFnZXIpCgogICAgICAgICMgUGF1c2UgYmVmb3JlIHNob3dpbmcgbWVudSBhZ2FpbgogICAgICAgIGlmIGNob2ljZSAhPSAiMCI6CiAgICAgICAgICAgIFByb21wdC5hc2soIlxu5oyJ5Zue6L2m57un57utIiwgZGVmYXVsdD0iIikKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgdHJ5OgogICAgICAgIGFzeW5jaW8ucnVuKG1haW4oKSkKICAgIGV4Y2VwdCBLZXlib2FyZEludGVycnVwdDoKICAgICAgICBjb25zb2xlLnByaW50KCJcblt5ZWxsb3dd5bey5Y+W5raIWy95ZWxsb3ddIikKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICBjb25zb2xlLnByaW50KGYiXG5bcmVkXemUmeivrzoge2V9Wy9yZWRdIikKICAgICAgICBzeXMuZXhpdCgxKQ==
+"""
+Quill CLI - Command Line Interface
+Enhanced version with batch processing, progress display, and history
+"""
+
+import asyncio
+import json
+import os
+import sys
+from datetime import datetime
+from pathlib import Path
+
+import pyperclip
+from rich.console import Console
+from rich.panel import Panel
+from rich.prompt import Prompt, Confirm
+from rich.table import Table
+from rich.progress import Progress, SpinnerColumn, TextColumn
+
+# Add ffmpeg to PATH
+FFMPEG_PATH = r"C:\Users\lenovo\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-8.1.2-full_build\bin"
+if FFMPEG_PATH not in os.environ.get("PATH", ""):
+    os.environ["PATH"] = FFMPEG_PATH + os.pathsep + os.environ.get("PATH", "")
+
+console = Console()
+
+
+def show_banner():
+    """Show application banner"""
+    console.print(Panel.fit(
+        "[bold cyan]Quill[/bold cyan] - 知识萃取工具 v0.1.0\n"
+        "从视频和文章中提取关键知识，写入 Obsidian",
+        border_style="cyan"
+    ))
+
+
+def show_menu():
+    """Show main menu"""
+    console.print("\n[bold]请选择操作：[/bold]")
+    console.print("  [cyan]1[/cyan]. 处理单个链接")
+    console.print("  [cyan]2[/cyan]. 批量处理（从文件导入）")
+    console.print("  [cyan]3[/cyan]. 批量处理（从剪贴板）")
+    console.print("  [cyan]4[/cyan]. 查看历史记录")
+    console.print("  [cyan]5[/cyan]. 配置设置")
+    console.print("  [cyan]6[/cyan]. 查看已生成笔记")
+    console.print("  [cyan]0[/cyan]. 退出")
+
+
+async def process_single(url: str, config_manager):
+    """Process a single URL"""
+    from quill.adapters.registry import AdapterRegistry
+    from quill.extractor import KnowledgeExtractor
+    from quill.store import ObsidianStore
+    from quill.models import ProviderConfig, ExtractionConfig
+    from quill.config import ConfigManager
+
+    config = config_manager.load()
+
+    # Setup speech provider
+    speech_provider = None
+    if config.speech_provider == "whisper":
+        from quill.providers.speech import WhisperProvider
+        speech_provider = WhisperProvider(model_size=config.whisper_model)
+    elif config.speech_provider == "siliconflow":
+        from quill.providers.speech import SiliconFlowProvider
+        speech_provider = SiliconFlowProvider(api_key=config.siliconflow_api_key)
+
+    # Setup components
+    adapter_registry = AdapterRegistry(
+        speech_provider=speech_provider,
+        bilibili_sessdata=config.bilibili_sessdata
+    )
+
+    provider_config = ProviderConfig(
+        name=config.llm_provider,
+        api_key=config.deepseek_api_key,
+        base_url=config.deepseek_base_url,
+        model=config.deepseek_model
+    )
+
+    extraction_config = ExtractionConfig(
+        enable_todos=config.enable_todos,
+        include_raw_transcript=config.include_raw_transcript,
+        max_key_points=config.max_key_points,
+        max_quotes=config.max_quotes,
+        max_tags=config.max_tags
+    )
+
+    extractor = KnowledgeExtractor(provider_config, extraction_config)
+    store = ObsidianStore(config.obsidian_vault_path)
+
+    # Process
+    console.print(f"\n[cyan]正在处理:[/cyan] {url}")
+
+    with Progress(
+        SpinnerColumn(),
+        TextColumn("[progress.description]{task.description}"),
+        console=console,
+    ) as progress:
+        task = progress.add_task("解析内容中...", total=None)
+
+        # Extract content
+        content, source_info = await adapter_registry.extract(url)
+        progress.update(task, description="AI提取知识中...")
+
+        if len(content) < 50:
+            console.print(f"[red]✗ 内容太短 ({len(content)} 字符)，可能提取失败[/red]")
+            return
+
+        # AI extract
+        note = await extractor.extract(content, source_info)
+
+        # Save
+        progress.update(task, description="保存到Obsidian...")
+        file_path = store.write_note(note)
+
+    # Show result
+    console.print(f"\n[green]✓ 处理完成！[/green]")
+    console.print(f"  标题: {note.source.title}")
+    console.print(f"  摘要: {note.summary[:100]}...")
+    console.print(f"  要点: {len(note.key_points)} 条")
+    console.print(f"  金句: {len(note.quotes)} 条")
+    console.print(f"  标签: {' '.join(f'#{t}' for t in note.tags)}")
+    console.print(f"  文件: {file_path}")
+
+    # Save history
+    if config.save_history:
+        save_history(config_manager, url, note.source.title, str(file_path))
+
+    return file_path
+
+
+def save_history(config_manager, url: str, title: str, file_path: str):
+    """Save processing history"""
+    from quill.paths import data_dir
+    history_path = data_dir() / "quill_history.json"
+    history = []
+
+    if history_path.exists():
+        try:
+            with open(history_path, "r", encoding="utf-8") as f:
+                history = json.load(f)
+        except:
+            history = []
+
+    history.append({
+        "url": url,
+        "title": title,
+        "file_path": file_path,
+        "timestamp": datetime.now().isoformat()
+    })
+
+    with open(history_path, "w", encoding="utf-8") as f:
+        json.dump(history, f, ensure_ascii=False, indent=2)
+
+
+def show_history():
+    """Show processing history"""
+    from quill.paths import data_dir
+    history_path = data_dir() / "quill_history.json"
+
+    if not history_path.exists():
+        console.print("[yellow]暂无历史记录[/yellow]")
+        return
+
+    try:
+        with open(history_path, "r", encoding="utf-8") as f:
+            history = json.load(f)
+    except:
+        console.print("[red]历史记录读取失败[/red]")
+        return
+
+    if not history:
+        console.print("[yellow]暂无历史记录[/yellow]")
+        return
+
+    table = Table(title="处理历史")
+    table.add_column("#", style="cyan", width=4)
+    table.add_column("标题", style="white", width=40)
+    table.add_column("时间", style="yellow", width=20)
+    table.add_column("文件", width=40)
+
+    for i, item in enumerate(history[-20:], 1):  # Show last 20
+        title = item.get("title", "未知")[:40]
+        timestamp = item.get("timestamp", "")[:19]
+        file_path = Path(item.get("file_path", "")).name
+        table.add_row(str(i), title, timestamp, file_path)
+
+    console.print(table)
+
+
+def show_config(config_manager):
+    """Show current configuration"""
+    config = config_manager.load()
+
+    table = Table(title="当前配置")
+    table.add_column("配置项", style="cyan", width=25)
+    table.add_column("值", style="white", width=50)
+
+    table.add_row("Obsidian Vault", config.obsidian_vault_path)
+    table.add_row("LLM Provider", config.llm_provider)
+    table.add_row("DeepSeek Model", config.deepseek_model)
+    table.add_row("API Key", f"{'*' * 20}{config.deepseek_api_key[-4:]}")
+    table.add_row("Speech Provider", config.speech_provider)
+    table.add_row("Whisper Model", config.whisper_model)
+    table.add_row("Bilibili Cookie", "已配置" if config.bilibili_sessdata else "未配置")
+    table.add_row("待办提取", "开启" if config.enable_todos else "关闭")
+    table.add_row("最大要点数", str(config.max_key_points))
+
+    console.print(table)
+
+    console.print(f"\n[dim]配置文件: {config_manager.config_path}[/dim]")
+
+
+def show_notes(config_manager):
+    """Show notes in Obsidian vault"""
+    from quill.store import ObsidianStore
+
+    config = config_manager.load()
+    store = ObsidianStore(config.obsidian_vault_path)
+
+    notes = store.list_notes()
+
+    if not notes:
+        console.print("[yellow]Vault中暂无笔记[/yellow]")
+        return
+
+    table = Table(title=f"Obsidian笔记 ({len(notes)} 个)")
+    table.add_column("#", style="cyan", width=4)
+    table.add_column("文件名", style="white", width=60)
+    table.add_column("大小", style="green", width=10)
+
+    for i, note_path in enumerate(sorted(notes, reverse=True)[:20], 1):
+        size = note_path.stat().st_size
+        size_str = f"{size/1024:.1f}KB" if size > 1024 else f"{size}B"
+        table.add_row(str(i), note_path.name, size_str)
+
+    console.print(table)
+
+
+async def main():
+    """Main CLI entry point"""
+    from quill.config import ConfigManager
+    from quill.utils import extract_url
+    from quill.batch import BatchProcessor
+
+    show_banner()
+
+    # Load config
+    config_manager = ConfigManager()
+    config = config_manager.load()
+
+    # Check vault
+    from quill.store import ObsidianStore
+    store = ObsidianStore(config.obsidian_vault_path)
+
+    if not store.check_vault_exists():
+        console.print(f"[red]错误：Obsidian Vault 不存在：{config.obsidian_vault_path}[/red]")
+        console.print("请修改 config.json 中的 obsidian_vault_path")
+        sys.exit(1)
+
+    console.print(f"[green]✓[/green] Obsidian Vault: {config.obsidian_vault_path}")
+
+    while True:
+        show_menu()
+        choice = Prompt.ask("\n选择", choices=["0", "1", "2", "3", "4", "5", "6"], default="1")
+
+        if choice == "0":
+            console.print("[cyan]再见！[/cyan]")
+            break
+
+        elif choice == "1":
+            # Single URL
+            console.print("\n[bold]处理单个链接[/bold]")
+            console.print("[dim]粘贴分享文本或链接（支持抖音/B站/文章）[/dim]")
+
+            # Check clipboard
+            try:
+                clipboard = pyperclip.paste()
+                if "http" in clipboard:
+                    console.print(f"\n[dim]剪贴板内容: {clipboard[:60]}...[/dim]")
+                    use_cb = Confirm.ask("使用剪贴板内容？", default=True)
+                    if use_cb:
+                        input_text = clipboard
+                    else:
+                        input_text = Prompt.ask("请输入链接")
+                else:
+                    input_text = Prompt.ask("请输入链接")
+            except:
+                input_text = Prompt.ask("请输入链接")
+
+            # Extract URL
+            url = extract_url(input_text)
+            if not url:
+                console.print("[red]未找到有效链接[/red]")
+                continue
+
+            console.print(f"\n[dim]提取的URL: {url}[/dim]")
+
+            try:
+                await process_single(url, config_manager)
+            except Exception as e:
+                console.print(f"\n[red]处理失败: {e}[/red]")
+
+        elif choice == "2":
+            # Batch from file
+            file_path = Prompt.ask("输入文件路径（每行一个链接）")
+
+            try:
+                urls = BatchProcessor.load_urls_from_file(file_path)
+                if not urls:
+                    console.print("[yellow]文件中未找到有效链接[/yellow]")
+                    continue
+
+                console.print(f"\n[green]找到 {len(urls)} 个链接[/green]")
+                processor = BatchProcessor(config_manager)
+                await processor.process_urls(urls)
+
+            except FileNotFoundError as e:
+                console.print(f"[red]{e}[/red]")
+
+        elif choice == "3":
+            # Batch from clipboard
+            try:
+                text = pyperclip.paste()
+                urls = BatchProcessor.load_urls_from_text(text)
+
+                if not urls:
+                    console.print("[yellow]剪贴板中未找到链接[/yellow]")
+                    continue
+
+                console.print(f"\n[green]找到 {len(urls)} 个链接[/green]")
+                for i, url in enumerate(urls, 1):
+                    console.print(f"  {i}. {url[:60]}...")
+
+                if Confirm.ask("\n开始批量处理？", default=True):
+                    processor = BatchProcessor(config_manager)
+                    await processor.process_urls(urls)
+
+            except Exception as e:
+                console.print(f"[red]错误: {e}[/red]")
+
+        elif choice == "4":
+            show_history()
+
+        elif choice == "5":
+            show_config(config_manager)
+
+        elif choice == "6":
+            show_notes(config_manager)
+
+        # Pause before showing menu again
+        if choice != "0":
+            Prompt.ask("\n按回车继续", default="")
+
+
+if __name__ == "__main__":
+    try:
+        asyncio.run(main())
+    except KeyboardInterrupt:
+        console.print("\n[yellow]已取消[/yellow]")
+    except Exception as e:
+        console.print(f"\n[red]错误: {e}[/red]")
+        sys.exit(1)

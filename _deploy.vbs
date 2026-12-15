@@ -1,1 +1,56 @@
-RGltIG9ialNoZWxsLCBvYmpGU08sIHB5dGhvbkV4ZSwgc2NyaXB0UGF0aCwgZGlzdFBhdGgsIHRhcmdldFBhdGgKU2V0IG9ialNoZWxsID0gQ3JlYXRlT2JqZWN0KCJXU2NyaXB0LlNoZWxsIikKU2V0IG9iakZTTyA9IENyZWF0ZU9iamVjdCgiU2NyaXB0aW5nLkZpbGVTeXN0ZW1PYmplY3QiKQoKcHl0aG9uRXhlID0gIkM6XFVzZXJzXExlbm92b1wud29ya2J1ZGR5XGJpbmFyaWVzXHB5dGhvblx2ZXJzaW9uc1wzLjEzLjEyXHB5dGhvbi5leGUiCnNjcmlwdFBhdGggPSAiZDpcV29ya2J1ZGR5IEhvbWVcUXVpbGxcUXVpbGwtdjAuMi4wXF9kb3dubG9hZF9hbmRfYnVuZGxlLnB5IgpkaXN0UGF0aCA9ICJkOlxXb3JrYnVkZHkgSG9tZVxRdWlsbFxRdWlsbC12MC4yLjBcZGlzdFxRdWlsbCIKdGFyZ2V0UGF0aCA9ICJEOlxBSVNvZnR3YXJlXFF1aWxsXHYwLjIuMCIKCicgU3RlcCAxOiBSdW4gUHl0aG9uIHRvIGRvd25sb2FkIEZGbXBlZyArIHl0LWRscApXU2NyaXB0LkVjaG8gIlN0ZXAgMTogRG93bmxvYWRpbmcgRkZtcGVnICsgeXQtZGxwLi4uIgpvYmpTaGVsbC5SdW4gIiIiIiAmIHB5dGhvbkV4ZSAmICIiIiAiIiIiICYgc2NyaXB0UGF0aCAmICIiIiIsIDEsIFRydWUKV1NjcmlwdC5FY2hvICJEb3dubG9hZCBjb21wbGV0ZS4iCgonIFN0ZXAgMjogUmVtb3ZlIG9sZCB0YXJnZXQKV1NjcmlwdC5FY2hvICJTdGVwIDI6IENsZWFuaW5nIG9sZCB0YXJnZXQuLi4iCklmIG9iakZTTy5Gb2xkZXJFeGlzdHModGFyZ2V0UGF0aCkgVGhlbgogICAgb2JqRlNPLkRlbGV0ZUZvbGRlciB0YXJnZXRQYXRoLCBUcnVlCkVuZCBJZgoKJyBTdGVwIDM6IENvcHkgZGlzdCB0byB0YXJnZXQKV1NjcmlwdC5FY2hvICJTdGVwIDM6IENvcHlpbmcgdG8gIiAmIHRhcmdldFBhdGggJiAiIC4uLiIKb2JqU2hlbGwuUnVuICJyb2JvY29weSAiIiIiICYgZGlzdFBhdGggJiAiIiIgIiIiIiAmIHRhcmdldFBhdGggJiAiIiIgL0UgL05GTCAvTkRMIC9OSkggL05KUyAvTkMgL05TIC9OUCIsIDEsIFRydWUKCicgU3RlcCA0OiBWZXJpZnkKV1NjcmlwdC5FY2hvICIiCldTY3JpcHQuRWNobyAiPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PSIKV1NjcmlwdC5FY2hvICJWZXJpZmljYXRpb246IgpJZiBvYmpGU08uRmlsZUV4aXN0cyh0YXJnZXRQYXRoICYgIlxRdWlsbC5leGUiKSBUaGVuCiAgICBXU2NyaXB0LkVjaG8gIiAgUXVpbGwuZXhlOiBPSyIKRWxzZQogICAgV1NjcmlwdC5FY2hvICIgIFF1aWxsLmV4ZTogTUlTU0lORyEiCkVuZCBJZgpJZiBvYmpGU08uRmlsZUV4aXN0cyh0YXJnZXRQYXRoICYgIlxfaW50ZXJuYWxcdG9vbHNcZmZtcGVnXGZmbXBlZy5leGUiKSBUaGVuCiAgICBXU2NyaXB0LkVjaG8gIiAgRkZtcGVnOiBPSyIKRWxzZQogICAgV1NjcmlwdC5FY2hvICIgIEZGbXBlZzogTUlTU0lORyEiCkVuZCBJZgpJZiBvYmpGU08uRmlsZUV4aXN0cyh0YXJnZXRQYXRoICYgIlxfaW50ZXJuYWxcdG9vbHNceXRkbHBceXQtZGxwLmV4ZSIpIFRoZW4KICAgIFdTY3JpcHQuRWNobyAiICB5dC1kbHA6IE9LIgpFbHNlCiAgICBXU2NyaXB0LkVjaG8gIiAgeXQtZGxwOiBNSVNTSU5HISIKRW5kIElmCklmIG9iakZTTy5GaWxlRXhpc3RzKHRhcmdldFBhdGggJiAiXF9pbnRlcm5hbFxmcm9udGVuZFxkaXN0XGluZGV4Lmh0bWwiKSBUaGVuCiAgICBXU2NyaXB0LkVjaG8gIiAgRnJvbnRlbmQ6IE9LIgpFbHNlCiAgICBXU2NyaXB0LkVjaG8gIiAgRnJvbnRlbmQ6IE1JU1NJTkchIgpFbmQgSWYKV1NjcmlwdC5FY2hvICI9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09IgpXU2NyaXB0LkVjaG8gIkRvbmUhIFlvdSBjYW4gbm93IHJ1biBRdWlsbC5leGUgZnJvbToiCldTY3JpcHQuRWNobyAiICAiICYgdGFyZ2V0UGF0aApXU2NyaXB0LkVjaG8gIiIKTXNnQm94ICJEZXBsb3kgY29tcGxldGUhIENoZWNrIHRoZSBjb25zb2xlIGZvciBkZXRhaWxzLiIgJiB2YkNyTGYgJiBfCiAgICAgICAiVGhlbiBnbyB0bzoiICYgdmJDckxmICYgdGFyZ2V0UGF0aCAmIHZiQ3JMZiAmIF8KICAgICAgICJhbmQgZG91YmxlLWNsaWNrIFF1aWxsLmV4ZSIsIF8KICAgICAgIHZiSW5mb3JtYXRpb24sICJRdWlsbCB2MC4yLjAgRGVwbG95Igo=
+Dim objShell, objFSO, pythonExe, scriptPath, distPath, targetPath
+Set objShell = CreateObject("WScript.Shell")
+Set objFSO = CreateObject("Scripting.FileSystemObject")
+
+pythonExe = "C:\Users\Lenovo\.workbuddy\binaries\python\versions\3.13.12\python.exe"
+scriptPath = "d:\Workbuddy Home\Quill\Quill-v0.2.0\_download_and_bundle.py"
+distPath = "d:\Workbuddy Home\Quill\Quill-v0.2.0\dist\Quill"
+targetPath = "D:\AISoftware\Quill\v0.2.0"
+
+' Step 1: Run Python to download FFmpeg + yt-dlp
+WScript.Echo "Step 1: Downloading FFmpeg + yt-dlp..."
+objShell.Run """" & pythonExe & """ """" & scriptPath & """", 1, True
+WScript.Echo "Download complete."
+
+' Step 2: Remove old target
+WScript.Echo "Step 2: Cleaning old target..."
+If objFSO.FolderExists(targetPath) Then
+    objFSO.DeleteFolder targetPath, True
+End If
+
+' Step 3: Copy dist to target
+WScript.Echo "Step 3: Copying to " & targetPath & " ..."
+objShell.Run "robocopy """" & distPath & """ """" & targetPath & """ /E /NFL /NDL /NJH /NJS /NC /NS /NP", 1, True
+
+' Step 4: Verify
+WScript.Echo ""
+WScript.Echo "========================================"
+WScript.Echo "Verification:"
+If objFSO.FileExists(targetPath & "\Quill.exe") Then
+    WScript.Echo "  Quill.exe: OK"
+Else
+    WScript.Echo "  Quill.exe: MISSING!"
+End If
+If objFSO.FileExists(targetPath & "\_internal\tools\ffmpeg\ffmpeg.exe") Then
+    WScript.Echo "  FFmpeg: OK"
+Else
+    WScript.Echo "  FFmpeg: MISSING!"
+End If
+If objFSO.FileExists(targetPath & "\_internal\tools\ytdlp\yt-dlp.exe") Then
+    WScript.Echo "  yt-dlp: OK"
+Else
+    WScript.Echo "  yt-dlp: MISSING!"
+End If
+If objFSO.FileExists(targetPath & "\_internal\frontend\dist\index.html") Then
+    WScript.Echo "  Frontend: OK"
+Else
+    WScript.Echo "  Frontend: MISSING!"
+End If
+WScript.Echo "========================================"
+WScript.Echo "Done! You can now run Quill.exe from:"
+WScript.Echo "  " & targetPath
+WScript.Echo ""
+MsgBox "Deploy complete! Check the console for details." & vbCrLf & _
+       "Then go to:" & vbCrLf & targetPath & vbCrLf & _
+       "and double-click Quill.exe", _
+       vbInformation, "Quill v0.2.0 Deploy"

@@ -1,1 +1,26 @@
-ewogICJuYW1lIjogInF1aWxsLWZyb250ZW5kIiwKICAidmVyc2lvbiI6ICIwLjIuMCIsCiAgInByaXZhdGUiOiB0cnVlLAogICJ0eXBlIjogIm1vZHVsZSIsCiAgInNjcmlwdHMiOiB7CiAgICAiZGV2IjogInZpdGUiLAogICAgImJ1aWxkIjogInZpdGUgYnVpbGQiLAogICAgInByZXZpZXciOiAidml0ZSBwcmV2aWV3IgogIH0sCiAgImRlcGVuZGVuY2llcyI6IHsKICAgICJyZWFjdCI6ICJeMTguMy4xIiwKICAgICJyZWFjdC1kb20iOiAiXjE4LjMuMSIsCiAgICAiZnJhbWVyLW1vdGlvbiI6ICJeMTEuMy4wIgogIH0sCiAgImRldkRlcGVuZGVuY2llcyI6IHsKICAgICJAdHlwZXMvcmVhY3QiOiAiXjE4LjMuMyIsCiAgICAiQHR5cGVzL3JlYWN0LWRvbSI6ICJeMTguMy4wIiwKICAgICJAdml0ZWpzL3BsdWdpbi1yZWFjdCI6ICJeNC4zLjEiLAogICAgInR5cGVzY3JpcHQiOiAiXjUuNS4zIiwKICAgICJ2aXRlIjogIl41LjQuMCIsCiAgICAidGFpbHdpbmRjc3MiOiAiXjMuNC43IiwKICAgICJwb3N0Y3NzIjogIl44LjQuNDAiLAogICAgImF1dG9wcmVmaXhlciI6ICJeMTAuNC4xOSIKICB9Cn0K
+{
+  "name": "quill-frontend",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "framer-motion": "^11.3.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "typescript": "^5.5.3",
+    "vite": "^5.4.0",
+    "tailwindcss": "^3.4.7",
+    "postcss": "^8.4.40",
+    "autoprefixer": "^10.4.19"
+  }
+}

@@ -1,1 +1,131 @@
-QGVjaG8gb2ZmCnNldGxvY2FsCnNldCAiU1JDPSV+ZHAwZGlzdFxRdWlsbCIKc2V0ICJEU1Q9RDpcQUlTb2Z0d2FyZVxRdWlsbFx2MC4yLjAiCgplY2hvID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CmVjaG8gICBRdWlsbCB2MC4yLjAgLSBEZXBsb3kgdG8gcmVsZWFzZSBmb2xkZXIKZWNobyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQplY2hvLgplY2hvIFNvdXJjZTogICAgICAlU1JDJQplY2hvIERlc3RpbmF0aW9uOiAlRFNUJQplY2hvLgoKUkVNID09PT09IFByZS1jaGVjazogaXMgc291cmNlIG5ld2VyIHRoYW4gZGVzdGluYXRpb24/ID09PT09CmlmIG5vdCBleGlzdCAiJVNSQyVcUXVpbGwuZXhlIiAoCiAgICBlY2hvIFtFUlJPUl0gU291cmNlIFF1aWxsLmV4ZSBub3QgZm91bmQhCiAgICBlY2hvLgogICAgZWNobyBQbGVhc2UgcnVuIHRoaXMgRklSU1Q6CiAgICBlY2hvICAgMS4gRG91YmxlLWNsaWNrIGJ1aWxkLWV4ZS5iYXQgaW4gcHJvamVjdCBmb2xkZXIKICAgIGVjaG8gICAyLiBXYWl0IGZvciBQeUluc3RhbGxlciB0byBmaW5pc2ggKDUtMTUgbWluKQogICAgZWNobyAgIDMuIFRoZW4gcnVuIGRlcGxveS10by1BSVNvZnR3YXJlLmJhdCBhZ2FpbgogICAgZWNoby4KICAgIHBhdXNlCiAgICBnb3RvIEVORAopCgpmb3IgJSVGIGluICgiJVNSQyVcUXVpbGwuZXhlIikgZG8gc2V0IFNSQ19USU1FPSUlfnRGCmlmIGV4aXN0ICIlRFNUJVxRdWlsbC5leGUiICgKICAgIGZvciAlJUYgaW4gKCIlRFNUJVxRdWlsbC5leGUiKSBkbyBzZXQgRFNUX1RJTUU9JSV+dEYKICAgIGVjaG8gU291cmNlIFF1aWxsLmV4ZSB0aW1lOiAgICAgJVNSQ19USU1FJQogICAgZWNobyBFeGlzdGluZyB2MC4yLjAgdGltZTogICAgICAgJURTVF9USU1FJQogICAgZWNobyAoSWYgc291cmNlIGlzIE5PVCBuZXdlciwgcnVuIGJ1aWxkLWV4ZS5iYXQgZmlyc3QpCiAgICBlY2hvLgopIGVsc2UgKAogICAgZWNobyBGaXJzdC10aW1lIGRlcGxveSB0byAlRFNUJQogICAgZWNoby4KKQoKZWNobyBbMS8zXSBDbGVhbmluZyBvbGQgcmVsZWFzZSBmb2xkZXIuLi4KaWYgZXhpc3QgIiVEU1QlIiAoCiAgICBlY2hvICAgUmVtb3Zpbmcgb2xkIHYwLjIuMCBmb2xkZXIuLi4KICAgIHJtZGlyIC9zIC9xICIlRFNUJSIKICAgIGlmIGVycm9ybGV2ZWwgMSAoCiAgICAgICAgZWNoby4KICAgICAgICBlY2hvIFtXQVJOSU5HXSBDYW5ub3QgcmVtb3ZlIG9sZCBmb2xkZXIhCiAgICAgICAgZWNobyBQb3NzaWJsZSBjYXVzZXM6CiAgICAgICAgZWNobyAgIC0gUXVpbGwuZXhlIGlzIHN0aWxsIHJ1bm5pbmcgKGNsb3NlIGl0IGZpcnN0KQogICAgICAgIGVjaG8gICAtIEV4cGxvcmVyIG9yIGFudGl2aXJ1cyBpcyByZWFkaW5nIGZpbGVzIGluIHRoYXQgZm9sZGVyCiAgICAgICAgZWNoby4KICAgICAgICBlY2hvIFBsZWFzZSBjbG9zZSBhbnkgcnVubmluZyBRdWlsbCBpbnN0YW5jZXMsCiAgICAgICAgZWNobyBvciBtYW51YWxseSBkZWxldGUgRDpcQUlTb2Z0d2FyZVxRdWlsbFx2MC4yLjAsCiAgICAgICAgZWNobyB0aGVuIHRyeSBhZ2Fpbi4KICAgICAgICBlY2hvLgogICAgICAgIHBhdXNlCiAgICAgICAgZ290byBFTkQKICAgICkKKQplY2hvICAgT0suCgplY2hvLgplY2hvIFsyLzNdIENyZWF0aW5nIHRhcmdldCBmb2xkZXIuLi4KaWYgbm90IGV4aXN0ICJEOlxBSVNvZnR3YXJlXFF1aWxsIiBta2RpciAiRDpcQUlTb2Z0d2FyZVxRdWlsbCIKbWtkaXIgIiVEU1QlIgplY2hvICAgT0suCgplY2hvLgplY2hvIFszLzNdIENvcHlpbmcgZmlsZXMgd2l0aCByb2JvY29weSAoMS01IG1pbikuLi4KZWNobyAgIERvIE5PVCBjbG9zZSB0aGlzIHdpbmRvdyB1bnRpbCAiRGVwbG95bWVudCBjb21wbGV0ZSIgc2hvd3MuCmVjaG8uCnJvYm9jb3B5ICIlU1JDJSIgIiVEU1QlIiAvZSAvaXMgL2l0IC9ucCAvcjoyIC93OjIKUkVNIHJvYm9jb3B5OiAwLTcgPSBzdWNjZXNzLCA+PTggPSBlcnJvcgppZiBlcnJvcmxldmVsIDggKAogICAgZWNoby4KICAgIGVjaG8gW0VSUk9SXSBDb3B5IGZhaWxlZCB3aXRoIGVycm9yIGNvZGUgJUVSUk9STEVWRUwlIQogICAgZWNoby4KICAgIHBhdXNlCiAgICBnb3RvIEVORAopCmVjaG8uCmVjaG8gICBDb3B5IE9LLgoKZWNoby4KZWNobyA9PT09PSBRdWljayB2ZXJpZmljYXRpb24gPT09PT0KaWYgZXhpc3QgIiVEU1QlXFF1aWxsLmV4ZSIgKAogICAgZWNobyAgIFF1aWxsLmV4ZTogICAgICAgICAgICBPSwopIGVsc2UgKAogICAgZWNobyAgIFtGQUlMXSBRdWlsbC5leGUgbWlzc2luZyEKICAgIHBhdXNlCiAgICBnb3RvIEVORAopCmlmIGV4aXN0ICIlRFNUJVxfaW50ZXJuYWxcUHlRdDZcUXRXZWJFbmdpbmVDb3JlLnB5ZCIgKAogICAgZWNobyAgIFB5UXQ2IFdlYkVuZ2luZTogICAgICBPSwopIGVsc2UgKAogICAgZWNobyAgIFtGQUlMXSBRdFdlYkVuZ2luZUNvcmUucHlkIG1pc3NpbmchCikKaWYgZXhpc3QgIiVEU1QlXF9pbnRlcm5hbFxmcm9udGVuZFxkaXN0XGluZGV4Lmh0bWwiICgKICAgIGVjaG8gICBGcm9udGVuZCBkaXN0OiAgICAgICAgT0sKKSBlbHNlICgKICAgIGVjaG8gICBbRkFJTF0gZnJvbnRlbmQvZGlzdC9pbmRleC5odG1sIG1pc3NpbmchCikKaWYgZXhpc3QgIiVEU1QlXF9pbnRlcm5hbFx0b3JjaFxsaWJcdG9yY2guZGxsIiAoCiAgICBlY2hvICAgUHlUb3JjaDogICAgICAgICAgICAgIE9LCikgZWxzZSAoCiAgICBlY2hvICAgW1dBUk5JTkddIHRvcmNoLmRsbCBub3QgZm91bmQgKHRvcmNoIGZlYXR1cmVzIG1heSBiZSBtaXNzaW5nKQopCmVjaG8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQoKZWNoby4KZWNobyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQplY2hvICAgRGVwbG95bWVudCBjb21wbGV0ZSEKZWNobyAgIEZvbGRlcjogJURTVCUKZWNobyAgIExhdW5jaDogJURTVCVcUXVpbGwuZXhlCmVjaG8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KZWNoby4KZWNobyBJTVBPUlRBTlQg4oCUIHdoYXQgY2hhbmdlZCBpbiB0aGlzIGJ1aWxkOgplY2hvICAgMS4gRml4ZWQgZXhpdCBjcmFzaCAid3JpdGUoKSBhcmd1bWVudCBtdXN0IGJlIHN0ciwgbm90IGJ5dGVzIgplY2hvICAgMi4gRml4ZWQgZW52IGRpYWxvZyBibGFuay9ibGFjayBsaXN0IGFyZWEgYWZ0ZXIgYXV0by1maXgKZWNobyAgIDMuIFN0cm9uZ2VyIGd1YXJkcyBzbyBlbnYgaXRlbXMgYXJlIG5ldmVyIGxvc3Qgb3IgdHJ1bmNhdGVkCmVjaG8gICA0LiBGaXhlZCBlbnYgY2hlY2sgaW4gZnJvemVuIG1vZGU6IGJ1bmRsZWQgcGFja2FnZXMgc2hvdyBhcyBPSwplY2hvICAgNS4gRml4ZWQgaW4tYXBwICJvbmUtY2xpY2sgZml4IiBmcmVlemluZyB0aGUgVUkgKG5vdyBhc3luYykKZWNobyAgIDYuIEFmdGVyIGZpeCwgcmUtY2hlY2tzIGVudmlyb25tZW50IGZvciBmcmVzaCBhdXRob3JpdGF0aXZlIHJlc3VsdHMKZWNoby4KZWNobyBZb3UgY2FuIG5vdyBzZW5kIHRoZSBlbnRpcmUgdjAuMi4wIGZvbGRlciB0byBvdGhlcnMuCnBhdXNlCmdvdG8gOkVPRgoKOkVORAplY2hvLgplY2hvIERlcGxveSBzdG9wcGVkLgpwYXVzZQplbmRsb2NhbAo=
+@echo off
+setlocal
+set "SRC=%~dp0dist\Quill"
+set "DST=D:\AISoftware\Quill\v0.2.0"
+
+echo ============================================
+echo   Quill v0.2.0 - Deploy to release folder
+echo ============================================
+echo.
+echo Source:      %SRC%
+echo Destination: %DST%
+echo.
+
+REM ===== Pre-check: is source newer than destination? =====
+if not exist "%SRC%\Quill.exe" (
+    echo [ERROR] Source Quill.exe not found!
+    echo.
+    echo Please run this FIRST:
+    echo   1. Double-click build-exe.bat in project folder
+    echo   2. Wait for PyInstaller to finish (5-15 min)
+    echo   3. Then run deploy-to-AISoftware.bat again
+    echo.
+    pause
+    goto END
+)
+
+for %%F in ("%SRC%\Quill.exe") do set SRC_TIME=%%~tF
+if exist "%DST%\Quill.exe" (
+    for %%F in ("%DST%\Quill.exe") do set DST_TIME=%%~tF
+    echo Source Quill.exe time:     %SRC_TIME%
+    echo Existing v0.2.0 time:       %DST_TIME%
+    echo (If source is NOT newer, run build-exe.bat first)
+    echo.
+) else (
+    echo First-time deploy to %DST%
+    echo.
+)
+
+echo [1/3] Cleaning old release folder...
+if exist "%DST%" (
+    echo   Removing old v0.2.0 folder...
+    rmdir /s /q "%DST%"
+    if errorlevel 1 (
+        echo.
+        echo [WARNING] Cannot remove old folder!
+        echo Possible causes:
+        echo   - Quill.exe is still running (close it first)
+        echo   - Explorer or antivirus is reading files in that folder
+        echo.
+        echo Please close any running Quill instances,
+        echo or manually delete D:\AISoftware\Quill\v0.2.0,
+        echo then try again.
+        echo.
+        pause
+        goto END
+    )
+)
+echo   OK.
+
+echo.
+echo [2/3] Creating target folder...
+if not exist "D:\AISoftware\Quill" mkdir "D:\AISoftware\Quill"
+mkdir "%DST%"
+echo   OK.
+
+echo.
+echo [3/3] Copying files with robocopy (1-5 min)...
+echo   Do NOT close this window until "Deployment complete" shows.
+echo.
+robocopy "%SRC%" "%DST%" /e /is /it /np /r:2 /w:2
+REM robocopy: 0-7 = success, >=8 = error
+if errorlevel 8 (
+    echo.
+    echo [ERROR] Copy failed with error code %ERRORLEVEL%!
+    echo.
+    pause
+    goto END
+)
+echo.
+echo   Copy OK.
+
+echo.
+echo ===== Quick verification =====
+if exist "%DST%\Quill.exe" (
+    echo   Quill.exe:            OK
+) else (
+    echo   [FAIL] Quill.exe missing!
+    pause
+    goto END
+)
+if exist "%DST%\_internal\PyQt6\QtWebEngineCore.pyd" (
+    echo   PyQt6 WebEngine:      OK
+) else (
+    echo   [FAIL] QtWebEngineCore.pyd missing!
+)
+if exist "%DST%\_internal\frontend\dist\index.html" (
+    echo   Frontend dist:        OK
+) else (
+    echo   [FAIL] frontend/dist/index.html missing!
+)
+if exist "%DST%\_internal\torch\lib\torch.dll" (
+    echo   PyTorch:              OK
+) else (
+    echo   [WARNING] torch.dll not found (torch features may be missing)
+)
+echo ===============================
+
+echo.
+echo ============================================
+echo   Deployment complete!
+echo   Folder: %DST%
+echo   Launch: %DST%\Quill.exe
+echo ============================================
+echo.
+echo IMPORTANT — what changed in this build:
+echo   1. Fixed exit crash "write() argument must be str, not bytes"
+echo   2. Fixed env dialog blank/black list area after auto-fix
+echo   3. Stronger guards so env items are never lost or truncated
+echo   4. Fixed env check in frozen mode: bundled packages show as OK
+echo   5. Fixed in-app "one-click fix" freezing the UI (now async)
+echo   6. After fix, re-checks environment for fresh authoritative results
+echo.
+echo You can now send the entire v0.2.0 folder to others.
+pause
+goto :EOF
+
+:END
+echo.
+echo Deploy stopped.
+pause
+endlocal

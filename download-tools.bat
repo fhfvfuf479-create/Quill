@@ -1,1 +1,75 @@
-QGVjaG8gb2ZmCmNoY3AgNjUwMDEgPm51bApzZXRsb2NhbCBlbmFibGVkZWxheWVkZXhwYW5zaW9uCgpzZXQgIlBST0pFQ1Q9JX5kcDAiCnNldCAiVE9PTFM9JVBST0pFQ1QldG9vbHMiCnNldCAiRkZNUEVHX0RJUj0lVE9PTFMlXGZmbXBlZyIKc2V0ICJZVERMUF9ESVI9JVRPT0xTJVx5dGRscCIKCmVjaG8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KZWNobyAgIERvd25sb2FkIEZGbXBlZyArIHl0LWRscCBmb3IgUXVpbGwKZWNobyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQplY2hvLgoKaWYgbm90IGV4aXN0ICIlVE9PTFMlIiBta2RpciAiJVRPT0xTJSIKaWYgbm90IGV4aXN0ICIlRkZNUEVHX0RJUiUiIG1rZGlyICIlRkZNUEVHX0RJUiUiCmlmIG5vdCBleGlzdCAiJVlURExQX0RJUiUiIG1rZGlyICIlWVRETFBfRElSJSIKCmVjaG8gWzEvMl0gRG93bmxvYWRpbmcgRkZtcGVnICh0aGlzIG1heSB0YWtlIDEtMyBtaW51dGVzKS4uLgppZiBleGlzdCAiJUZGTVBFR19ESVIlXGZmbXBlZy5leGUiICgKICAgIGVjaG8gICBGRm1wZWcgYWxyZWFkeSBleGlzdHMsIHNraXBwaW5nLgopIGVsc2UgKAogICAgZWNobyAgIERvd25sb2FkaW5nIGZmbXBlZy1yZWxlYXNlLWVzc2VudGlhbHMuemlwIC4uLgogICAgcG93ZXJzaGVsbCAtRXhlY3V0aW9uUG9saWN5IEJ5cGFzcyAtQ29tbWFuZCBeCiAgICAgICAgIiR1cmw9J2h0dHBzOi8vd3d3Lmd5YW4uZGV2L2ZmbXBlZy9idWlsZHMvZmZtcGVnLXJlbGVhc2UtZXNzZW50aWFscy56aXAnOyIgXgogICAgICAgICIkb3V0PSclRkZNUEVHX0RJUiVcZmZtcGVnLnppcCc7IiBeCiAgICAgICAgIldyaXRlLUhvc3QgJ0Rvd25sb2FkaW5nLi4uJzsiIF4KICAgICAgICAiW05ldC5TZXJ2aWNlUG9pbnRNYW5hZ2VyXTo6U2VjdXJpdHlQcm90b2NvbCA9IFtOZXQuU2VjdXJpdHlQcm90b2NvbFR5cGVdOjpUbHMxMjsiIF4KICAgICAgICAiSW52b2tlLVdlYlJlcXVlc3QgLVVyaSAkdXJsIC1PdXRGaWxlICRvdXQgLVVzZUJhc2ljUGFyc2luZzsiIF4KICAgICAgICAiV3JpdGUtSG9zdCAnRG9uZS4nOyIgXgogICAgICAgICJXcml0ZS1Ib3N0ICdFeHRyYWN0aW5nLi4uJzsiIF4KICAgICAgICAiJGV4dHJhY3RQYXRoPSclRkZNUEVHX0RJUiUnOyIgXgogICAgICAgICJFeHBhbmQtQXJjaGl2ZSAtUGF0aCAkb3V0IC1EZXN0aW5hdGlvblBhdGggJGV4dHJhY3RQYXRoIC1Gb3JjZTsiIF4KICAgICAgICAiV3JpdGUtSG9zdCAnRXh0cmFjdGVkLic7IiBeCiAgICAgICAgIkdldC1DaGlsZEl0ZW0gLVBhdGggJGV4dHJhY3RQYXRoIC1SZWN1cnNlIC1GaWx0ZXIgJ2ZmbXBlZy5leGUnIHwiIF4KICAgICAgICAiICBXaGVyZS1PYmplY3QgeyAkXy5EaXJlY3RvcnlOYW1lIC1tYXRjaCAnYmluJyB9IHwiIF4KICAgICAgICAiICBGb3JFYWNoLU9iamVjdCB7IE1vdmUtSXRlbSAkXy5GdWxsTmFtZSAoSm9pbi1QYXRoICRleHRyYWN0UGF0aCAnZmZtcGVnLmV4ZScpIC1Gb3JjZTsgV3JpdGUtSG9zdCAoJ01vdmVkICcgKyAkXy5OYW1lKSB9OyIgXgogICAgICAgICJSZW1vdmUtSXRlbSAtUGF0aCAoSm9pbi1QYXRoICRleHRyYWN0UGF0aCAnZmZtcGVnLnppcCcpIC1Gb3JjZSAtRXJyb3JBY3Rpb24gU2lsZW50bHlDb250aW51ZTsiIF4KICAgICAgICAiR2V0LUNoaWxkSXRlbSAtUGF0aCAkZXh0cmFjdFBhdGggLURpcmVjdG9yeSB8IFdoZXJlLU9iamVjdCB7ICRfLk5hbWUgLW1hdGNoICdmZm1wZWctcmVsZWFzZScgfSB8IFJlbW92ZS1JdGVtIC1SZWN1cnNlIC1Gb3JjZSAtRXJyb3JBY3Rpb24gU2lsZW50bHlDb250aW51ZTsiIF4KICAgICAgICAiV3JpdGUtSG9zdCAnRkZtcGVnIHJlYWR5LiciCiAgICBpZiBleGlzdCAiJUZGTVBFR19ESVIlXGZmbXBlZy5leGUiICgKICAgICAgICBlY2hvICAgRkZtcGVnIGRvd25sb2FkZWQgc3VjY2Vzc2Z1bGx5IQogICAgKSBlbHNlICgKICAgICAgICBlY2hvICAgW0VSUk9SXSBGRm1wZWcgZG93bmxvYWQgZmFpbGVkLiBQbGVhc2UgY2hlY2sgeW91ciBuZXR3b3JrLgogICAgKQopCgplY2hvLgplY2hvIFsyLzJdIERvd25sb2FkaW5nIHl0LWRscC4uLgppZiBleGlzdCAiJVlURExQX0RJUiVceXQtZGxwLmV4ZSIgKAogICAgZWNobyAgIHl0LWRscCBhbHJlYWR5IGV4aXN0cywgc2tpcHBpbmcuCikgZWxzZSAoCiAgICBlY2hvICAgRG93bmxvYWRpbmcgeXQtZGxwLmV4ZSAuLi4KICAgIHBvd2Vyc2hlbGwgLUV4ZWN1dGlvblBvbGljeSBCeXBhc3MgLUNvbW1hbmQgXgogICAgICAgICIkdXJsPSdodHRwczovL2dpdGh1Yi5jb20veXQtZGxwL3l0LWRscC9yZWxlYXNlcy9sYXRlc3QvZG93bmxvYWQveXQtZGxwLmV4ZSc7IiBeCiAgICAgICAgIiRvdXQ9JyVZVERMUF9ESVIlXHl0LWRscC5leGUnOyIgXgogICAgICAgICJbTmV0LlNlcnZpY2VQb2ludE1hbmFnZXJdOjpTZWN1cml0eVByb3RvY29sID0gW05ldC5TZWN1cml0eVByb3RvY29sVHlwZV06OlRsczEyOyIgXgogICAgICAgICJJbnZva2UtV2ViUmVxdWVzdCAtVXJpICR1cmwgLU91dEZpbGUgJG91dCAtVXNlQmFzaWNQYXJzaW5nOyIgXgogICAgICAgICJXcml0ZS1Ib3N0ICd5dC1kbHAgcmVhZHkuJyIKICAgIGlmIGV4aXN0ICIlWVRETFBfRElSJVx5dC1kbHAuZXhlIiAoCiAgICAgICAgZWNobyAgIHl0LWRscCBkb3dubG9hZGVkIHN1Y2Nlc3NmdWxseSEKICAgICkgZWxzZSAoCiAgICAgICAgZWNobyAgIFtFUlJPUl0geXQtZGxwIGRvd25sb2FkIGZhaWxlZC4gUGxlYXNlIGNoZWNrIHlvdXIgbmV0d29yay4KICAgICkKKQoKZWNoby4KZWNobyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQplY2hvICAgVmVyaWZpY2F0aW9uOgpmb3IgJSVmIGluICgiJUZGTVBFR19ESVIlXGZmbXBlZy5leGUiKSBkbyBlY2hvICAgRkZtcGVnOiAlJX56ZiBieXRlcwpmb3IgJSVmIGluICgiJVlURExQX0RJUiVceXQtZGxwLmV4ZSIpIGRvIGVjaG8gICB5dC1kbHA6ICUlfnpmIGJ5dGVzCmVjaG8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KZWNoby4KZWNobyBOb3cgeW91IGNhbiBydW4gYnVpbGQtZXhlLmJhdCB0byBwYWNrYWdlIGV2ZXJ5dGhpbmcuCnBhdXNlCg==
+@echo off
+chcp 65001 >nul
+setlocal enabledelayedexpansion
+
+set "PROJECT=%~dp0"
+set "TOOLS=%PROJECT%tools"
+set "FFMPEG_DIR=%TOOLS%\ffmpeg"
+set "YTDLP_DIR=%TOOLS%\ytdlp"
+
+echo ============================================
+echo   Download FFmpeg + yt-dlp for Quill
+echo ============================================
+echo.
+
+if not exist "%TOOLS%" mkdir "%TOOLS%"
+if not exist "%FFMPEG_DIR%" mkdir "%FFMPEG_DIR%"
+if not exist "%YTDLP_DIR%" mkdir "%YTDLP_DIR%"
+
+echo [1/2] Downloading FFmpeg (this may take 1-3 minutes)...
+if exist "%FFMPEG_DIR%\ffmpeg.exe" (
+    echo   FFmpeg already exists, skipping.
+) else (
+    echo   Downloading ffmpeg-release-essentials.zip ...
+    powershell -ExecutionPolicy Bypass -Command ^
+        "$url='https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip';" ^
+        "$out='%FFMPEG_DIR%\ffmpeg.zip';" ^
+        "Write-Host 'Downloading...';" ^
+        "[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12;" ^
+        "Invoke-WebRequest -Uri $url -OutFile $out -UseBasicParsing;" ^
+        "Write-Host 'Done.';" ^
+        "Write-Host 'Extracting...';" ^
+        "$extractPath='%FFMPEG_DIR%';" ^
+        "Expand-Archive -Path $out -DestinationPath $extractPath -Force;" ^
+        "Write-Host 'Extracted.';" ^
+        "Get-ChildItem -Path $extractPath -Recurse -Filter 'ffmpeg.exe' |" ^
+        "  Where-Object { $_.DirectoryName -match 'bin' } |" ^
+        "  ForEach-Object { Move-Item $_.FullName (Join-Path $extractPath 'ffmpeg.exe') -Force; Write-Host ('Moved ' + $_.Name) };" ^
+        "Remove-Item -Path (Join-Path $extractPath 'ffmpeg.zip') -Force -ErrorAction SilentlyContinue;" ^
+        "Get-ChildItem -Path $extractPath -Directory | Where-Object { $_.Name -match 'ffmpeg-release' } | Remove-Item -Recurse -Force -ErrorAction SilentlyContinue;" ^
+        "Write-Host 'FFmpeg ready.'"
+    if exist "%FFMPEG_DIR%\ffmpeg.exe" (
+        echo   FFmpeg downloaded successfully!
+    ) else (
+        echo   [ERROR] FFmpeg download failed. Please check your network.
+    )
+)
+
+echo.
+echo [2/2] Downloading yt-dlp...
+if exist "%YTDLP_DIR%\yt-dlp.exe" (
+    echo   yt-dlp already exists, skipping.
+) else (
+    echo   Downloading yt-dlp.exe ...
+    powershell -ExecutionPolicy Bypass -Command ^
+        "$url='https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe';" ^
+        "$out='%YTDLP_DIR%\yt-dlp.exe';" ^
+        "[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12;" ^
+        "Invoke-WebRequest -Uri $url -OutFile $out -UseBasicParsing;" ^
+        "Write-Host 'yt-dlp ready.'"
+    if exist "%YTDLP_DIR%\yt-dlp.exe" (
+        echo   yt-dlp downloaded successfully!
+    ) else (
+        echo   [ERROR] yt-dlp download failed. Please check your network.
+    )
+)
+
+echo.
+echo ============================================
+echo   Verification:
+for %%f in ("%FFMPEG_DIR%\ffmpeg.exe") do echo   FFmpeg: %%~zf bytes
+for %%f in ("%YTDLP_DIR%\yt-dlp.exe") do echo   yt-dlp: %%~zf bytes
+echo ============================================
+echo.
+echo Now you can run build-exe.bat to package everything.
+pause

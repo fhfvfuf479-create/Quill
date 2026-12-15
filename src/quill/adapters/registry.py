@@ -1,1 +1,71 @@
-IiIiClNvdXJjZSBBZGFwdGVyIFJlZ2lzdHJ5ClJvdXRlcyBVUkxzIHRvIGFwcHJvcHJpYXRlIGFkYXB0ZXJzCiIiIgoKZnJvbSB0eXBpbmcgaW1wb3J0IE9wdGlvbmFsCmZyb20gcXVpbGwuYWRhcHRlcnMuYmFzZSBpbXBvcnQgQmFzZVNvdXJjZUFkYXB0ZXIKZnJvbSBxdWlsbC5hZGFwdGVycy5kb3V5aW4gaW1wb3J0IERvdXlpbkFkYXB0ZXIKZnJvbSBxdWlsbC5hZGFwdGVycy5iaWxpYmlsaSBpbXBvcnQgQmlsaWJpbGlBZGFwdGVyCmZyb20gcXVpbGwuYWRhcHRlcnMuYXJ0aWNsZSBpbXBvcnQgQXJ0aWNsZUFkYXB0ZXIKZnJvbSBxdWlsbC5tb2RlbHMgaW1wb3J0IFNvdXJjZUluZm8KCgpjbGFzcyBBZGFwdGVyUmVnaXN0cnk6CiAgICAiIiIKICAgIFJlZ2lzdHJ5IGZvciBzb3VyY2UgYWRhcHRlcnMKICAgIFJvdXRlcyBVUkxzIHRvIHRoZSBhcHByb3ByaWF0ZSBhZGFwdGVyCiAgICAiIiIKCiAgICBkZWYgX19pbml0X18oCiAgICAgICAgc2VsZiwKICAgICAgICBzcGVlY2hfcHJvdmlkZXI9Tm9uZSwKICAgICAgICBiaWxpYmlsaV9zZXNzZGF0YTogc3RyID0gIiIsCiAgICAgICAgbWF4X2R1cmF0aW9uOiBpbnQgPSA2MDAsCiAgICAgICAgcHJvZ3Jlc3NfY2FsbGJhY2s9Tm9uZSwKICAgICAgICB0ZW1wX2Rpcjogc3RyID0gIiIKICAgICk6CiAgICAgICAgIiIiCiAgICAgICAgSW5pdGlhbGl6ZSByZWdpc3RyeQoKICAgICAgICBBcmdzOgogICAgICAgICAgICBzcGVlY2hfcHJvdmlkZXI6IE9wdGlvbmFsIHNwZWVjaCByZWNvZ25pdGlvbiBwcm92aWRlciBmb3IgdmlkZW8gdHJhbnNjcmlwdGlvbgogICAgICAgICAgICBiaWxpYmlsaV9zZXNzZGF0YTogQmlsaWJpbGkgU0VTU0RBVEEgY29va2llIGZvciBzdWJ0aXRsZSBhY2Nlc3MKICAgICAgICAgICAgbWF4X2R1cmF0aW9uOiBNYXggc2Vjb25kcyB0byBwcm9jZXNzIGZvciB0cmFuc2NyaXB0aW9uICgwID0gbm8gbGltaXQpCiAgICAgICAgICAgIHByb2dyZXNzX2NhbGxiYWNrOiBPcHRpb25hbCBjYWxsYmFjayhwZXJjZW50OiBpbnQpIGZvciBkb3dubG9hZCBwcm9ncmVzcwogICAgICAgICAgICB0ZW1wX2RpcjogQ3VzdG9tIHRlbXAgZGlyZWN0b3J5IGZvciB2aWRlbyBkb3dubG9hZHMKICAgICAgICAiIiIKICAgICAgICBzZWxmLmFkYXB0ZXJzOiBsaXN0W0Jhc2VTb3VyY2VBZGFwdGVyXSA9IFsKICAgICAgICAgICAgRG91eWluQWRhcHRlcigKICAgICAgICAgICAgICAgIHNwZWVjaF9wcm92aWRlcj1zcGVlY2hfcHJvdmlkZXIsCiAgICAgICAgICAgICAgICBwcm9ncmVzc19jYWxsYmFjaz1wcm9ncmVzc19jYWxsYmFjaywKICAgICAgICAgICAgICAgIHRlbXBfZGlyPXRlbXBfZGlyLAogICAgICAgICAgICApLAogICAgICAgICAgICBCaWxpYmlsaUFkYXB0ZXIoCiAgICAgICAgICAgICAgICBzZXNzZGF0YT1iaWxpYmlsaV9zZXNzZGF0YSwKICAgICAgICAgICAgICAgIHNwZWVjaF9wcm92aWRlcj1zcGVlY2hfcHJvdmlkZXIsCiAgICAgICAgICAgICAgICBtYXhfZHVyYXRpb249bWF4X2R1cmF0aW9uLAogICAgICAgICAgICAgICAgcHJvZ3Jlc3NfY2FsbGJhY2s9cHJvZ3Jlc3NfY2FsbGJhY2ssCiAgICAgICAgICAgICAgICB0ZW1wX2Rpcj10ZW1wX2RpcgogICAgICAgICAgICApLAogICAgICAgICAgICBBcnRpY2xlQWRhcHRlcigpLCAgIyBBcnRpY2xlIGFkYXB0ZXIgaGFuZGxlcyBldmVyeXRoaW5nIGVsc2UKICAgICAgICBdCgogICAgYXN5bmMgZGVmIGdldF9hZGFwdGVyKHNlbGYsIHVybDogc3RyKSAtPiBCYXNlU291cmNlQWRhcHRlcjoKICAgICAgICAiIiJGaW5kIHRoZSBhcHByb3ByaWF0ZSBhZGFwdGVyIGZvciBhIFVSTCIiIgogICAgICAgIGZvciBhZGFwdGVyIGluIHNlbGYuYWRhcHRlcnM6CiAgICAgICAgICAgIGlmIGF3YWl0IGFkYXB0ZXIuY2FuX2hhbmRsZSh1cmwpOgogICAgICAgICAgICAgICAgcmV0dXJuIGFkYXB0ZXIKICAgICAgICByZXR1cm4gc2VsZi5hZGFwdGVyc1stMV0gICMgRGVmYXVsdCB0byBhcnRpY2xlIGFkYXB0ZXIKCiAgICBhc3luYyBkZWYgZXh0cmFjdChzZWxmLCB1cmw6IHN0cikgLT4gdHVwbGVbc3RyLCBTb3VyY2VJbmZvXToKICAgICAgICAiIiJFeHRyYWN0IGNvbnRlbnQgZnJvbSBVUkwgdXNpbmcgYXBwcm9wcmlhdGUgYWRhcHRlciIiIgogICAgICAgIGFkYXB0ZXIgPSBhd2FpdCBzZWxmLmdldF9hZGFwdGVyKHVybCkKICAgICAgICByZXR1cm4gYXdhaXQgYWRhcHRlci5leHRyYWN0X2NvbnRlbnQodXJsKQoKICAgIGRlZiBnZXRfYWxsX3BsYXRmb3JtcyhzZWxmKSAtPiBsaXN0W3N0cl06CiAgICAgICAgIiIiUmV0dXJuIGFsbCBzdXBwb3J0ZWQgcGxhdGZvcm1zIiIiCiAgICAgICAgcGxhdGZvcm1zID0gW10KICAgICAgICBmb3IgYWRhcHRlciBpbiBzZWxmLmFkYXB0ZXJzOgogICAgICAgICAgICBwbGF0Zm9ybXMuZXh0ZW5kKGFkYXB0ZXIuZ2V0X3N1cHBvcnRlZF9wbGF0Zm9ybXMoKSkKICAgICAgICByZXR1cm4gcGxhdGZvcm1z
+"""
+Source Adapter Registry
+Routes URLs to appropriate adapters
+"""
+
+from typing import Optional
+from quill.adapters.base import BaseSourceAdapter
+from quill.adapters.douyin import DouyinAdapter
+from quill.adapters.bilibili import BilibiliAdapter
+from quill.adapters.article import ArticleAdapter
+from quill.models import SourceInfo
+
+
+class AdapterRegistry:
+    """
+    Registry for source adapters
+    Routes URLs to the appropriate adapter
+    """
+
+    def __init__(
+        self,
+        speech_provider=None,
+        bilibili_sessdata: str = "",
+        max_duration: int = 600,
+        progress_callback=None,
+        temp_dir: str = ""
+    ):
+        """
+        Initialize registry
+
+        Args:
+            speech_provider: Optional speech recognition provider for video transcription
+            bilibili_sessdata: Bilibili SESSDATA cookie for subtitle access
+            max_duration: Max seconds to process for transcription (0 = no limit)
+            progress_callback: Optional callback(percent: int) for download progress
+            temp_dir: Custom temp directory for video downloads
+        """
+        self.adapters: list[BaseSourceAdapter] = [
+            DouyinAdapter(
+                speech_provider=speech_provider,
+                progress_callback=progress_callback,
+                temp_dir=temp_dir,
+            ),
+            BilibiliAdapter(
+                sessdata=bilibili_sessdata,
+                speech_provider=speech_provider,
+                max_duration=max_duration,
+                progress_callback=progress_callback,
+                temp_dir=temp_dir
+            ),
+            ArticleAdapter(),  # Article adapter handles everything else
+        ]
+
+    async def get_adapter(self, url: str) -> BaseSourceAdapter:
+        """Find the appropriate adapter for a URL"""
+        for adapter in self.adapters:
+            if await adapter.can_handle(url):
+                return adapter
+        return self.adapters[-1]  # Default to article adapter
+
+    async def extract(self, url: str) -> tuple[str, SourceInfo]:
+        """Extract content from URL using appropriate adapter"""
+        adapter = await self.get_adapter(url)
+        return await adapter.extract_content(url)
+
+    def get_all_platforms(self) -> list[str]:
+        """Return all supported platforms"""
+        platforms = []
+        for adapter in self.adapters:
+            platforms.extend(adapter.get_supported_platforms())
+        return platforms

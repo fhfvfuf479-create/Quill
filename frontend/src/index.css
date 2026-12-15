@@ -1,1 +1,88 @@
-QHRhaWx3aW5kIGJhc2U7CkB0YWlsd2luZCBjb21wb25lbnRzOwpAdGFpbHdpbmQgdXRpbGl0aWVzOwoKLyogR2xvYmFsIHN0eWxlcyAqLwo6cm9vdCB7CiAgLS1wcmltYXJ5OiAjREY2RjJBOwogIC0tcHJpbWFyeS1ob3ZlcjogI0M1NUQxRTsKICAtLXByaW1hcnktbGlnaHQ6ICNGREYwRTQ7Cn0KCiogewogIGJveC1zaXppbmc6IGJvcmRlci1ib3g7Cn0KCmh0bWwsIGJvZHksICNyb290IHsKICBtYXJnaW46IDA7CiAgcGFkZGluZzogMDsKICBoZWlnaHQ6IDEwMCU7CiAgb3ZlcmZsb3c6IGhpZGRlbjsKICBmb250LWZhbWlseTogc3lzdGVtLXVpLCAtYXBwbGUtc3lzdGVtLCAnU2Vnb2UgVUknLCBzYW5zLXNlcmlmOwogIC13ZWJraXQtZm9udC1zbW9vdGhpbmc6IGFudGlhbGlhc2VkOwogIGJhY2tncm91bmQtY29sb3I6ICNGRkZGRkY7Cn0KCi8qIEN1c3RvbSBzY3JvbGxiYXIgKi8KOjotd2Via2l0LXNjcm9sbGJhciB7CiAgd2lkdGg6IDhweDsKICBoZWlnaHQ6IDhweDsKfQo6Oi13ZWJraXQtc2Nyb2xsYmFyLXRyYWNrIHsKICBiYWNrZ3JvdW5kOiB0cmFuc3BhcmVudDsKfQo6Oi13ZWJraXQtc2Nyb2xsYmFyLXRodW1iIHsKICBiYWNrZ3JvdW5kOiAjZDBkMGNjOwogIGJvcmRlci1yYWRpdXM6IDRweDsKfQo6Oi13ZWJraXQtc2Nyb2xsYmFyLXRodW1iOmhvdmVyIHsKICBiYWNrZ3JvdW5kOiAjYjBiMGFjOwp9CgovKiBEYXJrIG1vZGUgc2Nyb2xsYmFyICovCi5kYXJrIDo6LXdlYmtpdC1zY3JvbGxiYXItdGh1bWIgewogIGJhY2tncm91bmQ6ICM0MDQwNDA7Cn0KLmRhcmsgOjotd2Via2l0LXNjcm9sbGJhci10aHVtYjpob3ZlciB7CiAgYmFja2dyb3VuZDogIzUwNTA1MDsKfQoKLyogRGFyayBtb2RlIHN1cmZhY2Ugb3ZlcnJpZGVzIChUYWlsd2luZCBkYXJrTW9kZTogJ2NsYXNzJyB1c2VzIC5kYXJrIHByZWZpeCkgKi8KLmRhcmsgewogIC0tcHJpbWFyeS1saWdodDogIzNhMjQxODsKfQoKLyogRGFyayBtb2RlIGNvbG9yIG92ZXJyaWRlcyB2aWEgQ1NTIHZhcmlhYmxlcy4KICAgVGFpbHdpbmQgY29sb3JzIGFyZSBkZWZpbmVkIHN0YXRpY2FsbHksIHNvIHdlIG92ZXJyaWRlIHRoZW0gaW4gZGFyayBtb2RlCiAgIHVzaW5nIHV0aWxpdHkgY2xhc3Mgc2VsZWN0b3JzIHRoYXQgcmVmZXJlbmNlIHRoZSAuZGFyayBhbmNlc3Rvci4gKi8KLmRhcmsgLmJnLXN1cmZhY2UgeyBiYWNrZ3JvdW5kLWNvbG9yOiAjMWUxZTFlICFpbXBvcnRhbnQ7IH0KLmRhcmsgLmJnLXN1cmZhY2Utc2Vjb25kYXJ5IHsgYmFja2dyb3VuZC1jb2xvcjogIzE4MTgxOCAhaW1wb3J0YW50OyB9Ci5kYXJrIC5iZy1zdXJmYWNlLXRlcnRpYXJ5IHsgYmFja2dyb3VuZC1jb2xvcjogIzJhMmEyYSAhaW1wb3J0YW50OyB9Ci5kYXJrIC5iZy1wcmltYXJ5LWxpZ2h0IHsgYmFja2dyb3VuZC1jb2xvcjogIzNhMjQxOCAhaW1wb3J0YW50OyB9Ci5kYXJrIC5iZy1wcmltYXJ5LXN1YnRsZSB7IGJhY2tncm91bmQtY29sb3I6ICMyYTFhMTAgIWltcG9ydGFudDsgfQoKLmRhcmsgLnRleHQtdGV4dCB7IGNvbG9yOiAjZThlOGU4ICFpbXBvcnRhbnQ7IH0KLmRhcmsgLnRleHQtdGV4dC1zZWNvbmRhcnkgeyBjb2xvcjogI2EwYTBhMCAhaW1wb3J0YW50OyB9Ci5kYXJrIC50ZXh0LXRleHQtdGVydGlhcnkgeyBjb2xvcjogIzcwNzA3MCAhaW1wb3J0YW50OyB9CgouZGFyayAuYm9yZGVyLWJvcmRlciB7IGJvcmRlci1jb2xvcjogIzMzMzMzMyAhaW1wb3J0YW50OyB9Ci5kYXJrIC5ib3JkZXItYm9yZGVyLXN1YnRsZSB7IGJvcmRlci1jb2xvcjogIzJhMmEyYSAhaW1wb3J0YW50OyB9CgouZGFyayBpbnB1dCwgLmRhcmsgdGV4dGFyZWEsIC5kYXJrIHNlbGVjdCB7CiAgY29sb3I6ICNlOGU4ZTg7Cn0KLmRhcmsgaW5wdXQ6OnBsYWNlaG9sZGVyLCAuZGFyayB0ZXh0YXJlYTo6cGxhY2Vob2xkZXIgewogIGNvbG9yOiAjNzA3MDcwOwp9CgovKiBSZWQvZ3JlZW4gaW5mbyBib3hlcyBuZWVkIGRhcmsgdmFyaWFudHMgKi8KLmRhcmsgLmJnLXJlZC01MCB7IGJhY2tncm91bmQtY29sb3I6ICMzYTFhMWEgIWltcG9ydGFudDsgfQouZGFyayAuYmctcmVkLTEwMCB7IGJhY2tncm91bmQtY29sb3I6ICM0YTIwMjAgIWltcG9ydGFudDsgfQouZGFyayAudGV4dC1yZWQtODAwIHsgY29sb3I6ICNmMGEwYTAgIWltcG9ydGFudDsgfQouZGFyayAudGV4dC1yZWQtNjAwIHsgY29sb3I6ICNmMDgwODAgIWltcG9ydGFudDsgfQouZGFyayAuYm9yZGVyLXJlZC0yMDAgeyBib3JkZXItY29sb3I6ICM1YTIwMjAgIWltcG9ydGFudDsgfQoKLmRhcmsgLmJnLWdyZWVuLTUwIHsgYmFja2dyb3VuZC1jb2xvcjogIzFhMmExYSAhaW1wb3J0YW50OyB9Ci5kYXJrIC50ZXh0LWdyZWVuLTgwMCB7IGNvbG9yOiAjYTBkMGEwICFpbXBvcnRhbnQ7IH0KLmRhcmsgLnRleHQtZ3JlZW4tNjAwIHsgY29sb3I6ICM4MGMwODAgIWltcG9ydGFudDsgfQouZGFyayAuYm9yZGVyLWdyZWVuLTIwMCB7IGJvcmRlci1jb2xvcjogIzIwNTAyMCAhaW1wb3J0YW50OyB9Cg==
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global styles */
+:root {
+  --primary: #DF6F2A;
+  --primary-hover: #C55D1E;
+  --primary-light: #FDF0E4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background-color: #FFFFFF;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d0d0cc;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b0b0ac;
+}
+
+/* Dark mode scrollbar */
+.dark ::-webkit-scrollbar-thumb {
+  background: #404040;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #505050;
+}
+
+/* Dark mode surface overrides (Tailwind darkMode: 'class' uses .dark prefix) */
+.dark {
+  --primary-light: #3a2418;
+}
+
+/* Dark mode color overrides via CSS variables.
+   Tailwind colors are defined statically, so we override them in dark mode
+   using utility class selectors that reference the .dark ancestor. */
+.dark .bg-surface { background-color: #1e1e1e !important; }
+.dark .bg-surface-secondary { background-color: #181818 !important; }
+.dark .bg-surface-tertiary { background-color: #2a2a2a !important; }
+.dark .bg-primary-light { background-color: #3a2418 !important; }
+.dark .bg-primary-subtle { background-color: #2a1a10 !important; }
+
+.dark .text-text { color: #e8e8e8 !important; }
+.dark .text-text-secondary { color: #a0a0a0 !important; }
+.dark .text-text-tertiary { color: #707070 !important; }
+
+.dark .border-border { border-color: #333333 !important; }
+.dark .border-border-subtle { border-color: #2a2a2a !important; }
+
+.dark input, .dark textarea, .dark select {
+  color: #e8e8e8;
+}
+.dark input::placeholder, .dark textarea::placeholder {
+  color: #707070;
+}
+
+/* Red/green info boxes need dark variants */
+.dark .bg-red-50 { background-color: #3a1a1a !important; }
+.dark .bg-red-100 { background-color: #4a2020 !important; }
+.dark .text-red-800 { color: #f0a0a0 !important; }
+.dark .text-red-600 { color: #f08080 !important; }
+.dark .border-red-200 { border-color: #5a2020 !important; }
+
+.dark .bg-green-50 { background-color: #1a2a1a !important; }
+.dark .text-green-800 { color: #a0d0a0 !important; }
+.dark .text-green-600 { color: #80c080 !important; }
+.dark .border-green-200 { border-color: #205020 !important; }

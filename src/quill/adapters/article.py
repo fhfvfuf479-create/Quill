@@ -1,1 +1,172 @@
-IiIiCkFydGljbGUvV2ViIFBhZ2UgQWRhcHRlcgpFeHRyYWN0cyBtYWluIGNvbnRlbnQgZnJvbSB3ZWIgYXJ0aWNsZXMKIiIiCgppbXBvcnQgcmUKZnJvbSB0eXBpbmcgaW1wb3J0IE9wdGlvbmFsCgppbXBvcnQgaHR0cHgKZnJvbSBiczQgaW1wb3J0IEJlYXV0aWZ1bFNvdXAKCmZyb20gcXVpbGwubW9kZWxzIGltcG9ydCBTb3VyY2VJbmZvLCBTb3VyY2VUeXBlCmZyb20gcXVpbGwuYWRhcHRlcnMuYmFzZSBpbXBvcnQgQmFzZVNvdXJjZUFkYXB0ZXIKCgpjbGFzcyBBcnRpY2xlQWRhcHRlcihCYXNlU291cmNlQWRhcHRlcik6CiAgICAiIiIKICAgIEFkYXB0ZXIgZm9yIHdlYiBhcnRpY2xlcyBhbmQgYmxvZyBwb3N0cwogICAgVXNlcyByZWFkYWJpbGl0eS1saWtlIGV4dHJhY3Rpb24gZm9yIG1haW4gY29udGVudAogICAgIiIiCgogICAgQGNsYXNzbWV0aG9kCiAgICBkZWYgZ2V0X3N1cHBvcnRlZF9wbGF0Zm9ybXMoY2xzKSAtPiBsaXN0W3N0cl06CiAgICAgICAgcmV0dXJuIFsiYXJ0aWNsZSIsICJ3ZWIiLCAiYmxvZyIsICLlvq7kv6Hmlofnq6AiLCAid2VpeGluIl0KCiAgICBAY2xhc3NtZXRob2QKICAgIGRlZiBnZXRfc291cmNlX3R5cGUoY2xzKSAtPiBTb3VyY2VUeXBlOgogICAgICAgIHJldHVybiBTb3VyY2VUeXBlLkFSVElDTEUKCiAgICBhc3luYyBkZWYgY2FuX2hhbmRsZShzZWxmLCB1cmw6IHN0cikgLT4gYm9vbDoKICAgICAgICAiIiIKICAgICAgICBDaGVjayBpZiBVUkwgaXMgYW4gYXJ0aWNsZQogICAgICAgIFRoaXMgYWRhcHRlciBoYW5kbGVzIGFueSBVUkwgdGhhdCdzIG5vdCBhIHZpZGVvIHBsYXRmb3JtCiAgICAgICAgIiIiCiAgICAgICAgIyBDaGVjayBpZiBpdCdzIE5PVCBhIHZpZGVvIHBsYXRmb3JtCiAgICAgICAgdmlkZW9fcGxhdGZvcm1zID0gWyJkb3V5aW4iLCAiYmlsaWJpbGkiLCAieW91dHViZSIsICJ0aWt0b2siXQogICAgICAgIHJldHVybiBub3QgYW55KHBsYXRmb3JtIGluIHVybC5sb3dlcigpIGZvciBwbGF0Zm9ybSBpbiB2aWRlb19wbGF0Zm9ybXMpCgogICAgYXN5bmMgZGVmIGV4dHJhY3RfY29udGVudChzZWxmLCB1cmw6IHN0cikgLT4gdHVwbGVbc3RyLCBTb3VyY2VJbmZvXToKICAgICAgICAiIiIKICAgICAgICBFeHRyYWN0IGFydGljbGUgY29udGVudCBmcm9tIFVSTAoKICAgICAgICBTdHJhdGVneToKICAgICAgICAxLiBGZXRjaCB0aGUgcGFnZQogICAgICAgIDIuIEV4dHJhY3QgdGl0bGUgYW5kIG1haW4gY29udGVudAogICAgICAgIDMuIENsZWFuIHVwIHRoZSBjb250ZW50CiAgICAgICAgIiIiCiAgICAgICAgYXN5bmMgd2l0aCBodHRweC5Bc3luY0NsaWVudCh0aW1lb3V0PTIwLjAsIGZvbGxvd19yZWRpcmVjdHM9VHJ1ZSkgYXMgY2xpZW50OgogICAgICAgICAgICByZXNwb25zZSA9IGF3YWl0IGNsaWVudC5nZXQoCiAgICAgICAgICAgICAgICB1cmwsCiAgICAgICAgICAgICAgICBoZWFkZXJzPXsKICAgICAgICAgICAgICAgICAgICAiVXNlci1BZ2VudCI6ICJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYiCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICkKICAgICAgICAgICAgaHRtbCA9IHJlc3BvbnNlLnRleHQKCiAgICAgICAgIyBQYXJzZSBhbmQgZXh0cmFjdAogICAgICAgIHNvdXAgPSBCZWF1dGlmdWxTb3VwKGh0bWwsICJodG1sLnBhcnNlciIpCiAgICAgICAgdGl0bGUgPSBzZWxmLl9leHRyYWN0X3RpdGxlKHNvdXApCiAgICAgICAgY29udGVudCA9IHNlbGYuX2V4dHJhY3RfY29udGVudChzb3VwKQogICAgICAgIGF1dGhvciA9IHNlbGYuX2V4dHJhY3RfYXV0aG9yKHNvdXApCgogICAgICAgIHNvdXJjZV9pbmZvID0gU291cmNlSW5mbygKICAgICAgICAgICAgdHlwZT1Tb3VyY2VUeXBlLkFSVElDTEUsCiAgICAgICAgICAgIHVybD11cmwsCiAgICAgICAgICAgIHRpdGxlPXRpdGxlLAogICAgICAgICAgICBhdXRob3I9YXV0aG9yLAogICAgICAgICAgICBwbGF0Zm9ybT1zZWxmLl9kZXRlY3RfcGxhdGZvcm0odXJsKQogICAgICAgICkKCiAgICAgICAgcmV0dXJuIGNvbnRlbnQsIHNvdXJjZV9pbmZvCgogICAgZGVmIF9leHRyYWN0X3RpdGxlKHNlbGYsIHNvdXA6IEJlYXV0aWZ1bFNvdXApIC0+IHN0cjoKICAgICAgICAiIiJFeHRyYWN0IHBhZ2UgdGl0bGUiIiIKICAgICAgICAjIFRyeSBvZzp0aXRsZSBmaXJzdAogICAgICAgIG9nX3RpdGxlID0gc291cC5maW5kKCJtZXRhIiwgcHJvcGVydHk9Im9nOnRpdGxlIikKICAgICAgICBpZiBvZ190aXRsZSBhbmQgb2dfdGl0bGUuZ2V0KCJjb250ZW50Iik6CiAgICAgICAgICAgIHJldHVybiBvZ190aXRsZVsiY29udGVudCJdCgogICAgICAgICMgVHJ5IGgxCiAgICAgICAgaDEgPSBzb3VwLmZpbmQoImgxIikKICAgICAgICBpZiBoMToKICAgICAgICAgICAgcmV0dXJuIGgxLmdldF90ZXh0KHN0cmlwPVRydWUpCgogICAgICAgICMgRmFsbCBiYWNrIHRvIHRpdGxlIHRhZwogICAgICAgIHRpdGxlID0gc291cC5maW5kKCJ0aXRsZSIpCiAgICAgICAgaWYgdGl0bGU6CiAgICAgICAgICAgIHJldHVybiB0aXRsZS5nZXRfdGV4dChzdHJpcD1UcnVlKQoKICAgICAgICByZXR1cm4gIuacquefpeagh+mimCIKCiAgICBkZWYgX2V4dHJhY3RfY29udGVudChzZWxmLCBzb3VwOiBCZWF1dGlmdWxTb3VwKSAtPiBzdHI6CiAgICAgICAgIiIiCiAgICAgICAgRXh0cmFjdCBtYWluIGNvbnRlbnQgdXNpbmcgc2ltcGxpZmllZCByZWFkYWJpbGl0eSBhcHByb2FjaAogICAgICAgICIiIgogICAgICAgICMgUmVtb3ZlIHVud2FudGVkIGVsZW1lbnRzCiAgICAgICAgZm9yIHRhZyBpbiBzb3VwKFsic2NyaXB0IiwgInN0eWxlIiwgIm5hdiIsICJoZWFkZXIiLCAiZm9vdGVyIiwgImFzaWRlIiwgImlmcmFtZSIsICJub3NjcmlwdCJdKToKICAgICAgICAgICAgdGFnLmRlY29tcG9zZSgpCgogICAgICAgICMgVHJ5IHRvIGZpbmQgbWFpbiBjb250ZW50IGFyZWEKICAgICAgICBtYWluX2NvbnRlbnQgPSBOb25lCgogICAgICAgICMgQ29tbW9uIGNvbnRlbnQgc2VsZWN0b3JzCiAgICAgICAgY29udGVudF9zZWxlY3RvcnMgPSBbCiAgICAgICAgICAgICJhcnRpY2xlIiwKICAgICAgICAgICAgIltjbGFzcyo9J2NvbnRlbnQnXSIsCiAgICAgICAgICAgICJbY2xhc3MqPSdhcnRpY2xlJ10iLAogICAgICAgICAgICAiW2NsYXNzKj0ncG9zdCddIiwKICAgICAgICAgICAgIltjbGFzcyo9J2VudHJ5J10iLAogICAgICAgICAgICAiI2NvbnRlbnQiLAogICAgICAgICAgICAiI2FydGljbGUiLAogICAgICAgICAgICAiLm1haW4tY29udGVudCIsCiAgICAgICAgICAgICJtYWluIiwKICAgICAgICBdCgogICAgICAgIGZvciBzZWxlY3RvciBpbiBjb250ZW50X3NlbGVjdG9yczoKICAgICAgICAgICAgbWFpbl9jb250ZW50ID0gc291cC5zZWxlY3Rfb25lKHNlbGVjdG9yKQogICAgICAgICAgICBpZiBtYWluX2NvbnRlbnQ6CiAgICAgICAgICAgICAgICBicmVhawoKICAgICAgICAjIElmIG5vIG1haW4gY29udGVudCBmb3VuZCwgdXNlIGJvZHkKICAgICAgICBpZiBub3QgbWFpbl9jb250ZW50OgogICAgICAgICAgICBtYWluX2NvbnRlbnQgPSBzb3VwLmZpbmQoImJvZHkiKSBvciBzb3VwCgogICAgICAgICMgRXh0cmFjdCB0ZXh0CiAgICAgICAgcGFyYWdyYXBocyA9IG1haW5fY29udGVudC5maW5kX2FsbChbInAiLCAiaDEiLCAiaDIiLCAiaDMiLCAiaDQiLCAiaDUiLCAiaDYiLCAibGkiXSkKCiAgICAgICAgaWYgcGFyYWdyYXBoczoKICAgICAgICAgICAgY29udGVudCA9ICJcblxuIi5qb2luKAogICAgICAgICAgICAgICAgcC5nZXRfdGV4dChzdHJpcD1UcnVlKQogICAgICAgICAgICAgICAgZm9yIHAgaW4gcGFyYWdyYXBocwogICAgICAgICAgICAgICAgaWYgcC5nZXRfdGV4dChzdHJpcD1UcnVlKQogICAgICAgICAgICApCiAgICAgICAgZWxzZToKICAgICAgICAgICAgY29udGVudCA9IG1haW5fY29udGVudC5nZXRfdGV4dChzdHJpcD1UcnVlLCBzZXBhcmF0b3I9IlxuIikKCiAgICAgICAgIyBDbGVhbiB1cAogICAgICAgIGNvbnRlbnQgPSByZS5zdWIociJcbnszLH0iLCAiXG5cbiIsIGNvbnRlbnQpCiAgICAgICAgY29udGVudCA9IGNvbnRlbnQuc3RyaXAoKQoKICAgICAgICByZXR1cm4gY29udGVudCBpZiBjb250ZW50IGVsc2UgIuaXoOazleaPkOWPluaWh+eroOWGheWuueOAgiIKCiAgICBkZWYgX2V4dHJhY3RfYXV0aG9yKHNlbGYsIHNvdXA6IEJlYXV0aWZ1bFNvdXApIC0+IE9wdGlvbmFsW3N0cl06CiAgICAgICAgIiIiVHJ5IHRvIGV4dHJhY3QgYXV0aG9yIG5hbWUiIiIKICAgICAgICAjIENvbW1vbiBhdXRob3Igc2VsZWN0b3JzCiAgICAgICAgYXV0aG9yX3NlbGVjdG9ycyA9IFsKICAgICAgICAgICAgIltjbGFzcyo9J2F1dGhvciddIiwKICAgICAgICAgICAgIltyZWw9J2F1dGhvciddIiwKICAgICAgICAgICAgIltpdGVtcHJvcD0nYXV0aG9yJ10iLAogICAgICAgICAgICAibWV0YVtuYW1lPSdhdXRob3InXSIsCiAgICAgICAgXQoKICAgICAgICBmb3Igc2VsZWN0b3IgaW4gYXV0aG9yX3NlbGVjdG9yczoKICAgICAgICAgICAgZWxlbWVudCA9IHNvdXAuc2VsZWN0X29uZShzZWxlY3RvcikKICAgICAgICAgICAgaWYgZWxlbWVudDoKICAgICAgICAgICAgICAgIGlmIGVsZW1lbnQubmFtZSA9PSAibWV0YSI6CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIGVsZW1lbnQuZ2V0KCJjb250ZW50IikKICAgICAgICAgICAgICAgIHJldHVybiBlbGVtZW50LmdldF90ZXh0KHN0cmlwPVRydWUpCgogICAgICAgIHJldHVybiBOb25lCgogICAgZGVmIF9kZXRlY3RfcGxhdGZvcm0oc2VsZiwgdXJsOiBzdHIpIC0+IHN0cjoKICAgICAgICAiIiJEZXRlY3QgcGxhdGZvcm0gZnJvbSBVUkwiIiIKICAgICAgICBpZiAibXAud2VpeGluLnFxLmNvbSIgaW4gdXJsOgogICAgICAgICAgICByZXR1cm4gIndlaXhpbiIKICAgICAgICBpZiAiemhpaHUuY29tIiBpbiB1cmw6CiAgICAgICAgICAgIHJldHVybiAiemhpaHUiCiAgICAgICAgaWYgIm1lZGl1bS5jb20iIGluIHVybDoKICAgICAgICAgICAgcmV0dXJuICJtZWRpdW0iCiAgICAgICAgaWYgImp1ZWppbi5jbiIgaW4gdXJsOgogICAgICAgICAgICByZXR1cm4gImp1ZWppbiIKICAgICAgICByZXR1cm4gIndlYiI=
+"""
+Article/Web Page Adapter
+Extracts main content from web articles
+"""
+
+import re
+from typing import Optional
+
+import httpx
+from bs4 import BeautifulSoup
+
+from quill.models import SourceInfo, SourceType
+from quill.adapters.base import BaseSourceAdapter
+
+
+class ArticleAdapter(BaseSourceAdapter):
+    """
+    Adapter for web articles and blog posts
+    Uses readability-like extraction for main content
+    """
+
+    @classmethod
+    def get_supported_platforms(cls) -> list[str]:
+        return ["article", "web", "blog", "微信文章", "weixin"]
+
+    @classmethod
+    def get_source_type(cls) -> SourceType:
+        return SourceType.ARTICLE
+
+    async def can_handle(self, url: str) -> bool:
+        """
+        Check if URL is an article
+        This adapter handles any URL that's not a video platform
+        """
+        # Check if it's NOT a video platform
+        video_platforms = ["douyin", "bilibili", "youtube", "tiktok"]
+        return not any(platform in url.lower() for platform in video_platforms)
+
+    async def extract_content(self, url: str) -> tuple[str, SourceInfo]:
+        """
+        Extract article content from URL
+
+        Strategy:
+        1. Fetch the page
+        2. Extract title and main content
+        3. Clean up the content
+        """
+        async with httpx.AsyncClient(timeout=20.0, follow_redirects=True) as client:
+            response = await client.get(
+                url,
+                headers={
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+                }
+            )
+            html = response.text
+
+        # Parse and extract
+        soup = BeautifulSoup(html, "html.parser")
+        title = self._extract_title(soup)
+        content = self._extract_content(soup)
+        author = self._extract_author(soup)
+
+        source_info = SourceInfo(
+            type=SourceType.ARTICLE,
+            url=url,
+            title=title,
+            author=author,
+            platform=self._detect_platform(url)
+        )
+
+        return content, source_info
+
+    def _extract_title(self, soup: BeautifulSoup) -> str:
+        """Extract page title"""
+        # Try og:title first
+        og_title = soup.find("meta", property="og:title")
+        if og_title and og_title.get("content"):
+            return og_title["content"]
+
+        # Try h1
+        h1 = soup.find("h1")
+        if h1:
+            return h1.get_text(strip=True)
+
+        # Fall back to title tag
+        title = soup.find("title")
+        if title:
+            return title.get_text(strip=True)
+
+        return "未知标题"
+
+    def _extract_content(self, soup: BeautifulSoup) -> str:
+        """
+        Extract main content using simplified readability approach
+        """
+        # Remove unwanted elements
+        for tag in soup(["script", "style", "nav", "header", "footer", "aside", "iframe", "noscript"]):
+            tag.decompose()
+
+        # Try to find main content area
+        main_content = None
+
+        # Common content selectors
+        content_selectors = [
+            "article",
+            "[class*='content']",
+            "[class*='article']",
+            "[class*='post']",
+            "[class*='entry']",
+            "#content",
+            "#article",
+            ".main-content",
+            "main",
+        ]
+
+        for selector in content_selectors:
+            main_content = soup.select_one(selector)
+            if main_content:
+                break
+
+        # If no main content found, use body
+        if not main_content:
+            main_content = soup.find("body") or soup
+
+        # Extract text
+        paragraphs = main_content.find_all(["p", "h1", "h2", "h3", "h4", "h5", "h6", "li"])
+
+        if paragraphs:
+            content = "\n\n".join(
+                p.get_text(strip=True)
+                for p in paragraphs
+                if p.get_text(strip=True)
+            )
+        else:
+            content = main_content.get_text(strip=True, separator="\n")
+
+        # Clean up
+        content = re.sub(r"\n{3,}", "\n\n", content)
+        content = content.strip()
+
+        return content if content else "无法提取文章内容。"
+
+    def _extract_author(self, soup: BeautifulSoup) -> Optional[str]:
+        """Try to extract author name"""
+        # Common author selectors
+        author_selectors = [
+            "[class*='author']",
+            "[rel='author']",
+            "[itemprop='author']",
+            "meta[name='author']",
+        ]
+
+        for selector in author_selectors:
+            element = soup.select_one(selector)
+            if element:
+                if element.name == "meta":
+                    return element.get("content")
+                return element.get_text(strip=True)
+
+        return None
+
+    def _detect_platform(self, url: str) -> str:
+        """Detect platform from URL"""
+        if "mp.weixin.qq.com" in url:
+            return "weixin"
+        if "zhihu.com" in url:
+            return "zhihu"
+        if "medium.com" in url:
+            return "medium"
+        if "juejin.cn" in url:
+            return "juejin"
+        return "web"

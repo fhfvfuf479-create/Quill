@@ -1,1 +1,138 @@
-IiIiClF1aWxsIHYwLjMg5L6/5pC654mIIOKAlOKAlCDllK/kuIDot6/lvoTkuK3mnqLjgIIKCuaJgOaciei/kOihjOacn+WGmeWFpeW/hemhu+e7j+eUseacrOaooeWdl+iOt+WPlui3r+W+hO+8jOemgeatouebtOaOpeaVo+iQveS9v+eUqApgfi8uYOOAgWAlQVBQREFUQSVg44CBYCVURU1QJWAg562J57O757uf5L2N572u44CCCgrkuInliIbljp/liJnvvIhjYWNoZSDkuI4gZGF0YSDliIblsYLvvIzpgb/lhY0i5riF57yT5a2Y6K+v5Yig5pWw5o2uIu+8ie+8mgogIEFwcERhdGEvY2FjaGUvICDlj6/pmo/ml7bliKDpmaTvvJp3ZWJlbmdpbmUgLyDmqKHlnosgLyBoZiAvIOS4i+i9veaui+eVme+8iOWQr+WKqOiHquWKqOmHjeW7uu+8iQogIEFwcERhdGEvbG9ncy8gICDov5DooYzml6Xlv5fvvIhzdGFydHVwLmxvZyDnrYnvvIkKICBBcHBEYXRhL2RhdGEvICAg5LiN5Y+v5Yig6Zmk77yacXVpbGxfaGlzdG9yeS5qc29u44CB5pu05paw57yT5a2YCmNvbmZpZy5qc29uIOeVmeWcqCBhcHBfcm9vdCgp77yI5YyF5qC555uu5b2V77yM55So5oi35Y+v6KeB5Y+v5omL5pS577yJ44CCCgpmcm96ZW7vvIhQeUluc3RhbGxlciBvbmVkaXLvvInml7YgYXBwX3Jvb3QgPSBRdWlsbC5leGUg5omA5Zyo55uu5b2V77ybCua6kOeggeaooeW8jyBhcHBfcm9vdCA9IOmhueebruagueOAggoiIiIKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmltcG9ydCBzaHV0aWwKaW1wb3J0IHN5cwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCl9BUFBEQVRBX1NVQkRJUiA9ICJBcHBEYXRhIgoKCmRlZiBhcHBfcm9vdCgpIC0+IFBhdGg6CiAgICAiIiLlupTnlKjmoLnnm67lvZXvvJpmcm96ZW4g5pe25Li6IGV4ZSDmiYDlnKjnm67lvZXvvIjkvr/mkLrvvInvvIzmupDnoIHmqKHlvI/kuLrpobnnm67moLnjgIIiIiIKICAgIGlmIGdldGF0dHIoc3lzLCAiZnJvemVuIiwgRmFsc2UpOgogICAgICAgIHJldHVybiBQYXRoKHN5cy5leGVjdXRhYmxlKS5yZXNvbHZlKCkucGFyZW50CiAgICByZXR1cm4gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudC5wYXJlbnQucGFyZW50CgoKZGVmIF9lbnN1cmUocDogUGF0aCkgLT4gUGF0aDoKICAgICIiIuehruS/neebruW9leWtmOWcqO+8iOWksei0pemdmem7mO+8jOeUseiwg+eUqOaWueWkhOeQhuWGmeWFpeW8guW4uO+8ieOAgiIiIgogICAgdHJ5OgogICAgICAgIHAubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICBwYXNzCiAgICByZXR1cm4gcAoKCmRlZiBjYWNoZV9kaXIoKSAtPiBQYXRoOgogICAgIiIiQXBwRGF0YS9jYWNoZSDigJTigJQg5Y+v6ZqP5pe25Yig6Zmk77yM6YeN5ZCv6Ieq5Yqo6YeN5bu644CCIiIiCiAgICByZXR1cm4gX2Vuc3VyZShhcHBfcm9vdCgpIC8gX0FQUERBVEFfU1VCRElSIC8gImNhY2hlIikKCgpkZWYgbG9nc19kaXIoKSAtPiBQYXRoOgogICAgIiIiQXBwRGF0YS9sb2dzIOKAlOKAlCDov5DooYzml6Xlv5fjgIIiIiIKICAgIHJldHVybiBfZW5zdXJlKGFwcF9yb290KCkgLyBfQVBQREFUQV9TVUJESVIgLyAibG9ncyIpCgoKZGVmIGRhdGFfZGlyKCkgLT4gUGF0aDoKICAgICIiIkFwcERhdGEvZGF0YSDigJTigJQg5LiN5Y+v5Yig6Zmk77yI5Y6G5Y+y6K6w5b2V44CB5pu05paw57yT5a2Y77yJ44CCIiIiCiAgICByZXR1cm4gX2Vuc3VyZShhcHBfcm9vdCgpIC8gX0FQUERBVEFfU1VCRElSIC8gImRhdGEiKQoKCmRlZiBtb2RlbHNfY2FjaGVfZGlyKCkgLT4gUGF0aDoKICAgICIiIndoaXNwZXIgLyBmYXN0ZXItd2hpc3BlciDmqKHlnovlrZjmlL7nm67lvZXvvIhjYWNoZS9tb2RlbHPvvInjgIIiIiIKICAgIHJldHVybiBfZW5zdXJlKGNhY2hlX2RpcigpIC8gIm1vZGVscyIpCgoKZGVmIHdlYmVuZ2luZV9kaXIoKSAtPiBQYXRoOgogICAgIiIiUXRXZWJFbmdpbmUgcGVyc2lzdGVudERhdGFQYXRo77yIY2FjaGUvd2ViZW5naW5l77yJ44CCIiIiCiAgICByZXR1cm4gX2Vuc3VyZShjYWNoZV9kaXIoKSAvICJ3ZWJlbmdpbmUiKQoKCmRlZiB1cGRhdGVfY2FjaGVfZmlsZSgpIC0+IFBhdGg6CiAgICAiIiLmm7TmlrDmo4Dmn6XnvJPlrZjmlofku7bvvIhkYXRhL3VwZGF0ZV9jYWNoZS5qc29u77yJ44CCIiIiCiAgICByZXR1cm4gZGF0YV9kaXIoKSAvICJ1cGRhdGVfY2FjaGUuanNvbiIKCgpkZWYgbG9ja19maWxlKCkgLT4gUGF0aDoKICAgICIiIuWNleWunuS+i+mUgeaWh+S7tu+8iEFwcERhdGEvcXVpbGwubG9ja++8ieOAgiIiIgogICAgcmV0dXJuIF9lbnN1cmUoYXBwX3Jvb3QoKSAvIF9BUFBEQVRBX1NVQkRJUikgLyAicXVpbGwubG9jayIKCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIOeOr+Wig+WPmOmHj+aUtuaVm++8mumYsueUn+aAgeW6k++8iHRvcmNoL3RyYW5zZm9ybWVycy93aGlzcGVyIOeUn+aAge+8ieWBt+WGmSBDIOebmAojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKZGVmIGFwcGx5X3BvcnRhYmxlX2VudigpIC0+IE5vbmU6CiAgICAiIiLorr7nva4gSEZfSE9NRSAvIFRPUkNIX0hPTUUg5YiwIEFwcERhdGEvY2FjaGXjgIIKICAgIOW/hemhu+WcqOS7u+S9lSB0b3JjaCAvIHRyYW5zZm9ybWVycyAvIHdoaXNwZXIg55u45YWz5a+85YWl5LmL5YmN6LCD55So44CCIiIiCiAgICBvcy5lbnZpcm9uLnNldGRlZmF1bHQoIkhGX0hPTUUiLCBzdHIoX2Vuc3VyZShjYWNoZV9kaXIoKSAvICJoZiIpKSkKICAgIG9zLmVudmlyb24uc2V0ZGVmYXVsdCgiVE9SQ0hfSE9NRSIsIHN0cihfZW5zdXJlKGNhY2hlX2RpcigpIC8gInRvcmNoIikpKQogICAgb3MuZW52aXJvbi5zZXRkZWZhdWx0KCJYREdfQ0FDSEVfSE9NRSIsIHN0cihjYWNoZV9kaXIoKSkpCgoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KIyDml6fkvY3nva7mlbDmja7pnZnpu5jov4Hnp7vvvIh2MC4yIOKGkiB2MC4z77yJCiMg5Y6f5YiZ77ya5Y+q5aSN5Yi25Yiw5paw5L2N572u77yM57ud5LiN5Yig6Zmk5pen5paH5Lu277yI5LiN5YGa56C05Z2P5oCn6L+B56e777yJ44CCCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCgpkZWYgX2NvcHlfaWZfbWlzc2luZyhzcmM6IFBhdGgsIGRzdDogUGF0aCkgLT4gYm9vbDoKICAgICIiInNyYyDlrZjlnKjkuJQgZHN0IOS4jeWtmOWcqOaXtuWkjeWItu+8jOi/lOWbnuaYr+WQpuWPkeeUn+WkjeWItuOAgiIiIgogICAgdHJ5OgogICAgICAgIGlmIHNyYy5pc19maWxlKCkgYW5kIG5vdCBkc3QuZXhpc3RzKCk6CiAgICAgICAgICAgIGRzdC5wYXJlbnQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgICAgICAgICBzaHV0aWwuY29weTIoc3JjLCBkc3QpCiAgICAgICAgICAgIHJldHVybiBUcnVlCiAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgIHBhc3MKICAgIHJldHVybiBGYWxzZQoKCmRlZiBtaWdyYXRlX2xlZ2FjeV9kYXRhKCkgLT4gbGlzdFtzdHJdOgogICAgIiIi5qOA5rWL5pen5L2N572u5pWw5o2u5bm26Z2Z6buY6L+B56e75Yiw5L6/5pC655uu5b2V44CC6L+U5Zue6L+B56e75pel5b+X77yI5L6b5omT54K577yJ44CCCgogICAg6L+B56e76aG577yaCiAgICAgIH4vLnF1aWxsX3VwZGF0ZV9jYWNoZS5qc29uICAgICAgICAgIOKGkiBBcHBEYXRhL2RhdGEvdXBkYXRlX2NhY2hlLmpzb24KICAgICAgcXVpbGxfaGlzdG9yeS5qc29u77yI5pen5L2N572u77yJICAgICAgICAg4oaSIEFwcERhdGEvZGF0YS9xdWlsbF9oaXN0b3J5Lmpzb24KICAgICAgfi8uY2FjaGUvd2hpc3Blci8qLnB077yId2hpc3BlciDlhZzlupXvvInihpIgQXBwRGF0YS9jYWNoZS9tb2RlbHMvCiAgICAiIiIKICAgIG1pZ3JhdGVkOiBsaXN0W3N0cl0gPSBbXQogICAgaG9tZSA9IFBhdGguaG9tZSgpCgogICAgIyAxLiDmm7TmlrDnvJPlrZgKICAgIGxlZ2FjeV91cGRhdGUgPSBob21lIC8gIi5xdWlsbF91cGRhdGVfY2FjaGUuanNvbiIKICAgIGlmIF9jb3B5X2lmX21pc3NpbmcobGVnYWN5X3VwZGF0ZSwgdXBkYXRlX2NhY2hlX2ZpbGUoKSk6CiAgICAgICAgbWlncmF0ZWQuYXBwZW5kKGYidXBkYXRlX2NhY2hlOiB7bGVnYWN5X3VwZGF0ZX0gLT4ge3VwZGF0ZV9jYWNoZV9maWxlKCl9IikKCiAgICAjIDIuIOWOhuWPsuiusOW9le+8iHYwLjIg5a2Y5ZyoIGV4ZS/pobnnm67moLnnm67lvZXkuIvvvIkKICAgIGxlZ2FjeV9oaXN0b3J5X2NhbmRpZGF0ZXMgPSBbCiAgICAgICAgYXBwX3Jvb3QoKSAvICJxdWlsbF9oaXN0b3J5Lmpzb24iLAogICAgICAgIFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnQucGFyZW50LnBhcmVudCAvICJxdWlsbF9oaXN0b3J5Lmpzb24iLAogICAgXQogICAgZm9yIGNhbmQgaW4gbGVnYWN5X2hpc3RvcnlfY2FuZGlkYXRlczoKICAgICAgICBpZiBfY29weV9pZl9taXNzaW5nKGNhbmQsIGRhdGFfZGlyKCkgLyAicXVpbGxfaGlzdG9yeS5qc29uIik6CiAgICAgICAgICAgIG1pZ3JhdGVkLmFwcGVuZChmImhpc3Rvcnk6IHtjYW5kfSAtPiB7ZGF0YV9kaXIoKSAvICdxdWlsbF9oaXN0b3J5Lmpzb24nfSIpCiAgICAgICAgICAgIGJyZWFrCgogICAgIyAzLiB3aGlzcGVyIOaXp+aooeWei+e8k+WtmO+8iH4vLmNhY2hlL3doaXNwZXIvKi5wdO+8iQogICAgbGVnYWN5X3doaXNwZXIgPSBob21lIC8gIi5jYWNoZSIgLyAid2hpc3BlciIKICAgIGlmIGxlZ2FjeV93aGlzcGVyLmlzX2RpcigpOgogICAgICAgIGZvciBwdCBpbiBsZWdhY3lfd2hpc3Blci5nbG9iKCIqLnB0Iik6CiAgICAgICAgICAgIGlmIF9jb3B5X2lmX21pc3NpbmcocHQsIG1vZGVsc19jYWNoZV9kaXIoKSAvIHB0Lm5hbWUpOgogICAgICAgICAgICAgICAgbWlncmF0ZWQuYXBwZW5kKGYid2hpc3BlciBtb2RlbDoge3B0fSAtPiB7bW9kZWxzX2NhY2hlX2RpcigpIC8gcHQubmFtZX0iKQoKICAgIHJldHVybiBtaWdyYXRlZAo=
+"""
+Quill v0.3 便携版 —— 唯一路径中枢。
+
+所有运行期写入必须经由本模块获取路径，禁止直接散落使用
+`~/.`、`%APPDATA%`、`%TEMP%` 等系统位置。
+
+三分原则（cache 与 data 分层，避免"清缓存误删数据"）：
+  AppData/cache/  可随时删除：webengine / 模型 / hf / 下载残留（启动自动重建）
+  AppData/logs/   运行日志（startup.log 等）
+  AppData/data/   不可删除：quill_history.json、更新缓存
+config.json 留在 app_root()（包根目录，用户可见可手改）。
+
+frozen（PyInstaller onedir）时 app_root = Quill.exe 所在目录；
+源码模式 app_root = 项目根。
+"""
+import json
+import os
+import shutil
+import sys
+from pathlib import Path
+
+_APPDATA_SUBDIR = "AppData"
+
+
+def app_root() -> Path:
+    """应用根目录：frozen 时为 exe 所在目录（便携），源码模式为项目根。"""
+    if getattr(sys, "frozen", False):
+        return Path(sys.executable).resolve().parent
+    return Path(__file__).resolve().parent.parent.parent
+
+
+def _ensure(p: Path) -> Path:
+    """确保目录存在（失败静默，由调用方处理写入异常）。"""
+    try:
+        p.mkdir(parents=True, exist_ok=True)
+    except Exception:
+        pass
+    return p
+
+
+def cache_dir() -> Path:
+    """AppData/cache —— 可随时删除，重启自动重建。"""
+    return _ensure(app_root() / _APPDATA_SUBDIR / "cache")
+
+
+def logs_dir() -> Path:
+    """AppData/logs —— 运行日志。"""
+    return _ensure(app_root() / _APPDATA_SUBDIR / "logs")
+
+
+def data_dir() -> Path:
+    """AppData/data —— 不可删除（历史记录、更新缓存）。"""
+    return _ensure(app_root() / _APPDATA_SUBDIR / "data")
+
+
+def models_cache_dir() -> Path:
+    """whisper / faster-whisper 模型存放目录（cache/models）。"""
+    return _ensure(cache_dir() / "models")
+
+
+def webengine_dir() -> Path:
+    """QtWebEngine persistentDataPath（cache/webengine）。"""
+    return _ensure(cache_dir() / "webengine")
+
+
+def update_cache_file() -> Path:
+    """更新检查缓存文件（data/update_cache.json）。"""
+    return data_dir() / "update_cache.json"
+
+
+def lock_file() -> Path:
+    """单实例锁文件（AppData/quill.lock）。"""
+    return _ensure(app_root() / _APPDATA_SUBDIR) / "quill.lock"
+
+
+# ---------------------------------------------------------------------------
+# 环境变量收敛：防生态库（torch/transformers/whisper 生态）偷写 C 盘
+# ---------------------------------------------------------------------------
+
+def apply_portable_env() -> None:
+    """设置 HF_HOME / TORCH_HOME 到 AppData/cache。
+    必须在任何 torch / transformers / whisper 相关导入之前调用。"""
+    os.environ.setdefault("HF_HOME", str(_ensure(cache_dir() / "hf")))
+    os.environ.setdefault("TORCH_HOME", str(_ensure(cache_dir() / "torch")))
+    os.environ.setdefault("XDG_CACHE_HOME", str(cache_dir()))
+
+
+# ---------------------------------------------------------------------------
+# 旧位置数据静默迁移（v0.2 → v0.3）
+# 原则：只复制到新位置，绝不删除旧文件（不做破坏性迁移）。
+# ---------------------------------------------------------------------------
+
+def _copy_if_missing(src: Path, dst: Path) -> bool:
+    """src 存在且 dst 不存在时复制，返回是否发生复制。"""
+    try:
+        if src.is_file() and not dst.exists():
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(src, dst)
+            return True
+    except Exception:
+        pass
+    return False
+
+
+def migrate_legacy_data() -> list[str]:
+    """检测旧位置数据并静默迁移到便携目录。返回迁移日志（供打点）。
+
+    迁移项：
+      ~/.quill_update_cache.json          → AppData/data/update_cache.json
+      quill_history.json（旧位置）         → AppData/data/quill_history.json
+      ~/.cache/whisper/*.pt（whisper 兜底）→ AppData/cache/models/
+    """
+    migrated: list[str] = []
+    home = Path.home()
+
+    # 1. 更新缓存
+    legacy_update = home / ".quill_update_cache.json"
+    if _copy_if_missing(legacy_update, update_cache_file()):
+        migrated.append(f"update_cache: {legacy_update} -> {update_cache_file()}")
+
+    # 2. 历史记录（v0.2 存在 exe/项目根目录下）
+    legacy_history_candidates = [
+        app_root() / "quill_history.json",
+        Path(__file__).resolve().parent.parent.parent / "quill_history.json",
+    ]
+    for cand in legacy_history_candidates:
+        if _copy_if_missing(cand, data_dir() / "quill_history.json"):
+            migrated.append(f"history: {cand} -> {data_dir() / 'quill_history.json'}")
+            break
+
+    # 3. whisper 旧模型缓存（~/.cache/whisper/*.pt）
+    legacy_whisper = home / ".cache" / "whisper"
+    if legacy_whisper.is_dir():
+        for pt in legacy_whisper.glob("*.pt"):
+            if _copy_if_missing(pt, models_cache_dir() / pt.name):
+                migrated.append(f"whisper model: {pt} -> {models_cache_dir() / pt.name}")
+
+    return migrated

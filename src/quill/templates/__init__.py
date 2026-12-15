@@ -1,1 +1,1 @@
-IiIiTm90ZSB0ZW1wbGF0ZXMgZm9yIGRpZmZlcmVudCBjb250ZW50IHR5cGVzIiIi
+"""Note templates for different content types"""

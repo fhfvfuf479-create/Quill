@@ -1,1 +1,92 @@
-IiIiCktub3dsZWRnZSBFeHRyYWN0b3IKVXNlcyBMTE0gdG8gZXh0cmFjdCBzdHJ1Y3R1cmVkIGluZm9ybWF0aW9uIGZyb20gY29udGVudAoiIiIKCmZyb20gdHlwaW5nIGltcG9ydCBBbnkKCmZyb20gcXVpbGwubW9kZWxzIGltcG9ydCBFeHRyYWN0ZWROb3RlLCBFeHRyYWN0aW9uQ29uZmlnLCBQcm92aWRlckNvbmZpZywgU291cmNlSW5mbwpmcm9tIHF1aWxsLnByb3ZpZGVycy5iYXNlIGltcG9ydCBCYXNlTExNUHJvdmlkZXIKZnJvbSBxdWlsbC5wcm92aWRlcnMuZmFjdG9yeSBpbXBvcnQgY3JlYXRlX3Byb3ZpZGVyCgoKIyBEZWZhdWx0IGV4dHJhY3Rpb24gcHJvbXB0IHRlbXBsYXRlCkRFRkFVTFRfUFJPTVBUX1RFTVBMQVRFID0gIiIi6K+35LuO5Lul5LiL5YaF5a655Lit5o+Q5Y+W5YWz6ZSu55+l6K+G77yaCgp7Y29udGVudH0KCuivt+aPkOWPlu+8mgoxLiDmkZjopoHvvIhzdW1tYXJ577yJ77ya55SoMi0z5Y+l6K+d5qaC5ous5qC45b+D5YaF5a65CjIuIOWFs+mUruimgeeCue+8iGtleV9wb2ludHPvvInvvJrliJflh7rmnIDph43opoHnmoTlh6DkuKropoHngrkKMy4g6YeR5Y+l5pGY5b2V77yIcXVvdGVz77yJ77ya5pGY5b2V5pyJ5Lu35YC855qE5Y+l5a2QCjQuIOagh+etvu+8iHRhZ3PvvInvvJrnlJ/miJDnm7jlhbPmoIfnrb4KNS4g5b6F5Yqe5LqL6aG577yIdG9kb3PvvInvvJrlpoLmnpzlhoXlrrnkuK3mj5DliLDkuobpnIDopoHmiafooYznmoTliqjkvZzvvIzor7fliJflh7oKNi4g55u45YWz5Li76aKY77yIcmVsYXRlZF90b3BpY3PvvInvvJrkuI7lhoXlrrnnm7jlhbPnmoTlhbbku5bkuLvpopgKCuivt+S7pUpTT07moLzlvI/ov5Tlm57nu5PmnpzjgIIiIiIKCgpjbGFzcyBLbm93bGVkZ2VFeHRyYWN0b3I6CiAgICAiIiIKICAgIEV4dHJhY3RzIHN0cnVjdHVyZWQga25vd2xlZGdlIGZyb20gcmF3IGNvbnRlbnQgdXNpbmcgTExNCiAgICAiIiIKCiAgICBkZWYgX19pbml0X18oCiAgICAgICAgc2VsZiwKICAgICAgICBwcm92aWRlcl9jb25maWc6IFByb3ZpZGVyQ29uZmlnLAogICAgICAgIGV4dHJhY3Rpb25fY29uZmlnOiBFeHRyYWN0aW9uQ29uZmlnIHwgTm9uZSA9IE5vbmUsCiAgICAgICAgcHJvbXB0X3RlbXBsYXRlOiBzdHIgfCBOb25lID0gTm9uZQogICAgKToKICAgICAgICBzZWxmLnByb3ZpZGVyOiBCYXNlTExNUHJvdmlkZXIgPSBjcmVhdGVfcHJvdmlkZXIocHJvdmlkZXJfY29uZmlnKQogICAgICAgIHNlbGYuZXh0cmFjdGlvbl9jb25maWcgPSBleHRyYWN0aW9uX2NvbmZpZyBvciBFeHRyYWN0aW9uQ29uZmlnKCkKICAgICAgICBzZWxmLnByb21wdF90ZW1wbGF0ZSA9IHByb21wdF90ZW1wbGF0ZSBvciBERUZBVUxUX1BST01QVF9URU1QTEFURQoKICAgIGFzeW5jIGRlZiBleHRyYWN0KHNlbGYsIGNvbnRlbnQ6IHN0ciwgc291cmNlOiBTb3VyY2VJbmZvKSAtPiBFeHRyYWN0ZWROb3RlOgogICAgICAgICIiIgogICAgICAgIEV4dHJhY3Qgc3RydWN0dXJlZCBub3RlIGZyb20gcmF3IGNvbnRlbnQKCiAgICAgICAgQXJnczoKICAgICAgICAgICAgY29udGVudDogUmF3IHRleHQgY29udGVudCAodHJhbnNjcmlwdC9hcnRpY2xlKQogICAgICAgICAgICBzb3VyY2U6IFNvdXJjZSBtZXRhZGF0YQoKICAgICAgICBSZXR1cm5zOgogICAgICAgICAgICBFeHRyYWN0ZWROb3RlIHdpdGggc3RydWN0dXJlZCBrbm93bGVkZ2UKICAgICAgICAiIiIKICAgICAgICAjIFByZXBhcmUgcHJvbXB0IGJhc2VkIG9uIGNvbmZpZwogICAgICAgIHByb21wdCA9IHNlbGYuX2J1aWxkX3Byb21wdChjb250ZW50KQoKICAgICAgICAjIENhbGwgTExNCiAgICAgICAgcmVzdWx0ID0gYXdhaXQgc2VsZi5wcm92aWRlci5leHRyYWN0KGNvbnRlbnQsIHByb21wdCkKCiAgICAgICAgIyBCdWlsZCBFeHRyYWN0ZWROb3RlCiAgICAgICAgbm90ZSA9IEV4dHJhY3RlZE5vdGUoCiAgICAgICAgICAgIHNvdXJjZT1zb3VyY2UsCiAgICAgICAgICAgIHN1bW1hcnk9cmVzdWx0LmdldCgic3VtbWFyeSIsICIiKSwKICAgICAgICAgICAga2V5X3BvaW50cz1yZXN1bHQuZ2V0KCJrZXlfcG9pbnRzIiwgW10pWzpzZWxmLmV4dHJhY3Rpb25fY29uZmlnLm1heF9rZXlfcG9pbnRzXSwKICAgICAgICAgICAgcXVvdGVzPXJlc3VsdC5nZXQoInF1b3RlcyIsIFtdKVs6c2VsZi5leHRyYWN0aW9uX2NvbmZpZy5tYXhfcXVvdGVzXSwKICAgICAgICAgICAgdGFncz1yZXN1bHQuZ2V0KCJ0YWdzIiwgW10pWzpzZWxmLmV4dHJhY3Rpb25fY29uZmlnLm1heF90YWdzXSwKICAgICAgICAgICAgdG9kb3M9cmVzdWx0LmdldCgidG9kb3MiLCBbXSkgaWYgc2VsZi5leHRyYWN0aW9uX2NvbmZpZy5lbmFibGVfdG9kb3MgZWxzZSBbXSwKICAgICAgICAgICAgcmVsYXRlZF90b3BpY3M9cmVzdWx0LmdldCgicmVsYXRlZF90b3BpY3MiLCBbXSksCiAgICAgICAgICAgIHJhd190cmFuc2NyaXB0PWNvbnRlbnQgaWYgc2VsZi5leHRyYWN0aW9uX2NvbmZpZy5pbmNsdWRlX3Jhd190cmFuc2NyaXB0IGVsc2UgIiIsCiAgICAgICAgICAgIG1vZGVsX3VzZWQ9cmVzdWx0LmdldCgiX21ldGEiLCB7fSkuZ2V0KCJtb2RlbCIpLAogICAgICAgICAgICB0b2tlbnNfdXNlZD1yZXN1bHQuZ2V0KCJfbWV0YSIsIHt9KS5nZXQoInRva2Vuc191c2VkIiksCiAgICAgICAgKQoKICAgICAgICByZXR1cm4gbm90ZQoKICAgIGRlZiBfYnVpbGRfcHJvbXB0KHNlbGYsIGNvbnRlbnQ6IHN0cikgLT4gc3RyOgogICAgICAgICIiIkJ1aWxkIGV4dHJhY3Rpb24gcHJvbXB0IGJhc2VkIG9uIGNvbmZpZ3VyYXRpb24iIiIKICAgICAgICBwcm9tcHRfcGFydHMgPSBbc2VsZi5wcm9tcHRfdGVtcGxhdGVdCgogICAgICAgICMgQWRkIGNvbmZpZy1zcGVjaWZpYyBpbnN0cnVjdGlvbnMKICAgICAgICBpZiBub3Qgc2VsZi5leHRyYWN0aW9uX2NvbmZpZy5lbmFibGVfdG9kb3M6CiAgICAgICAgICAgIHByb21wdF9wYXJ0cy5hcHBlbmQoIlxu5rOo5oSP77ya5LiN6ZyA6KaB5o+Q5Y+W5b6F5Yqe5LqL6aG544CCIikKCiAgICAgICAgaWYgc2VsZi5leHRyYWN0aW9uX2NvbmZpZy5tYXhfa2V5X3BvaW50czoKICAgICAgICAgICAgcHJvbXB0X3BhcnRzLmFwcGVuZChmIlxu5YWz6ZSu6KaB54K55LiN6LaF6L+He3NlbGYuZXh0cmFjdGlvbl9jb25maWcubWF4X2tleV9wb2ludHN95p2h44CCIikKCiAgICAgICAgcmV0dXJuICJcbiIuam9pbihwcm9tcHRfcGFydHMpCgogICAgZGVmIGdldF9wcm92aWRlcl9pbmZvKHNlbGYpIC0+IGRpY3Rbc3RyLCBzdHJdOgogICAgICAgICIiIkdldCBjdXJyZW50IHByb3ZpZGVyIGluZm9ybWF0aW9uIiIiCiAgICAgICAgcmV0dXJuIHNlbGYucHJvdmlkZXIuZ2V0X21vZGVsX2luZm8oKQ==
+"""
+Knowledge Extractor
+Uses LLM to extract structured information from content
+"""
+
+from typing import Any
+
+from quill.models import ExtractedNote, ExtractionConfig, ProviderConfig, SourceInfo
+from quill.providers.base import BaseLLMProvider
+from quill.providers.factory import create_provider
+
+
+# Default extraction prompt template
+DEFAULT_PROMPT_TEMPLATE = """请从以下内容中提取关键知识：
+
+{content}
+
+请提取：
+1. 摘要（summary）：用2-3句话概括核心内容
+2. 关键要点（key_points）：列出最重要的几个要点
+3. 金句摘录（quotes）：摘录有价值的句子
+4. 标签（tags）：生成相关标签
+5. 待办事项（todos）：如果内容中提到了需要执行的动作，请列出
+6. 相关主题（related_topics）：与内容相关的其他主题
+
+请以JSON格式返回结果。"""
+
+
+class KnowledgeExtractor:
+    """
+    Extracts structured knowledge from raw content using LLM
+    """
+
+    def __init__(
+        self,
+        provider_config: ProviderConfig,
+        extraction_config: ExtractionConfig | None = None,
+        prompt_template: str | None = None
+    ):
+        self.provider: BaseLLMProvider = create_provider(provider_config)
+        self.extraction_config = extraction_config or ExtractionConfig()
+        self.prompt_template = prompt_template or DEFAULT_PROMPT_TEMPLATE
+
+    async def extract(self, content: str, source: SourceInfo) -> ExtractedNote:
+        """
+        Extract structured note from raw content
+
+        Args:
+            content: Raw text content (transcript/article)
+            source: Source metadata
+
+        Returns:
+            ExtractedNote with structured knowledge
+        """
+        # Prepare prompt based on config
+        prompt = self._build_prompt(content)
+
+        # Call LLM
+        result = await self.provider.extract(content, prompt)
+
+        # Build ExtractedNote
+        note = ExtractedNote(
+            source=source,
+            summary=result.get("summary", ""),
+            key_points=result.get("key_points", [])[:self.extraction_config.max_key_points],
+            quotes=result.get("quotes", [])[:self.extraction_config.max_quotes],
+            tags=result.get("tags", [])[:self.extraction_config.max_tags],
+            todos=result.get("todos", []) if self.extraction_config.enable_todos else [],
+            related_topics=result.get("related_topics", []),
+            raw_transcript=content if self.extraction_config.include_raw_transcript else "",
+            model_used=result.get("_meta", {}).get("model"),
+            tokens_used=result.get("_meta", {}).get("tokens_used"),
+        )
+
+        return note
+
+    def _build_prompt(self, content: str) -> str:
+        """Build extraction prompt based on configuration"""
+        prompt_parts = [self.prompt_template]
+
+        # Add config-specific instructions
+        if not self.extraction_config.enable_todos:
+            prompt_parts.append("\n注意：不需要提取待办事项。")
+
+        if self.extraction_config.max_key_points:
+            prompt_parts.append(f"\n关键要点不超过{self.extraction_config.max_key_points}条。")
+
+        return "\n".join(prompt_parts)
+
+    def get_provider_info(self) -> dict[str, str]:
+        """Get current provider information"""
+        return self.provider.get_model_info()

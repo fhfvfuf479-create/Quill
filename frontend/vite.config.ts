@@ -1,1 +1,16 @@
-aW1wb3J0IHsgZGVmaW5lQ29uZmlnIH0gZnJvbSAndml0ZScKaW1wb3J0IHJlYWN0IGZyb20gJ0B2aXRlanMvcGx1Z2luLXJlYWN0JwoKLy8gaHR0cHM6Ly92aXRlanMuZGV2L2NvbmZpZy8KZXhwb3J0IGRlZmF1bHQgZGVmaW5lQ29uZmlnKHsKICBwbHVnaW5zOiBbcmVhY3QoKV0sCiAgYmFzZTogJy4vJywgIC8vIHJlbGF0aXZlIHBhdGhzIGZvciBmaWxlOi8vIGxvYWRpbmcgaW4gUVdlYkVuZ2luZQogIHNlcnZlcjogewogICAgcG9ydDogNTE3MywKICAgIHN0cmljdFBvcnQ6IHRydWUsCiAgfSwKICBidWlsZDogewogICAgb3V0RGlyOiAnZGlzdCcsCiAgICBzb3VyY2VtYXA6IGZhbHNlLAogIH0sCn0pCg==
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+
+// https://vitejs.dev/config/
+export default defineConfig({
+  plugins: [react()],
+  base: './',  // relative paths for file:// loading in QWebEngine
+  server: {
+    port: 5173,
+    strictPort: true,
+  },
+  build: {
+    outDir: 'dist',
+    sourcemap: false,
+  },
+})

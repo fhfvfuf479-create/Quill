@@ -1,1 +1,60 @@
-LS0tCm5hbWU6IGdoLWZpeC1jaQpkZXNjcmlwdGlvbjogSW5zcGVjdCBHaXRIdWIgUFIgY2hlY2tzIHdpdGggZ2gsIHB1bGwgZmFpbGluZyBHaXRIdWIgQWN0aW9ucyBsb2dzLCBzdW1tYXJpemUgZmFpbHVyZSBjb250ZXh0LCB0aGVuIGNyZWF0ZSBhIGZpeCBwbGFuIGFuZCBpbXBsZW1lbnQgYWZ0ZXIgdXNlciBhcHByb3ZhbC4gVXNlIHdoZW4gYSB1c2VyIGFza3MgdG8gZGVidWcgb3IgZml4IGZhaWxpbmcgUFIgQ0kvQ0QgY2hlY2tzIG9uIEdpdEh1YiBBY3Rpb25zIGFuZCB3YW50cyBhIHBsYW4gKyBjb2RlIGNoYW5nZXM7IGZvciBleHRlcm5hbCBjaGVja3MgKGUuZy4sIEJ1aWxka2l0ZSksIG9ubHkgcmVwb3J0IHRoZSBkZXRhaWxzIFVSTCBhbmQgbWFyayB0aGVtIG91dCBvZiBzY29wZS4KbWV0YWRhdGE6CiBzaG9ydC1kZXNjcmlwdGlvbjogRml4IGZhaWxpbmcgR2l0aHViIENJIGFjdGlvbnMKLS0tCgojIEdoIFByIENoZWNrcyBQbGFuIEZpeAoKIyMgT3ZlcnZpZXcKClVzZSBnaCB0byBsb2NhdGUgZmFpbGluZyBQUiBjaGVja3MsIGZldGNoIEdpdEh1YiBBY3Rpb25zIGxvZ3MgZm9yIGFjdGlvbmFibGUgZmFpbHVyZXMsIHN1bW1hcml6ZSB0aGUgZmFpbHVyZSBzbmlwcGV0LCB0aGVuIHByb3Bvc2UgYSBmaXggcGxhbiBhbmQgaW1wbGVtZW50IGFmdGVyIGV4cGxpY2l0IGFwcHJvdmFsLgotIERlcGVuZHMgb24gdGhlIGBwbGFuYCBza2lsbCBmb3IgZHJhZnRpbmcgYW5kIGFwcHJvdmluZyB0aGUgZml4IHBsYW4uCgpQcmVyZXE6IGVuc3VyZSBgZ2hgIGlzIGF1dGhlbnRpY2F0ZWQgKGZvciBleGFtcGxlLCBydW4gYGdoIGF1dGggbG9naW5gIG9uY2UpLCB0aGVuIHJ1biBgZ2ggYXV0aCBzdGF0dXNgIHdpdGggZXNjYWxhdGVkIHBlcm1pc3Npb25zIChpbmNsdWRlIHdvcmtmbG93L3JlcG8gc2NvcGVzKSBzbyBgZ2hgIGNvbW1hbmRzIHN1Y2NlZWQuIElmIHNhbmRib3hpbmcgYmxvY2tzIGBnaCBhdXRoIHN0YXR1c2AsIHJlcnVuIGl0IHdpdGggYHNhbmRib3hfcGVybWlzc2lvbnM9cmVxdWlyZV9lc2NhbGF0ZWRgLgoKIyMgSW5wdXRzCgotIGByZXBvYDogcGF0aCBpbnNpZGUgdGhlIHJlcG8gKGRlZmF1bHQgYC5gKQotIGBwcmA6IFBSIG51bWJlciBvciBVUkwgKG9wdGlvbmFsOyBkZWZhdWx0cyB0byBjdXJyZW50IGJyYW5jaCBQUikKLSBgZ2hgIGF1dGhlbnRpY2F0aW9uIGZvciB0aGUgcmVwbyBob3N0CgojIyBRdWljayBzdGFydAoKLSBgcHl0aG9uICI8cGF0aC10by1za2lsbD4vc2NyaXB0cy9pbnNwZWN0X3ByX2NoZWNrcy5weSIgLS1yZXBvICIuIiAtLXByICI8bnVtYmVyLW9yLXVybD4iYAotIEFkZCBgLS1qc29uYCBpZiB5b3Ugd2FudCBtYWNoaW5lLWZyaWVuZGx5IG91dHB1dCBmb3Igc3VtbWFyaXphdGlvbi4KCiMjIFdvcmtmbG93CgoxLiBWZXJpZnkgZ2ggYXV0aGVudGljYXRpb24uCiAtIFJ1biBgZ2ggYXV0aCBzdGF0dXNgIGluIHRoZSByZXBvIHdpdGggZXNjYWxhdGVkIHNjb3BlcyAod29ya2Zsb3cvcmVwbykgYWZ0ZXIgcnVubmluZyBgZ2ggYXV0aCBsb2dpbmAuCiAtIElmIHNhbmRib3hlZCBhdXRoIHN0YXR1cyBmYWlscywgcmVydW4gdGhlIGNvbW1hbmQgd2l0aCBgc2FuZGJveF9wZXJtaXNzaW9ucz1yZXF1aXJlX2VzY2FsYXRlZGAgdG8gYWxsb3cgbmV0d29yay9rZXlyaW5nIGFjY2Vzcy4KIC0gSWYgdW5hdXRoZW50aWNhdGVkLCBhc2sgdGhlIHVzZXIgdG8gbG9nIGluIGJlZm9yZSBwcm9jZWVkaW5nLgoyLiBSZXNvbHZlIHRoZSBQUi4KIC0gUHJlZmVyIHRoZSBjdXJyZW50IGJyYW5jaCBQUjogYGdoIHByIHZpZXcgLS1qc29uIG51bWJlcix1cmxgLgogLSBJZiB0aGUgdXNlciBwcm92aWRlcyBhIFBSIG51bWJlciBvciBVUkwsIHVzZSB0aGF0IGRpcmVjdGx5LgozLiBJbnNwZWN0IGZhaWxpbmcgY2hlY2tzIChHaXRIdWIgQWN0aW9ucyBvbmx5KS4KIC0gUHJlZmVycmVkOiBydW4gdGhlIGJ1bmRsZWQgc2NyaXB0IChoYW5kbGVzIGdoIGZpZWxkIGRyaWZ0IGFuZCBqb2ItbG9nIGZhbGxiYWNrcyk6CiAtIGBweXRob24gIjxwYXRoLXRvLXNraWxsPi9zY3JpcHRzL2luc3BlY3RfcHJfY2hlY2tzLnB5IiAtLXJlcG8gIi4iIC0tcHIgIjxudW1iZXItb3ItdXJsPiJgCiAtIEFkZCBgLS1qc29uYCBmb3IgbWFjaGluZS1mcmllbmRseSBvdXRwdXQuCiAtIE1hbnVhbCBmYWxsYmFjazoKIC0gYGdoIHByIGNoZWNrcyA8cHI+IC0tanNvbiBuYW1lLHN0YXRlLGJ1Y2tldCxsaW5rLHN0YXJ0ZWRBdCxjb21wbGV0ZWRBdCx3b3JrZmxvd2AKIC0gSWYgYSBmaWVsZCBpcyByZWplY3RlZCwgcmVydW4gd2l0aCB0aGUgYXZhaWxhYmxlIGZpZWxkcyByZXBvcnRlZCBieSBgZ2hgLgogLSBGb3IgZWFjaCBmYWlsaW5nIGNoZWNrLCBleHRyYWN0IHRoZSBydW4gaWQgZnJvbSBgZGV0YWlsc1VybGAgYW5kIHJ1bjoKIC0gYGdoIHJ1biB2aWV3IDxydW5faWQ+IC0tanNvbiBuYW1lLHdvcmtmbG93TmFtZSxjb25jbHVzaW9uLHN0YXR1cyx1cmwsZXZlbnQsaGVhZEJyYW5jaCxoZWFkU2hhYAogLSBgZ2ggcnVuIHZpZXcgPHJ1bl9pZD4gLS1sb2dgCiAtIElmIHRoZSBydW4gbG9nIHNheXMgaXQgaXMgc3RpbGwgaW4gcHJvZ3Jlc3MsIGZldGNoIGpvYiBsb2dzIGRpcmVjdGx5OgogLSBgZ2ggYXBpICIvcmVwb3MvPG93bmVyPi88cmVwbz4vYWN0aW9ucy9qb2JzLzxqb2JfaWQ+L2xvZ3MiID4gIjxwYXRoPiJgCjQuIFNjb3BlIG5vbi1HaXRIdWIgQWN0aW9ucyBjaGVja3MuCiAtIElmIGBkZXRhaWxzVXJsYCBpcyBub3QgYSBHaXRIdWIgQWN0aW9ucyBydW4sIGxhYmVsIGl0IGFzIGV4dGVybmFsIGFuZCBvbmx5IHJlcG9ydCB0aGUgVVJMLgogLSBEbyBub3QgYXR0ZW1wdCBCdWlsZGtpdGUgb3Igb3RoZXIgcHJvdmlkZXJzOyBrZWVwIHRoZSB3b3JrZmxvdyBsZWFuLgo1LiBTdW1tYXJpemUgZmFpbHVyZXMgZm9yIHRoZSB1c2VyLgogLSBQcm92aWRlIHRoZSBmYWlsaW5nIGNoZWNrIG5hbWUsIHJ1biBVUkwgKGlmIGFueSksIGFuZCBhIGNvbmNpc2UgbG9nIHNuaXBwZXQuCiAtIENhbGwgb3V0IG1pc3NpbmcgbG9ncyBleHBsaWNpdGx5Lgo2LiBDcmVhdGUgYSBwbGFuLgogLSBVc2UgdGhlIGBwbGFuYCBza2lsbCB0byBkcmFmdCBhIGNvbmNpc2UgcGxhbiBhbmQgcmVxdWVzdCBhcHByb3ZhbC4KNy4gSW1wbGVtZW50IGFmdGVyIGFwcHJvdmFsLgogLSBBcHBseSB0aGUgYXBwcm92ZWQgcGxhbiwgc3VtbWFyaXplIGRpZmZzL3Rlc3RzLCBhbmQgYXNrIGFib3V0IG9wZW5pbmcgYSBQUi4KOC4gUmVjaGVjayBzdGF0dXMuCiAtIEFmdGVyIGNoYW5nZXMsIHN1Z2dlc3QgcmUtcnVubmluZyB0aGUgcmVsZXZhbnQgdGVzdHMgYW5kIGBnaCBwciBjaGVja3NgIHRvIGNvbmZpcm0uCg==
+---
+name: gh-fix-ci
+description: Inspect GitHub PR checks with gh, pull failing GitHub Actions logs, summarize failure context, then create a fix plan and implement after user approval. Use when a user asks to debug or fix failing PR CI/CD checks on GitHub Actions and wants a plan + code changes; for external checks (e.g., Buildkite), only report the details URL and mark them out of scope.
+metadata:
+ short-description: Fix failing Github CI actions
+---
+
+# Gh Pr Checks Plan Fix
+
+## Overview
+
+Use gh to locate failing PR checks, fetch GitHub Actions logs for actionable failures, summarize the failure snippet, then propose a fix plan and implement after explicit approval.
+- Depends on the `plan` skill for drafting and approving the fix plan.
+
+Prereq: ensure `gh` is authenticated (for example, run `gh auth login` once), then run `gh auth status` with escalated permissions (include workflow/repo scopes) so `gh` commands succeed. If sandboxing blocks `gh auth status`, rerun it with `sandbox_permissions=require_escalated`.
+
+## Inputs
+
+- `repo`: path inside the repo (default `.`)
+- `pr`: PR number or URL (optional; defaults to current branch PR)
+- `gh` authentication for the repo host
+
+## Quick start
+
+- `python "<path-to-skill>/scripts/inspect_pr_checks.py" --repo "." --pr "<number-or-url>"`
+- Add `--json` if you want machine-friendly output for summarization.
+
+## Workflow
+
+1. Verify gh authentication.
+ - Run `gh auth status` in the repo with escalated scopes (workflow/repo) after running `gh auth login`.
+ - If sandboxed auth status fails, rerun the command with `sandbox_permissions=require_escalated` to allow network/keyring access.
+ - If unauthenticated, ask the user to log in before proceeding.
+2. Resolve the PR.
+ - Prefer the current branch PR: `gh pr view --json number,url`.
+ - If the user provides a PR number or URL, use that directly.
+3. Inspect failing checks (GitHub Actions only).
+ - Preferred: run the bundled script (handles gh field drift and job-log fallbacks):
+ - `python "<path-to-skill>/scripts/inspect_pr_checks.py" --repo "." --pr "<number-or-url>"`
+ - Add `--json` for machine-friendly output.
+ - Manual fallback:
+ - `gh pr checks <pr> --json name,state,bucket,link,startedAt,completedAt,workflow`
+ - If a field is rejected, rerun with the available fields reported by `gh`.
+ - For each failing check, extract the run id from `detailsUrl` and run:
+ - `gh run view <run_id> --json name,workflowName,conclusion,status,url,event,headBranch,headSha`
+ - `gh run view <run_id> --log`
+ - If the run log says it is still in progress, fetch job logs directly:
+ - `gh api "/repos/<owner>/<repo>/actions/jobs/<job_id>/logs" > "<path>"`
+4. Scope non-GitHub Actions checks.
+ - If `detailsUrl` is not a GitHub Actions run, label it as external and only report the URL.
+ - Do not attempt Buildkite or other providers; keep the workflow lean.
+5. Summarize failures for the user.
+ - Provide the failing check name, run URL (if any), and a concise log snippet.
+ - Call out missing logs explicitly.
+6. Create a plan.
+ - Use the `plan` skill to draft a concise plan and request approval.
+7. Implement after approval.
+ - Apply the approved plan, summarize diffs/tests, and ask about opening a PR.
+8. Recheck status.
+ - After changes, suggest re-running the relevant tests and `gh pr checks` to confirm.

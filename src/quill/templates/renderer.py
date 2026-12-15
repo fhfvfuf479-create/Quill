@@ -1,1 +1,147 @@
-IiIiCk5vdGUgVGVtcGxhdGVzClJlbmRlcnMgRXh0cmFjdGVkTm90ZSB0byBNYXJrZG93biBmb3IgT2JzaWRpYW4KIiIiCgpmcm9tIGRhdGV0aW1lIGltcG9ydCBkYXRldGltZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKZnJvbSBzdHJpbmcgaW1wb3J0IFRlbXBsYXRlCmZyb20gdHlwaW5nIGltcG9ydCBPcHRpb25hbAoKZnJvbSBxdWlsbC5tb2RlbHMgaW1wb3J0IEV4dHJhY3RlZE5vdGUKCgojIERlZmF1bHQgdGVtcGxhdGUgZm9yIHZpZGVvIG5vdGVzCkRFRkFVTFRfVklERU9fVEVNUExBVEUgPSAiIiIjICR7dGl0bGV9Cgo+IOadpea6kO+8miR7c291cmNlX3VybH0KPiDkvZzogIXvvJoke2F1dGhvcn0KPiDph4fpm4bml7bpl7TvvJoke2NhcHR1cmVkX2F0fQo+IOW5s+WPsO+8miR7cGxhdGZvcm19CgojIyDmkZjopoEKCiR7c3VtbWFyeX0KCiMjIOWFs+mUruimgeeCuQoKJHtrZXlfcG9pbnRzfQoKJHtxdW90ZXNfc2VjdGlvbn0KCiR7dG9kb3Nfc2VjdGlvbn0KCiMjIOagh+etvgoKJHt0YWdzfQoKIyMg55u45YWz5Li76aKYCgoke3JlbGF0ZWRfdG9waWNzfQoKLS0tCgoq55SxIFF1aWxsIOiHquWKqOaPkOWPlioKIiIiCgojIERlZmF1bHQgdGVtcGxhdGUgZm9yIGFydGljbGUgbm90ZXMKREVGQVVMVF9BUlRJQ0xFX1RFTVBMQVRFID0gIiIiIyAke3RpdGxlfQoKPiDmnaXmupDvvJoke3NvdXJjZV91cmx9Cj4g5L2c6ICF77yaJHthdXRob3J9Cj4g6YeH6ZuG5pe26Ze077yaJHtjYXB0dXJlZF9hdH0KCiMjIOaRmOimgQoKJHtzdW1tYXJ5fQoKIyMg5YWz6ZSu6KaB54K5Cgoke2tleV9wb2ludHN9Cgoke3F1b3Rlc19zZWN0aW9ufQoKJHt0b2Rvc19zZWN0aW9ufQoKIyMg5qCH562+Cgoke3RhZ3N9CgojIyDnm7jlhbPkuLvpopgKCiR7cmVsYXRlZF90b3BpY3N9CgotLS0KCirnlLEgUXVpbGwg6Ieq5Yqo5o+Q5Y+WKgoiIiIKCgpjbGFzcyBOb3RlUmVuZGVyZXI6CiAgICAiIiIKICAgIFJlbmRlcnMgRXh0cmFjdGVkTm90ZSB0byBNYXJrZG93bgogICAgU3VwcG9ydHMgY3VzdG9tIHRlbXBsYXRlcwogICAgIiIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIHRlbXBsYXRlOiBPcHRpb25hbFtzdHJdID0gTm9uZSk6CiAgICAgICAgc2VsZi52aWRlb190ZW1wbGF0ZSA9IHRlbXBsYXRlIG9yIERFRkFVTFRfVklERU9fVEVNUExBVEUKICAgICAgICBzZWxmLmFydGljbGVfdGVtcGxhdGUgPSB0ZW1wbGF0ZSBvciBERUZBVUxUX0FSVElDTEVfVEVNUExBVEUKCiAgICBkZWYgcmVuZGVyKHNlbGYsIG5vdGU6IEV4dHJhY3RlZE5vdGUpIC0+IHN0cjoKICAgICAgICAiIiIKICAgICAgICBSZW5kZXIgYW4gRXh0cmFjdGVkTm90ZSB0byBNYXJrZG93bgoKICAgICAgICBBcmdzOgogICAgICAgICAgICBub3RlOiBUaGUgZXh0cmFjdGVkIG5vdGUKCiAgICAgICAgUmV0dXJuczoKICAgICAgICAgICAgTWFya2Rvd24gc3RyaW5nCiAgICAgICAgIiIiCiAgICAgICAgdGVtcGxhdGUgPSBzZWxmLnZpZGVvX3RlbXBsYXRlIGlmIG5vdGUuc291cmNlLnR5cGUudmFsdWUgPT0gInZpZGVvIiBlbHNlIHNlbGYuYXJ0aWNsZV90ZW1wbGF0ZQoKICAgICAgICAjIEZvcm1hdCBsaXN0cwogICAgICAgIGtleV9wb2ludHMgPSAiXG4iLmpvaW4oZiJ7aSsxfS4ge3B9IiBmb3IgaSwgcCBpbiBlbnVtZXJhdGUobm90ZS5rZXlfcG9pbnRzKSkgaWYgbm90ZS5rZXlfcG9pbnRzIGVsc2UgIuaXoCIKICAgICAgICBxdW90ZXMgPSAiXG4iLmpvaW4oZiI+IHtxfSIgZm9yIHEgaW4gbm90ZS5xdW90ZXMpIGlmIG5vdGUucXVvdGVzIGVsc2UgIiIKICAgICAgICBxdW90ZXNfc2VjdGlvbiA9IGYiIyMg6YeR5Y+l5pGY5b2VXG5cbntxdW90ZXN9IiBpZiBxdW90ZXMgZWxzZSAiIgogICAgICAgIHRvZG9zID0gIlxuIi5qb2luKGYiLSBbIF0ge3R9IiBmb3IgdCBpbiBub3RlLnRvZG9zKSBpZiBub3RlLnRvZG9zIGVsc2UgIiIKICAgICAgICB0b2Rvc19zZWN0aW9uID0gZiIjIyDlvoXlip7kuovpoblcblxue3RvZG9zfSIgaWYgdG9kb3MgZWxzZSAiIgogICAgICAgIHRhZ3MgPSAiICIuam9pbihmIiN7dGFnfSIgZm9yIHRhZyBpbiBub3RlLnRhZ3MpIGlmIG5vdGUudGFncyBlbHNlICLml6DmoIfnrb4iCiAgICAgICAgcmVsYXRlZCA9ICIsICIuam9pbihub3RlLnJlbGF0ZWRfdG9waWNzKSBpZiBub3RlLnJlbGF0ZWRfdG9waWNzIGVsc2UgIuaXoCIKCiAgICAgICAgIyBTdWJzdGl0dXRlCiAgICAgICAgbWQgPSB0ZW1wbGF0ZS5yZXBsYWNlKCIke3RpdGxlfSIsIG5vdGUuc291cmNlLnRpdGxlIG9yICLmnKrnn6XmoIfpopgiKQogICAgICAgIG1kID0gbWQucmVwbGFjZSgiJHtzb3VyY2VfdXJsfSIsIG5vdGUuc291cmNlLnVybCkKICAgICAgICBtZCA9IG1kLnJlcGxhY2UoIiR7YXV0aG9yfSIsIG5vdGUuc291cmNlLmF1dGhvciBvciAi5pyq55+lIikKICAgICAgICBtZCA9IG1kLnJlcGxhY2UoIiR7Y2FwdHVyZWRfYXR9Iiwgbm90ZS5zb3VyY2UuY2FwdHVyZWRfYXQuc3RyZnRpbWUoIiVZLSVtLSVkICVIOiVNIikpCiAgICAgICAgbWQgPSBtZC5yZXBsYWNlKCIke3BsYXRmb3JtfSIsIG5vdGUuc291cmNlLnBsYXRmb3JtIG9yICLmnKrnn6XlubPlj7AiKQogICAgICAgIG1kID0gbWQucmVwbGFjZSgiJHtzdW1tYXJ5fSIsIG5vdGUuc3VtbWFyeSBvciAi5peg5pGY6KaBIikKICAgICAgICBtZCA9IG1kLnJlcGxhY2UoIiR7a2V5X3BvaW50c30iLCBrZXlfcG9pbnRzKQogICAgICAgIG1kID0gbWQucmVwbGFjZSgiJHtxdW90ZXNfc2VjdGlvbn0iLCBxdW90ZXNfc2VjdGlvbikKICAgICAgICBtZCA9IG1kLnJlcGxhY2UoIiR7dG9kb3Nfc2VjdGlvbn0iLCB0b2Rvc19zZWN0aW9uKQogICAgICAgIG1kID0gbWQucmVwbGFjZSgiJHt0YWdzfSIsIHRhZ3MpCiAgICAgICAgbWQgPSBtZC5yZXBsYWNlKCIke3JlbGF0ZWRfdG9waWNzfSIsIHJlbGF0ZWQpCgogICAgICAgIHJldHVybiBtZAoKCmRlZiBnZW5lcmF0ZV9maWxlbmFtZShub3RlOiBFeHRyYWN0ZWROb3RlKSAtPiBzdHI6CiAgICAiIiIKICAgIEdlbmVyYXRlIGEgc2FmZSBmaWxlbmFtZSBmb3IgdGhlIG5vdGUKCiAgICBBcmdzOgogICAgICAgIG5vdGU6IFRoZSBleHRyYWN0ZWQgbm90ZQoKICAgIFJldHVybnM6CiAgICAgICAgU2FmZSBmaWxlbmFtZSBzdHJpbmcgKHdpdGhvdXQgZXh0ZW5zaW9uKQogICAgIiIiCiAgICAjIFVzZSB0aXRsZSBhcyBiYXNlCiAgICB0aXRsZSA9IG5vdGUuc291cmNlLnRpdGxlIG9yICLmnKrlkb3lkI3nrJTorrAiCgogICAgIyBSZW1vdmUgdW5zYWZlIGNoYXJhY3RlcnMKICAgIHNhZmVfdGl0bGUgPSAiIi5qb2luKGMgaWYgYy5pc2FsbnVtKCkgb3IgYyBpbiAiIC1fIiBlbHNlICJfIiBmb3IgYyBpbiB0aXRsZSkKICAgIHNhZmVfdGl0bGUgPSBzYWZlX3RpdGxlLnN0cmlwKCJfICIpWzo4MF0gICMgTGltaXQgbGVuZ3RoCgogICAgIyBBZGQgdGltZXN0YW1wIHRvIGF2b2lkIGNvbmZsaWN0cwogICAgdGltZXN0YW1wID0gbm90ZS5zb3VyY2UuY2FwdHVyZWRfYXQuc3RyZnRpbWUoIiVZJW0lZF8lSCVNJVMiKQoKICAgIHJldHVybiBmIntzYWZlX3RpdGxlfV97dGltZXN0YW1wfSI=
+"""
+Note Templates
+Renders ExtractedNote to Markdown for Obsidian
+"""
+
+from datetime import datetime
+from pathlib import Path
+from string import Template
+from typing import Optional
+
+from quill.models import ExtractedNote
+
+
+# Default template for video notes
+DEFAULT_VIDEO_TEMPLATE = """# ${title}
+
+> 来源：${source_url}
+> 作者：${author}
+> 采集时间：${captured_at}
+> 平台：${platform}
+
+## 摘要
+
+${summary}
+
+## 关键要点
+
+${key_points}
+
+${quotes_section}
+
+${todos_section}
+
+## 标签
+
+${tags}
+
+## 相关主题
+
+${related_topics}
+
+---
+
+*由 Quill 自动提取*
+"""
+
+# Default template for article notes
+DEFAULT_ARTICLE_TEMPLATE = """# ${title}
+
+> 来源：${source_url}
+> 作者：${author}
+> 采集时间：${captured_at}
+
+## 摘要
+
+${summary}
+
+## 关键要点
+
+${key_points}
+
+${quotes_section}
+
+${todos_section}
+
+## 标签
+
+${tags}
+
+## 相关主题
+
+${related_topics}
+
+---
+
+*由 Quill 自动提取*
+"""
+
+
+class NoteRenderer:
+    """
+    Renders ExtractedNote to Markdown
+    Supports custom templates
+    """
+
+    def __init__(self, template: Optional[str] = None):
+        self.video_template = template or DEFAULT_VIDEO_TEMPLATE
+        self.article_template = template or DEFAULT_ARTICLE_TEMPLATE
+
+    def render(self, note: ExtractedNote) -> str:
+        """
+        Render an ExtractedNote to Markdown
+
+        Args:
+            note: The extracted note
+
+        Returns:
+            Markdown string
+        """
+        template = self.video_template if note.source.type.value == "video" else self.article_template
+
+        # Format lists
+        key_points = "\n".join(f"{i+1}. {p}" for i, p in enumerate(note.key_points)) if note.key_points else "无"
+        quotes = "\n".join(f"> {q}" for q in note.quotes) if note.quotes else ""
+        quotes_section = f"## 金句摘录\n\n{quotes}" if quotes else ""
+        todos = "\n".join(f"- [ ] {t}" for t in note.todos) if note.todos else ""
+        todos_section = f"## 待办事项\n\n{todos}" if todos else ""
+        tags = " ".join(f"#{tag}" for tag in note.tags) if note.tags else "无标签"
+        related = ", ".join(note.related_topics) if note.related_topics else "无"
+
+        # Substitute
+        md = template.replace("${title}", note.source.title or "未知标题")
+        md = md.replace("${source_url}", note.source.url)
+        md = md.replace("${author}", note.source.author or "未知")
+        md = md.replace("${captured_at}", note.source.captured_at.strftime("%Y-%m-%d %H:%M"))
+        md = md.replace("${platform}", note.source.platform or "未知平台")
+        md = md.replace("${summary}", note.summary or "无摘要")
+        md = md.replace("${key_points}", key_points)
+        md = md.replace("${quotes_section}", quotes_section)
+        md = md.replace("${todos_section}", todos_section)
+        md = md.replace("${tags}", tags)
+        md = md.replace("${related_topics}", related)
+
+        return md
+
+
+def generate_filename(note: ExtractedNote) -> str:
+    """
+    Generate a safe filename for the note
+
+    Args:
+        note: The extracted note
+
+    Returns:
+        Safe filename string (without extension)
+    """
+    # Use title as base
+    title = note.source.title or "未命名笔记"
+
+    # Remove unsafe characters
+    safe_title = "".join(c if c.isalnum() or c in " -_" else "_" for c in title)
+    safe_title = safe_title.strip("_ ")[:80]  # Limit length
+
+    # Add timestamp to avoid conflicts
+    timestamp = note.source.captured_at.strftime("%Y%m%d_%H%M%S")
+
+    return f"{safe_title}_{timestamp}"

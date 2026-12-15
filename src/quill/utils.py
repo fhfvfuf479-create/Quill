@@ -1,1 +1,120 @@
-IiIiClVSTCBFeHRyYWN0b3IKSW50ZWxsaWdlbnRseSBleHRyYWN0cyBVUkxzIGZyb20gbWl4ZWQgdGV4dCAobGlrZSBzaGFyZSBtZXNzYWdlcykKIiIiCgppbXBvcnQgcmUKZnJvbSB0eXBpbmcgaW1wb3J0IE9wdGlvbmFsCmZyb20gdXJsbGliLnBhcnNlIGltcG9ydCB1cmxwYXJzZQoKCmRlZiBleHRyYWN0X3VybCh0ZXh0OiBzdHIpIC0+IE9wdGlvbmFsW3N0cl06CiAgICAiIiIKICAgIEV4dHJhY3QgdGhlIGZpcnN0IFVSTCBmcm9tIG1peGVkIHRleHQKCiAgICBIYW5kbGVzIGNvbW1vbiBzaGFyZSBtZXNzYWdlIGZvcm1hdHM6CiAgICAtICI1LjY0IG5kTjovIC4uLiBodHRwczovL3YuZG91eWluLmNvbS94eHgvIOWkjeWItuatpOmTvuaOpS4uLiIKICAgIC0gIuOAkOagh+mimOOAkWh0dHBzOi8vd3d3LmJpbGliaWxpLmNvbS92aWRlby94eHg/dmRfc291cmNlPXh4eCIKICAgIC0gImh0dHBzOi8vZXhhbXBsZS5jb20iCgogICAgQXJnczoKICAgICAgICB0ZXh0OiBSYXcgdGV4dCB0aGF0IG1heSBjb250YWluIGEgVVJMCgogICAgUmV0dXJuczoKICAgICAgICBUaGUgZXh0cmFjdGVkIFVSTCwgb3IgTm9uZSBpZiBubyBVUkwgZm91bmQKICAgICIiIgogICAgaWYgbm90IHRleHQ6CiAgICAgICAgcmV0dXJuIE5vbmUKCiAgICAjIFVSTCBwYXR0ZXJuIC0gbWF0Y2hlcyBodHRwL2h0dHBzIFVSTHMKICAgIHVybF9wYXR0ZXJuID0gcidodHRwcz86Ly9bXlxzPD4ie318XFxeYFxbXF1dKycKCiAgICBtYXRjaGVzID0gcmUuZmluZGFsbCh1cmxfcGF0dGVybiwgdGV4dCkKICAgIGlmIG1hdGNoZXM6CiAgICAgICAgIyBDbGVhbiB1cCB0cmFpbGluZyBwdW5jdHVhdGlvbiB0aGF0IG1pZ2h0IGhhdmUgYmVlbiBjYXB0dXJlZAogICAgICAgIHVybCA9IG1hdGNoZXNbMF0ucnN0cmlwKCcuLDs6IT8pJykKCiAgICAgICAgIyBSZW1vdmUgY29tbW9uIHRyYWlsaW5nIHNoYXJlIHRleHQgdGhhdCBtaWdodCBiZSBhdHRhY2hlZAogICAgICAgICMgZS5nLiwgImh0dHBzOi8veHh4IOWkjeWItuatpOmTvuaOpSIgLT4gImh0dHBzOi8veHh4IgogICAgICAgICMgQnV0IG9ubHkgaWYgdGhleSdyZSBub3QgcGFydCBvZiB0aGUgVVJMIHF1ZXJ5IHBhcmFtcwogICAgICAgIGZvciBzZXBhcmF0b3IgaW4gWyflpI3liLbmraTpk77mjqUnLCAn5omT5byARG916Z+zJywgJ+aJk+W8gOaKlumfsycsICfngrnlh7vpk77mjqUnXToKICAgICAgICAgICAgaWYgc2VwYXJhdG9yIGluIHVybDoKICAgICAgICAgICAgICAgIHVybCA9IHVybC5zcGxpdChzZXBhcmF0b3IpWzBdLnJzdHJpcCgpCgogICAgICAgIHJldHVybiB1cmwKCiAgICByZXR1cm4gTm9uZQoKCmRlZiBkZXRlY3RfcGxhdGZvcm0odXJsOiBzdHIpIC0+IHN0cjoKICAgICIiIgogICAgRGV0ZWN0IHRoZSBwbGF0Zm9ybSBmcm9tIGEgVVJMCgogICAgQXJnczoKICAgICAgICB1cmw6IFRoZSBVUkwgdG8gYW5hbHl6ZQoKICAgIFJldHVybnM6CiAgICAgICAgUGxhdGZvcm0gbmFtZTogJ2RvdXlpbicsICdiaWxpYmlsaScsICdhcnRpY2xlJywgZXRjLgogICAgIiIiCiAgICBpZiBub3QgdXJsOgogICAgICAgIHJldHVybiAidW5rbm93biIKCiAgICB1cmxfbG93ZXIgPSB1cmwubG93ZXIoKQoKICAgIGlmICJkb3V5aW4uY29tIiBpbiB1cmxfbG93ZXIgb3IgImllc2RvdXlpbi5jb20iIGluIHVybF9sb3dlcjoKICAgICAgICByZXR1cm4gImRvdXlpbiIKICAgIGVsaWYgImJpbGliaWxpLmNvbSIgaW4gdXJsX2xvd2VyIG9yICJiMjMudHYiIGluIHVybF9sb3dlcjoKICAgICAgICByZXR1cm4gImJpbGliaWxpIgogICAgZWxpZiAieW91dHViZS5jb20iIGluIHVybF9sb3dlciBvciAieW91dHUuYmUiIGluIHVybF9sb3dlcjoKICAgICAgICByZXR1cm4gInlvdXR1YmUiCiAgICBlbGlmICJ4aWFvaG9uZ3NodS5jb20iIGluIHVybF9sb3dlciBvciAieGhzbGluay5jb20iIGluIHVybF9sb3dlcjoKICAgICAgICByZXR1cm4gInhpYW9ob25nc2h1IgogICAgZWxpZiAiemhpaHUuY29tIiBpbiB1cmxfbG93ZXI6CiAgICAgICAgcmV0dXJuICJ6aGlodSIKICAgIGVsaWYgIm1wLndlaXhpbi5xcS5jb20iIGluIHVybF9sb3dlcjoKICAgICAgICByZXR1cm4gIndlaXhpbiIKICAgIGVsc2U6CiAgICAgICAgcmV0dXJuICJhcnRpY2xlIgoKCmRlZiBleHRyYWN0X2J2X2lkKHVybDogc3RyKSAtPiBPcHRpb25hbFtzdHJdOgogICAgIiIiRXh0cmFjdCBCViBJRCBmcm9tIEJpbGliaWxpIFVSTCIiIgogICAgbWF0Y2ggPSByZS5zZWFyY2gocicvKEJWWzAtOWEtekEtWl0rKScsIHVybCkKICAgIHJldHVybiBtYXRjaC5ncm91cCgxKSBpZiBtYXRjaCBlbHNlIE5vbmUKCgpkZWYgZXh0cmFjdF9kb3V5aW5faWQodXJsOiBzdHIpIC0+IE9wdGlvbmFsW3N0cl06CiAgICAiIiJFeHRyYWN0IHZpZGVvIElEIGZyb20gRG91eWluIFVSTCIiIgogICAgcGF0dGVybnMgPSBbCiAgICAgICAgcicvdmlkZW8vKFxkKyknLAogICAgICAgIHInbW9kYWxfaWQ9KFxkKyknLAogICAgICAgIHInLyhcZHsxOX0pJywKICAgIF0KICAgIGZvciBwYXR0ZXJuIGluIHBhdHRlcm5zOgogICAgICAgIG1hdGNoID0gcmUuc2VhcmNoKHBhdHRlcm4sIHVybCkKICAgICAgICBpZiBtYXRjaDoKICAgICAgICAgICAgcmV0dXJuIG1hdGNoLmdyb3VwKDEpCiAgICByZXR1cm4gTm9uZQoKCmRlZiBjbGVhbl9zaGFyZV90ZXh0KHRleHQ6IHN0cikgLT4gc3RyOgogICAgIiIiCiAgICBDbGVhbiBzaGFyZSB0ZXh0IHRvIGV4dHJhY3QganVzdCB0aGUgbWVhbmluZ2Z1bCBjb250ZW50CgogICAgQXJnczoKICAgICAgICB0ZXh0OiBSYXcgc2hhcmUgdGV4dCBsaWtlICI1LjY0IG5kTjovIDA2LzE1IC4uLiDlpI3liLbmraTpk77mjqUuLi4iCgogICAgUmV0dXJuczoKICAgICAgICBDbGVhbmVkIHRleHQKICAgICIiIgogICAgaWYgbm90IHRleHQ6CiAgICAgICAgcmV0dXJuICIiCgogICAgIyBSZW1vdmUgY29tbW9uIHNoYXJlIHByZWZpeGVzIChEb3V5aW4gZm9ybWF0KQogICAgdGV4dCA9IHJlLnN1YihyJ15bXGQuXStccytbXHcvXSs6XHMqJywgJycsIHRleHQpCgogICAgIyBSZW1vdmUgdHJhaWxpbmcgc2hhcmUgaW5zdHJ1Y3Rpb25zCiAgICBmb3IgcGF0dGVybiBpbiBbJ+WkjeWItuatpOmTvuaOpS4qJywgJ+aJk+W8gERvdemfsy4qJywgJ+aJk+W8gOaKlumfsy4qJ106CiAgICAgICAgdGV4dCA9IHJlLnN1YihwYXR0ZXJuLCAnJywgdGV4dCwgZmxhZ3M9cmUuSUdOT1JFQ0FTRSkKCiAgICByZXR1cm4gdGV4dC5zdHJpcCgp
+"""
+URL Extractor
+Intelligently extracts URLs from mixed text (like share messages)
+"""
+
+import re
+from typing import Optional
+from urllib.parse import urlparse
+
+
+def extract_url(text: str) -> Optional[str]:
+    """
+    Extract the first URL from mixed text
+
+    Handles common share message formats:
+    - "5.64 ndN:/ ... https://v.douyin.com/xxx/ 复制此链接..."
+    - "【标题】https://www.bilibili.com/video/xxx?vd_source=xxx"
+    - "https://example.com"
+
+    Args:
+        text: Raw text that may contain a URL
+
+    Returns:
+        The extracted URL, or None if no URL found
+    """
+    if not text:
+        return None
+
+    # URL pattern - matches http/https URLs
+    url_pattern = r'https?://[^\s<>"{}|\\^`\[\]]+'
+
+    matches = re.findall(url_pattern, text)
+    if matches:
+        # Clean up trailing punctuation that might have been captured
+        url = matches[0].rstrip('.,;:!?)')
+
+        # Remove common trailing share text that might be attached
+        # e.g., "https://xxx 复制此链接" -> "https://xxx"
+        # But only if they're not part of the URL query params
+        for separator in ['复制此链接', '打开Dou音', '打开抖音', '点击链接']:
+            if separator in url:
+                url = url.split(separator)[0].rstrip()
+
+        return url
+
+    return None
+
+
+def detect_platform(url: str) -> str:
+    """
+    Detect the platform from a URL
+
+    Args:
+        url: The URL to analyze
+
+    Returns:
+        Platform name: 'douyin', 'bilibili', 'article', etc.
+    """
+    if not url:
+        return "unknown"
+
+    url_lower = url.lower()
+
+    if "douyin.com" in url_lower or "iesdouyin.com" in url_lower:
+        return "douyin"
+    elif "bilibili.com" in url_lower or "b23.tv" in url_lower:
+        return "bilibili"
+    elif "youtube.com" in url_lower or "youtu.be" in url_lower:
+        return "youtube"
+    elif "xiaohongshu.com" in url_lower or "xhslink.com" in url_lower:
+        return "xiaohongshu"
+    elif "zhihu.com" in url_lower:
+        return "zhihu"
+    elif "mp.weixin.qq.com" in url_lower:
+        return "weixin"
+    else:
+        return "article"
+
+
+def extract_bv_id(url: str) -> Optional[str]:
+    """Extract BV ID from Bilibili URL"""
+    match = re.search(r'/(BV[0-9a-zA-Z]+)', url)
+    return match.group(1) if match else None
+
+
+def extract_douyin_id(url: str) -> Optional[str]:
+    """Extract video ID from Douyin URL"""
+    patterns = [
+        r'/video/(\d+)',
+        r'modal_id=(\d+)',
+        r'/(\d{19})',
+    ]
+    for pattern in patterns:
+        match = re.search(pattern, url)
+        if match:
+            return match.group(1)
+    return None
+
+
+def clean_share_text(text: str) -> str:
+    """
+    Clean share text to extract just the meaningful content
+
+    Args:
+        text: Raw share text like "5.64 ndN:/ 06/15 ... 复制此链接..."
+
+    Returns:
+        Cleaned text
+    """
+    if not text:
+        return ""
+
+    # Remove common share prefixes (Douyin format)
+    text = re.sub(r'^[\d.]+\s+[\w/]+:\s*', '', text)
+
+    # Remove trailing share instructions
+    for pattern in ['复制此链接.*', '打开Dou音.*', '打开抖音.*']:
+        text = re.sub(pattern, '', text, flags=re.IGNORECASE)
+
+    return text.strip()

@@ -1,1 +1,12 @@
-IiIiClB5dGVzdCBjb25maWd1cmF0aW9uLgpFbnN1cmVzIHNyYy8gaXMgb24gc3lzLnBhdGggc28gYGltcG9ydCBxdWlsbGAgd29ya3Mgd2l0aG91dCBpbnN0YWxsaW5nIHRoZSBwYWNrYWdlLgoiIiIKCmltcG9ydCBzeXMKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgojIEFkZCBzcmMvIHRvIHN5cy5wYXRoIHNvIGBmcm9tIHF1aWxsLnh4eCBpbXBvcnQgeXl5YCByZXNvbHZlcyBpbiB0ZXN0cwpzcmNfcGF0aCA9IFBhdGgoX19maWxlX18pLnBhcmVudC5wYXJlbnQgLyAic3JjIgppZiBzdHIoc3JjX3BhdGgpIG5vdCBpbiBzeXMucGF0aDoKICAgIHN5cy5wYXRoLmluc2VydCgwLCBzdHIoc3JjX3BhdGgpKQo=
+"""
+Pytest configuration.
+Ensures src/ is on sys.path so `import quill` works without installing the package.
+"""
+
+import sys
+from pathlib import Path
+
+# Add src/ to sys.path so `from quill.xxx import yyy` resolves in tests
+src_path = Path(__file__).parent.parent / "src"
+if str(src_path) not in sys.path:
+    sys.path.insert(0, str(src_path))

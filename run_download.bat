@@ -1,1 +1,28 @@
-QGVjaG8gb2ZmCmNoY3AgNjUwMDEgPm51bAplY2hvID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CmVjaG8gIFF1aWxsIEZGbXBlZyAmIHl0LWRscCBEb3dubG9hZGVyCmVjaG8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KZWNoby4KCnNldCAiUFlUSE9OPUM6XFVzZXJzXExlbm92b1wud29ya2J1ZGR5XGJpbmFyaWVzXHB5dGhvblx2ZXJzaW9uc1wzLjEzLjEyXHB5dGhvbi5leGUiCnNldCAiU0NSSVBUPWQ6XFdvcmtidWRkeSBIb21lXFF1aWxsXFF1aWxsLXYwLjIuMFxfZG93bmxvYWRfYW5kX2J1bmRsZS5weSIKCmlmIG5vdCBleGlzdCAiJVBZVEhPTiUiICgKICAgIGVjaG8gW0VSUk9SXSBQeXRob24gbm90IGZvdW5kIGF0OiAlUFlUSE9OJQogICAgcGF1c2UKICAgIGV4aXQgL2IgMQopCgppZiBub3QgZXhpc3QgIiVTQ1JJUFQlIiAoCiAgICBlY2hvIFtFUlJPUl0gU2NyaXB0IG5vdCBmb3VuZCBhdDogJVNDUklQVCUKICAgIHBhdXNlCiAgICBleGl0IC9iIDEKKQoKZWNobyBbSU5GT10gUnVubmluZyBkb3dubG9hZCBzY3JpcHQuLi4KZWNoby4KIiVQWVRIT04lIiAiJVNDUklQVCUiCmVjaG8uCmVjaG8gW0lORk9dIEV4aXQgY29kZTogJUVSUk9STEVWRUwlCnBhdXNl
+@echo off
+chcp 65001 >nul
+echo ============================================
+echo  Quill FFmpeg & yt-dlp Downloader
+echo ============================================
+echo.
+
+set "PYTHON=C:\Users\Lenovo\.workbuddy\binaries\python\versions\3.13.12\python.exe"
+set "SCRIPT=d:\Workbuddy Home\Quill\Quill-v0.2.0\_download_and_bundle.py"
+
+if not exist "%PYTHON%" (
+    echo [ERROR] Python not found at: %PYTHON%
+    pause
+    exit /b 1
+)
+
+if not exist "%SCRIPT%" (
+    echo [ERROR] Script not found at: %SCRIPT%
+    pause
+    exit /b 1
+)
+
+echo [INFO] Running download script...
+echo.
+"%PYTHON%" "%SCRIPT%"
+echo.
+echo [INFO] Exit code: %ERRORLEVEL%
+pause

@@ -1,1 +1,131 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VSZWYgfSBmcm9tICdyZWFjdCcKCmludGVyZmFjZSBDb25maXJtRGlhbG9nUHJvcHMgewogIG9wZW46IGJvb2xlYW4KICB0aXRsZTogc3RyaW5nCiAgbWVzc2FnZTogc3RyaW5nCiAgY29uZmlybVRleHQ/OiBzdHJpbmcKICBjYW5jZWxUZXh0Pzogc3RyaW5nCiAgZGFuZ2VyPzogYm9vbGVhbgogIGljb24/OiAnd2FybmluZycgfCAnaW5mbycgfCAncXVlc3Rpb24nCiAgYmFkZ2U/OiBzdHJpbmcKICBvbkNvbmZpcm06ICgpID0+IHZvaWQKICBvbkNhbmNlbDogKCkgPT4gdm9pZAp9CgpleHBvcnQgZGVmYXVsdCBmdW5jdGlvbiBDb25maXJtRGlhbG9nKHsKICBvcGVuLAogIHRpdGxlLAogIG1lc3NhZ2UsCiAgY29uZmlybVRleHQgPSAn56Gu5a6aJywKICBjYW5jZWxUZXh0ID0gJ+WPlua2iCcsCiAgZGFuZ2VyID0gZmFsc2UsCiAgaWNvbiA9ICd3YXJuaW5nJywKICBiYWRnZSwKICBvbkNvbmZpcm0sCiAgb25DYW5jZWwsCn06IENvbmZpcm1EaWFsb2dQcm9wcykgewogIGNvbnN0IGNvbmZpcm1SZWYgPSB1c2VSZWY8SFRNTEJ1dHRvbkVsZW1lbnQ+KG51bGwpCgogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBpZiAoIW9wZW4pIHJldHVybgogICAgY29uc3QgdGltZXIgPSBzZXRUaW1lb3V0KCgpID0+IGNvbmZpcm1SZWYuY3VycmVudD8uZm9jdXMoKSwgNTApCiAgICBjb25zdCBoYW5kbGVyID0gKGU6IEtleWJvYXJkRXZlbnQpID0+IHsKICAgICAgaWYgKGUua2V5ID09PSAnRXNjYXBlJykgb25DYW5jZWwoKQogICAgICBpZiAoZS5rZXkgPT09ICdFbnRlcicpIG9uQ29uZmlybSgpCiAgICB9CiAgICBkb2N1bWVudC5hZGRFdmVudExpc3RlbmVyKCdrZXlkb3duJywgaGFuZGxlcikKICAgIHJldHVybiAoKSA9PiB7CiAgICAgIGNsZWFyVGltZW91dCh0aW1lcikKICAgICAgZG9jdW1lbnQucmVtb3ZlRXZlbnRMaXN0ZW5lcigna2V5ZG93bicsIGhhbmRsZXIpCiAgICB9CiAgfSwgW29wZW4sIG9uQ29uZmlybSwgb25DYW5jZWxdKQoKICBpZiAoIW9wZW4pIHJldHVybiBudWxsCgogIGNvbnN0IEljb25TdmcgPSAoKSA9PiB7CiAgICBjb25zdCBjb21tb24gPSAndy02IGgtNicKICAgIHN3aXRjaCAoaWNvbikgewogICAgICBjYXNlICdpbmZvJzoKICAgICAgICByZXR1cm4gKAogICAgICAgICAgPHN2ZyBjbGFzc05hbWU9e2NvbW1vbn0gdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlV2lkdGg9IjIiPgogICAgICAgICAgICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIgLz4KICAgICAgICAgICAgPHBhdGggZD0iTTEyIDE2di00TTEyIDhoLjAxIiAvPgogICAgICAgICAgPC9zdmc+CiAgICAgICAgKQogICAgICBjYXNlICdxdWVzdGlvbic6CiAgICAgICAgcmV0dXJuICgKICAgICAgICAgIDxzdmcgY2xhc3NOYW1lPXtjb21tb259IHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZVdpZHRoPSIyIj4KICAgICAgICAgICAgPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiIC8+CiAgICAgICAgICAgIDxwYXRoIGQ9Ik05LjA5IDlhMyAzIDAgMDE1LjgzIDFjMCAyLTMgMy0zIDNNMTIgMTdoLjAxIiAvPgogICAgICAgICAgPC9zdmc+CiAgICAgICAgKQogICAgICBjYXNlICd3YXJuaW5nJzoKICAgICAgZGVmYXVsdDoKICAgICAgICByZXR1cm4gKAogICAgICAgICAgPHN2ZyBjbGFzc05hbWU9e2NvbW1vbn0gdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlV2lkdGg9IjIiPgogICAgICAgICAgICA8cGF0aCBkPSJNMTAuMjkgMy44NkwxLjgyIDE4YTIgMiAwIDAwMS43MSAzaDE2Ljk0YTIgMiAwIDAwMS43MS0zTDEzLjcxIDMuODZhMiAyIDAgMDAtMy40MiAweiIgLz4KICAgICAgICAgICAgPHBhdGggZD0iTTEyIDl2NE0xMiAxN2guMDEiIC8+CiAgICAgICAgICA8L3N2Zz4KICAgICAgICApCiAgICB9CiAgfQoKICByZXR1cm4gKAogICAgPGRpdgogICAgICBjbGFzc05hbWU9ImZpeGVkIGluc2V0LTAgei01MCBmbGV4IGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWNlbnRlciBiZy1ibGFjay80MCBhbmltYXRlLWZhZGUtaW4iCiAgICAgIG9uQ2xpY2s9e29uQ2FuY2VsfQogICAgICByb2xlPSJkaWFsb2ciCiAgICAgIGFyaWEtbW9kYWw9InRydWUiCiAgICA+CiAgICAgIDxkaXYKICAgICAgICBjbGFzc05hbWU9ImJnLXdoaXRlIHJvdW5kZWQtMnhsIHNoYWRvdy0yeGwgdy1bNDIwcHhdIG1heC13LVtjYWxjKDEwMHZ3LTMycHgpXSBvdmVyZmxvdy1oaWRkZW4iCiAgICAgICAgb25DbGljaz17KGUpID0+IGUuc3RvcFByb3BhZ2F0aW9uKCl9CiAgICAgID4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0icC02Ij4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLXN0YXJ0IGdhcC00Ij4KICAgICAgICAgICAgPGRpdgogICAgICAgICAgICAgIGNsYXNzTmFtZT17YHctMTIgaC0xMiByb3VuZGVkLWZ1bGwgZmxleCBpdGVtcy1jZW50ZXIganVzdGlmeS1jZW50ZXIgZmxleC1zaHJpbmstMCAkewogICAgICAgICAgICAgICAgZGFuZ2VyCiAgICAgICAgICAgICAgICAgID8gJ2JnLXJlZC01MCB0ZXh0LXJlZC02MDAnCiAgICAgICAgICAgICAgICAgIDogaWNvbiA9PT0gJ2luZm8nCiAgICAgICAgICAgICAgICAgID8gJ2JnLWJsdWUtNTAgdGV4dC1ibHVlLTYwMCcKICAgICAgICAgICAgICAgICAgOiAnYmctYW1iZXItNTAgdGV4dC1hbWJlci02MDAnCiAgICAgICAgICAgICAgfWB9CiAgICAgICAgICAgID4KICAgICAgICAgICAgICA8SWNvblN2ZyAvPgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXgtMSBtaW4tdy0wIj4KICAgICAgICAgICAgICA8aDMgY2xhc3NOYW1lPSJ0ZXh0LWJhc2UgZm9udC1zZW1pYm9sZCB0ZXh0LXRleHQgbGVhZGluZy10aWdodCI+e3RpdGxlfTwvaDM+CiAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJtdC0xLjUgdGV4dC1zbSB0ZXh0LXRleHQtc2Vjb25kYXJ5IGxlYWRpbmctcmVsYXhlZCI+e21lc3NhZ2V9PC9wPgogICAgICAgICAgICAgIHtiYWRnZSAmJiAoCiAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9ImlubGluZS1ibG9jayBtdC0yIHB4LTIgcHktMC41IHRleHQteHMgZm9udC1tZWRpdW0gYmctcmVkLTUwIHRleHQtcmVkLTYwMCByb3VuZGVkLW1kIj4KICAgICAgICAgICAgICAgICAge2JhZGdlfQogICAgICAgICAgICAgICAgPC9zcGFuPgogICAgICAgICAgICAgICl9CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9InB4LTYgcGItNiBmbGV4IGdhcC0yLjUganVzdGlmeS1lbmQiPgogICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICBvbkNsaWNrPXtvbkNhbmNlbH0KICAgICAgICAgICAgY2xhc3NOYW1lPSJweC01IHB5LTIgdGV4dC1zbSBmb250LW1lZGl1bSB0ZXh0LXRleHQtc2Vjb25kYXJ5IGhvdmVyOnRleHQtdGV4dCBiZy1zdXJmYWNlLXRlcnRpYXJ5IGhvdmVyOmJnLWJvcmRlciByb3VuZGVkLWxnIHRyYW5zaXRpb24tY29sb3JzIgogICAgICAgICAgPgogICAgICAgICAgICB7Y2FuY2VsVGV4dH0KICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICByZWY9e2NvbmZpcm1SZWZ9CiAgICAgICAgICAgIG9uQ2xpY2s9e29uQ29uZmlybX0KICAgICAgICAgICAgY2xhc3NOYW1lPXtgcHgtNSBweS0yIHRleHQtc20gZm9udC1tZWRpdW0gdGV4dC13aGl0ZSByb3VuZGVkLWxnIHRyYW5zaXRpb24tY29sb3JzICR7CiAgICAgICAgICAgICAgZGFuZ2VyCiAgICAgICAgICAgICAgICA/ICdiZy1yZWQtNjAwIGhvdmVyOmJnLXJlZC03MDAnCiAgICAgICAgICAgICAgICA6ICdiZy1wcmltYXJ5IGhvdmVyOmJnLXByaW1hcnktaG92ZXInCiAgICAgICAgICAgIH1gfQogICAgICAgICAgPgogICAgICAgICAgICB7Y29uZmlybVRleHR9CiAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICA8L2Rpdj4KICAgICAgPC9kaXY+CiAgICA8L2Rpdj4KICApCn0=
+import { useEffect, useRef } from 'react'
+
+interface ConfirmDialogProps {
+  open: boolean
+  title: string
+  message: string
+  confirmText?: string
+  cancelText?: string
+  danger?: boolean
+  icon?: 'warning' | 'info' | 'question'
+  badge?: string
+  onConfirm: () => void
+  onCancel: () => void
+}
+
+export default function ConfirmDialog({
+  open,
+  title,
+  message,
+  confirmText = '确定',
+  cancelText = '取消',
+  danger = false,
+  icon = 'warning',
+  badge,
+  onConfirm,
+  onCancel,
+}: ConfirmDialogProps) {
+  const confirmRef = useRef<HTMLButtonElement>(null)
+
+  useEffect(() => {
+    if (!open) return
+    const timer = setTimeout(() => confirmRef.current?.focus(), 50)
+    const handler = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onCancel()
+      if (e.key === 'Enter') onConfirm()
+    }
+    document.addEventListener('keydown', handler)
+    return () => {
+      clearTimeout(timer)
+      document.removeEventListener('keydown', handler)
+    }
+  }, [open, onConfirm, onCancel])
+
+  if (!open) return null
+
+  const IconSvg = () => {
+    const common = 'w-6 h-6'
+    switch (icon) {
+      case 'info':
+        return (
+          <svg className={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M12 16v-4M12 8h.01" />
+          </svg>
+        )
+      case 'question':
+        return (
+          <svg className={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3M12 17h.01" />
+          </svg>
+        )
+      case 'warning':
+      default:
+        return (
+          <svg className={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+            <path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z" />
+            <path d="M12 9v4M12 17h.01" />
+          </svg>
+        )
+    }
+  }
+
+  return (
+    <div
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 animate-fade-in"
+      onClick={onCancel}
+      role="dialog"
+      aria-modal="true"
+    >
+      <div
+        className="bg-white rounded-2xl shadow-2xl w-[420px] max-w-[calc(100vw-32px)] overflow-hidden"
+        onClick={(e) => e.stopPropagation()}
+      >
+        <div className="p-6">
+          <div className="flex items-start gap-4">
+            <div
+              className={`w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 ${
+                danger
+                  ? 'bg-red-50 text-red-600'
+                  : icon === 'info'
+                  ? 'bg-blue-50 text-blue-600'
+                  : 'bg-amber-50 text-amber-600'
+              }`}
+            >
+              <IconSvg />
+            </div>
+            <div className="flex-1 min-w-0">
+              <h3 className="text-base font-semibold text-text leading-tight">{title}</h3>
+              <p className="mt-1.5 text-sm text-text-secondary leading-relaxed">{message}</p>
+              {badge && (
+                <span className="inline-block mt-2 px-2 py-0.5 text-xs font-medium bg-red-50 text-red-600 rounded-md">
+                  {badge}
+                </span>
+              )}
+            </div>
+          </div>
+        </div>
+        <div className="px-6 pb-6 flex gap-2.5 justify-end">
+          <button
+            onClick={onCancel}
+            className="px-5 py-2 text-sm font-medium text-text-secondary hover:text-text bg-surface-tertiary hover:bg-border rounded-lg transition-colors"
+          >
+            {cancelText}
+          </button>
+          <button
+            ref={confirmRef}
+            onClick={onConfirm}
+            className={`px-5 py-2 text-sm font-medium text-white rounded-lg transition-colors ${
+              danger
+                ? 'bg-red-600 hover:bg-red-700'
+                : 'bg-primary hover:bg-primary-hover'
+            }`}
+          >
+            {confirmText}
+          </button>
+        </div>
+      </div>
+    </div>
+  )
+}

@@ -1,1 +1,87 @@
-IiIiCkRlZXBTZWVrIExMTSBQcm92aWRlcgpPcGVuQUktY29tcGF0aWJsZSBBUEkgaW1wbGVtZW50YXRpb24KIiIiCgppbXBvcnQganNvbgpmcm9tIHR5cGluZyBpbXBvcnQgQW55LCBPcHRpb25hbAoKZnJvbSBvcGVuYWkgaW1wb3J0IEFzeW5jT3BlbkFJCgpmcm9tIHF1aWxsLm1vZGVscyBpbXBvcnQgUHJvdmlkZXJDb25maWcKZnJvbSBxdWlsbC5wcm92aWRlcnMuYmFzZSBpbXBvcnQgQmFzZUxMTVByb3ZpZGVyCgoKY2xhc3MgRGVlcFNlZWtQcm92aWRlcihCYXNlTExNUHJvdmlkZXIpOgogICAgIiIiCiAgICBEZWVwU2VlayBwcm92aWRlciB1c2luZyBPcGVuQUktY29tcGF0aWJsZSBBUEkKICAgIFRoaXMgY2FuIGFsc28gYmUgdXNlZCBmb3IgYW55IE9wZW5BSS1jb21wYXRpYmxlIGVuZHBvaW50CiAgICAiIiIKCiAgICBkZWYgX19pbml0X18oc2VsZiwgY29uZmlnOiBQcm92aWRlckNvbmZpZyk6CiAgICAgICAgc3VwZXIoKS5fX2luaXRfXyhjb25maWcpCiAgICAgICAgc2VsZi5jbGllbnQgPSBBc3luY09wZW5BSSgKICAgICAgICAgICAgYXBpX2tleT1jb25maWcuYXBpX2tleSwKICAgICAgICAgICAgYmFzZV91cmw9Y29uZmlnLmJhc2VfdXJsCiAgICAgICAgKQoKICAgIGFzeW5jIGRlZiBleHRyYWN0KAogICAgICAgIHNlbGYsCiAgICAgICAgY29udGVudDogc3RyLAogICAgICAgIHByb21wdF90ZW1wbGF0ZTogc3RyLAogICAgICAgICoqa3dhcmdzOiBBbnkKICAgICkgLT4gZGljdFtzdHIsIEFueV06CiAgICAgICAgIiIiCiAgICAgICAgRXh0cmFjdCBzdHJ1Y3R1cmVkIGluZm9ybWF0aW9uIHVzaW5nIEpTT04gbW9kZQogICAgICAgICIiIgogICAgICAgIHN5c3RlbV9wcm9tcHQgPSAiIiLkvaDmmK/kuIDkuKrnn6Xor4bmj5Dlj5bliqnmiYvjgILor7fku47nu5nlrprnmoTlhoXlrrnkuK3mj5Dlj5blhbPplK7kv6Hmga/vvIzlubbku6VKU09O5qC85byP6L+U5Zue57uT5p6c44CCCgrov5Tlm57nmoRKU09O5b+F6aG75YyF5ZCr5Lul5LiL5a2X5q6177yaCi0gc3VtbWFyeTog5YaF5a655pGY6KaB77yIMi0z5Y+l6K+d77yJCi0ga2V5X3BvaW50czog5YWz6ZSu6KaB54K55YiX6KGoCi0gcXVvdGVzOiDph5Hlj6XmkZjlvZXvvIjlpoLmnpzmnInvvIkKLSB0YWdzOiDnm7jlhbPmoIfnrb4KLSB0b2Rvczog5b6F5Yqe5LqL6aG577yI5aaC5p6c5YaF5a655Lit5o+Q5Yiw5LqG6ZyA6KaB5omn6KGM55qE5Yqo5L2c77yJCi0gcmVsYXRlZF90b3BpY3M6IOebuOWFs+S4u+mimAoK6K+356Gu5L+d6L+U5Zue5pyJ5pWI55qESlNPTuagvOW8j+OAgiIiIgoKICAgICAgICB1c2VyX3Byb21wdCA9IHByb21wdF90ZW1wbGF0ZS5mb3JtYXQoY29udGVudD1jb250ZW50KSBpZiAie2NvbnRlbnR9IiBpbiBwcm9tcHRfdGVtcGxhdGUgZWxzZSBmIntwcm9tcHRfdGVtcGxhdGV9XG5cbuWGheWuue+8mlxue2NvbnRlbnR9IgoKICAgICAgICByZXNwb25zZSA9IGF3YWl0IHNlbGYuY2xpZW50LmNoYXQuY29tcGxldGlvbnMuY3JlYXRlKAogICAgICAgICAgICBtb2RlbD1zZWxmLmNvbmZpZy5tb2RlbCwKICAgICAgICAgICAgbWVzc2FnZXM9WwogICAgICAgICAgICAgICAgeyJyb2xlIjogInN5c3RlbSIsICJjb250ZW50Ijogc3lzdGVtX3Byb21wdH0sCiAgICAgICAgICAgICAgICB7InJvbGUiOiAidXNlciIsICJjb250ZW50IjogdXNlcl9wcm9tcHR9CiAgICAgICAgICAgIF0sCiAgICAgICAgICAgIHRlbXBlcmF0dXJlPWt3YXJncy5nZXQoInRlbXBlcmF0dXJlIiwgc2VsZi5jb25maWcudGVtcGVyYXR1cmUpLAogICAgICAgICAgICBtYXhfdG9rZW5zPWt3YXJncy5nZXQoIm1heF90b2tlbnMiLCBtaW4oc2VsZi5jb25maWcubWF4X3Rva2VucywgMjAwMCkpLCAgIyBDYXAgZm9yIHNwZWVkCiAgICAgICAgICAgIHJlc3BvbnNlX2Zvcm1hdD17InR5cGUiOiAianNvbl9vYmplY3QifSwKICAgICAgICAgICAgdGltZW91dD02MC4wICAjIDYwcyB0aW1lb3V0CiAgICAgICAgKQoKICAgICAgICByZXN1bHRfdGV4dCA9IHJlc3BvbnNlLmNob2ljZXNbMF0ubWVzc2FnZS5jb250ZW50CiAgICAgICAgcmVzdWx0ID0ganNvbi5sb2FkcyhyZXN1bHRfdGV4dCkKCiAgICAgICAgIyBBZGQgbWV0YWRhdGEKICAgICAgICByZXN1bHRbIl9tZXRhIl0gPSB7CiAgICAgICAgICAgICJtb2RlbCI6IHNlbGYuY29uZmlnLm1vZGVsLAogICAgICAgICAgICAicHJvdmlkZXIiOiAiZGVlcHNlZWsiLAogICAgICAgICAgICAidG9rZW5zX3VzZWQiOiByZXNwb25zZS51c2FnZS50b3RhbF90b2tlbnMgaWYgcmVzcG9uc2UudXNhZ2UgZWxzZSBOb25lCiAgICAgICAgfQoKICAgICAgICByZXR1cm4gcmVzdWx0CgogICAgYXN5bmMgZGVmIGNoYXQoCiAgICAgICAgc2VsZiwKICAgICAgICBtZXNzYWdlczogbGlzdFtkaWN0W3N0ciwgc3RyXV0sCiAgICAgICAgKiprd2FyZ3M6IEFueQogICAgKSAtPiBzdHI6CiAgICAgICAgIiIiU2ltcGxlIGNoYXQgY29tcGxldGlvbiIiIgogICAgICAgIHJlc3BvbnNlID0gYXdhaXQgc2VsZi5jbGllbnQuY2hhdC5jb21wbGV0aW9ucy5jcmVhdGUoCiAgICAgICAgICAgIG1vZGVsPXNlbGYuY29uZmlnLm1vZGVsLAogICAgICAgICAgICBtZXNzYWdlcz1tZXNzYWdlcywKICAgICAgICAgICAgdGVtcGVyYXR1cmU9a3dhcmdzLmdldCgidGVtcGVyYXR1cmUiLCBzZWxmLmNvbmZpZy50ZW1wZXJhdHVyZSksCiAgICAgICAgICAgIG1heF90b2tlbnM9a3dhcmdzLmdldCgibWF4X3Rva2VucyIsIHNlbGYuY29uZmlnLm1heF90b2tlbnMpCiAgICAgICAgKQogICAgICAgIHJldHVybiByZXNwb25zZS5jaG9pY2VzWzBdLm1lc3NhZ2UuY29udGVudCBvciAiIg==
+"""
+DeepSeek LLM Provider
+OpenAI-compatible API implementation
+"""
+
+import json
+from typing import Any, Optional
+
+from openai import AsyncOpenAI
+
+from quill.models import ProviderConfig
+from quill.providers.base import BaseLLMProvider
+
+
+class DeepSeekProvider(BaseLLMProvider):
+    """
+    DeepSeek provider using OpenAI-compatible API
+    This can also be used for any OpenAI-compatible endpoint
+    """
+
+    def __init__(self, config: ProviderConfig):
+        super().__init__(config)
+        self.client = AsyncOpenAI(
+            api_key=config.api_key,
+            base_url=config.base_url
+        )
+
+    async def extract(
+        self,
+        content: str,
+        prompt_template: str,
+        **kwargs: Any
+    ) -> dict[str, Any]:
+        """
+        Extract structured information using JSON mode
+        """
+        system_prompt = """你是一个知识提取助手。请从给定的内容中提取关键信息，并以JSON格式返回结果。
+
+返回的JSON必须包含以下字段：
+- summary: 内容摘要（2-3句话）
+- key_points: 关键要点列表
+- quotes: 金句摘录（如果有）
+- tags: 相关标签
+- todos: 待办事项（如果内容中提到了需要执行的动作）
+- related_topics: 相关主题
+
+请确保返回有效的JSON格式。"""
+
+        user_prompt = prompt_template.format(content=content) if "{content}" in prompt_template else f"{prompt_template}\n\n内容：\n{content}"
+
+        response = await self.client.chat.completions.create(
+            model=self.config.model,
+            messages=[
+                {"role": "system", "content": system_prompt},
+                {"role": "user", "content": user_prompt}
+            ],
+            temperature=kwargs.get("temperature", self.config.temperature),
+            max_tokens=kwargs.get("max_tokens", min(self.config.max_tokens, 2000)),  # Cap for speed
+            response_format={"type": "json_object"},
+            timeout=60.0  # 60s timeout
+        )
+
+        result_text = response.choices[0].message.content
+        result = json.loads(result_text)
+
+        # Add metadata
+        result["_meta"] = {
+            "model": self.config.model,
+            "provider": "deepseek",
+            "tokens_used": response.usage.total_tokens if response.usage else None
+        }
+
+        return result
+
+    async def chat(
+        self,
+        messages: list[dict[str, str]],
+        **kwargs: Any
+    ) -> str:
+        """Simple chat completion"""
+        response = await self.client.chat.completions.create(
+            model=self.config.model,
+            messages=messages,
+            temperature=kwargs.get("temperature", self.config.temperature),
+            max_tokens=kwargs.get("max_tokens", self.config.max_tokens)
+        )
+        return response.choices[0].message.content or ""

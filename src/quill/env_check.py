@@ -1,1 +1,369 @@
-IiIiCkVudmlyb25tZW50IGludGVncml0eSBjaGVjayAodjAuMyBwb3J0YWJsZSBlZGl0aW9uKS4KCnYwLjMg5YWo5YaF572u5ZCO5LiA5YiH5omA6ZyA57uE5Lu26ZqP5YyF5YiG5Y+R77yIUHl0aG9uIOi/kOihjOaXtuOAgVB5UXQ244CBUXRXZWJFbmdpbmXjgIEKZmZtcGVn44CBeXQtZGxw44CBZmFzdGVyLXdoaXNwZXIgc21hbGwgaW50OCDmqKHlnovvvInvvIzlm6DmraTmo4DmtYvmlLnkuLoi57qv5pys5Zyw5a6MCuaVtOaAp+iHquajgCLvvJoKICAtIOajgOafpeWGhee9rue7hOS7tuWtmOWcqOS4lOWPr+aJp+ihjO+8iOS4jeiBlOe9keOAgeS4jeajgOa1i+ezu+e7nyBQeXRob27jgIHkuI0gcGlwIGluc3RhbGzvvIkKICAtIOW8guW4uOaXtue7meWHuuaYjuehruaPkOekuu+8iOWQr+WKqOWQjuW8guatpeW8ueWHuu+8jOS4jeWGjemYu+WhnuWQr+WKqO+8iQogIC0gYXV0b19maXgg5LuF5L+d55WZIGZmbXBlZy95dC1kbHAg54us56uLIGV4ZSDkuIvovb3kvZzkuLrlvIDlj5HogIXmqKHlvI/lhZzlupUKICAgIO+8iOS+v+aQuueJiOato+W4uOS4jeS8muinpuWPke+8ie+8jOS4jeWGjeWwneivleS7u+S9lSBwaXAgaW5zdGFsbOOAggoiIiIKCmltcG9ydCBvcwppbXBvcnQgc3lzCmltcG9ydCBzaHV0aWwKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IGltcG9ydGxpYgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCgpjbGFzcyBFbnZDaGVja0l0ZW06CiAgICAiIiJBIHNpbmdsZSBlbnZpcm9ubWVudCBjaGVjayBpdGVtLiIiIgogICAgZGVmIF9faW5pdF9fKHNlbGYsIG5hbWU6IHN0ciwgc3RhdHVzOiBzdHIgPSAiY2hlY2tpbmciLCBkZXRhaWw6IHN0ciA9ICIiKToKICAgICAgICBzZWxmLm5hbWUgPSBuYW1lCiAgICAgICAgc2VsZi5zdGF0dXMgPSBzdGF0dXMgICMgImNoZWNraW5nIiwgIm9rIiwgIndhcm5pbmciLCAiZXJyb3IiCiAgICAgICAgc2VsZi5kZXRhaWwgPSBkZXRhaWwKCgpkZWYgX2lzX2Zyb3plbigpIC0+IGJvb2w6CiAgICAiIiJDaGVjayBpZiBydW5uaW5nIGFzIFB5SW5zdGFsbGVyIGZyb3plbiBleGVjdXRhYmxlLiIiIgogICAgcmV0dXJuIGdldGF0dHIoc3lzLCAiZnJvemVuIiwgRmFsc2UpCgoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KIyBjaGVja19lbnZpcm9ubWVudCgpCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCgpkZWYgY2hlY2tfZW52aXJvbm1lbnQoKSAtPiBsaXN0W0VudkNoZWNrSXRlbV06CiAgICAiIiJSdW4gYWxsIGVudmlyb25tZW50IGNoZWNrcy4gUmV0dXJucyBsaXN0IG9mIHJlc3VsdHMuIiIiCiAgICBpdGVtczogbGlzdFtFbnZDaGVja0l0ZW1dID0gW10KICAgIGZyb3plbiA9IF9pc19mcm96ZW4oKQoKICAgICMgPT09IEdyb3VwIDE6IOmaj+WMheWGhee9riDihpIg5a2Y5Zyo5Y2zIE9LID09PQoKICAgICMgMS4gUHl0aG9uIOi/kOihjOaXtgogICAgdmVyc2lvbiA9IGYie3N5cy52ZXJzaW9uX2luZm8ubWFqb3J9LntzeXMudmVyc2lvbl9pbmZvLm1pbm9yfS57c3lzLnZlcnNpb25faW5mby5taWNyb30iCiAgICBpZiBmcm96ZW46CiAgICAgICAgaXRlbXMuYXBwZW5kKEVudkNoZWNrSXRlbSgiUHl0aG9uIOi/kOihjOaXtiIsICJvayIsIGYie3ZlcnNpb259ICjlhoXnva4pIikpCiAgICBlbGlmIHN5cy52ZXJzaW9uX2luZm8gPj0gKDMsIDEwKToKICAgICAgICBpdGVtcy5hcHBlbmQoRW52Q2hlY2tJdGVtKCJQeXRob24iLCAib2siLCB2ZXJzaW9uKSkKICAgIGVsc2U6CiAgICAgICAgaXRlbXMuYXBwZW5kKEVudkNoZWNrSXRlbSgiUHl0aG9uIiwgImVycm9yIiwgZiJ7dmVyc2lvbn0gKOmcgOimgSAzLjEwKykiKSkKCiAgICAjIDIuIFB5UXQ2CiAgICBpZiBmcm96ZW46CiAgICAgICAgaXRlbXMuYXBwZW5kKEVudkNoZWNrSXRlbSgiUHlRdDYiLCAib2siLCAi5YaF572uIikpCiAgICBlbHNlOgogICAgICAgIHRyeToKICAgICAgICAgICAgaW1wb3J0bGliLmltcG9ydF9tb2R1bGUoIlB5UXQ2IikKICAgICAgICAgICAgaXRlbXMuYXBwZW5kKEVudkNoZWNrSXRlbSgiUHlRdDYiLCAib2siKSkKICAgICAgICBleGNlcHQgSW1wb3J0RXJyb3I6CiAgICAgICAgICAgIGl0ZW1zLmFwcGVuZChFbnZDaGVja0l0ZW0oIlB5UXQ2IiwgImVycm9yIiwgIuacquWuieijhSIpKQoKICAgICMgMy4gUHlRdDYgV2ViRW5naW5lCiAgICBpZiBmcm96ZW46CiAgICAgICAgaXRlbXMuYXBwZW5kKEVudkNoZWNrSXRlbSgiUHlRdDYgV2ViRW5naW5lIiwgIm9rIiwgIuWGhee9riIpKQogICAgZWxzZToKICAgICAgICB0cnk6CiAgICAgICAgICAgIGltcG9ydGxpYi5pbXBvcnRfbW9kdWxlKCJQeVF0Ni5RdFdlYkVuZ2luZVdpZGdldHMiKQogICAgICAgICAgICBpdGVtcy5hcHBlbmQoRW52Q2hlY2tJdGVtKCJQeVF0NiBXZWJFbmdpbmUiLCAib2siKSkKICAgICAgICBleGNlcHQgSW1wb3J0RXJyb3I6CiAgICAgICAgICAgIGl0ZW1zLmFwcGVuZChFbnZDaGVja0l0ZW0oIlB5UXQ2IFdlYkVuZ2luZSIsICJlcnJvciIsICLmnKrlronoo4UiKSkKCiAgICAjIDQuIGh0dHB4CiAgICBpZiBmcm96ZW46CiAgICAgICAgaXRlbXMuYXBwZW5kKEVudkNoZWNrSXRlbSgiaHR0cHgiLCAib2siLCAi5YaF572uIikpCiAgICBlbHNlOgogICAgICAgIHRyeToKICAgICAgICAgICAgaW1wb3J0bGliLmltcG9ydF9tb2R1bGUoImh0dHB4IikKICAgICAgICAgICAgaXRlbXMuYXBwZW5kKEVudkNoZWNrSXRlbSgiaHR0cHgiLCAib2siKSkKICAgICAgICBleGNlcHQgSW1wb3J0RXJyb3I6CiAgICAgICAgICAgIGl0ZW1zLmFwcGVuZChFbnZDaGVja0l0ZW0oImh0dHB4IiwgImVycm9yIiwgIuacquWuieijhSIpKQoKICAgICMgOC4g5YmN56uv6aG16Z2i77yI5aeL57uI6ZqP5YyF77yJCiAgICBpZiAiLS1kZXYiIG5vdCBpbiBzeXMuYXJndjoKICAgICAgICBpZiBmcm96ZW46CiAgICAgICAgICAgIGJ1bmRsZV9kaXIgPSBQYXRoKHN5cy5fTUVJUEFTUykKICAgICAgICBlbHNlOgogICAgICAgICAgICBidW5kbGVfZGlyID0gUGF0aChfX2ZpbGVfXykucGFyZW50LnBhcmVudC5wYXJlbnQKICAgICAgICBmcm9udGVuZF9wYXRoID0gYnVuZGxlX2RpciAvICJmcm9udGVuZCIgLyAiZGlzdCIgLyAiaW5kZXguaHRtbCIKICAgICAgICBpZiBmcm9udGVuZF9wYXRoLmV4aXN0cygpOgogICAgICAgICAgICBpdGVtcy5hcHBlbmQoRW52Q2hlY2tJdGVtKCLliY3nq6/pobXpnaIiLCAib2siLCAi5YaF572uIiBpZiBmcm96ZW4gZWxzZSAi5bey5p6E5bu6IikpCiAgICAgICAgZWxzZToKICAgICAgICAgICAgaXRlbXMuYXBwZW5kKEVudkNoZWNrSXRlbSgi5YmN56uv6aG16Z2iIiwgIndhcm5pbmciLCAi5pyq5p6E5bu6IikpCgogICAgIyA9PT0gR3JvdXAgMjog5pys5Zyw5a6M5pW05oCn6Ieq5qOA77yI5a2Y5Zyo5oCnICsg5Y+v5omn6KGM5oCn77yJID09PQoKICAgICMgNS4gRkZtcGVn77yI5YaF572uIGV4ZSDmiJbns7vnu58gUEFUSO+8m+S7hemqjOivgeWtmOWcqOS4lOWPr+aJp+ihjO+8iQogICAgZmZtcGVnX2V4ZSA9ICIiCiAgICB0cnk6CiAgICAgICAgZnJvbSBxdWlsbC5mZm1wZWdfc2V0dXAgaW1wb3J0IGdldF9mZm1wZWdfZXhlCiAgICAgICAgZmZtcGVnX2V4ZSA9IGdldF9mZm1wZWdfZXhlKCkgb3IgIiIKICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgcGFzcwogICAgaWYgbm90IGZmbXBlZ19leGU6CiAgICAgICAgZmZtcGVnX2V4ZSA9IHNodXRpbC53aGljaCgiZmZtcGVnIikgb3IgIiIKCiAgICBpZiBmZm1wZWdfZXhlIGFuZCBvcy5wYXRoLmlzZmlsZShmZm1wZWdfZXhlKToKICAgICAgICBvayA9IF9mZm1wZWdfd2F2X29rKGZmbXBlZ19leGUpCiAgICAgICAgaWYgb2s6CiAgICAgICAgICAgIGl0ZW1zLmFwcGVuZChFbnZDaGVja0l0ZW0oIkZGbXBlZyIsICJvayIsICLlhoXnva4iIGlmIF9pc19idW5kbGVkX2ZmbXBlZyhmZm1wZWdfZXhlKSBlbHNlIFBhdGgoZmZtcGVnX2V4ZSkubmFtZSkpCiAgICAgICAgZWxzZToKICAgICAgICAgICAgaXRlbXMuYXBwZW5kKEVudkNoZWNrSXRlbSgiRkZtcGVnIiwgIndhcm5pbmciLCBmIuaXoOazleaJp+ihjOaIluaXoOmfs+mikeaUr+aMgToge2ZmbXBlZ19leGV9IikpCiAgICBlbHNlOgogICAgICAgIGl0ZW1zLmFwcGVuZChFbnZDaGVja0l0ZW0oIkZGbXBlZyIsICJ3YXJuaW5nIiwgIuacquaJvuWIsO+8iOmfs+mikei9rOeggeWKn+iDveWPl+mZkO+8m+W8gOWPkeaooeW8j+WPr+eUqOOAjOS/ruWkjeOAjeiHquWKqOS4i+i9ve+8iSIpKQoKICAgICMgNi4geXQtZGxw77yI5YaF572uIGV4ZSDmiJbns7vnu58gUEFUSO+8m+S7hemqjOivgeWtmOWcqO+8iQogICAgeXRkbHBfb2sgPSBGYWxzZQogICAgeXRkbHBfZGV0YWlsID0gIiIKICAgIHRyeToKICAgICAgICBmcm9tIHF1aWxsLmZmbXBlZ19zZXR1cCBpbXBvcnQgZ2V0X3l0ZGxwX2V4ZQogICAgICAgIHl0ZGxwX2V4ZSA9IGdldF95dGRscF9leGUoKQogICAgICAgIGlmIHl0ZGxwX2V4ZToKICAgICAgICAgICAgeXRkbHBfb2sgPSBUcnVlCiAgICAgICAgICAgIHl0ZGxwX2RldGFpbCA9ICLlhoXnva4iIGlmICJfTUVJUEFTUyIgaW4geXRkbHBfZXhlIG9yICJfaW50ZXJuYWwiIGluIHl0ZGxwX2V4ZSBlbHNlICLmnKzlnLDnvJPlrZgiCiAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgIHBhc3MKICAgIGlmIG5vdCB5dGRscF9vazoKICAgICAgICB5dGRscF9leGUgPSBzaHV0aWwud2hpY2goInl0LWRscCIpCiAgICAgICAgaWYgeXRkbHBfZXhlOgogICAgICAgICAgICB5dGRscF9vayA9IFRydWUKICAgICAgICAgICAgeXRkbHBfZGV0YWlsID0gIuWRveS7pOihjCIKICAgIGlmIG5vdCB5dGRscF9vayBhbmQgbm90IGZyb3plbjoKICAgICAgICAjIOa6kOeggeaooeW8j++8mnZlbnYgU2NyaXB0cyDph4znmoQgeXQtZGxwLmV4ZQogICAgICAgIHNjcmlwdHNfZGlyID0gb3MucGF0aC5qb2luKG9zLnBhdGguZGlybmFtZShzeXMuZXhlY3V0YWJsZSksICJTY3JpcHRzIikKICAgICAgICBpZiBvcy5wYXRoLmlzZmlsZShvcy5wYXRoLmpvaW4oc2NyaXB0c19kaXIsICJ5dC1kbHAuZXhlIikpOgogICAgICAgICAgICB5dGRscF9vayA9IFRydWUKICAgICAgICAgICAgeXRkbHBfZGV0YWlsID0gIuacrOWcsOe8k+WtmCIKICAgIGlmIHl0ZGxwX29rOgogICAgICAgIGl0ZW1zLmFwcGVuZChFbnZDaGVja0l0ZW0oInl0LWRscCIsICJvayIsIHl0ZGxwX2RldGFpbCkpCiAgICBlbHNlOgogICAgICAgIGl0ZW1zLmFwcGVuZChFbnZDaGVja0l0ZW0oInl0LWRscCIsICJ3YXJuaW5nIiwgIuacquaJvuWIsO+8iOinhumikeS4i+i9veWKn+iDveWPl+mZkO+8m+W8gOWPkeaooeW8j+WPr+eUqOOAjOS/ruWkjeOAjeiHquWKqOS4i+i9ve+8iSIpKQoKICAgICMgNy4gZmFzdGVyLXdoaXNwZXLvvIjpu5jorqTmnKzlnLDor63pn7PlkI7nq6/vvIxzbWFsbCBpbnQ4IOaooeWei+maj+WMheWGhee9ru+8iQogICAgZncgPSBOb25lCiAgICBmd19idW5kbGVkX21vZGVsID0gTm9uZQogICAgdHJ5OgogICAgICAgIGZyb20gcXVpbGwucHJvdmlkZXJzLnNwZWVjaCBpbXBvcnQgRmFzdGVyV2hpc3BlclByb3ZpZGVyCiAgICAgICAgZncgPSBGYXN0ZXJXaGlzcGVyUHJvdmlkZXIoKQogICAgICAgIGZ3X2J1bmRsZWRfbW9kZWwgPSBmdy5nZXRfYnVuZGxlZF9tb2RlbF9wYXRoKCkKICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgcGFzcwoKICAgIGZ3X2xpYl9vayA9IEZhbHNlCiAgICBpZiBmdyBpcyBub3QgTm9uZToKICAgICAgICBmd19saWJfb2sgPSBmdy5pc19hdmFpbGFibGUoKQoKICAgIGlmIGZ3X2xpYl9vayBhbmQgZndfYnVuZGxlZF9tb2RlbDoKICAgICAgICBpdGVtcy5hcHBlbmQoRW52Q2hlY2tJdGVtKCJXaGlzcGVyICjor63pn7Por4bliKspIiwgIm9rIiwgIuWGhee9riBzbWFsbCBpbnQ4IikpCiAgICBlbGlmIGZ3X2xpYl9vazoKICAgICAgICBpdGVtcy5hcHBlbmQoRW52Q2hlY2tJdGVtKAogICAgICAgICAgICAiV2hpc3BlciAo6K+t6Z+z6K+G5YirKSIsCiAgICAgICAgICAgICJ3YXJuaW5nIiwKICAgICAgICAgICAgIuWGhee9ruaooeWei+e8uuWkse+8mnRvb2xzL21vZGVscy9mYXN0ZXItd2hpc3Blci1zbWFsbC1pbnQ477yI6K+t6Z+z6K+G5Yir5LiN5Y+v55So77yM6K+35LuO5Y+R5biD5YyF5oGi5aSN6K+l55uu5b2V77yJIiwKICAgICAgICApKQogICAgZWxzZToKICAgICAgICBpZiBmcm96ZW46CiAgICAgICAgICAgIGl0ZW1zLmFwcGVuZChFbnZDaGVja0l0ZW0oIldoaXNwZXIgKOivremfs+ivhuWIqykiLCAid2FybmluZyIsICJmYXN0ZXItd2hpc3BlciDnu4Tku7bnvLrlpLHvvIjor63pn7Por4bliKvkuI3lj6/nlKjvvIkiKSkKICAgICAgICBlbHNlOgogICAgICAgICAgICBpdGVtcy5hcHBlbmQoRW52Q2hlY2tJdGVtKCJXaGlzcGVyICjor63pn7Por4bliKspIiwgIndhcm5pbmciLCAi5pyq5a6J6KOFIGZhc3Rlci13aGlzcGVy77yIcGlwIGluc3RhbGwgZmFzdGVyLXdoaXNwZXLvvIkiKSkKCiAgICByZXR1cm4gaXRlbXMKCgpkZWYgX2ZmbXBlZ193YXZfb2soZmZtcGVnX2V4ZTogc3RyKSAtPiBib29sOgogICAgIiIi6aqM6K+BIGZmbXBlZyDlj6/miafooYzkuJTmlK/mjIHpn7PpopHmoLzlvI/jgIIiIiIKICAgIHRyeToKICAgICAgICBrd2FyZ3MgPSB7CiAgICAgICAgICAgICJjYXB0dXJlX291dHB1dCI6IFRydWUsCiAgICAgICAgICAgICJ0ZXh0IjogVHJ1ZSwKICAgICAgICAgICAgImVycm9ycyI6ICJyZXBsYWNlIiwKICAgICAgICAgICAgInRpbWVvdXQiOiAxMCwKICAgICAgICAgICAgImN3ZCI6IG9zLnBhdGguZGlybmFtZShmZm1wZWdfZXhlKSwKICAgICAgICB9CiAgICAgICAgaWYgc3lzLnBsYXRmb3JtID09ICJ3aW4zMiI6CiAgICAgICAgICAgIGt3YXJnc1siY3JlYXRpb25mbGFncyJdID0gc3VicHJvY2Vzcy5DUkVBVEVfTk9fV0lORE9XCiAgICAgICAgcmVzdWx0ID0gc3VicHJvY2Vzcy5ydW4oW2ZmbXBlZ19leGUsICItZm9ybWF0cyJdLCAqKmt3YXJncykKICAgICAgICBvdXRwdXQgPSAocmVzdWx0LnN0ZG91dCBvciAiIikgKyAocmVzdWx0LnN0ZGVyciBvciAiIikKICAgICAgICByZXR1cm4gIndhdiIgaW4gb3V0cHV0Lmxvd2VyKCkgb3IgInMxNmxlIiBpbiBvdXRwdXQubG93ZXIoKQogICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICByZXR1cm4gRmFsc2UKCgpkZWYgX2lzX2J1bmRsZWRfZmZtcGVnKGZmbXBlZ19leGU6IHN0cikgLT4gYm9vbDoKICAgICIiIuWIpOaWrSBmZm1wZWcg5piv5ZCm5Zyo5Y+R5biD5YyF5YaF77yIX01FSVBBU1MvX2ludGVybmFsIOaIlumhueebriB0b29scyDnm67lvZXvvInjgIIiIiIKICAgIHRyeToKICAgICAgICBmcm9tIHF1aWxsLmZmbXBlZ19zZXR1cCBpbXBvcnQgX2dldF9idW5kbGVfZGlyCiAgICAgICAgYnVuZGxlX2RpciA9IF9nZXRfYnVuZGxlX2RpcigpCiAgICAgICAgcmVzb2x2ZWQgPSBQYXRoKGZmbXBlZ19leGUpLnJlc29sdmUoKQogICAgICAgIGlmIHJlc29sdmVkLmlzX3JlbGF0aXZlX3RvKChidW5kbGVfZGlyIC8gInRvb2xzIiAvICJmZm1wZWciKS5yZXNvbHZlKCkpOgogICAgICAgICAgICByZXR1cm4gVHJ1ZQogICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICBwYXNzCiAgICByZXR1cm4gIl9pbnRlcm5hbCIgaW4gZmZtcGVnX2V4ZSBvciAidG9vbHMiIGluIGZmbXBlZ19leGUKCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIGF1dG9fZml4KCkg4oCUIOW8gOWPkeiAheaooeW8j+WFnOW6le+8iOS+v+aQuueJiOato+W4uOS4jeS8muinpuWPke+8iQojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKZGVmIGF1dG9fZml4KGl0ZW1zOiBsaXN0W0VudkNoZWNrSXRlbV0pIC0+IGxpc3RbRW52Q2hlY2tJdGVtXToKICAgICIiIkF0dGVtcHQgdG8gYXV0by1maXggbWlzc2luZyBvcHRpb25hbCB0b29scy4KCiAgICB2MC4zIOinhOWIme+8mgogICAgICAtIOS4jeajgOa1i+ezu+e7nyBQeXRob27jgIHkuI3miafooYzku7vkvZUgcGlwIGluc3RhbGzvvIjlhajlhoXnva7lkI7ml6DmraTpnIDmsYLvvIkKICAgICAgLSDku4Xkv53nlZkgZmZtcGVnIC8geXQtZGxwIOeLrOeriyBleGUg5LiL6L2977yI5byA5Y+R6ICF5qih5byP5YWc5bqV77yJCiAgICAgIC0gZmFzdGVyLXdoaXNwZXIg5qih5Z6L57y65aSx5LiN5L+u5aSN77yI5L2T56ev5aSn77yM5b+F6aG75LuO5Y+R5biD5YyF5oGi5aSN77yJCgogICAgR1VBUkFOVEVFOiBBbHdheXMgcmV0dXJucyBhIGxpc3Qgd2l0aCB0aGUgc2FtZSBsZW5ndGggYXMgaW5wdXQKICAgIChuZXZlciBOb25lIC8gZW1wdHkgLyB0cnVuY2F0ZWQpIOKAlCBzbyB0aGUgVUkgbmV2ZXIgZ29lcyBibGFuay4KICAgICIiIgogICAgaWYgbm90IGlzaW5zdGFuY2UoaXRlbXMsIGxpc3QpOgogICAgICAgIHJldHVybiBbRW52Q2hlY2tJdGVtKCLnjq/looMiLCAid2FybmluZyIsICLmo4DmtYvmlbDmja7lvILluLjvvIzot7Pov4fkv67lpI0iKV0KICAgIGlmIGxlbihpdGVtcykgPT0gMDoKICAgICAgICByZXR1cm4gW0VudkNoZWNrSXRlbSgi546v5aKDIiwgIm9rIiwgIuaaguaXoOajgOa1i+mhuSIpXQoKICAgIG9yaWdpbmFsX25hbWVzID0gW2l0Lm5hbWUgZm9yIGl0IGluIGl0ZW1zXQoKICAgIHRyeToKICAgICAgICBmb3IgaXRlbSBpbiBpdGVtczoKICAgICAgICAgICAgIyAtLS0gRkZtcGVnOiDkuIvovb3ni6znq4sgZXhlIC0tLQogICAgICAgICAgICBpZiBpdGVtLm5hbWUgPT0gIkZGbXBlZyIgYW5kIGl0ZW0uc3RhdHVzID09ICJ3YXJuaW5nIjoKICAgICAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgICAgICBmcm9tIHF1aWxsLmZmbXBlZ19zZXR1cCBpbXBvcnQgZG93bmxvYWRfZmZtcGVnCiAgICAgICAgICAgICAgICAgICAgZXhlID0gZG93bmxvYWRfZmZtcGVnKCkKICAgICAgICAgICAgICAgICAgICBpZiBleGU6CiAgICAgICAgICAgICAgICAgICAgICAgIGl0ZW0uc3RhdHVzID0gIm9rIgogICAgICAgICAgICAgICAgICAgICAgICBpdGVtLmRldGFpbCA9ICLlt7Loh6rliqjkuIvovb0iCiAgICAgICAgICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgICAgICAgICAgaXRlbS5kZXRhaWwgPSAi5LiL6L295aSx6LSl77yM5Y+v5omL5Yqo5LiL6L29IGZmbXBlZy5leGUg5bm25pS+5YWlIFBBVEgiCiAgICAgICAgICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgICAgICAgICAgICAgaXRlbS5kZXRhaWwgPSBmIuS4i+i9veWksei0pe+8iHtlfe+8ie+8jOWPr+aJi+WKqOWuieijhSBGRm1wZWciCgogICAgICAgICAgICAjIC0tLSB5dC1kbHA6IOS4i+i9veeLrOeriyBleGUgLS0tCiAgICAgICAgICAgIGVsaWYgaXRlbS5uYW1lID09ICJ5dC1kbHAiIGFuZCBpdGVtLnN0YXR1cyBpbiAoImVycm9yIiwgIndhcm5pbmciKToKICAgICAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgICAgICBmcm9tIHF1aWxsLmZmbXBlZ19zZXR1cCBpbXBvcnQgZG93bmxvYWRfeXRkbHAKICAgICAgICAgICAgICAgICAgICBleGUgPSBkb3dubG9hZF95dGRscCgpCiAgICAgICAgICAgICAgICAgICAgaWYgZXhlOgogICAgICAgICAgICAgICAgICAgICAgICBpdGVtLnN0YXR1cyA9ICJvayIKICAgICAgICAgICAgICAgICAgICAgICAgaXRlbS5kZXRhaWwgPSAi5bey6Ieq5Yqo5LiL6L29IgogICAgICAgICAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICAgICAgICAgIGl0ZW0uZGV0YWlsID0gIuS4i+i9veWksei0pe+8jOWPr+aJi+WKqOS4i+i9vSB5dC1kbHAuZXhlIgogICAgICAgICAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgICAgICAgICAgICAgIGl0ZW0uZGV0YWlsID0gZiLkuIvovb3lpLHotKXvvIh7ZX3vvInvvIzlj6/miYvliqjkuIvovb0geXQtZGxwLmV4ZSIKCiAgICAgICAgICAgICMgLS0tIFdoaXNwZXI6IOaooeWei+e8uuWkseaXoOazleiHquWKqOS/ruWkje+8jOS7heaPkOekuiAtLS0KICAgICAgICAgICAgZWxpZiBpdGVtLm5hbWUuc3RhcnRzd2l0aCgiV2hpc3BlciIpIGFuZCBpdGVtLnN0YXR1cyBpbiAoImVycm9yIiwgIndhcm5pbmciKToKICAgICAgICAgICAgICAgIGl0ZW0uZGV0YWlsID0gIuWGhee9ruaooeWei+e8uuWkse+8jOaXoOazleWcqOe6v+S/ruWkje+8m+ivt+S7juWPkeW4g+WMheaBouWkjSB0b29scy9tb2RlbHMvZmFzdGVyLXdoaXNwZXItc21hbGwtaW50OCIKCiAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICMgVG9wLWxldmVsIHNhZmV0eSBuZXQ6IG5ldmVyIHN3YWxsb3cgLyB0cnVuY2F0ZSB0aGUgaXRlbXMgbGlzdC4KICAgICAgICBwYXNzCgogICAgIyAtLS0gRXhpdCBpbnZhcmlhbnQ6IHNhbWUgY291bnQsIHNhbWUgbmFtZXMgYXMgd2Ugc3RhcnRlZCB3aXRoIC0tLQogICAgaWYgbGVuKGl0ZW1zKSAhPSBsZW4ob3JpZ2luYWxfbmFtZXMpOgogICAgICAgIHNhZmU6IGxpc3RbRW52Q2hlY2tJdGVtXSA9IFtdCiAgICAgICAgZm9yIG4gaW4gb3JpZ2luYWxfbmFtZXM6CiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIG1hdGNoID0gbmV4dChpIGZvciBpIGluIGl0ZW1zIGlmIGdldGF0dHIoaSwgIm5hbWUiLCBOb25lKSA9PSBuKQogICAgICAgICAgICAgICAgc2FmZS5hcHBlbmQobWF0Y2gpCiAgICAgICAgICAgIGV4Y2VwdCBTdG9wSXRlcmF0aW9uOgogICAgICAgICAgICAgICAgc2FmZS5hcHBlbmQoRW52Q2hlY2tJdGVtKG4sICJ3YXJuaW5nIiwgIueKtuaAgeS4ouWkse+8jOW3suaBouWkjSIpKQogICAgICAgIGl0ZW1zID0gc2FmZQogICAgcmV0dXJuIGl0ZW1zCgoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KIyBMZWdhY3kgc3RhbmRhbG9uZSBkaWFsb2cgKG5vdCB1c2VkIGluIHN0YXJ0dXAgZmxvdzsga2VwdCBmb3IgQVBJIGNvbXBhdCkKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KCmRlZiBzaG93X2Vudl9jaGVja19kaWFsb2coKSAtPiBib29sOgogICAgIiIiU2hvdyB0aGUgZW52aXJvbm1lbnQgY2hlY2sgZGlhbG9nLiBSZXR1cm5zIFRydWUgaWYgYWxsIGNoZWNrcyBwYXNzLiIiIgogICAgZnJvbSBQeVF0Ni5RdENvcmUgaW1wb3J0IFF0CiAgICBmcm9tIFB5UXQ2LlF0V2lkZ2V0cyBpbXBvcnQgKAogICAgICAgIFFEaWFsb2csIFFWQm94TGF5b3V0LCBRTGFiZWwsIFFQdXNoQnV0dG9uLAogICAgICAgIFFIQm94TGF5b3V0LCBRRnJhbWUsCiAgICApCiAgICBmcm9tIFB5UXQ2LlF0R3VpIGltcG9ydCBRR3VpQXBwbGljYXRpb24KCiAgICBpdGVtcyA9IGNoZWNrX2Vudmlyb25tZW50KCkKICAgIGhhc19lcnJvcnMgPSBhbnkoaS5zdGF0dXMgPT0gImVycm9yIiBmb3IgaSBpbiBpdGVtcykKICAgIGhhc193YXJuaW5ncyA9IGFueShpLnN0YXR1cyA9PSAid2FybmluZyIgZm9yIGkgaW4gaXRlbXMpCiAgICBpZiBoYXNfZXJyb3JzIG9yIGhhc193YXJuaW5nczoKICAgICAgICBpdGVtcyA9IGF1dG9fZml4KGl0ZW1zKQogICAgICAgIGhhc19lcnJvcnMgPSBhbnkoaS5zdGF0dXMgPT0gImVycm9yIiBmb3IgaSBpbiBpdGVtcykKCiAgICBkaWFsb2cgPSBRRGlhbG9nKCkKICAgIGRpYWxvZy5zZXRXaW5kb3dUaXRsZSgiUXVpbGwgLSBFbnZpcm9ubWVudCBDaGVjayIpCiAgICBkaWFsb2cuc2V0Rml4ZWRTaXplKDQ4MCwgNDAwKQogICAgZGlhbG9nLnNldFdpbmRvd0ZsYWdzKFF0LldpbmRvd1R5cGUuRnJhbWVsZXNzV2luZG93SGludCB8IFF0LldpbmRvd1R5cGUuRGlhbG9nKQogICAgZGlhbG9nLnNldEF0dHJpYnV0ZShRdC5XaWRnZXRBdHRyaWJ1dGUuV0FfVHJhbnNsdWNlbnRCYWNrZ3JvdW5kKQoKICAgIGNvbnRhaW5lciA9IFFGcmFtZSgpCiAgICBjb250YWluZXIuc2V0U3R5bGVTaGVldCgiIiIKICAgICAgICBRRnJhbWUgewogICAgICAgICAgICBiYWNrZ3JvdW5kOiAjMWExYTJlOwogICAgICAgICAgICBib3JkZXItcmFkaXVzOiAxNnB4OwogICAgICAgICAgICBib3JkZXI6IDFweCBzb2xpZCAjMmEyYTRlOwogICAgICAgIH0KICAgICIiIikKICAgIGxheW91dCA9IFFWQm94TGF5b3V0KGRpYWxvZykKICAgIGxheW91dC5zZXRDb250ZW50c01hcmdpbnMoMCwgMCwgMCwgMCkKICAgIGxheW91dC5hZGRXaWRnZXQoY29udGFpbmVyKQogICAgaW5uZXIgPSBRVkJveExheW91dChjb250YWluZXIpCiAgICBpbm5lci5zZXRDb250ZW50c01hcmdpbnMoMzIsIDI4LCAzMiwgMjgpCiAgICBpbm5lci5zZXRTcGFjaW5nKDEwKQoKICAgIHRpdGxlID0gUUxhYmVsKCJRdWlsbCIpCiAgICB0aXRsZS5zZXRTdHlsZVNoZWV0KCJjb2xvcjogI0RGNkYyQTsgZm9udC1zaXplOiAyOHB4OyBmb250LXdlaWdodDogYm9sZDsgYmFja2dyb3VuZDogdHJhbnNwYXJlbnQ7IGJvcmRlcjogbm9uZTsiKQogICAgdGl0bGUuc2V0QWxpZ25tZW50KFF0LkFsaWdubWVudEZsYWcuQWxpZ25DZW50ZXIpCiAgICBpbm5lci5hZGRXaWRnZXQodGl0bGUpCiAgICBzdWJ0aXRsZSA9IFFMYWJlbCgiRW52aXJvbm1lbnQgQ2hlY2siKQogICAgc3VidGl0bGUuc2V0U3R5bGVTaGVldCgiY29sb3I6ICM4ODg7IGZvbnQtc2l6ZTogMTNweDsgYmFja2dyb3VuZDogdHJhbnNwYXJlbnQ7IGJvcmRlcjogbm9uZTsiKQogICAgc3VidGl0bGUuc2V0QWxpZ25tZW50KFF0LkFsaWdubWVudEZsYWcuQWxpZ25DZW50ZXIpCiAgICBpbm5lci5hZGRXaWRnZXQoc3VidGl0bGUpCiAgICBpbm5lci5hZGRTcGFjaW5nKDYpCgogICAgaWNvbnMgPSB7Im9rIjogIuKckyIsICJ3YXJuaW5nIjogIuKaoCIsICJlcnJvciI6ICLinJcifQogICAgY29sb3JzID0geyJvayI6ICIjNENBRjUwIiwgIndhcm5pbmciOiAiI0ZGOTgwMCIsICJlcnJvciI6ICIjRjQ0MzM2IiwgImNoZWNraW5nIjogIiM4ODgifQogICAgZm9yIGl0IGluIGl0ZW1zOgogICAgICAgIHJvdyA9IFFGcmFtZSgpCiAgICAgICAgcm93LnNldFN0eWxlU2hlZXQoZiJRRnJhbWUge3sgYmFja2dyb3VuZDoge2NvbG9ycy5nZXQoaXQuc3RhdHVzLCAnIzg4OCcpfTE1OyBib3JkZXItcmFkaXVzOiAxMHB4OyBib3JkZXI6IG5vbmU7IH19IikKICAgICAgICBobCA9IFFIQm94TGF5b3V0KHJvdykKICAgICAgICBobC5zZXRDb250ZW50c01hcmdpbnMoMTIsIDEwLCAxMiwgMTApCiAgICAgICAgaWNvbiA9IFFMYWJlbChpY29ucy5nZXQoaXQuc3RhdHVzLCAi4peLIikpCiAgICAgICAgaWNvbi5zZXRTdHlsZVNoZWV0KAogICAgICAgICAgICBmImNvbG9yOiB7Y29sb3JzLmdldChpdC5zdGF0dXMsICcjODg4Jyl9OyBmb250LXNpemU6IDE2cHg7IGZvbnQtd2VpZ2h0OiBib2xkOyAiCiAgICAgICAgICAgIGYiYmFja2dyb3VuZDogd2hpdGU7IGJvcmRlci1yYWRpdXM6IDEycHg7IGJvcmRlcjogMS41cHggc29saWQge2NvbG9ycy5nZXQoaXQuc3RhdHVzLCAnIzg4OCcpfTsiCiAgICAgICAgKQogICAgICAgIGljb24uc2V0Rml4ZWRTaXplKDI0LCAyNCkKICAgICAgICBpY29uLnNldEFsaWdubWVudChRdC5BbGlnbm1lbnRGbGFnLkFsaWduQ2VudGVyKQogICAgICAgIGhsLmFkZFdpZGdldChpY29uKQogICAgICAgIG5hbWVfbGJsID0gUUxhYmVsKGl0Lm5hbWUpCiAgICAgICAgbmFtZV9sYmwuc2V0U3R5bGVTaGVldCgiY29sb3I6ICNkZGQ7IGZvbnQtc2l6ZTogMTRweDsgYmFja2dyb3VuZDogdHJhbnNwYXJlbnQ7IGJvcmRlcjogbm9uZTsiKQogICAgICAgIGhsLmFkZFdpZGdldChuYW1lX2xibCkKICAgICAgICBobC5hZGRTdHJldGNoKCkKICAgICAgICBpZiBpdC5kZXRhaWw6CiAgICAgICAgICAgIGRldGFpbF9sYmwgPSBRTGFiZWwoaXQuZGV0YWlsKQogICAgICAgICAgICBkZXRhaWxfbGJsLnNldFN0eWxlU2hlZXQoImNvbG9yOiAjODg4OyBmb250LXNpemU6IDEycHg7IGJhY2tncm91bmQ6IHRyYW5zcGFyZW50OyBib3JkZXI6IG5vbmU7IikKICAgICAgICAgICAgaGwuYWRkV2lkZ2V0KGRldGFpbF9sYmwpCiAgICAgICAgaW5uZXIuYWRkV2lkZ2V0KHJvdykKCiAgICBpbm5lci5hZGRTdHJldGNoKCkKICAgIGJ0biA9IFFQdXNoQnV0dG9uKCJDb250aW51ZSIpCiAgICBidG4uc2V0U3R5bGVTaGVldCgiIiIKICAgICAgICBRUHVzaEJ1dHRvbiB7CiAgICAgICAgICAgIGJhY2tncm91bmQ6ICNERjZGMkE7IGNvbG9yOiB3aGl0ZTsgYm9yZGVyOiBub25lOyBib3JkZXItcmFkaXVzOiA4cHg7CiAgICAgICAgICAgIHBhZGRpbmc6IDEwcHggMjRweDsgZm9udC1zaXplOiAxNHB4OyBmb250LXdlaWdodDogYm9sZDsKICAgICAgICB9CiAgICAgICAgUVB1c2hCdXR0b246aG92ZXIgeyBiYWNrZ3JvdW5kOiAjRTg4MDQwOyB9CiAgICAiIiIpCiAgICBidG4uY2xpY2tlZC5jb25uZWN0KGRpYWxvZy5hY2NlcHQpCiAgICBpbm5lci5hZGRXaWRnZXQoYnRuKQoKICAgIHNjcmVlbiA9IFFHdWlBcHBsaWNhdGlvbi5wcmltYXJ5U2NyZWVuKCkuZ2VvbWV0cnkoKQogICAgZGlhbG9nLm1vdmUoKHNjcmVlbi53aWR0aCgpIC0gZGlhbG9nLndpZHRoKCkpIC8vIDIsIChzY3JlZW4uaGVpZ2h0KCkgLSBkaWFsb2cuaGVpZ2h0KCkpIC8vIDIpCiAgICBkaWFsb2cuZXhlYygpCiAgICByZXR1cm4gbm90IGhhc19lcnJvcnMK
+"""
+Environment integrity check (v0.3 portable edition).
+
+v0.3 全内置后一切所需组件随包分发（Python 运行时、PyQt6、QtWebEngine、
+ffmpeg、yt-dlp、faster-whisper small int8 模型），因此检测改为"纯本地完
+整性自检"：
+  - 检查内置组件存在且可执行（不联网、不检测系统 Python、不 pip install）
+  - 异常时给出明确提示（启动后异步弹出，不再阻塞启动）
+  - auto_fix 仅保留 ffmpeg/yt-dlp 独立 exe 下载作为开发者模式兜底
+    （便携版正常不会触发），不再尝试任何 pip install。
+"""
+
+import os
+import sys
+import shutil
+import subprocess
+import importlib
+from pathlib import Path
+
+
+class EnvCheckItem:
+    """A single environment check item."""
+    def __init__(self, name: str, status: str = "checking", detail: str = ""):
+        self.name = name
+        self.status = status  # "checking", "ok", "warning", "error"
+        self.detail = detail
+
+
+def _is_frozen() -> bool:
+    """Check if running as PyInstaller frozen executable."""
+    return getattr(sys, "frozen", False)
+
+
+# ---------------------------------------------------------------------------
+# check_environment()
+# ---------------------------------------------------------------------------
+
+def check_environment() -> list[EnvCheckItem]:
+    """Run all environment checks. Returns list of results."""
+    items: list[EnvCheckItem] = []
+    frozen = _is_frozen()
+
+    # === Group 1: 随包内置 → 存在即 OK ===
+
+    # 1. Python 运行时
+    version = f"{sys.version_info.major}.{sys.version_info.minor}.{sys.version_info.micro}"
+    if frozen:
+        items.append(EnvCheckItem("Python 运行时", "ok", f"{version} (内置)"))
+    elif sys.version_info >= (3, 10):
+        items.append(EnvCheckItem("Python", "ok", version))
+    else:
+        items.append(EnvCheckItem("Python", "error", f"{version} (需要 3.10+)"))
+
+    # 2. PyQt6
+    if frozen:
+        items.append(EnvCheckItem("PyQt6", "ok", "内置"))
+    else:
+        try:
+            importlib.import_module("PyQt6")
+            items.append(EnvCheckItem("PyQt6", "ok"))
+        except ImportError:
+            items.append(EnvCheckItem("PyQt6", "error", "未安装"))
+
+    # 3. PyQt6 WebEngine
+    if frozen:
+        items.append(EnvCheckItem("PyQt6 WebEngine", "ok", "内置"))
+    else:
+        try:
+            importlib.import_module("PyQt6.QtWebEngineWidgets")
+            items.append(EnvCheckItem("PyQt6 WebEngine", "ok"))
+        except ImportError:
+            items.append(EnvCheckItem("PyQt6 WebEngine", "error", "未安装"))
+
+    # 4. httpx
+    if frozen:
+        items.append(EnvCheckItem("httpx", "ok", "内置"))
+    else:
+        try:
+            importlib.import_module("httpx")
+            items.append(EnvCheckItem("httpx", "ok"))
+        except ImportError:
+            items.append(EnvCheckItem("httpx", "error", "未安装"))
+
+    # 8. 前端页面（始终随包）
+    if "--dev" not in sys.argv:
+        if frozen:
+            bundle_dir = Path(sys._MEIPASS)
+        else:
+            bundle_dir = Path(__file__).parent.parent.parent
+        frontend_path = bundle_dir / "frontend" / "dist" / "index.html"
+        if frontend_path.exists():
+            items.append(EnvCheckItem("前端页面", "ok", "内置" if frozen else "已构建"))
+        else:
+            items.append(EnvCheckItem("前端页面", "warning", "未构建"))
+
+    # === Group 2: 本地完整性自检（存在性 + 可执行性） ===
+
+    # 5. FFmpeg（内置 exe 或系统 PATH；仅验证存在且可执行）
+    ffmpeg_exe = ""
+    try:
+        from quill.ffmpeg_setup import get_ffmpeg_exe
+        ffmpeg_exe = get_ffmpeg_exe() or ""
+    except Exception:
+        pass
+    if not ffmpeg_exe:
+        ffmpeg_exe = shutil.which("ffmpeg") or ""
+
+    if ffmpeg_exe and os.path.isfile(ffmpeg_exe):
+        ok = _ffmpeg_wav_ok(ffmpeg_exe)
+        if ok:
+            items.append(EnvCheckItem("FFmpeg", "ok", "内置" if _is_bundled_ffmpeg(ffmpeg_exe) else Path(ffmpeg_exe).name))
+        else:
+            items.append(EnvCheckItem("FFmpeg", "warning", f"无法执行或无音频支持: {ffmpeg_exe}"))
+    else:
+        items.append(EnvCheckItem("FFmpeg", "warning", "未找到（音频转码功能受限；开发模式可用「修复」自动下载）"))
+
+    # 6. yt-dlp（内置 exe 或系统 PATH；仅验证存在）
+    ytdlp_ok = False
+    ytdlp_detail = ""
+    try:
+        from quill.ffmpeg_setup import get_ytdlp_exe
+        ytdlp_exe = get_ytdlp_exe()
+        if ytdlp_exe:
+            ytdlp_ok = True
+            ytdlp_detail = "内置" if "_MEIPASS" in ytdlp_exe or "_internal" in ytdlp_exe else "本地缓存"
+    except Exception:
+        pass
+    if not ytdlp_ok:
+        ytdlp_exe = shutil.which("yt-dlp")
+        if ytdlp_exe:
+            ytdlp_ok = True
+            ytdlp_detail = "命令行"
+    if not ytdlp_ok and not frozen:
+        # 源码模式：venv Scripts 里的 yt-dlp.exe
+        scripts_dir = os.path.join(os.path.dirname(sys.executable), "Scripts")
+        if os.path.isfile(os.path.join(scripts_dir, "yt-dlp.exe")):
+            ytdlp_ok = True
+            ytdlp_detail = "本地缓存"
+    if ytdlp_ok:
+        items.append(EnvCheckItem("yt-dlp", "ok", ytdlp_detail))
+    else:
+        items.append(EnvCheckItem("yt-dlp", "warning", "未找到（视频下载功能受限；开发模式可用「修复」自动下载）"))
+
+    # 7. faster-whisper（默认本地语音后端，small int8 模型随包内置）
+    fw = None
+    fw_bundled_model = None
+    try:
+        from quill.providers.speech import FasterWhisperProvider
+        fw = FasterWhisperProvider()
+        fw_bundled_model = fw.get_bundled_model_path()
+    except Exception:
+        pass
+
+    fw_lib_ok = False
+    if fw is not None:
+        fw_lib_ok = fw.is_available()
+
+    if fw_lib_ok and fw_bundled_model:
+        items.append(EnvCheckItem("Whisper (语音识别)", "ok", "内置 small int8"))
+    elif fw_lib_ok:
+        items.append(EnvCheckItem(
+            "Whisper (语音识别)",
+            "warning",
+            "内置模型缺失：tools/models/faster-whisper-small-int8（语音识别不可用，请从发布包恢复该目录）",
+        ))
+    else:
+        if frozen:
+            items.append(EnvCheckItem("Whisper (语音识别)", "warning", "faster-whisper 组件缺失（语音识别不可用）"))
+        else:
+            items.append(EnvCheckItem("Whisper (语音识别)", "warning", "未安装 faster-whisper（pip install faster-whisper）"))
+
+    return items
+
+
+def _ffmpeg_wav_ok(ffmpeg_exe: str) -> bool:
+    """验证 ffmpeg 可执行且支持音频格式。"""
+    try:
+        kwargs = {
+            "capture_output": True,
+            "text": True,
+            "errors": "replace",
+            "timeout": 10,
+            "cwd": os.path.dirname(ffmpeg_exe),
+        }
+        if sys.platform == "win32":
+            kwargs["creationflags"] = subprocess.CREATE_NO_WINDOW
+        result = subprocess.run([ffmpeg_exe, "-formats"], **kwargs)
+        output = (result.stdout or "") + (result.stderr or "")
+        return "wav" in output.lower() or "s16le" in output.lower()
+    except Exception:
+        return False
+
+
+def _is_bundled_ffmpeg(ffmpeg_exe: str) -> bool:
+    """判断 ffmpeg 是否在发布包内（_MEIPASS/_internal 或项目 tools 目录）。"""
+    try:
+        from quill.ffmpeg_setup import _get_bundle_dir
+        bundle_dir = _get_bundle_dir()
+        resolved = Path(ffmpeg_exe).resolve()
+        if resolved.is_relative_to((bundle_dir / "tools" / "ffmpeg").resolve()):
+            return True
+    except Exception:
+        pass
+    return "_internal" in ffmpeg_exe or "tools" in ffmpeg_exe
+
+
+# ---------------------------------------------------------------------------
+# auto_fix() — 开发者模式兜底（便携版正常不会触发）
+# ---------------------------------------------------------------------------
+
+def auto_fix(items: list[EnvCheckItem]) -> list[EnvCheckItem]:
+    """Attempt to auto-fix missing optional tools.
+
+    v0.3 规则：
+      - 不检测系统 Python、不执行任何 pip install（全内置后无此需求）
+      - 仅保留 ffmpeg / yt-dlp 独立 exe 下载（开发者模式兜底）
+      - faster-whisper 模型缺失不修复（体积大，必须从发布包恢复）
+
+    GUARANTEE: Always returns a list with the same length as input
+    (never None / empty / truncated) — so the UI never goes blank.
+    """
+    if not isinstance(items, list):
+        return [EnvCheckItem("环境", "warning", "检测数据异常，跳过修复")]
+    if len(items) == 0:
+        return [EnvCheckItem("环境", "ok", "暂无检测项")]
+
+    original_names = [it.name for it in items]
+
+    try:
+        for item in items:
+            # --- FFmpeg: 下载独立 exe ---
+            if item.name == "FFmpeg" and item.status == "warning":
+                try:
+                    from quill.ffmpeg_setup import download_ffmpeg
+                    exe = download_ffmpeg()
+                    if exe:
+                        item.status = "ok"
+                        item.detail = "已自动下载"
+                    else:
+                        item.detail = "下载失败，可手动下载 ffmpeg.exe 并放入 PATH"
+                except Exception as e:
+                    item.detail = f"下载失败（{e}），可手动安装 FFmpeg"
+
+            # --- yt-dlp: 下载独立 exe ---
+            elif item.name == "yt-dlp" and item.status in ("error", "warning"):
+                try:
+                    from quill.ffmpeg_setup import download_ytdlp
+                    exe = download_ytdlp()
+                    if exe:
+                        item.status = "ok"
+                        item.detail = "已自动下载"
+                    else:
+                        item.detail = "下载失败，可手动下载 yt-dlp.exe"
+                except Exception as e:
+                    item.detail = f"下载失败（{e}），可手动下载 yt-dlp.exe"
+
+            # --- Whisper: 模型缺失无法自动修复，仅提示 ---
+            elif item.name.startswith("Whisper") and item.status in ("error", "warning"):
+                item.detail = "内置模型缺失，无法在线修复；请从发布包恢复 tools/models/faster-whisper-small-int8"
+
+    except Exception:
+        # Top-level safety net: never swallow / truncate the items list.
+        pass
+
+    # --- Exit invariant: same count, same names as we started with ---
+    if len(items) != len(original_names):
+        safe: list[EnvCheckItem] = []
+        for n in original_names:
+            try:
+                match = next(i for i in items if getattr(i, "name", None) == n)
+                safe.append(match)
+            except StopIteration:
+                safe.append(EnvCheckItem(n, "warning", "状态丢失，已恢复"))
+        items = safe
+    return items
+
+
+# ---------------------------------------------------------------------------
+# Legacy standalone dialog (not used in startup flow; kept for API compat)
+# ---------------------------------------------------------------------------
+
+def show_env_check_dialog() -> bool:
+    """Show the environment check dialog. Returns True if all checks pass."""
+    from PyQt6.QtCore import Qt
+    from PyQt6.QtWidgets import (
+        QDialog, QVBoxLayout, QLabel, QPushButton,
+        QHBoxLayout, QFrame,
+    )
+    from PyQt6.QtGui import QGuiApplication
+
+    items = check_environment()
+    has_errors = any(i.status == "error" for i in items)
+    has_warnings = any(i.status == "warning" for i in items)
+    if has_errors or has_warnings:
+        items = auto_fix(items)
+        has_errors = any(i.status == "error" for i in items)
+
+    dialog = QDialog()
+    dialog.setWindowTitle("Quill - Environment Check")
+    dialog.setFixedSize(480, 400)
+    dialog.setWindowFlags(Qt.WindowType.FramelessWindowHint | Qt.WindowType.Dialog)
+    dialog.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
+
+    container = QFrame()
+    container.setStyleSheet("""
+        QFrame {
+            background: #1a1a2e;
+            border-radius: 16px;
+            border: 1px solid #2a2a4e;
+        }
+    """)
+    layout = QVBoxLayout(dialog)
+    layout.setContentsMargins(0, 0, 0, 0)
+    layout.addWidget(container)
+    inner = QVBoxLayout(container)
+    inner.setContentsMargins(32, 28, 32, 28)
+    inner.setSpacing(10)
+
+    title = QLabel("Quill")
+    title.setStyleSheet("color: #DF6F2A; font-size: 28px; font-weight: bold; background: transparent; border: none;")
+    title.setAlignment(Qt.AlignmentFlag.AlignCenter)
+    inner.addWidget(title)
+    subtitle = QLabel("Environment Check")
+    subtitle.setStyleSheet("color: #888; font-size: 13px; background: transparent; border: none;")
+    subtitle.setAlignment(Qt.AlignmentFlag.AlignCenter)
+    inner.addWidget(subtitle)
+    inner.addSpacing(6)
+
+    icons = {"ok": "✓", "warning": "⚠", "error": "✗"}
+    colors = {"ok": "#4CAF50", "warning": "#FF9800", "error": "#F44336", "checking": "#888"}
+    for it in items:
+        row = QFrame()
+        row.setStyleSheet(f"QFrame {{ background: {colors.get(it.status, '#888')}15; border-radius: 10px; border: none; }}")
+        hl = QHBoxLayout(row)
+        hl.setContentsMargins(12, 10, 12, 10)
+        icon = QLabel(icons.get(it.status, "○"))
+        icon.setStyleSheet(
+            f"color: {colors.get(it.status, '#888')}; font-size: 16px; font-weight: bold; "
+            f"background: white; border-radius: 12px; border: 1.5px solid {colors.get(it.status, '#888')};"
+        )
+        icon.setFixedSize(24, 24)
+        icon.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        hl.addWidget(icon)
+        name_lbl = QLabel(it.name)
+        name_lbl.setStyleSheet("color: #ddd; font-size: 14px; background: transparent; border: none;")
+        hl.addWidget(name_lbl)
+        hl.addStretch()
+        if it.detail:
+            detail_lbl = QLabel(it.detail)
+            detail_lbl.setStyleSheet("color: #888; font-size: 12px; background: transparent; border: none;")
+            hl.addWidget(detail_lbl)
+        inner.addWidget(row)
+
+    inner.addStretch()
+    btn = QPushButton("Continue")
+    btn.setStyleSheet("""
+        QPushButton {
+            background: #DF6F2A; color: white; border: none; border-radius: 8px;
+            padding: 10px 24px; font-size: 14px; font-weight: bold;
+        }
+        QPushButton:hover { background: #E88040; }
+    """)
+    btn.clicked.connect(dialog.accept)
+    inner.addWidget(btn)
+
+    screen = QGuiApplication.primaryScreen().geometry()
+    dialog.move((screen.width() - dialog.width()) // 2, (screen.height() - dialog.height()) // 2)
+    dialog.exec()
+    return not has_errors

@@ -1,1 +1,310 @@
-aW1wb3J0IHsgdXNlU3RhdGUsIHVzZVJlZiwgdXNlRWZmZWN0LCB0eXBlIFJlYWN0Tm9kZSB9IGZyb20gJ3JlYWN0JwppbXBvcnQgUXVpbGxJY29uIGZyb20gJy4vUXVpbGxJY29uJwoKZXhwb3J0IHR5cGUgUGFnZUlkID0KICB8ICdob21lJwogIHwgJ2V4dHJhY3QnCiAgfCAnbm90ZXMnCiAgfCAnbm90ZXMtbGlzdCcKICB8ICdub3Rlcy10cmFzaCcKICB8ICdncmFwaCcKICB8ICdoaXN0b3J5JwogIHwgJ3NldHRpbmdzJwogIHwgJ3NldHRpbmdzLWdlbmVyYWwnCiAgfCAnc2V0dGluZ3MtYWknCiAgfCAnc2V0dGluZ3Mtc3BlZWNoJwogIHwgJ3NldHRpbmdzLWV4dHJhY3Rpb24nCiAgfCAnc2V0dGluZ3MtZGlzcGxheScKICB8ICdhYm91dCcKCmludGVyZmFjZSBOYXZJdGVtIHsKICBpZDogUGFnZUlkCiAgbGFiZWw6IHN0cmluZwogIGljb246IFJlYWN0Tm9kZSB8ICgoYWN0aXZlOiBib29sZWFuKSA9PiBSZWFjdE5vZGUpCiAgY2hpbGRyZW4/OiB7IGlkOiBQYWdlSWQ7IGxhYmVsOiBzdHJpbmcgfVtdCn0KCi8vIFNWRyBpY29uIGNvbXBvbmVudHMKY29uc3QgSG9tZUljb24gPSAoKSA9PiAoCiAgPHN2ZyB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZVdpZHRoPSIyIiBzdHJva2VMaW5lY2FwPSJyb3VuZCIgc3Ryb2tlTGluZWpvaW49InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik0zIDlsOS03IDkgN3YxMWEyIDIgMCAwMS0yIDJINWEyIDIgMCAwMS0yLTJ6IiAvPgogICAgPHBvbHlsaW5lIHBvaW50cz0iOSAyMiA5IDEyIDE1IDEyIDE1IDIyIiAvPgogIDwvc3ZnPgopCgpjb25zdCBFeHRyYWN0SWNvbiA9ICgpID0+ICgKICA8c3ZnIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlV2lkdGg9IjIiIHN0cm9rZUxpbmVjYXA9InJvdW5kIiBzdHJva2VMaW5lam9pbj0icm91bmQiPgogICAgPHBhdGggZD0iTTIxIDE1djRhMiAyIDAgMDEtMiAySDVhMiAyIDAgMDEtMi0ydi00IiAvPgogICAgPHBvbHlsaW5lIHBvaW50cz0iNyAxMCAxMiAxNSAxNyAxMCIgLz4KICAgIDxsaW5lIHgxPSIxMiIgeTE9IjE1IiB4Mj0iMTIiIHkyPSIzIiAvPgogIDwvc3ZnPgopCgpjb25zdCBOb3Rlc0ljb24gPSAoKSA9PiAoCiAgPHN2ZyB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZVdpZHRoPSIyIiBzdHJva2VMaW5lY2FwPSJyb3VuZCIgc3Ryb2tlTGluZWpvaW49InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik0xNCAySDZhMiAyIDAgMDAtMiAydjE2YTIgMiAwIDAwMiAyaDEyYTIgMiAwIDAwMi0yVjh6IiAvPgogICAgPHBvbHlsaW5lIHBvaW50cz0iMTQgMiAxNCA4IDIwIDgiIC8+CiAgICA8bGluZSB4MT0iMTYiIHkxPSIxMyIgeDI9IjgiIHkyPSIxMyIgLz4KICAgIDxsaW5lIHgxPSIxNiIgeTE9IjE3IiB4Mj0iOCIgeTI9IjE3IiAvPgogICAgPHBvbHlsaW5lIHBvaW50cz0iMTAgOSA5IDkgOCA5IiAvPgogIDwvc3ZnPgopCgpjb25zdCBHcmFwaEljb24gPSAoKSA9PiAoCiAgPHN2ZyB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZVdpZHRoPSIyIiBzdHJva2VMaW5lY2FwPSJyb3VuZCIgc3Ryb2tlTGluZWpvaW49InJvdW5kIj4KICAgIDxjaXJjbGUgY3g9IjE4IiBjeT0iNSIgcj0iMyIgLz4KICAgIDxjaXJjbGUgY3g9IjYiIGN5PSIxMiIgcj0iMyIgLz4KICAgIDxjaXJjbGUgY3g9IjE4IiBjeT0iMTkiIHI9IjMiIC8+CiAgICA8bGluZSB4MT0iOC41OSIgeTE9IjEzLjUxIiB4Mj0iMTUuNDIiIHkyPSIxNy40OSIgLz4KICAgIDxsaW5lIHgxPSIxNS40MSIgeTE9IjYuNTEiIHgyPSI4LjU5IiB5Mj0iMTAuNDkiIC8+CiAgPC9zdmc+CikKCmNvbnN0IEhpc3RvcnlJY29uID0gKCkgPT4gKAogIDxzdmcgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2VXaWR0aD0iMiIgc3Ryb2tlTGluZWNhcD0icm91bmQiIHN0cm9rZUxpbmVqb2luPSJyb3VuZCI+CiAgICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIgLz4KICAgIDxwb2x5bGluZSBwb2ludHM9IjEyIDYgMTIgMTIgMTYgMTQiIC8+CiAgPC9zdmc+CikKCmNvbnN0IFNldHRpbmdzSWNvbiA9ICgpID0+ICgKICA8c3ZnIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlV2lkdGg9IjIiIHN0cm9rZUxpbmVjYXA9InJvdW5kIiBzdHJva2VMaW5lam9pbj0icm91bmQiPgogICAgPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMyIgLz4KICAgIDxwYXRoIGQ9Ik0xOS40IDE1YTEuNjUgMS42NSAwIDAwLjMzIDEuODJsLjA2LjA2YTIgMiAwIDAxLTIuODMgMi44M2wtLjA2LS4wNmExLjY1IDEuNjUgMCAwMC0xLjgyLS4zMyAxLjY1IDEuNjUgMCAwMC0xIDEuNTFWMjFhMiAyIDAgMDEtNCAwdi0uMDlBMS42NSAxLjY1IDAgMDA5IDE5LjRhMS42NSAxLjY1IDAgMDAtMS44Mi4zM2wtLjA2LjA2YTIgMiAwIDAxLTIuODMtMi44M2wuMDYtLjA2YTEuNjUgMS42NSAwIDAwLjMzLTEuODIgMS42NSAxLjY1IDAgMDAtMS41MS0xSDNhMiAyIDAgMDEwLTRoLjA5QTEuNjUgMS42NSAwIDAwNC42IDlhMS42NSAxLjY1IDAgMDAtLjMzLTEuODJsLS4wNi0uMDZhMiAyIDAgMDEyLjgzLTIuODNsLjA2LjA2YTEuNjUgMS42NSAwIDAwMS44Mi4zM0g5YTEuNjUgMS42NSAwIDAwMS0xLjUxVjNhMiAyIDAgMDE0IDB2LjA5YTEuNjUgMS42NSAwIDAwMSAxLjUxIDEuNjUgMS42NSAwIDAwMS44Mi0uMzNsLjA2LS4wNmEyIDIgMCAwMTIuODMgMi44M2wtLjA2LjA2YTEuNjUgMS42NSAwIDAwLS4zMyAxLjgyVjlhMS42NSAxLjY1IDAgMDAxLjUxIDFIMjFhMiAyIDAgMDEwIDRoLS4wOWExLjY1IDEuNjUgMCAwMC0xLjUxIDF6IiAvPgogIDwvc3ZnPgopCgpjb25zdCBOQVZfSVRFTVM6IE5hdkl0ZW1bXSA9IFsKICB7IGlkOiAnaG9tZScsIGxhYmVsOiAn6aaW6aG1JywgaWNvbjogPEhvbWVJY29uIC8+IH0sCiAgeyBpZDogJ2V4dHJhY3QnLCBsYWJlbDogJ+aRmOW9lScsIGljb246IDxFeHRyYWN0SWNvbiAvPiB9LAogIHsgaWQ6ICdub3RlcycsIGxhYmVsOiAn56yU6K6w5bqTJywgaWNvbjogPE5vdGVzSWNvbiAvPiwgY2hpbGRyZW46IFsKICAgIHsgaWQ6ICdub3Rlcy1saXN0JywgbGFiZWw6ICflhajpg6jnrJTorrAnIH0sCiAgICB7IGlkOiAnbm90ZXMtdHJhc2gnLCBsYWJlbDogJ+WbnuaUtuermScgfSwKICBdfSwKICB7IGlkOiAnZ3JhcGgnLCBsYWJlbDogJ+WbvuiwsScsIGljb246IDxHcmFwaEljb24gLz4gfSwKICB7IGlkOiAnaGlzdG9yeScsIGxhYmVsOiAn5Y6G5Y+yJywgaWNvbjogPEhpc3RvcnlJY29uIC8+IH0sCiAgeyBpZDogJ3NldHRpbmdzJywgbGFiZWw6ICforr7nva4nLCBpY29uOiA8U2V0dGluZ3NJY29uIC8+LCBjaGlsZHJlbjogWwogICAgeyBpZDogJ3NldHRpbmdzLWdlbmVyYWwnLCBsYWJlbDogJ+mAmueUqCcgfSwKICAgIHsgaWQ6ICdzZXR0aW5ncy1haScsIGxhYmVsOiAnQUkg5L6b5bqU5ZWGJyB9LAogICAgeyBpZDogJ3NldHRpbmdzLXNwZWVjaCcsIGxhYmVsOiAn6K+t6Z+z6K+G5YirJyB9LAogICAgeyBpZDogJ3NldHRpbmdzLWV4dHJhY3Rpb24nLCBsYWJlbDogJ+aPkOWPluWPguaVsCcgfSwKICAgIHsgaWQ6ICdzZXR0aW5ncy1kaXNwbGF5JywgbGFiZWw6ICfmmL7npLonIH0sCiAgXX0sCiAgeyBpZDogJ2Fib3V0JywgbGFiZWw6ICflhbPkuo4nLCBpY29uOiAoYWN0aXZlOiBib29sZWFuKSA9PiAoCiAgICA8UXVpbGxJY29uIHNpemU9ezE4fSBjb2xvcj17YWN0aXZlID8gJyNERjZGMkEnIDogJyM2NjY2NjYnfSAvPgogICl9LApdCgppbnRlcmZhY2UgUHJvcHMgewogIGN1cnJlbnQ6IFBhZ2VJZAogIG9uQ2hhbmdlOiAocGFnZTogUGFnZUlkKSA9PiB2b2lkCn0KCmNvbnN0IENPTExBUFNFRF9XSURUSCA9IDU2CmNvbnN0IEVYUEFOREVEX1dJRFRIID0gMjA4CmNvbnN0IEhPVkVSX0RFTEFZX01TID0gMTIwCmNvbnN0IExFQVZFX0RFTEFZX01TID0gMTgwCgpleHBvcnQgZGVmYXVsdCBmdW5jdGlvbiBTaWRlYmFyKHsgY3VycmVudCwgb25DaGFuZ2UgfTogUHJvcHMpIHsKICBjb25zdCBbcGlubmVkR3JvdXAsIHNldFBpbm5lZEdyb3VwXSA9IHVzZVN0YXRlPHN0cmluZyB8IG51bGw+KG51bGwpCiAgY29uc3QgW2hvdmVyZWRHcm91cCwgc2V0SG92ZXJlZEdyb3VwXSA9IHVzZVN0YXRlPHN0cmluZyB8IG51bGw+KG51bGwpCiAgY29uc3QgW3NpZGViYXJIb3ZlcmVkLCBzZXRTaWRlYmFySG92ZXJlZF0gPSB1c2VTdGF0ZShmYWxzZSkKCiAgY29uc3QgZW50ZXJUaW1lciA9IHVzZVJlZjxSZXR1cm5UeXBlPHR5cGVvZiBzZXRUaW1lb3V0PiB8IG51bGw+KG51bGwpCiAgY29uc3QgbGVhdmVUaW1lciA9IHVzZVJlZjxSZXR1cm5UeXBlPHR5cGVvZiBzZXRUaW1lb3V0PiB8IG51bGw+KG51bGwpCgogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICByZXR1cm4gKCkgPT4gewogICAgICBpZiAoZW50ZXJUaW1lci5jdXJyZW50KSBjbGVhclRpbWVvdXQoZW50ZXJUaW1lci5jdXJyZW50KQogICAgICBpZiAobGVhdmVUaW1lci5jdXJyZW50KSBjbGVhclRpbWVvdXQobGVhdmVUaW1lci5jdXJyZW50KQogICAgfQogIH0sIFtdKQoKICBjb25zdCBvblNpZGViYXJFbnRlciA9ICgpID0+IHsKICAgIGlmIChsZWF2ZVRpbWVyLmN1cnJlbnQpIHsgY2xlYXJUaW1lb3V0KGxlYXZlVGltZXIuY3VycmVudCk7IGxlYXZlVGltZXIuY3VycmVudCA9IG51bGwgfQogICAgaWYgKGVudGVyVGltZXIuY3VycmVudCkgcmV0dXJuCiAgICBlbnRlclRpbWVyLmN1cnJlbnQgPSBzZXRUaW1lb3V0KCgpID0+IHsKICAgICAgc2V0U2lkZWJhckhvdmVyZWQodHJ1ZSkKICAgICAgZW50ZXJUaW1lci5jdXJyZW50ID0gbnVsbAogICAgfSwgSE9WRVJfREVMQVlfTVMpCiAgfQoKICBjb25zdCBvblNpZGViYXJMZWF2ZSA9ICgpID0+IHsKICAgIGlmIChlbnRlclRpbWVyLmN1cnJlbnQpIHsgY2xlYXJUaW1lb3V0KGVudGVyVGltZXIuY3VycmVudCk7IGVudGVyVGltZXIuY3VycmVudCA9IG51bGwgfQogICAgaWYgKGxlYXZlVGltZXIuY3VycmVudCkgcmV0dXJuCiAgICBsZWF2ZVRpbWVyLmN1cnJlbnQgPSBzZXRUaW1lb3V0KCgpID0+IHsKICAgICAgc2V0U2lkZWJhckhvdmVyZWQoZmFsc2UpCiAgICAgIHNldEhvdmVyZWRHcm91cChudWxsKQogICAgICBsZWF2ZVRpbWVyLmN1cnJlbnQgPSBudWxsCiAgICB9LCBMRUFWRV9ERUxBWV9NUykKICB9CgogIGNvbnN0IGlzQWN0aXZlID0gKGlkOiBQYWdlSWQpID0+IHsKICAgIGlmIChjdXJyZW50ID09PSBpZCkgcmV0dXJuIHRydWUKICAgIGlmIChpZCA9PT0gJ25vdGVzJyAmJiAoY3VycmVudCA9PT0gJ25vdGVzLWxpc3QnIHx8IGN1cnJlbnQgPT09ICdub3Rlcy10cmFzaCcpKSByZXR1cm4gdHJ1ZQogICAgaWYgKGlkID09PSAnc2V0dGluZ3MnICYmIGN1cnJlbnQuc3RhcnRzV2l0aCgnc2V0dGluZ3MtJykpIHJldHVybiB0cnVlCiAgICByZXR1cm4gZmFsc2UKICB9CgogIGNvbnN0IGFjdGl2ZUdyb3VwSWQgPSAoKCkgPT4gewogICAgaWYgKGN1cnJlbnQgPT09ICdub3Rlcy1saXN0JyB8fCBjdXJyZW50ID09PSAnbm90ZXMtdHJhc2gnKSByZXR1cm4gJ25vdGVzJwogICAgaWYgKGN1cnJlbnQuc3RhcnRzV2l0aCgnc2V0dGluZ3MtJykpIHJldHVybiAnc2V0dGluZ3MnCiAgICByZXR1cm4gbnVsbAogIH0pKCkKCiAgY29uc3Qgc2hvd0Z1bGxMYWJlbHMgPSBzaWRlYmFySG92ZXJlZAoKICBjb25zdCBncm91cEV4cGFuZGVkID0gKGdyb3VwSWQ6IHN0cmluZyk6IGJvb2xlYW4gPT4gewogICAgaWYgKHNob3dGdWxsTGFiZWxzICYmIHBpbm5lZEdyb3VwID09PSBncm91cElkKSByZXR1cm4gdHJ1ZQogICAgaWYgKHNob3dGdWxsTGFiZWxzICYmIGhvdmVyZWRHcm91cCA9PT0gZ3JvdXBJZCkgcmV0dXJuIHRydWUKICAgIGlmIChhY3RpdmVHcm91cElkID09PSBncm91cElkKSByZXR1cm4gdHJ1ZQogICAgcmV0dXJuIGZhbHNlCiAgfQoKICBjb25zdCB0b2dnbGVQaW5uZWQgPSAoZ3JvdXBJZDogc3RyaW5nKSA9PiB7CiAgICBzZXRQaW5uZWRHcm91cChwcmV2ID0+IHByZXYgPT09IGdyb3VwSWQgPyBudWxsIDogZ3JvdXBJZCkKICB9CgogIGNvbnN0IG9uQ2hpbGRDbGlja2VkID0gKHBhcmVudElkOiBzdHJpbmcsIGNoaWxkSWQ6IFBhZ2VJZCkgPT4gewogICAgc2V0UGlubmVkR3JvdXAocGFyZW50SWQpCiAgICBvbkNoYW5nZShjaGlsZElkKQogIH0KCiAgY29uc3Qgb3V0ZXJXaWR0aCA9IHNob3dGdWxsTGFiZWxzID8gRVhQQU5ERURfV0lEVEggOiBDT0xMQVBTRURfV0lEVEgKCiAgcmV0dXJuICgKICAgIDxuYXYKICAgICAgb25Nb3VzZUVudGVyPXtvblNpZGViYXJFbnRlcn0KICAgICAgb25Nb3VzZUxlYXZlPXtvblNpZGViYXJMZWF2ZX0KICAgICAgc3R5bGU9e3sgd2lkdGg6IG91dGVyV2lkdGggfX0KICAgICAgY2xhc3NOYW1lPXtbCiAgICAgICAgJ3Nocmluay0wIGgtZnVsbCBiZy1zdXJmYWNlIGJvcmRlci1yIGJvcmRlci1ib3JkZXIgZmxleCBmbGV4LWNvbCBweS0yIHJlbGF0aXZlJywKICAgICAgICAndHJhbnNpdGlvbi1bd2lkdGhdIGR1cmF0aW9uLTIwMCBlYXNlLW91dCBvdmVyZmxvdy1oaWRkZW4nLAogICAgICAgIHNob3dGdWxsTGFiZWxzID8gJ3NoYWRvdy1bMnB4XzBfMTJweF9yZ2JhKDAsMCwwLDAuMDUpXSB6LTIwJyA6ICcnLAogICAgICBdLmpvaW4oJyAnKX0KICAgID4KICAgICAge05BVl9JVEVNUy5tYXAoKGl0ZW0pID0+IHsKICAgICAgICBjb25zdCBhY3RpdmUgPSBpc0FjdGl2ZShpdGVtLmlkKQogICAgICAgIGNvbnN0IGljb24gPSB0eXBlb2YgaXRlbS5pY29uID09PSAnZnVuY3Rpb24nID8gaXRlbS5pY29uKGFjdGl2ZSkgOiBpdGVtLmljb24KICAgICAgICBjb25zdCBpc0dyb3VwID0gISFpdGVtLmNoaWxkcmVuCiAgICAgICAgY29uc3QgZXhwYW5kZWQgPSBpc0dyb3VwID8gZ3JvdXBFeHBhbmRlZChpdGVtLmlkKSA6IGZhbHNlCgogICAgICAgIHJldHVybiAoCiAgICAgICAgICA8ZGl2CiAgICAgICAgICAgIGtleT17aXRlbS5pZH0KICAgICAgICAgICAgb25Nb3VzZUVudGVyPXsoKSA9PiB7CiAgICAgICAgICAgICAgaWYgKGlzR3JvdXAgJiYgc2hvd0Z1bGxMYWJlbHMpIHNldEhvdmVyZWRHcm91cChpdGVtLmlkKQogICAgICAgICAgICB9fQogICAgICAgICAgICBvbk1vdXNlTGVhdmU9eygpID0+IHsKICAgICAgICAgICAgICBpZiAoaXNHcm91cCAmJiBob3ZlcmVkR3JvdXAgPT09IGl0ZW0uaWQpIHNldEhvdmVyZWRHcm91cChudWxsKQogICAgICAgICAgICB9fQogICAgICAgICAgPgogICAgICAgICAgICA8YnV0dG9uCiAgICAgICAgICAgICAgb25DbGljaz17KCkgPT4gewogICAgICAgICAgICAgICAgaWYgKCFpc0dyb3VwKSB7CiAgICAgICAgICAgICAgICAgIG9uQ2hhbmdlKGl0ZW0uaWQpCiAgICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIGlmICghc2hvd0Z1bGxMYWJlbHMpIHsKICAgICAgICAgICAgICAgICAgb25DaGlsZENsaWNrZWQoaXRlbS5pZCwgaXRlbS5jaGlsZHJlbiFbMF0uaWQpCiAgICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIGNvbnN0IHdhc1Bpbm5lZCA9IHBpbm5lZEdyb3VwID09PSBpdGVtLmlkCiAgICAgICAgICAgICAgICBpZiAoIXdhc1Bpbm5lZCkgewogICAgICAgICAgICAgICAgICB0b2dnbGVQaW5uZWQoaXRlbS5pZCkKICAgICAgICAgICAgICAgICAgb25DaGFuZ2UoaXRlbS5jaGlsZHJlbiFbMF0uaWQpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICB0b2dnbGVQaW5uZWQoaXRlbS5pZCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICB9fQogICAgICAgICAgICAgIHRpdGxlPXtzaG93RnVsbExhYmVscyA/IHVuZGVmaW5lZCA6IGl0ZW0ubGFiZWx9CiAgICAgICAgICAgICAgY2xhc3NOYW1lPXtbCiAgICAgICAgICAgICAgICAndy1mdWxsIGZsZXggaXRlbXMtY2VudGVyIGdhcC0zIHB4LTMgcHktMiB0ZXh0LXNtIHRyYW5zaXRpb24tY29sb3JzIHJlbGF0aXZlJywKICAgICAgICAgICAgICAgIGFjdGl2ZQogICAgICAgICAgICAgICAgICA/ICdiZy1wcmltYXJ5LWxpZ2h0IHRleHQtcHJpbWFyeS1ob3ZlciBmb250LW1lZGl1bScKICAgICAgICAgICAgICAgICAgOiAndGV4dC10ZXh0LXNlY29uZGFyeSBob3ZlcjpiZy1zdXJmYWNlLXRlcnRpYXJ5IGhvdmVyOnRleHQtdGV4dCcsCiAgICAgICAgICAgICAgXS5qb2luKCcgJyl9CiAgICAgICAgICAgID4KICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9InctNSBoLTUgZmxleCBpdGVtcy1jZW50ZXIganVzdGlmeS1jZW50ZXIgc2hyaW5rLTAiPgogICAgICAgICAgICAgICAge2ljb259CiAgICAgICAgICAgICAgPC9zcGFuPgogICAgICAgICAgICAgIDxzcGFuCiAgICAgICAgICAgICAgICBjbGFzc05hbWU9e1sKICAgICAgICAgICAgICAgICAgJ2ZsZXgtMSB0ZXh0LWxlZnQgd2hpdGVzcGFjZS1ub3dyYXAgdHJhbnNpdGlvbi1hbGwgZHVyYXRpb24tMTUwIGVhc2Utb3V0JywKICAgICAgICAgICAgICAgICAgc2hvd0Z1bGxMYWJlbHMKICAgICAgICAgICAgICAgICAgICA/ICdvcGFjaXR5LTEwMCB3LWF1dG8gb3ZlcmZsb3ctdmlzaWJsZScKICAgICAgICAgICAgICAgICAgICA6ICdvcGFjaXR5LTAgdy0wIG92ZXJmbG93LWhpZGRlbicsCiAgICAgICAgICAgICAgICBdLmpvaW4oJyAnKX0KICAgICAgICAgICAgICA+CiAgICAgICAgICAgICAgICB7aXRlbS5sYWJlbH0KICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgICAge2l0ZW0uY2hpbGRyZW4gJiYgc2hvd0Z1bGxMYWJlbHMgJiYgKAogICAgICAgICAgICAgICAgPHNwYW4KICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPXtbCiAgICAgICAgICAgICAgICAgICAgJ3RleHQteHMgc2hyaW5rLTAgdHJhbnNpdGlvbi10cmFuc2Zvcm0nLAogICAgICAgICAgICAgICAgICAgIGV4cGFuZGVkID8gJ3JvdGF0ZS05MCcgOiAnJywKICAgICAgICAgICAgICAgICAgXS5qb2luKCcgJyl9CiAgICAgICAgICAgICAgICA+CiAgICAgICAgICAgICAgICAgIOKWtgogICAgICAgICAgICAgICAgPC9zcGFuPgogICAgICAgICAgICAgICl9CiAgICAgICAgICAgIDwvYnV0dG9uPgoKICAgICAgICAgICAge2l0ZW0uY2hpbGRyZW4gJiYgKAogICAgICAgICAgICAgIDxkaXYKICAgICAgICAgICAgICAgIG9uTW91c2VFbnRlcj17KCkgPT4gewogICAgICAgICAgICAgICAgICBpZiAoc2hvd0Z1bGxMYWJlbHMpIHNldEhvdmVyZWRHcm91cChpdGVtLmlkKQogICAgICAgICAgICAgICAgfX0KICAgICAgICAgICAgICAgIG9uTW91c2VMZWF2ZT17KCkgPT4gewogICAgICAgICAgICAgICAgICBpZiAoaG92ZXJlZEdyb3VwID09PSBpdGVtLmlkCiAgICAgICAgICAgICAgICAgICAgICAmJiBwaW5uZWRHcm91cCAhPT0gaXRlbS5pZAogICAgICAgICAgICAgICAgICAgICAgJiYgYWN0aXZlR3JvdXBJZCAhPT0gaXRlbS5pZCkgewogICAgICAgICAgICAgICAgICAgIHNldEhvdmVyZWRHcm91cChudWxsKQogICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9fQogICAgICAgICAgICAgICAgY2xhc3NOYW1lPXtbCiAgICAgICAgICAgICAgICAgICdvdmVyZmxvdy1oaWRkZW4gdHJhbnNpdGlvbi1bbWF4LWhlaWdodCxvcGFjaXR5LHBhZGRpbmddIGR1cmF0aW9uLTIwMCBlYXNlLW91dCcsCiAgICAgICAgICAgICAgICAgIGV4cGFuZGVkCiAgICAgICAgICAgICAgICAgICAgPyAnbWF4LWgtWzQ4MHB4XSBvcGFjaXR5LTEwMCBweS0xIGJnLXN1cmZhY2Utc2Vjb25kYXJ5JwogICAgICAgICAgICAgICAgICAgIDogJ21heC1oLTAgb3BhY2l0eS0wIHB5LTAgYmctc3VyZmFjZScsCiAgICAgICAgICAgICAgICBdLmpvaW4oJyAnKX0KICAgICAgICAgICAgICA+CiAgICAgICAgICAgICAgICB7aXRlbS5jaGlsZHJlbi5tYXAoKGNoaWxkKSA9PiAoCiAgICAgICAgICAgICAgICAgIDxidXR0b24KICAgICAgICAgICAgICAgICAgICBrZXk9e2NoaWxkLmlkfQogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IG9uQ2hpbGRDbGlja2VkKGl0ZW0uaWQsIGNoaWxkLmlkKX0KICAgICAgICAgICAgICAgICAgICB0aXRsZT17c2hvd0Z1bGxMYWJlbHMgPyB1bmRlZmluZWQgOiBjaGlsZC5sYWJlbH0KICAgICAgICAgICAgICAgICAgICBjbGFzc05hbWU9e1sKICAgICAgICAgICAgICAgICAgICAgICd3LWZ1bGwgZmxleCBpdGVtcy1jZW50ZXIgZ2FwLTMgcHktMS41IHRleHQteHMgdHJhbnNpdGlvbi1jb2xvcnMnLAogICAgICAgICAgICAgICAgICAgICAgc2hvd0Z1bGxMYWJlbHMgPyAncGwtMTAgcHItMycgOiAncGwtMyBwci0zIGp1c3RpZnktc3RhcnQnLAogICAgICAgICAgICAgICAgICAgICAgY3VycmVudCA9PT0gY2hpbGQuaWQKICAgICAgICAgICAgICAgICAgICAgICAgPyAndGV4dC1wcmltYXJ5IGZvbnQtbWVkaXVtIGJnLXByaW1hcnktbGlnaHQnCiAgICAgICAgICAgICAgICAgICAgICAgIDogJ3RleHQtdGV4dC10ZXJ0aWFyeSBob3Zlcjp0ZXh0LXRleHQgaG92ZXI6Ymctc3VyZmFjZS10ZXJ0aWFyeScsCiAgICAgICAgICAgICAgICAgICAgXS5qb2luKCcgJyl9CiAgICAgICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgICAgICB7c2hvd0Z1bGxMYWJlbHMgPyAoCiAgICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9ImZsZXgtMSB0ZXh0LWxlZnQgdHJ1bmNhdGUiPntjaGlsZC5sYWJlbH08L3NwYW4+CiAgICAgICAgICAgICAgICAgICAgKSA6ICgKICAgICAgICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0idy01IGZsZXggaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIj4KICAgICAgICAgICAgICAgICAgICAgICAgPHNwYW4KICAgICAgICAgICAgICAgICAgICAgICAgICBjbGFzc05hbWU9e1sKICAgICAgICAgICAgICAgICAgICAgICAgICAgICdibG9jayBoLVszcHhdIHJvdW5kZWQtZnVsbCB0cmFuc2l0aW9uLWFsbCBkdXJhdGlvbi0yMDAnLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY3VycmVudCA9PT0gY2hpbGQuaWQKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPyAndy00IGJnLXByaW1hcnknCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDogJ3ctMiBiZy1ib3JkZXIgaG92ZXI6YmctdGV4dC10ZXJ0aWFyeScsCiAgICAgICAgICAgICAgICAgICAgICAgICAgXS5qb2luKCcgJyl9CiAgICAgICAgICAgICAgICAgICAgICAgIC8+CiAgICAgICAgICAgICAgICAgICAgICA8L3NwYW4+CiAgICAgICAgICAgICAgICAgICAgKX0KICAgICAgICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICAgICAgICApKX0KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgKX0KICAgICAgICAgIDwvZGl2PgogICAgICAgICkKICAgICAgfSl9CiAgICA8L25hdj4KICApCn0K
+import { useState, useRef, useEffect, type ReactNode } from 'react'
+import QuillIcon from './QuillIcon'
+
+export type PageId =
+  | 'home'
+  | 'extract'
+  | 'notes'
+  | 'notes-list'
+  | 'notes-trash'
+  | 'graph'
+  | 'history'
+  | 'settings'
+  | 'settings-general'
+  | 'settings-ai'
+  | 'settings-speech'
+  | 'settings-extraction'
+  | 'settings-display'
+  | 'about'
+
+interface NavItem {
+  id: PageId
+  label: string
+  icon: ReactNode | ((active: boolean) => ReactNode)
+  children?: { id: PageId; label: string }[]
+}
+
+// SVG icon components
+const HomeIcon = () => (
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
+    <polyline points="9 22 9 12 15 12 15 22" />
+  </svg>
+)
+
+const ExtractIcon = () => (
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4" />
+    <polyline points="7 10 12 15 17 10" />
+    <line x1="12" y1="15" x2="12" y2="3" />
+  </svg>
+)
+
+const NotesIcon = () => (
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" />
+    <polyline points="14 2 14 8 20 8" />
+    <line x1="16" y1="13" x2="8" y2="13" />
+    <line x1="16" y1="17" x2="8" y2="17" />
+    <polyline points="10 9 9 9 8 9" />
+  </svg>
+)
+
+const GraphIcon = () => (
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <circle cx="18" cy="5" r="3" />
+    <circle cx="6" cy="12" r="3" />
+    <circle cx="18" cy="19" r="3" />
+    <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+    <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+  </svg>
+)
+
+const HistoryIcon = () => (
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <circle cx="12" cy="12" r="10" />
+    <polyline points="12 6 12 12 16 14" />
+  </svg>
+)
+
+const SettingsIcon = () => (
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <circle cx="12" cy="12" r="3" />
+    <path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z" />
+  </svg>
+)
+
+const NAV_ITEMS: NavItem[] = [
+  { id: 'home', label: '首页', icon: <HomeIcon /> },
+  { id: 'extract', label: '摘录', icon: <ExtractIcon /> },
+  { id: 'notes', label: '笔记库', icon: <NotesIcon />, children: [
+    { id: 'notes-list', label: '全部笔记' },
+    { id: 'notes-trash', label: '回收站' },
+  ]},
+  { id: 'graph', label: '图谱', icon: <GraphIcon /> },
+  { id: 'history', label: '历史', icon: <HistoryIcon /> },
+  { id: 'settings', label: '设置', icon: <SettingsIcon />, children: [
+    { id: 'settings-general', label: '通用' },
+    { id: 'settings-ai', label: 'AI 供应商' },
+    { id: 'settings-speech', label: '语音识别' },
+    { id: 'settings-extraction', label: '提取参数' },
+    { id: 'settings-display', label: '显示' },
+  ]},
+  { id: 'about', label: '关于', icon: (active: boolean) => (
+    <QuillIcon size={18} color={active ? '#DF6F2A' : '#666666'} />
+  )},
+]
+
+interface Props {
+  current: PageId
+  onChange: (page: PageId) => void
+}
+
+const COLLAPSED_WIDTH = 56
+const EXPANDED_WIDTH = 208
+const HOVER_DELAY_MS = 120
+const LEAVE_DELAY_MS = 180
+
+export default function Sidebar({ current, onChange }: Props) {
+  const [pinnedGroup, setPinnedGroup] = useState<string | null>(null)
+  const [hoveredGroup, setHoveredGroup] = useState<string | null>(null)
+  const [sidebarHovered, setSidebarHovered] = useState(false)
+
+  const enterTimer = useRef<ReturnType<typeof setTimeout> | null>(null)
+  const leaveTimer = useRef<ReturnType<typeof setTimeout> | null>(null)
+
+  useEffect(() => {
+    return () => {
+      if (enterTimer.current) clearTimeout(enterTimer.current)
+      if (leaveTimer.current) clearTimeout(leaveTimer.current)
+    }
+  }, [])
+
+  const onSidebarEnter = () => {
+    if (leaveTimer.current) { clearTimeout(leaveTimer.current); leaveTimer.current = null }
+    if (enterTimer.current) return
+    enterTimer.current = setTimeout(() => {
+      setSidebarHovered(true)
+      enterTimer.current = null
+    }, HOVER_DELAY_MS)
+  }
+
+  const onSidebarLeave = () => {
+    if (enterTimer.current) { clearTimeout(enterTimer.current); enterTimer.current = null }
+    if (leaveTimer.current) return
+    leaveTimer.current = setTimeout(() => {
+      setSidebarHovered(false)
+      setHoveredGroup(null)
+      leaveTimer.current = null
+    }, LEAVE_DELAY_MS)
+  }
+
+  const isActive = (id: PageId) => {
+    if (current === id) return true
+    if (id === 'notes' && (current === 'notes-list' || current === 'notes-trash')) return true
+    if (id === 'settings' && current.startsWith('settings-')) return true
+    return false
+  }
+
+  const activeGroupId = (() => {
+    if (current === 'notes-list' || current === 'notes-trash') return 'notes'
+    if (current.startsWith('settings-')) return 'settings'
+    return null
+  })()
+
+  const showFullLabels = sidebarHovered
+
+  const groupExpanded = (groupId: string): boolean => {
+    if (showFullLabels && pinnedGroup === groupId) return true
+    if (showFullLabels && hoveredGroup === groupId) return true
+    if (activeGroupId === groupId) return true
+    return false
+  }
+
+  const togglePinned = (groupId: string) => {
+    setPinnedGroup(prev => prev === groupId ? null : groupId)
+  }
+
+  const onChildClicked = (parentId: string, childId: PageId) => {
+    setPinnedGroup(parentId)
+    onChange(childId)
+  }
+
+  const outerWidth = showFullLabels ? EXPANDED_WIDTH : COLLAPSED_WIDTH
+
+  return (
+    <nav
+      onMouseEnter={onSidebarEnter}
+      onMouseLeave={onSidebarLeave}
+      style={{ width: outerWidth }}
+      className={[
+        'shrink-0 h-full bg-surface border-r border-border flex flex-col py-2 relative',
+        'transition-[width] duration-200 ease-out overflow-hidden',
+        showFullLabels ? 'shadow-[2px_0_12px_rgba(0,0,0,0.05)] z-20' : '',
+      ].join(' ')}
+    >
+      {NAV_ITEMS.map((item) => {
+        const active = isActive(item.id)
+        const icon = typeof item.icon === 'function' ? item.icon(active) : item.icon
+        const isGroup = !!item.children
+        const expanded = isGroup ? groupExpanded(item.id) : false
+
+        return (
+          <div
+            key={item.id}
+            onMouseEnter={() => {
+              if (isGroup && showFullLabels) setHoveredGroup(item.id)
+            }}
+            onMouseLeave={() => {
+              if (isGroup && hoveredGroup === item.id) setHoveredGroup(null)
+            }}
+          >
+            <button
+              onClick={() => {
+                if (!isGroup) {
+                  onChange(item.id)
+                  return
+                }
+
+                if (!showFullLabels) {
+                  onChildClicked(item.id, item.children![0].id)
+                  return
+                }
+
+                const wasPinned = pinnedGroup === item.id
+                if (!wasPinned) {
+                  togglePinned(item.id)
+                  onChange(item.children![0].id)
+                } else {
+                  togglePinned(item.id)
+                }
+              }}
+              title={showFullLabels ? undefined : item.label}
+              className={[
+                'w-full flex items-center gap-3 px-3 py-2 text-sm transition-colors relative',
+                active
+                  ? 'bg-primary-light text-primary-hover font-medium'
+                  : 'text-text-secondary hover:bg-surface-tertiary hover:text-text',
+              ].join(' ')}
+            >
+              <span className="w-5 h-5 flex items-center justify-center shrink-0">
+                {icon}
+              </span>
+              <span
+                className={[
+                  'flex-1 text-left whitespace-nowrap transition-all duration-150 ease-out',
+                  showFullLabels
+                    ? 'opacity-100 w-auto overflow-visible'
+                    : 'opacity-0 w-0 overflow-hidden',
+                ].join(' ')}
+              >
+                {item.label}
+              </span>
+              {item.children && showFullLabels && (
+                <span
+                  className={[
+                    'text-xs shrink-0 transition-transform',
+                    expanded ? 'rotate-90' : '',
+                  ].join(' ')}
+                >
+                  ▶
+                </span>
+              )}
+            </button>
+
+            {item.children && (
+              <div
+                onMouseEnter={() => {
+                  if (showFullLabels) setHoveredGroup(item.id)
+                }}
+                onMouseLeave={() => {
+                  if (hoveredGroup === item.id
+                      && pinnedGroup !== item.id
+                      && activeGroupId !== item.id) {
+                    setHoveredGroup(null)
+                  }
+                }}
+                className={[
+                  'overflow-hidden transition-[max-height,opacity,padding] duration-200 ease-out',
+                  expanded
+                    ? 'max-h-[480px] opacity-100 py-1 bg-surface-secondary'
+                    : 'max-h-0 opacity-0 py-0 bg-surface',
+                ].join(' ')}
+              >
+                {item.children.map((child) => (
+                  <button
+                    key={child.id}
+                    onClick={() => onChildClicked(item.id, child.id)}
+                    title={showFullLabels ? undefined : child.label}
+                    className={[
+                      'w-full flex items-center gap-3 py-1.5 text-xs transition-colors',
+                      showFullLabels ? 'pl-10 pr-3' : 'pl-3 pr-3 justify-start',
+                      current === child.id
+                        ? 'text-primary font-medium bg-primary-light'
+                        : 'text-text-tertiary hover:text-text hover:bg-surface-tertiary',
+                    ].join(' ')}
+                  >
+                    {showFullLabels ? (
+                      <span className="flex-1 text-left truncate">{child.label}</span>
+                    ) : (
+                      <span className="w-5 flex items-center justify-center">
+                        <span
+                          className={[
+                            'block h-[3px] rounded-full transition-all duration-200',
+                            current === child.id
+                              ? 'w-4 bg-primary'
+                              : 'w-2 bg-border hover:bg-text-tertiary',
+                          ].join(' ')}
+                        />
+                      </span>
+                    )}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+        )
+      })}
+    </nav>
+  )
+}

@@ -1,1 +1,507 @@
-aW1wb3J0IHsgdXNlU3RhdGUsIHVzZUVmZmVjdCwgdXNlUmVmLCB1c2VNZW1vLCB1c2VDYWxsYmFjayB9IGZyb20gJ3JlYWN0JwppbXBvcnQgeyBjYWxsLCBjYWxsVm9pZCB9IGZyb20gJy4uL2hvb2tzL3VzZUJhY2tlbmQnCmltcG9ydCB0eXBlIHsgR3JhcGhEYXRhLCBHcmFwaE5vZGUsIEdyYXBoRWRnZSB9IGZyb20gJy4uL3R5cGVzJwoKaW50ZXJmYWNlIFNpbU5vZGUgZXh0ZW5kcyBHcmFwaE5vZGUgewogIHg6IG51bWJlcgogIHk6IG51bWJlcgogIHZ4OiBudW1iZXIKICB2eTogbnVtYmVyCn0KCnR5cGUgRWRnZUZpbHRlciA9ICdhbGwnIHwgJ3RhZycgfCAnc2VtYW50aWMnCgpjb25zdCBQTEFURk9STV9DT0xPUlM6IFJlY29yZDxzdHJpbmcsIHN0cmluZz4gPSB7CiAgYmlsaWJpbGk6ICcjRkI3Mjk5JywKICBkb3V5aW46ICcjMTYxODIzJywKICB5b3V0dWJlOiAnI0ZGMDAwMCcsCiAgYXJ0aWNsZTogJyMzQjgyRjYnLAogIHdlY2hhdDogJyMwN0MxNjAnLAogIHVua25vd246ICcjOTk5OTk5JywKfQoKY29uc3QgV0lEVEggPSA4MDAKY29uc3QgSEVJR0hUID0gNjAwCgpleHBvcnQgZGVmYXVsdCBmdW5jdGlvbiBHcmFwaFBhZ2UoKSB7CiAgY29uc3QgW2RhdGEsIHNldERhdGFdID0gdXNlU3RhdGU8R3JhcGhEYXRhIHwgbnVsbD4obnVsbCkKICBjb25zdCBbbG9hZGluZywgc2V0TG9hZGluZ10gPSB1c2VTdGF0ZSh0cnVlKQogIGNvbnN0IFtlcnJvciwgc2V0RXJyb3JdID0gdXNlU3RhdGU8c3RyaW5nIHwgbnVsbD4obnVsbCkKICBjb25zdCBbZWRnZUZpbHRlciwgc2V0RWRnZUZpbHRlcl0gPSB1c2VTdGF0ZTxFZGdlRmlsdGVyPignYWxsJykKICBjb25zdCBbc2VsZWN0ZWRJZCwgc2V0U2VsZWN0ZWRJZF0gPSB1c2VTdGF0ZTxzdHJpbmcgfCBudWxsPihudWxsKQogIGNvbnN0IFtob3ZlcmVkSWQsIHNldEhvdmVyZWRJZF0gPSB1c2VTdGF0ZTxzdHJpbmcgfCBudWxsPihudWxsKQogIGNvbnN0IHN2Z1JlZiA9IHVzZVJlZjxTVkdTVkdFbGVtZW50PihudWxsKQoKICBjb25zdCBsb2FkR3JhcGggPSB1c2VDYWxsYmFjayhhc3luYyAoKSA9PiB7CiAgICBzZXRMb2FkaW5nKHRydWUpCiAgICBzZXRFcnJvcihudWxsKQogICAgdHJ5IHsKICAgICAgY29uc3QgcmVzdWx0ID0gYXdhaXQgY2FsbDxHcmFwaERhdGE+KCdnZXRfZ3JhcGhfZGF0YScpCiAgICAgIHNldERhdGEocmVzdWx0KQogICAgfSBjYXRjaCAoZSkgewogICAgICBzZXRFcnJvcign5Yqg6L295Zu+6LCx5aSx6LSlJykKICAgIH0gZmluYWxseSB7CiAgICAgIHNldExvYWRpbmcoZmFsc2UpCiAgICB9CiAgfSwgW10pCgogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBsb2FkR3JhcGgoKQogIH0sIFtsb2FkR3JhcGhdKQoKICAvLyBGaWx0ZXJlZCBlZGdlcyBiYXNlZCBvbiBlZGdlIGZpbHRlcgogIGNvbnN0IGZpbHRlcmVkRWRnZXMgPSB1c2VNZW1vKCgpID0+IHsKICAgIGlmICghZGF0YSkgcmV0dXJuIFtdCiAgICBjb25zdCBlZGdlcyA9IEFycmF5LmlzQXJyYXkoZGF0YS5lZGdlcykgPyBkYXRhLmVkZ2VzIDogW10KICAgIGlmIChlZGdlRmlsdGVyID09PSAnYWxsJykgcmV0dXJuIGVkZ2VzCiAgICByZXR1cm4gZWRnZXMuZmlsdGVyKChlKSA9PiBlLnR5cGUgPT09IGVkZ2VGaWx0ZXIpCiAgfSwgW2RhdGEsIGVkZ2VGaWx0ZXJdKQoKICAvLyBTZXQgb2YgY29ubmVjdGVkIG5vZGUgSURzIHRvIHRoZSBzZWxlY3RlZC9ob3ZlcmVkIG5vZGUKICBjb25zdCBoaWdobGlnaHRlZE5vZGVJZHMgPSB1c2VNZW1vKCgpID0+IHsKICAgIGNvbnN0IGFjdGl2ZSA9IHNlbGVjdGVkSWQgfHwgaG92ZXJlZElkCiAgICBpZiAoIWFjdGl2ZSB8fCAhZGF0YSkgcmV0dXJuIG51bGwKICAgIGNvbnN0IGlkcyA9IG5ldyBTZXQ8c3RyaW5nPihbYWN0aXZlXSkKICAgIGZvciAoY29uc3QgZWRnZSBvZiBmaWx0ZXJlZEVkZ2VzKSB7CiAgICAgIGlmIChlZGdlLnNvdXJjZSA9PT0gYWN0aXZlKSBpZHMuYWRkKGVkZ2UudGFyZ2V0KQogICAgICBpZiAoZWRnZS50YXJnZXQgPT09IGFjdGl2ZSkgaWRzLmFkZChlZGdlLnNvdXJjZSkKICAgIH0KICAgIHJldHVybiBpZHMKICB9LCBbc2VsZWN0ZWRJZCwgaG92ZXJlZElkLCBmaWx0ZXJlZEVkZ2VzLCBkYXRhXSkKCiAgLy8gRm9yY2UtZGlyZWN0ZWQgbGF5b3V0IHNpbXVsYXRpb24KICBjb25zdCBbc2ltTm9kZXMsIHNldFNpbU5vZGVzXSA9IHVzZVN0YXRlPFNpbU5vZGVbXT4oW10pCiAgY29uc3QgYW5pbVJlZiA9IHVzZVJlZjxudW1iZXIgfCBudWxsPihudWxsKQoKICB1c2VFZmZlY3QoKCkgPT4gewogICAgY29uc3Qgbm9kZXMgPSBBcnJheS5pc0FycmF5KGRhdGE/Lm5vZGVzKSA/IGRhdGEubm9kZXMgOiBbXQogICAgaWYgKCFub2Rlcy5sZW5ndGgpIHsKICAgICAgc2V0U2ltTm9kZXMoW10pCiAgICAgIHJldHVybgogICAgfQoKICAgIC8vIEluaXRpYWxpemUgcG9zaXRpb25zIGluIGEgY2lyY2xlCiAgICBjb25zdCBjeCA9IFdJRFRIIC8gMgogICAgY29uc3QgY3kgPSBIRUlHSFQgLyAyCiAgICBjb25zdCByYWRpdXMgPSBNYXRoLm1pbihXSURUSCwgSEVJR0hUKSAvIDMKICAgIGNvbnN0IGluaXRpYWw6IFNpbU5vZGVbXSA9IG5vZGVzLm1hcCgobiwgaSkgPT4gewogICAgICBjb25zdCBhbmdsZSA9IChpIC8gbm9kZXMubGVuZ3RoKSAqIE1hdGguUEkgKiAyCiAgICAgIHJldHVybiB7CiAgICAgICAgLi4ubiwKICAgICAgICB4OiBjeCArIE1hdGguY29zKGFuZ2xlKSAqIHJhZGl1cyArIChNYXRoLnJhbmRvbSgpIC0gMC41KSAqIDIwLAogICAgICAgIHk6IGN5ICsgTWF0aC5zaW4oYW5nbGUpICogcmFkaXVzICsgKE1hdGgucmFuZG9tKCkgLSAwLjUpICogMjAsCiAgICAgICAgdng6IDAsCiAgICAgICAgdnk6IDAsCiAgICAgIH0KICAgIH0pCgogICAgLy8gUnVuIHNpbXVsYXRpb24gZm9yIGZpeGVkIGl0ZXJhdGlvbnMKICAgIGNvbnN0IGVkZ2VMaXN0ID0gZmlsdGVyZWRFZGdlcwogICAgY29uc3Qgbm9kZUJ5SWQgPSBuZXcgTWFwKGluaXRpYWwubWFwKChuKSA9PiBbbi5pZCwgbl0pKQoKICAgIGNvbnN0IFJFUFVMU0lPTiA9IDgwMDAKICAgIGNvbnN0IEFUVFJBQ1RJT04gPSAwLjAyCiAgICBjb25zdCBEQU1QSU5HID0gMC44NQogICAgY29uc3QgQ0VOVEVSX1BVTEwgPSAwLjAwNQogICAgY29uc3QgTUFYX1ZFTCA9IDMwCgogICAgY29uc3QgdGljayA9ICgpID0+IHsKICAgICAgLy8gUmVwdWxzaW9uIChhbGwgcGFpcnMpCiAgICAgIGZvciAobGV0IGkgPSAwOyBpIDwgaW5pdGlhbC5sZW5ndGg7IGkrKykgewogICAgICAgIGZvciAobGV0IGogPSBpICsgMTsgaiA8IGluaXRpYWwubGVuZ3RoOyBqKyspIHsKICAgICAgICAgIGNvbnN0IGEgPSBpbml0aWFsW2ldCiAgICAgICAgICBjb25zdCBiID0gaW5pdGlhbFtqXQogICAgICAgICAgY29uc3QgZHggPSBiLnggLSBhLngKICAgICAgICAgIGNvbnN0IGR5ID0gYi55IC0gYS55CiAgICAgICAgICBsZXQgZGlzdCA9IE1hdGguc3FydChkeCAqIGR4ICsgZHkgKiBkeSkKICAgICAgICAgIGlmIChkaXN0IDwgMSkgZGlzdCA9IDEKICAgICAgICAgIGNvbnN0IGZvcmNlID0gUkVQVUxTSU9OIC8gKGRpc3QgKiBkaXN0KQogICAgICAgICAgY29uc3QgZnggPSAoZHggLyBkaXN0KSAqIGZvcmNlCiAgICAgICAgICBjb25zdCBmeSA9IChkeSAvIGRpc3QpICogZm9yY2UKICAgICAgICAgIGEudnggLT0gZngKICAgICAgICAgIGEudnkgLT0gZnkKICAgICAgICAgIGIudnggKz0gZngKICAgICAgICAgIGIudnkgKz0gZnkKICAgICAgICB9CiAgICAgIH0KCiAgICAgIC8vIEF0dHJhY3Rpb24gKGFsb25nIGVkZ2VzKQogICAgICBmb3IgKGNvbnN0IGVkZ2Ugb2YgZWRnZUxpc3QpIHsKICAgICAgICBjb25zdCBhID0gbm9kZUJ5SWQuZ2V0KGVkZ2Uuc291cmNlKQogICAgICAgIGNvbnN0IGIgPSBub2RlQnlJZC5nZXQoZWRnZS50YXJnZXQpCiAgICAgICAgaWYgKCFhIHx8ICFiKSBjb250aW51ZQogICAgICAgIGNvbnN0IGR4ID0gYi54IC0gYS54CiAgICAgICAgY29uc3QgZHkgPSBiLnkgLSBhLnkKICAgICAgICBjb25zdCBkaXN0ID0gTWF0aC5zcXJ0KGR4ICogZHggKyBkeSAqIGR5KSB8fCAxCiAgICAgICAgY29uc3QgZm9yY2UgPSBBVFRSQUNUSU9OICogZGlzdAogICAgICAgIGNvbnN0IGZ4ID0gKGR4IC8gZGlzdCkgKiBmb3JjZQogICAgICAgIGNvbnN0IGZ5ID0gKGR5IC8gZGlzdCkgKiBmb3JjZQogICAgICAgIGEudnggKz0gZngKICAgICAgICBhLnZ5ICs9IGZ5CiAgICAgICAgYi52eCAtPSBmeAogICAgICAgIGIudnkgLT0gZnkKICAgICAgfQoKICAgICAgLy8gQ2VudGVyIHB1bGwgKyBhcHBseSB2ZWxvY2l0eQogICAgICBmb3IgKGNvbnN0IG4gb2YgaW5pdGlhbCkgewogICAgICAgIG4udnggKz0gKGN4IC0gbi54KSAqIENFTlRFUl9QVUxMCiAgICAgICAgbi52eSArPSAoY3kgLSBuLnkpICogQ0VOVEVSX1BVTEwKICAgICAgICBuLnZ4ICo9IERBTVBJTkcKICAgICAgICBuLnZ5ICo9IERBTVBJTkcKICAgICAgICAvLyBDbGFtcCB2ZWxvY2l0eQogICAgICAgIG4udnggPSBNYXRoLm1heCgtTUFYX1ZFTCwgTWF0aC5taW4oTUFYX1ZFTCwgbi52eCkpCiAgICAgICAgbi52eSA9IE1hdGgubWF4KC1NQVhfVkVMLCBNYXRoLm1pbihNQVhfVkVMLCBuLnZ5KSkKICAgICAgICBuLnggKz0gbi52eAogICAgICAgIG4ueSArPSBuLnZ5CiAgICAgICAgLy8gS2VlcCBpbiBib3VuZHMKICAgICAgICBuLnggPSBNYXRoLm1heCgzMCwgTWF0aC5taW4oV0lEVEggLSAzMCwgbi54KSkKICAgICAgICBuLnkgPSBNYXRoLm1heCgzMCwgTWF0aC5taW4oSEVJR0hUIC0gMzAsIG4ueSkpCiAgICAgIH0KICAgIH0KCiAgICAvLyBSdW4gZm9yIGZpeGVkIGl0ZXJhdGlvbnMgKHN5bmNocm9ub3VzKQogICAgY29uc3QgSVRFUkFUSU9OUyA9IDIwMAogICAgZm9yIChsZXQgaSA9IDA7IGkgPCBJVEVSQVRJT05TOyBpKyspIHsKICAgICAgdGljaygpCiAgICB9CiAgICBzZXRTaW1Ob2RlcyhbLi4uaW5pdGlhbF0pCiAgfSwgW2RhdGEsIGZpbHRlcmVkRWRnZXNdKQoKICAvLyBDbGVhbnVwIGFuaW1hdGlvbiBvbiB1bm1vdW50CiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIHJldHVybiAoKSA9PiB7CiAgICAgIGlmIChhbmltUmVmLmN1cnJlbnQpIGNhbmNlbEFuaW1hdGlvbkZyYW1lKGFuaW1SZWYuY3VycmVudCkKICAgIH0KICB9LCBbXSkKCiAgY29uc3Qgc2VsZWN0ZWROb2RlID0gdXNlTWVtbygoKSA9PiB7CiAgICBpZiAoIXNlbGVjdGVkSWQgfHwgIWRhdGEpIHJldHVybiBudWxsCiAgICBjb25zdCBub2RlcyA9IEFycmF5LmlzQXJyYXkoZGF0YS5ub2RlcykgPyBkYXRhLm5vZGVzIDogW10KICAgIHJldHVybiBub2Rlcy5maW5kKChuKSA9PiBuLmlkID09PSBzZWxlY3RlZElkKSB8fCBudWxsCiAgfSwgW3NlbGVjdGVkSWQsIGRhdGFdKQoKICBjb25zdCBjb25uZWN0ZWRFZGdlcyA9IHVzZU1lbW8oKCkgPT4gewogICAgaWYgKCFzZWxlY3RlZElkKSByZXR1cm4gW10KICAgIHJldHVybiBmaWx0ZXJlZEVkZ2VzLmZpbHRlcigKICAgICAgKGUpID0+IGUuc291cmNlID09PSBzZWxlY3RlZElkIHx8IGUudGFyZ2V0ID09PSBzZWxlY3RlZElkCiAgICApCiAgfSwgW3NlbGVjdGVkSWQsIGZpbHRlcmVkRWRnZXNdKQoKICBjb25zdCBoYW5kbGVPcGVuTm90ZSA9IChmaWxlUGF0aDogc3RyaW5nKSA9PiB7CiAgICBjYWxsVm9pZCgnb3Blbl9ub3RlJywgZmlsZVBhdGgpCiAgfQoKICBpZiAobG9hZGluZykgewogICAgcmV0dXJuICgKICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIGgtZnVsbCI+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9InRleHQtY2VudGVyIj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJ3LTEwIGgtMTAgbXgtYXV0byBtYi0zIGJvcmRlci0yIGJvcmRlci1wcmltYXJ5IGJvcmRlci10LXRyYW5zcGFyZW50IHJvdW5kZWQtZnVsbCBhbmltYXRlLXNwaW4iIC8+CiAgICAgICAgICA8cCBjbGFzc05hbWU9InRleHQtc20gdGV4dC10ZXh0LXNlY29uZGFyeSI+5p6E5bu655+l6K+G5Zu+6LCx5LitLi4uPC9wPgogICAgICAgIDwvZGl2PgogICAgICA8L2Rpdj4KICAgICkKICB9CgogIGlmIChlcnJvcikgewogICAgcmV0dXJuICgKICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIGgtZnVsbCI+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9InRleHQtY2VudGVyIj4KICAgICAgICAgIDxwIGNsYXNzTmFtZT0idGV4dC1zbSB0ZXh0LXJlZC01MDAgbWItMyI+e2Vycm9yfTwvcD4KICAgICAgICAgIDxidXR0b24KICAgICAgICAgICAgb25DbGljaz17bG9hZEdyYXBofQogICAgICAgICAgICBjbGFzc05hbWU9InB4LTQgcHktMiBiZy1wcmltYXJ5IHRleHQtd2hpdGUgcm91bmRlZC1sZyB0ZXh0LXNtIGhvdmVyOmJnLXByaW1hcnktaG92ZXIiCiAgICAgICAgICA+CiAgICAgICAgICAgIOmHjeivlQogICAgICAgICAgPC9idXR0b24+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvZGl2PgogICAgKQogIH0KCiAgY29uc3Qgc2FmZU5vZGVzID0gQXJyYXkuaXNBcnJheShkYXRhPy5ub2RlcykgPyBkYXRhIS5ub2RlcyA6IFtdCiAgaWYgKCFzYWZlTm9kZXMubGVuZ3RoKSB7CiAgICByZXR1cm4gKAogICAgICA8ZGl2IGNsYXNzTmFtZT0ibWF4LXctM3hsIG14LWF1dG8gcC04Ij4KICAgICAgICA8aDEgY2xhc3NOYW1lPSJ0ZXh0LTJ4bCBmb250LWJvbGQgdGV4dC10ZXh0IG1iLTIiPuefpeivhuWbvuiwsTwvaDE+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9InRleHQtY2VudGVyIHB5LTIwIHRleHQtdGV4dC10ZXJ0aWFyeSI+CiAgICAgICAgICA8c3ZnIGNsYXNzTmFtZT0idy0xNiBoLTE2IG14LWF1dG8gbWItMyBvcGFjaXR5LTQwIiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiPgogICAgICAgICAgICA8Y2lyY2xlIGN4PSI2IiBjeT0iNiIgcj0iMyIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZVdpZHRoPSIyIiAvPgogICAgICAgICAgICA8Y2lyY2xlIGN4PSIxOCIgY3k9IjYiIHI9IjMiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2VXaWR0aD0iMiIgLz4KICAgICAgICAgICAgPGNpcmNsZSBjeD0iMTIiIGN5PSIxOCIgcj0iMyIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZVdpZHRoPSIyIiAvPgogICAgICAgICAgICA8cGF0aCBkPSJNOCA3bDggME03IDlsMyA2TTE3IDlsLTMgNiIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZVdpZHRoPSIyIiAvPgogICAgICAgICAgPC9zdmc+CiAgICAgICAgICA8cCBjbGFzc05hbWU9InRleHQtc20iPuaaguaXoOeslOiusO+8jOaXoOazleaehOW7uuWbvuiwsTwvcD4KICAgICAgICA8L2Rpdj4KICAgICAgPC9kaXY+CiAgICApCiAgfQoKICByZXR1cm4gKAogICAgPGRpdiBjbGFzc05hbWU9ImZsZXggaC1mdWxsIj4KICAgICAgey8qIEdyYXBoIGNhbnZhcyAqL30KICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXgtMSBmbGV4IGZsZXgtY29sIj4KICAgICAgICB7LyogSGVhZGVyICovfQogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJweC04IHB0LTggcGItNCI+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBpdGVtcy1jZW50ZXIganVzdGlmeS1iZXR3ZWVuIG1iLTIiPgogICAgICAgICAgICA8aDEgY2xhc3NOYW1lPSJ0ZXh0LTJ4bCBmb250LWJvbGQgdGV4dC10ZXh0Ij7nn6Xor4blm77osLE8L2gxPgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0idGV4dC14cyB0ZXh0LXRleHQtdGVydGlhcnkiPgogICAgICAgICAgICAgIHtzYWZlTm9kZXMubGVuZ3RofSDoioLngrkgwrcge2ZpbHRlcmVkRWRnZXMubGVuZ3RofSDlhbPogZQKICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDxwIGNsYXNzTmFtZT0idGV4dC1zbSB0ZXh0LXRleHQtc2Vjb25kYXJ5IG1iLTQiPgogICAgICAgICAgICDnrJTorrDkuYvpl7TnmoTlhbPogZTvvJrlrp7nur8gPSDlhbHkuqvmoIfnrb7vvIzomZrnur8gPSDor63kuYnnm7jkvLwKICAgICAgICAgIDwvcD4KCiAgICAgICAgICB7LyogRWRnZSBmaWx0ZXIgKi99CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBnYXAtMiI+CiAgICAgICAgICAgIHsoWydhbGwnLCAndGFnJywgJ3NlbWFudGljJ10gYXMgRWRnZUZpbHRlcltdKS5tYXAoKGYpID0+ICgKICAgICAgICAgICAgICA8YnV0dG9uCiAgICAgICAgICAgICAgICBrZXk9e2Z9CiAgICAgICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiBzZXRFZGdlRmlsdGVyKGYpfQogICAgICAgICAgICAgICAgY2xhc3NOYW1lPXtgcHgtMyBweS0xLjUgcm91bmRlZC1sZyB0ZXh0LXhzIHRyYW5zaXRpb24tY29sb3JzICR7CiAgICAgICAgICAgICAgICAgIGVkZ2VGaWx0ZXIgPT09IGYKICAgICAgICAgICAgICAgICAgICA/ICdiZy1wcmltYXJ5IHRleHQtd2hpdGUnCiAgICAgICAgICAgICAgICAgICAgOiAnYmctc3VyZmFjZS10ZXJ0aWFyeSB0ZXh0LXRleHQtc2Vjb25kYXJ5IGhvdmVyOmJnLXByaW1hcnktbGlnaHQnCiAgICAgICAgICAgICAgICB9YH0KICAgICAgICAgICAgICA+CiAgICAgICAgICAgICAgICB7ZiA9PT0gJ2FsbCcgPyAn5YWo6YOo5YWz6IGUJyA6IGYgPT09ICd0YWcnID8gJ+S7heagh+etvicgOiAn5LuF6K+t5LmJJ30KICAgICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgICAgKSl9CiAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L2Rpdj4KCiAgICAgICAgey8qIFNWRyBncmFwaCAqL30KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleC0xIG92ZXJmbG93LWhpZGRlbiBweC04IHBiLTgiPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImJnLXN1cmZhY2UgYm9yZGVyIGJvcmRlci1ib3JkZXIgcm91bmRlZC0yeGwgaC1mdWxsIG92ZXJmbG93LWhpZGRlbiI+CiAgICAgICAgICAgIDxzdmcKICAgICAgICAgICAgICByZWY9e3N2Z1JlZn0KICAgICAgICAgICAgICB2aWV3Qm94PXtgMCAwICR7V0lEVEh9ICR7SEVJR0hUfWB9CiAgICAgICAgICAgICAgY2xhc3NOYW1lPSJ3LWZ1bGwgaC1mdWxsIgogICAgICAgICAgICAgIHByZXNlcnZlQXNwZWN0UmF0aW89InhNaWRZTWlkIG1lZXQiCiAgICAgICAgICAgID4KICAgICAgICAgICAgICB7LyogRWRnZXMgKi99CiAgICAgICAgICAgICAge2ZpbHRlcmVkRWRnZXMubWFwKChlZGdlLCBpZHgpID0+IHsKICAgICAgICAgICAgICAgIGNvbnN0IGEgPSBzaW1Ob2Rlcy5maW5kKChuKSA9PiBuLmlkID09PSBlZGdlLnNvdXJjZSkKICAgICAgICAgICAgICAgIGNvbnN0IGIgPSBzaW1Ob2Rlcy5maW5kKChuKSA9PiBuLmlkID09PSBlZGdlLnRhcmdldCkKICAgICAgICAgICAgICAgIGlmICghYSB8fCAhYikgcmV0dXJuIG51bGwKICAgICAgICAgICAgICAgIGNvbnN0IGlzQWN0aXZlID0KICAgICAgICAgICAgICAgICAgc2VsZWN0ZWRJZCAmJgogICAgICAgICAgICAgICAgICAoZWRnZS5zb3VyY2UgPT09IHNlbGVjdGVkSWQgfHwgZWRnZS50YXJnZXQgPT09IHNlbGVjdGVkSWQpCiAgICAgICAgICAgICAgICBjb25zdCBpc0RpbW1lZCA9IGhpZ2hsaWdodGVkTm9kZUlkcyAmJiAhaXNBY3RpdmUKICAgICAgICAgICAgICAgIHJldHVybiAoCiAgICAgICAgICAgICAgICAgIDxsaW5lCiAgICAgICAgICAgICAgICAgICAga2V5PXtpZHh9CiAgICAgICAgICAgICAgICAgICAgeDE9e2EueH0KICAgICAgICAgICAgICAgICAgICB5MT17YS55fQogICAgICAgICAgICAgICAgICAgIHgyPXtiLnh9CiAgICAgICAgICAgICAgICAgICAgeTI9e2IueX0KICAgICAgICAgICAgICAgICAgICBzdHJva2U9e2VkZ2UudHlwZSA9PT0gJ3RhZycgPyAnI0RGNkYyQScgOiAnIzk5OTk5OSd9CiAgICAgICAgICAgICAgICAgICAgc3Ryb2tlV2lkdGg9e2lzQWN0aXZlID8gMiA6IDF9CiAgICAgICAgICAgICAgICAgICAgc3Ryb2tlT3BhY2l0eT17aXNEaW1tZWQgPyAwLjEgOiBpc0FjdGl2ZSA/IDAuOCA6IDAuNH0KICAgICAgICAgICAgICAgICAgICBzdHJva2VEYXNoYXJyYXk9e2VkZ2UudHlwZSA9PT0gJ3NlbWFudGljJyA/ICc0IDQnIDogdW5kZWZpbmVkfQogICAgICAgICAgICAgICAgICAvPgogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgIH0pfQoKICAgICAgICAgICAgICB7LyogTm9kZXMgKi99CiAgICAgICAgICAgICAge3NpbU5vZGVzLm1hcCgobm9kZSkgPT4gewogICAgICAgICAgICAgICAgY29uc3QgY29sb3IgPSBQTEFURk9STV9DT0xPUlNbbm9kZS5wbGF0Zm9ybSB8fCAndW5rbm93biddIHx8ICcjOTk5OTk5JwogICAgICAgICAgICAgICAgY29uc3QgaXNTZWxlY3RlZCA9IG5vZGUuaWQgPT09IHNlbGVjdGVkSWQKICAgICAgICAgICAgICAgIGNvbnN0IGlzQ29ubmVjdGVkID0KICAgICAgICAgICAgICAgICAgaGlnaGxpZ2h0ZWROb2RlSWRzPy5oYXMobm9kZS5pZCkgPz8gZmFsc2UKICAgICAgICAgICAgICAgIGNvbnN0IGlzRGltbWVkID0gaGlnaGxpZ2h0ZWROb2RlSWRzICYmICFpc0Nvbm5lY3RlZAogICAgICAgICAgICAgICAgY29uc3QgciA9IGlzU2VsZWN0ZWQgPyA4IDogNgogICAgICAgICAgICAgICAgY29uc3QgdGFncyA9IEFycmF5LmlzQXJyYXkobm9kZS50YWdzKSA/IG5vZGUudGFncyA6IFtdCiAgICAgICAgICAgICAgICByZXR1cm4gKAogICAgICAgICAgICAgICAgICA8ZwogICAgICAgICAgICAgICAgICAgIGtleT17bm9kZS5pZH0KICAgICAgICAgICAgICAgICAgICB0cmFuc2Zvcm09e2B0cmFuc2xhdGUoJHtub2RlLnh9LCAke25vZGUueX0pYH0KICAgICAgICAgICAgICAgICAgICBjbGFzc05hbWU9ImN1cnNvci1wb2ludGVyIgogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IHNldFNlbGVjdGVkSWQoaXNTZWxlY3RlZCA/IG51bGwgOiBub2RlLmlkKX0KICAgICAgICAgICAgICAgICAgICBvbk1vdXNlRW50ZXI9eygpID0+IHNldEhvdmVyZWRJZChub2RlLmlkKX0KICAgICAgICAgICAgICAgICAgICBvbk1vdXNlTGVhdmU9eygpID0+IHNldEhvdmVyZWRJZChudWxsKX0KICAgICAgICAgICAgICAgICAgICBvcGFjaXR5PXtpc0RpbW1lZCA/IDAuMjUgOiAxfQogICAgICAgICAgICAgICAgICA+CiAgICAgICAgICAgICAgICAgICAgPGNpcmNsZQogICAgICAgICAgICAgICAgICAgICAgcj17cn0KICAgICAgICAgICAgICAgICAgICAgIGZpbGw9e2NvbG9yfQogICAgICAgICAgICAgICAgICAgICAgc3Ryb2tlPXtpc1NlbGVjdGVkID8gJyMxQTFBMUEnIDogJyNGRkZGRkYnfQogICAgICAgICAgICAgICAgICAgICAgc3Ryb2tlV2lkdGg9e2lzU2VsZWN0ZWQgPyAyIDogMS41fQogICAgICAgICAgICAgICAgICAgIC8+CiAgICAgICAgICAgICAgICAgICAgeyhpc1NlbGVjdGVkIHx8IGlzQ29ubmVjdGVkKSAmJiAoCiAgICAgICAgICAgICAgICAgICAgICA8dGV4dAogICAgICAgICAgICAgICAgICAgICAgICB5PXstciAtIDR9CiAgICAgICAgICAgICAgICAgICAgICAgIHRleHRBbmNob3I9Im1pZGRsZSIKICAgICAgICAgICAgICAgICAgICAgICAgZm9udFNpemU9IjEwIgogICAgICAgICAgICAgICAgICAgICAgICBmaWxsPSIjMUExQTFBIgogICAgICAgICAgICAgICAgICAgICAgICBjbGFzc05hbWU9InBvaW50ZXItZXZlbnRzLW5vbmUgc2VsZWN0LW5vbmUiCiAgICAgICAgICAgICAgICAgICAgICA+CiAgICAgICAgICAgICAgICAgICAgICAgIHtub2RlLnRpdGxlLmxlbmd0aCA+IDEyCiAgICAgICAgICAgICAgICAgICAgICAgICAgPyBub2RlLnRpdGxlLnNsaWNlKDAsIDEyKSArICcuLi4nCiAgICAgICAgICAgICAgICAgICAgICAgICAgOiBub2RlLnRpdGxlfQogICAgICAgICAgICAgICAgICAgICAgPC90ZXh0PgogICAgICAgICAgICAgICAgICAgICl9CiAgICAgICAgICAgICAgICAgIDwvZz4KICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICB9KX0KICAgICAgICAgICAgPC9zdmc+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L2Rpdj4KICAgICAgPC9kaXY+CgogICAgICB7LyogRGV0YWlsIHBhbmVsICovfQogICAgICB7c2VsZWN0ZWROb2RlICYmICgKICAgICAgICA8ZGl2IGNsYXNzTmFtZT0idy04MCBib3JkZXItbCBib3JkZXItYm9yZGVyIGJnLXN1cmZhY2Ugb3ZlcmZsb3cteS1hdXRvIj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJwLTQgYm9yZGVyLWIgYm9yZGVyLWJvcmRlciBmbGV4IGl0ZW1zLXN0YXJ0IGp1c3RpZnktYmV0d2VlbiBnYXAtMiI+CiAgICAgICAgICAgIDxoMyBjbGFzc05hbWU9InRleHQtc20gZm9udC1tZWRpdW0gdGV4dC10ZXh0IGZsZXgtMSI+CiAgICAgICAgICAgICAge3NlbGVjdGVkTm9kZS50aXRsZX0KICAgICAgICAgICAgPC9oMz4KICAgICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IHNldFNlbGVjdGVkSWQobnVsbCl9CiAgICAgICAgICAgICAgY2xhc3NOYW1lPSJ0ZXh0LXRleHQtdGVydGlhcnkgaG92ZXI6dGV4dC10ZXh0IGZsZXgtc2hyaW5rLTAiCiAgICAgICAgICAgID4KICAgICAgICAgICAgICA8c3ZnIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj4KICAgICAgICAgICAgICAgIDxwYXRoIGQ9Ik02IDZsMTIgMTJNMTggNkw2IDE4IiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlV2lkdGg9IjIiIHN0cm9rZUxpbmVjYXA9InJvdW5kIiAvPgogICAgICAgICAgICAgIDwvc3ZnPgogICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgIDwvZGl2PgoKICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJwLTQgc3BhY2UteS0zIGJvcmRlci1iIGJvcmRlci1ib3JkZXIiPgogICAgICAgICAgICA8ZGl2PgogICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0idGV4dC14cyB0ZXh0LXRleHQtdGVydGlhcnkgbWItMSI+5bmz5Y+wPC9wPgogICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0idGV4dC1zbSB0ZXh0LXRleHQiPntzZWxlY3RlZE5vZGUucGxhdGZvcm0gfHwgJ+acquefpSd9PC9wPgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPGRpdj4KICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9InRleHQteHMgdGV4dC10ZXh0LXRlcnRpYXJ5IG1iLTEiPuS/ruaUueaXtumXtDwvcD4KICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9InRleHQtc20gdGV4dC10ZXh0Ij4KICAgICAgICAgICAgICAgIHtuZXcgRGF0ZShzZWxlY3RlZE5vZGUubW9kaWZpZWRfdGltZSAqIDEwMDApLnRvTG9jYWxlU3RyaW5nKCd6aC1DTicpfQogICAgICAgICAgICAgIDwvcD4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIHtBcnJheS5pc0FycmF5KHNlbGVjdGVkTm9kZS50YWdzKSAmJiBzZWxlY3RlZE5vZGUudGFncy5sZW5ndGggPiAwICYmICgKICAgICAgICAgICAgICA8ZGl2PgogICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LXhzIHRleHQtdGV4dC10ZXJ0aWFyeSBtYi0xIj7moIfnrb48L3A+CiAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBmbGV4LXdyYXAgZ2FwLTEiPgogICAgICAgICAgICAgICAgICB7c2VsZWN0ZWROb2RlLnRhZ3MubWFwKCh0YWcpID0+ICgKICAgICAgICAgICAgICAgICAgICA8c3BhbgogICAgICAgICAgICAgICAgICAgICAga2V5PXt0YWd9CiAgICAgICAgICAgICAgICAgICAgICBjbGFzc05hbWU9InRleHQteHMgdGV4dC1wcmltYXJ5IGJnLXByaW1hcnktbGlnaHQgcHgtMS41IHB5LTAuNSByb3VuZGVkIgogICAgICAgICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgICAgICAgICN7dGFnfQogICAgICAgICAgICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgICAgICAgICAgKSl9CiAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgKX0KICAgICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IGhhbmRsZU9wZW5Ob3RlKHNlbGVjdGVkTm9kZS5pZCl9CiAgICAgICAgICAgICAgY2xhc3NOYW1lPSJ3LWZ1bGwgcHgtMyBweS0yIGJnLXByaW1hcnkgdGV4dC13aGl0ZSByb3VuZGVkLWxnIHRleHQteHMgaG92ZXI6YmctcHJpbWFyeS1ob3ZlciIKICAgICAgICAgICAgPgogICAgICAgICAgICAgIOaJk+W8gOeslOiusAogICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgIDwvZGl2PgoKICAgICAgICAgIHsvKiBDb25uZWN0ZWQgbm90ZXMgKi99CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0icC00Ij4KICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LXhzIHRleHQtdGV4dC10ZXJ0aWFyeSBtYi0yIj4KICAgICAgICAgICAgICDlhbPogZTnrJTorrAgKHtjb25uZWN0ZWRFZGdlcy5sZW5ndGh9KQogICAgICAgICAgICA8L3A+CiAgICAgICAgICAgIHtjb25uZWN0ZWRFZGdlcy5sZW5ndGggPT09IDAgPyAoCiAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LXhzIHRleHQtdGV4dC10ZXJ0aWFyeSI+5peg5YWz6IGU56yU6K6wPC9wPgogICAgICAgICAgICApIDogKAogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJzcGFjZS15LTIiPgogICAgICAgICAgICAgICAge2Nvbm5lY3RlZEVkZ2VzLm1hcCgoZWRnZSwgaWR4KSA9PiB7CiAgICAgICAgICAgICAgICAgIGNvbnN0IG90aGVySWQgPQogICAgICAgICAgICAgICAgICAgIGVkZ2Uuc291cmNlID09PSBzZWxlY3RlZE5vZGUuaWQgPyBlZGdlLnRhcmdldCA6IGVkZ2Uuc291cmNlCiAgICAgICAgICAgICAgICAgIGNvbnN0IG90aGVyID0gZGF0YS5ub2Rlcy5maW5kKChuKSA9PiBuLmlkID09PSBvdGhlcklkKQogICAgICAgICAgICAgICAgICBpZiAoIW90aGVyKSByZXR1cm4gbnVsbAogICAgICAgICAgICAgICAgICByZXR1cm4gKAogICAgICAgICAgICAgICAgICAgIDxidXR0b24KICAgICAgICAgICAgICAgICAgICAgIGtleT17aWR4fQogICAgICAgICAgICAgICAgICAgICAgb25DbGljaz17KCkgPT4gc2V0U2VsZWN0ZWRJZChvdGhlcklkKX0KICAgICAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT0idy1mdWxsIHRleHQtbGVmdCBwLTIgcm91bmRlZC1sZyBob3ZlcjpiZy1zdXJmYWNlLXRlcnRpYXJ5IHRyYW5zaXRpb24tY29sb3JzIgogICAgICAgICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0idGV4dC14cyBmb250LW1lZGl1bSB0ZXh0LXRleHQgdHJ1bmNhdGUiPgogICAgICAgICAgICAgICAgICAgICAgICB7b3RoZXIudGl0bGV9CiAgICAgICAgICAgICAgICAgICAgICA8L3A+CiAgICAgICAgICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9InRleHQteHMgdGV4dC10ZXh0LXRlcnRpYXJ5IG10LTAuNSI+CiAgICAgICAgICAgICAgICAgICAgICAgIHtlZGdlLnR5cGUgPT09ICd0YWcnCiAgICAgICAgICAgICAgICAgICAgICAgICAgPyBg5YWx5LqrICR7ZWRnZS5zaGFyZWRfdGFncz8ubGVuZ3RoIHx8IDB9IOS4quagh+etvmAKICAgICAgICAgICAgICAgICAgICAgICAgICA6IGDor63kuYnnm7jkvLzluqYgJHsoZWRnZS53ZWlnaHQgKiAxMDApLnRvRml4ZWQoMCl9JWB9CiAgICAgICAgICAgICAgICAgICAgICA8L3A+CiAgICAgICAgICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0pfQogICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICApfQogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgICl9CgogICAgICB7LyogTGVnZW5kICh3aGVuIG5vdGhpbmcgc2VsZWN0ZWQpICovfQogICAgICB7IXNlbGVjdGVkTm9kZSAmJiAoCiAgICAgICAgPGRpdiBjbGFzc05hbWU9InctNzIgYm9yZGVyLWwgYm9yZGVyLWJvcmRlciBiZy1zdXJmYWNlIHAtNCI+CiAgICAgICAgICA8aDMgY2xhc3NOYW1lPSJ0ZXh0LXNtIGZvbnQtbWVkaXVtIHRleHQtdGV4dCBtYi0zIj7lm77kvos8L2gzPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9InNwYWNlLXktMyI+CiAgICAgICAgICAgIDxkaXY+CiAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LXhzIHRleHQtdGV4dC10ZXJ0aWFyeSBtYi0yIj7oioLngrnpopzoibLvvIjlubPlj7DvvIk8L3A+CiAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InNwYWNlLXktMS41Ij4KICAgICAgICAgICAgICAgIHtPYmplY3QuZW50cmllcyhQTEFURk9STV9DT0xPUlMpLm1hcCgoW3BsYXRmb3JtLCBjb2xvcl0pID0+IHsKICAgICAgICAgICAgICAgICAgY29uc3QgY291bnQgPSBzYWZlTm9kZXMuZmlsdGVyKAogICAgICAgICAgICAgICAgICAgIChuKSA9PiAobi5wbGF0Zm9ybSB8fCAndW5rbm93bicpID09PSBwbGF0Zm9ybQogICAgICAgICAgICAgICAgICApLmxlbmd0aAogICAgICAgICAgICAgICAgICBpZiAoY291bnQgPT09IDApIHJldHVybiBudWxsCiAgICAgICAgICAgICAgICAgIHJldHVybiAoCiAgICAgICAgICAgICAgICAgICAgPGRpdiBrZXk9e3BsYXRmb3JtfSBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVyIGdhcC0yIj4KICAgICAgICAgICAgICAgICAgICAgIDxzcGFuCiAgICAgICAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT0idy0zIGgtMyByb3VuZGVkLWZ1bGwiCiAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlPXt7IGJhY2tncm91bmQ6IGNvbG9yIH19CiAgICAgICAgICAgICAgICAgICAgICAvPgogICAgICAgICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJ0ZXh0LXhzIHRleHQtdGV4dC1zZWNvbmRhcnkiPgogICAgICAgICAgICAgICAgICAgICAgICB7cGxhdGZvcm19ICh7Y291bnR9KQogICAgICAgICAgICAgICAgICAgICAgPC9zcGFuPgogICAgICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9KX0KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDxkaXY+CiAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LXhzIHRleHQtdGV4dC10ZXJ0aWFyeSBtYi0yIj7lhbPogZTnsbvlnos8L3A+CiAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InNwYWNlLXktMS41Ij4KICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBnYXAtMiI+CiAgICAgICAgICAgICAgICAgIDxzdmcgd2lkdGg9IjI0IiBoZWlnaHQ9IjYiPgogICAgICAgICAgICAgICAgICAgIDxsaW5lCiAgICAgICAgICAgICAgICAgICAgICB4MT0iMCIKICAgICAgICAgICAgICAgICAgICAgIHkxPSIzIgogICAgICAgICAgICAgICAgICAgICAgeDI9IjI0IgogICAgICAgICAgICAgICAgICAgICAgeTI9IjMiCiAgICAgICAgICAgICAgICAgICAgICBzdHJva2U9IiNERjZGMkEiCiAgICAgICAgICAgICAgICAgICAgICBzdHJva2VXaWR0aD0iMiIKICAgICAgICAgICAgICAgICAgICAvPgogICAgICAgICAgICAgICAgICA8L3N2Zz4KICAgICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJ0ZXh0LXhzIHRleHQtdGV4dC1zZWNvbmRhcnkiPuWFseS6q+agh+etvjwvc3Bhbj4KICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVyIGdhcC0yIj4KICAgICAgICAgICAgICAgICAgPHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iNiI+CiAgICAgICAgICAgICAgICAgICAgPGxpbmUKICAgICAgICAgICAgICAgICAgICAgIHgxPSIwIgogICAgICAgICAgICAgICAgICAgICAgeTE9IjMiCiAgICAgICAgICAgICAgICAgICAgICB4Mj0iMjQiCiAgICAgICAgICAgICAgICAgICAgICB5Mj0iMyIKICAgICAgICAgICAgICAgICAgICAgIHN0cm9rZT0iIzk5OTk5OSIKICAgICAgICAgICAgICAgICAgICAgIHN0cm9rZVdpZHRoPSIyIgogICAgICAgICAgICAgICAgICAgICAgc3Ryb2tlRGFzaGFycmF5PSI0IDQiCiAgICAgICAgICAgICAgICAgICAgLz4KICAgICAgICAgICAgICAgICAgPC9zdmc+CiAgICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0idGV4dC14cyB0ZXh0LXRleHQtc2Vjb25kYXJ5Ij7or63kuYnnm7jkvLw8L3NwYW4+CiAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0idGV4dC14cyB0ZXh0LXRleHQtdGVydGlhcnkgcHQtMiBib3JkZXItdCBib3JkZXItYm9yZGVyIj4KICAgICAgICAgICAgICDngrnlh7voioLngrnmn6XnnIvlhbPogZTor6bmg4UKICAgICAgICAgICAgPC9wPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgICl9CiAgICA8L2Rpdj4KICApCn0K
+import { useState, useEffect, useRef, useMemo, useCallback } from 'react'
+import { call, callVoid } from '../hooks/useBackend'
+import type { GraphData, GraphNode, GraphEdge } from '../types'
+
+interface SimNode extends GraphNode {
+  x: number
+  y: number
+  vx: number
+  vy: number
+}
+
+type EdgeFilter = 'all' | 'tag' | 'semantic'
+
+const PLATFORM_COLORS: Record<string, string> = {
+  bilibili: '#FB7299',
+  douyin: '#161823',
+  youtube: '#FF0000',
+  article: '#3B82F6',
+  wechat: '#07C160',
+  unknown: '#999999',
+}
+
+const WIDTH = 800
+const HEIGHT = 600
+
+export default function GraphPage() {
+  const [data, setData] = useState<GraphData | null>(null)
+  const [loading, setLoading] = useState(true)
+  const [error, setError] = useState<string | null>(null)
+  const [edgeFilter, setEdgeFilter] = useState<EdgeFilter>('all')
+  const [selectedId, setSelectedId] = useState<string | null>(null)
+  const [hoveredId, setHoveredId] = useState<string | null>(null)
+  const svgRef = useRef<SVGSVGElement>(null)
+
+  const loadGraph = useCallback(async () => {
+    setLoading(true)
+    setError(null)
+    try {
+      const result = await call<GraphData>('get_graph_data')
+      setData(result)
+    } catch (e) {
+      setError('加载图谱失败')
+    } finally {
+      setLoading(false)
+    }
+  }, [])
+
+  useEffect(() => {
+    loadGraph()
+  }, [loadGraph])
+
+  // Filtered edges based on edge filter
+  const filteredEdges = useMemo(() => {
+    if (!data) return []
+    const edges = Array.isArray(data.edges) ? data.edges : []
+    if (edgeFilter === 'all') return edges
+    return edges.filter((e) => e.type === edgeFilter)
+  }, [data, edgeFilter])
+
+  // Set of connected node IDs to the selected/hovered node
+  const highlightedNodeIds = useMemo(() => {
+    const active = selectedId || hoveredId
+    if (!active || !data) return null
+    const ids = new Set<string>([active])
+    for (const edge of filteredEdges) {
+      if (edge.source === active) ids.add(edge.target)
+      if (edge.target === active) ids.add(edge.source)
+    }
+    return ids
+  }, [selectedId, hoveredId, filteredEdges, data])
+
+  // Force-directed layout simulation
+  const [simNodes, setSimNodes] = useState<SimNode[]>([])
+  const animRef = useRef<number | null>(null)
+
+  useEffect(() => {
+    const nodes = Array.isArray(data?.nodes) ? data.nodes : []
+    if (!nodes.length) {
+      setSimNodes([])
+      return
+    }
+
+    // Initialize positions in a circle
+    const cx = WIDTH / 2
+    const cy = HEIGHT / 2
+    const radius = Math.min(WIDTH, HEIGHT) / 3
+    const initial: SimNode[] = nodes.map((n, i) => {
+      const angle = (i / nodes.length) * Math.PI * 2
+      return {
+        ...n,
+        x: cx + Math.cos(angle) * radius + (Math.random() - 0.5) * 20,
+        y: cy + Math.sin(angle) * radius + (Math.random() - 0.5) * 20,
+        vx: 0,
+        vy: 0,
+      }
+    })
+
+    // Run simulation for fixed iterations
+    const edgeList = filteredEdges
+    const nodeById = new Map(initial.map((n) => [n.id, n]))
+
+    const REPULSION = 8000
+    const ATTRACTION = 0.02
+    const DAMPING = 0.85
+    const CENTER_PULL = 0.005
+    const MAX_VEL = 30
+
+    const tick = () => {
+      // Repulsion (all pairs)
+      for (let i = 0; i < initial.length; i++) {
+        for (let j = i + 1; j < initial.length; j++) {
+          const a = initial[i]
+          const b = initial[j]
+          const dx = b.x - a.x
+          const dy = b.y - a.y
+          let dist = Math.sqrt(dx * dx + dy * dy)
+          if (dist < 1) dist = 1
+          const force = REPULSION / (dist * dist)
+          const fx = (dx / dist) * force
+          const fy = (dy / dist) * force
+          a.vx -= fx
+          a.vy -= fy
+          b.vx += fx
+          b.vy += fy
+        }
+      }
+
+      // Attraction (along edges)
+      for (const edge of edgeList) {
+        const a = nodeById.get(edge.source)
+        const b = nodeById.get(edge.target)
+        if (!a || !b) continue
+        const dx = b.x - a.x
+        const dy = b.y - a.y
+        const dist = Math.sqrt(dx * dx + dy * dy) || 1
+        const force = ATTRACTION * dist
+        const fx = (dx / dist) * force
+        const fy = (dy / dist) * force
+        a.vx += fx
+        a.vy += fy
+        b.vx -= fx
+        b.vy -= fy
+      }
+
+      // Center pull + apply velocity
+      for (const n of initial) {
+        n.vx += (cx - n.x) * CENTER_PULL
+        n.vy += (cy - n.y) * CENTER_PULL
+        n.vx *= DAMPING
+        n.vy *= DAMPING
+        // Clamp velocity
+        n.vx = Math.max(-MAX_VEL, Math.min(MAX_VEL, n.vx))
+        n.vy = Math.max(-MAX_VEL, Math.min(MAX_VEL, n.vy))
+        n.x += n.vx
+        n.y += n.vy
+        // Keep in bounds
+        n.x = Math.max(30, Math.min(WIDTH - 30, n.x))
+        n.y = Math.max(30, Math.min(HEIGHT - 30, n.y))
+      }
+    }
+
+    // Run for fixed iterations (synchronous)
+    const ITERATIONS = 200
+    for (let i = 0; i < ITERATIONS; i++) {
+      tick()
+    }
+    setSimNodes([...initial])
+  }, [data, filteredEdges])
+
+  // Cleanup animation on unmount
+  useEffect(() => {
+    return () => {
+      if (animRef.current) cancelAnimationFrame(animRef.current)
+    }
+  }, [])
+
+  const selectedNode = useMemo(() => {
+    if (!selectedId || !data) return null
+    const nodes = Array.isArray(data.nodes) ? data.nodes : []
+    return nodes.find((n) => n.id === selectedId) || null
+  }, [selectedId, data])
+
+  const connectedEdges = useMemo(() => {
+    if (!selectedId) return []
+    return filteredEdges.filter(
+      (e) => e.source === selectedId || e.target === selectedId
+    )
+  }, [selectedId, filteredEdges])
+
+  const handleOpenNote = (filePath: string) => {
+    callVoid('open_note', filePath)
+  }
+
+  if (loading) {
+    return (
+      <div className="flex items-center justify-center h-full">
+        <div className="text-center">
+          <div className="w-10 h-10 mx-auto mb-3 border-2 border-primary border-t-transparent rounded-full animate-spin" />
+          <p className="text-sm text-text-secondary">构建知识图谱中...</p>
+        </div>
+      </div>
+    )
+  }
+
+  if (error) {
+    return (
+      <div className="flex items-center justify-center h-full">
+        <div className="text-center">
+          <p className="text-sm text-red-500 mb-3">{error}</p>
+          <button
+            onClick={loadGraph}
+            className="px-4 py-2 bg-primary text-white rounded-lg text-sm hover:bg-primary-hover"
+          >
+            重试
+          </button>
+        </div>
+      </div>
+    )
+  }
+
+  const safeNodes = Array.isArray(data?.nodes) ? data!.nodes : []
+  if (!safeNodes.length) {
+    return (
+      <div className="max-w-3xl mx-auto p-8">
+        <h1 className="text-2xl font-bold text-text mb-2">知识图谱</h1>
+        <div className="text-center py-20 text-text-tertiary">
+          <svg className="w-16 h-16 mx-auto mb-3 opacity-40" viewBox="0 0 24 24" fill="none">
+            <circle cx="6" cy="6" r="3" stroke="currentColor" strokeWidth="2" />
+            <circle cx="18" cy="6" r="3" stroke="currentColor" strokeWidth="2" />
+            <circle cx="12" cy="18" r="3" stroke="currentColor" strokeWidth="2" />
+            <path d="M8 7l8 0M7 9l3 6M17 9l-3 6" stroke="currentColor" strokeWidth="2" />
+          </svg>
+          <p className="text-sm">暂无笔记，无法构建图谱</p>
+        </div>
+      </div>
+    )
+  }
+
+  return (
+    <div className="flex h-full">
+      {/* Graph canvas */}
+      <div className="flex-1 flex flex-col">
+        {/* Header */}
+        <div className="px-8 pt-8 pb-4">
+          <div className="flex items-center justify-between mb-2">
+            <h1 className="text-2xl font-bold text-text">知识图谱</h1>
+            <div className="text-xs text-text-tertiary">
+              {safeNodes.length} 节点 · {filteredEdges.length} 关联
+            </div>
+          </div>
+          <p className="text-sm text-text-secondary mb-4">
+            笔记之间的关联：实线 = 共享标签，虚线 = 语义相似
+          </p>
+
+          {/* Edge filter */}
+          <div className="flex gap-2">
+            {(['all', 'tag', 'semantic'] as EdgeFilter[]).map((f) => (
+              <button
+                key={f}
+                onClick={() => setEdgeFilter(f)}
+                className={`px-3 py-1.5 rounded-lg text-xs transition-colors ${
+                  edgeFilter === f
+                    ? 'bg-primary text-white'
+                    : 'bg-surface-tertiary text-text-secondary hover:bg-primary-light'
+                }`}
+              >
+                {f === 'all' ? '全部关联' : f === 'tag' ? '仅标签' : '仅语义'}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {/* SVG graph */}
+        <div className="flex-1 overflow-hidden px-8 pb-8">
+          <div className="bg-surface border border-border rounded-2xl h-full overflow-hidden">
+            <svg
+              ref={svgRef}
+              viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
+              className="w-full h-full"
+              preserveAspectRatio="xMidYMid meet"
+            >
+              {/* Edges */}
+              {filteredEdges.map((edge, idx) => {
+                const a = simNodes.find((n) => n.id === edge.source)
+                const b = simNodes.find((n) => n.id === edge.target)
+                if (!a || !b) return null
+                const isActive =
+                  selectedId &&
+                  (edge.source === selectedId || edge.target === selectedId)
+                const isDimmed = highlightedNodeIds && !isActive
+                return (
+                  <line
+                    key={idx}
+                    x1={a.x}
+                    y1={a.y}
+                    x2={b.x}
+                    y2={b.y}
+                    stroke={edge.type === 'tag' ? '#DF6F2A' : '#999999'}
+                    strokeWidth={isActive ? 2 : 1}
+                    strokeOpacity={isDimmed ? 0.1 : isActive ? 0.8 : 0.4}
+                    strokeDasharray={edge.type === 'semantic' ? '4 4' : undefined}
+                  />
+                )
+              })}
+
+              {/* Nodes */}
+              {simNodes.map((node) => {
+                const color = PLATFORM_COLORS[node.platform || 'unknown'] || '#999999'
+                const isSelected = node.id === selectedId
+                const isConnected =
+                  highlightedNodeIds?.has(node.id) ?? false
+                const isDimmed = highlightedNodeIds && !isConnected
+                const r = isSelected ? 8 : 6
+                const tags = Array.isArray(node.tags) ? node.tags : []
+                return (
+                  <g
+                    key={node.id}
+                    transform={`translate(${node.x}, ${node.y})`}
+                    className="cursor-pointer"
+                    onClick={() => setSelectedId(isSelected ? null : node.id)}
+                    onMouseEnter={() => setHoveredId(node.id)}
+                    onMouseLeave={() => setHoveredId(null)}
+                    opacity={isDimmed ? 0.25 : 1}
+                  >
+                    <circle
+                      r={r}
+                      fill={color}
+                      stroke={isSelected ? '#1A1A1A' : '#FFFFFF'}
+                      strokeWidth={isSelected ? 2 : 1.5}
+                    />
+                    {(isSelected || isConnected) && (
+                      <text
+                        y={-r - 4}
+                        textAnchor="middle"
+                        fontSize="10"
+                        fill="#1A1A1A"
+                        className="pointer-events-none select-none"
+                      >
+                        {node.title.length > 12
+                          ? node.title.slice(0, 12) + '...'
+                          : node.title}
+                      </text>
+                    )}
+                  </g>
+                )
+              })}
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      {/* Detail panel */}
+      {selectedNode && (
+        <div className="w-80 border-l border-border bg-surface overflow-y-auto">
+          <div className="p-4 border-b border-border flex items-start justify-between gap-2">
+            <h3 className="text-sm font-medium text-text flex-1">
+              {selectedNode.title}
+            </h3>
+            <button
+              onClick={() => setSelectedId(null)}
+              className="text-text-tertiary hover:text-text flex-shrink-0"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+              </svg>
+            </button>
+          </div>
+
+          <div className="p-4 space-y-3 border-b border-border">
+            <div>
+              <p className="text-xs text-text-tertiary mb-1">平台</p>
+              <p className="text-sm text-text">{selectedNode.platform || '未知'}</p>
+            </div>
+            <div>
+              <p className="text-xs text-text-tertiary mb-1">修改时间</p>
+              <p className="text-sm text-text">
+                {new Date(selectedNode.modified_time * 1000).toLocaleString('zh-CN')}
+              </p>
+            </div>
+            {Array.isArray(selectedNode.tags) && selectedNode.tags.length > 0 && (
+              <div>
+                <p className="text-xs text-text-tertiary mb-1">标签</p>
+                <div className="flex flex-wrap gap-1">
+                  {selectedNode.tags.map((tag) => (
+                    <span
+                      key={tag}
+                      className="text-xs text-primary bg-primary-light px-1.5 py-0.5 rounded"
+                    >
+                      #{tag}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            )}
+            <button
+              onClick={() => handleOpenNote(selectedNode.id)}
+              className="w-full px-3 py-2 bg-primary text-white rounded-lg text-xs hover:bg-primary-hover"
+            >
+              打开笔记
+            </button>
+          </div>
+
+          {/* Connected notes */}
+          <div className="p-4">
+            <p className="text-xs text-text-tertiary mb-2">
+              关联笔记 ({connectedEdges.length})
+            </p>
+            {connectedEdges.length === 0 ? (
+              <p className="text-xs text-text-tertiary">无关联笔记</p>
+            ) : (
+              <div className="space-y-2">
+                {connectedEdges.map((edge, idx) => {
+                  const otherId =
+                    edge.source === selectedNode.id ? edge.target : edge.source
+                  const other = data.nodes.find((n) => n.id === otherId)
+                  if (!other) return null
+                  return (
+                    <button
+                      key={idx}
+                      onClick={() => setSelectedId(otherId)}
+                      className="w-full text-left p-2 rounded-lg hover:bg-surface-tertiary transition-colors"
+                    >
+                      <p className="text-xs font-medium text-text truncate">
+                        {other.title}
+                      </p>
+                      <p className="text-xs text-text-tertiary mt-0.5">
+                        {edge.type === 'tag'
+                          ? `共享 ${edge.shared_tags?.length || 0} 个标签`
+                          : `语义相似度 ${(edge.weight * 100).toFixed(0)}%`}
+                      </p>
+                    </button>
+                  )
+                })}
+              </div>
+            )}
+          </div>
+        </div>
+      )}
+
+      {/* Legend (when nothing selected) */}
+      {!selectedNode && (
+        <div className="w-72 border-l border-border bg-surface p-4">
+          <h3 className="text-sm font-medium text-text mb-3">图例</h3>
+          <div className="space-y-3">
+            <div>
+              <p className="text-xs text-text-tertiary mb-2">节点颜色（平台）</p>
+              <div className="space-y-1.5">
+                {Object.entries(PLATFORM_COLORS).map(([platform, color]) => {
+                  const count = safeNodes.filter(
+                    (n) => (n.platform || 'unknown') === platform
+                  ).length
+                  if (count === 0) return null
+                  return (
+                    <div key={platform} className="flex items-center gap-2">
+                      <span
+                        className="w-3 h-3 rounded-full"
+                        style={{ background: color }}
+                      />
+                      <span className="text-xs text-text-secondary">
+                        {platform} ({count})
+                      </span>
+                    </div>
+                  )
+                })}
+              </div>
+            </div>
+            <div>
+              <p className="text-xs text-text-tertiary mb-2">关联类型</p>
+              <div className="space-y-1.5">
+                <div className="flex items-center gap-2">
+                  <svg width="24" height="6">
+                    <line
+                      x1="0"
+                      y1="3"
+                      x2="24"
+                      y2="3"
+                      stroke="#DF6F2A"
+                      strokeWidth="2"
+                    />
+                  </svg>
+                  <span className="text-xs text-text-secondary">共享标签</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <svg width="24" height="6">
+                    <line
+                      x1="0"
+                      y1="3"
+                      x2="24"
+                      y2="3"
+                      stroke="#999999"
+                      strokeWidth="2"
+                      strokeDasharray="4 4"
+                    />
+                  </svg>
+                  <span className="text-xs text-text-secondary">语义相似</span>
+                </div>
+              </div>
+            </div>
+            <p className="text-xs text-text-tertiary pt-2 border-t border-border">
+              点击节点查看关联详情
+            </p>
+          </div>
+        </div>
+      )}
+    </div>
+  )
+}

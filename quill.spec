@@ -1,1 +1,177 @@
-IyAtKi0gbW9kZTogcHl0aG9uIDsgY29kaW5nOiB1dGYtOCAtKi0KIiIiClB5SW5zdGFsbGVyIHNwZWMgZm9yIFF1aWxsIHYwLjMuMCAocG9ydGFibGUsIGFsbC1idW5kbGVkKS4KCi0gb25lZGlyIOW4g+WxgO+8iOemgeeUqCBvbmVmaWxl77yM5raI6ZmkICVURU1QJSDop6PljovvvIkKLSBkYXRhczogZnJvbnRlbmQvZGlzdCArIHRvb2xzL2ZmbXBlZyArIHRvb2xzL3l0ZGxwICsgdG9vbHMvbW9kZWxzL2Zhc3Rlci13aGlzcGVyLXNtYWxsLWludDgKLSBleGNsdWRlczogdG9yY2ggLyBvcGVuYWktd2hpc3BlciAvIHRyYW5zZm9ybWVycyDnrYnph43lnovkvp3otZYKICDvvIjor63pn7Por4bliKvov5DooYzml7YgPSBmYXN0ZXItd2hpc3Blci9DVHJhbnNsYXRlMu+8jOmaj+WMheWGhee9ru+8iQoKQnVpbGQgd2l0aDoKICBweWluc3RhbGxlciBxdWlsbC5zcGVjIC0tY2xlYW4gLS1ub2NvbmZpcm0KIiIiCgppbXBvcnQgb3MKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpmcm9tIFB5SW5zdGFsbGVyLnV0aWxzLmhvb2tzIGltcG9ydCBjb2xsZWN0X2FsbAoKUFJPSkVDVF9ST09UID0gUGF0aChvcy5nZXRjd2QoKSkKU1JDX0RJUiA9IFBST0pFQ1RfUk9PVCAvICdzcmMnCkZST05URU5EX0RJU1QgPSBQUk9KRUNUX1JPT1QgLyAnZnJvbnRlbmQnIC8gJ2Rpc3QnClRPT0xTX0RJUiA9IFBST0pFQ1RfUk9PVCAvICd0b29scycKCmJsb2NrX2NpcGhlciA9IE5vbmUKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSBkYXRhcyAtLS0tCl9kYXRhcyA9IFsKICAgICMgLS0tIOWJjeerr+aehOW7uuS6p+eJqSAtLS0KICAgIChzdHIoRlJPTlRFTkRfRElTVCAvICdpbmRleC5odG1sJyksICdmcm9udGVuZC9kaXN0JyksCiAgICAoc3RyKEZST05URU5EX0RJU1QgLyAncXdlYmNoYW5uZWwuanMnKSwgJ2Zyb250ZW5kL2Rpc3QnKSwKICAgIChzdHIoRlJPTlRFTkRfRElTVCAvICdhc3NldHMnKSwgJ2Zyb250ZW5kL2Rpc3QvYXNzZXRzJyksCl0KCiMgLS0tIOWklumDqOW3peWFt++8iEZGbXBlZyAvIHl0LWRscCDni6znq4sgZXhl77yJLS0tCmlmIChUT09MU19ESVIgLyAnZmZtcGVnJyAvICdmZm1wZWcuZXhlJykuZXhpc3RzKCk6CiAgICBfZGF0YXMuYXBwZW5kKChzdHIoVE9PTFNfRElSIC8gJ2ZmbXBlZycgLyAnZmZtcGVnLmV4ZScpLCAndG9vbHMvZmZtcGVnJykpCiAgICBmZnByb2JlID0gVE9PTFNfRElSIC8gJ2ZmbXBlZycgLyAnZmZwcm9iZS5leGUnCiAgICBpZiBmZnByb2JlLmV4aXN0cygpOgogICAgICAgIF9kYXRhcy5hcHBlbmQoKHN0cihmZnByb2JlKSwgJ3Rvb2xzL2ZmbXBlZycpKQplbHNlOgogICAgcmFpc2UgU3lzdGVtRXhpdCgndG9vbHMvZmZtcGVnL2ZmbXBlZy5leGUg5LiN5a2Y5Zyo77ya6K+35YWI6L+Q6KGMIGJ1aWxkLXYzLmJhdCDnmoQgdG9vbHMg5YeG5aSH5q2l6aqkJykKCmlmIChUT09MU19ESVIgLyAneXRkbHAnIC8gJ3l0LWRscC5leGUnKS5leGlzdHMoKToKICAgIF9kYXRhcy5hcHBlbmQoKHN0cihUT09MU19ESVIgLyAneXRkbHAnIC8gJ3l0LWRscC5leGUnKSwgJ3Rvb2xzL3l0ZGxwJykpCmVsc2U6CiAgICByYWlzZSBTeXN0ZW1FeGl0KCd0b29scy95dGRscC95dC1kbHAuZXhlIOS4jeWtmOWcqO+8muivt+WFiOi/kOihjCBidWlsZC12My5iYXQg55qEIHRvb2xzIOWHhuWkh+atpemqpCcpCgojIC0tLSDlhoXnva4gZmFzdGVyLXdoaXNwZXIgc21hbGwgaW50OCDmqKHlnovvvIjmlbTnm67lvZXvvIktLS0KRldfTU9ERUxfRElSID0gVE9PTFNfRElSIC8gJ21vZGVscycgLyAnZmFzdGVyLXdoaXNwZXItc21hbGwtaW50OCcKaWYgKEZXX01PREVMX0RJUiAvICdtb2RlbC5iaW4nKS5leGlzdHMoKToKICAgIGZvciBmIGluIEZXX01PREVMX0RJUi5pdGVyZGlyKCk6CiAgICAgICAgaWYgZi5pc19maWxlKCk6CiAgICAgICAgICAgIF9kYXRhcy5hcHBlbmQoKHN0cihmKSwgJ3Rvb2xzL21vZGVscy9mYXN0ZXItd2hpc3Blci1zbWFsbC1pbnQ4JykpCmVsc2U6CiAgICByYWlzZSBTeXN0ZW1FeGl0KCd0b29scy9tb2RlbHMvZmFzdGVyLXdoaXNwZXItc21hbGwtaW50OC9tb2RlbC5iaW4g5LiN5a2Y5Zyo77ya6K+35YWI6L2s5o2i5qih5Z6LJykKCiMgLS0tIGZhc3Rlci13aGlzcGVyIC8gY3RyYW5zbGF0ZTIgLyBhdihQeUFWKSAvIG9ubnhydW50aW1lIOi/kOihjOaXtui1hOa6kCAtLS0KZm9yIHBrZyBpbiAoJ2Zhc3Rlcl93aGlzcGVyJywgJ2N0cmFuc2xhdGUyJywgJ2F2JywgJ29ubnhydW50aW1lJyk6CiAgICBkLCBiLCBoID0gY29sbGVjdF9hbGwocGtnKQogICAgX2RhdGFzICs9IGQKCmEgPSBBbmFseXNpcygKICAgIFtzdHIoU1JDX0RJUiAvICdxdWlsbCcgLyAnYXBwLnB5JyldLAogICAgcGF0aGV4PVtzdHIoU1JDX0RJUiksIHN0cihQUk9KRUNUX1JPT1QpXSwKICAgIGJpbmFyaWVzPVtdLAogICAgZGF0YXM9X2RhdGFzLAogICAgaGlkZGVuaW1wb3J0cz1bCiAgICAgICAgIyAtLS0gUXQgLS0tCiAgICAgICAgJ1B5UXQ2LlF0V2ViRW5naW5lV2lkZ2V0cycsCiAgICAgICAgJ1B5UXQ2LlF0V2ViRW5naW5lQ29yZScsCiAgICAgICAgJ1B5UXQ2LlF0V2ViQ2hhbm5lbCcsCiAgICAgICAgJ1B5UXQ2LlF0V2lkZ2V0cycsCiAgICAgICAgJ1B5UXQ2LlF0Q29yZScsCiAgICAgICAgJ1B5UXQ2LlF0R3VpJywKICAgICAgICAjIC0tLSBxdWlsbCDlrp7pmYXmqKHlnZfvvIh2MC4yIHNwZWMg5Lit55qEIHF1aWxsLnN0b3JhZ2Ug562J5bey5LiN5a2Y5Zyo77yM5bey5L+u5q2j77yJLS0tCiAgICAgICAgJ3F1aWxsLmFwcCcsCiAgICAgICAgJ3F1aWxsLnBhdGhzJywKICAgICAgICAncXVpbGwuYnJpZGdlJywKICAgICAgICAncXVpbGwuc3BsYXNoJywKICAgICAgICAncXVpbGwuZW52X2NoZWNrJywKICAgICAgICAncXVpbGwuZW52X2RpYWxvZycsCiAgICAgICAgJ3F1aWxsLmNvbmZpZycsCiAgICAgICAgJ3F1aWxsLm1vZGVscycsCiAgICAgICAgJ3F1aWxsLnN0b3JlJywKICAgICAgICAncXVpbGwuZXh0cmFjdG9yJywKICAgICAgICAncXVpbGwuYmF0Y2gnLAogICAgICAgICdxdWlsbC51dGlscycsCiAgICAgICAgJ3F1aWxsLmFkYXB0ZXJzJywKICAgICAgICAncXVpbGwuYWRhcHRlcnMuYmFzZScsCiAgICAgICAgJ3F1aWxsLmFkYXB0ZXJzLmFydGljbGUnLAogICAgICAgICdxdWlsbC5hZGFwdGVycy5iaWxpYmlsaScsCiAgICAgICAgJ3F1aWxsLmFkYXB0ZXJzLmRvdXlpbicsCiAgICAgICAgJ3F1aWxsLmFkYXB0ZXJzLnJlZ2lzdHJ5JywKICAgICAgICAncXVpbGwua25vd2xlZGdlJywKICAgICAgICAncXVpbGwua25vd2xlZGdlLmdyYXBoJywKICAgICAgICAncXVpbGwua25vd2xlZGdlLm5vdGVzJywKICAgICAgICAncXVpbGwua25vd2xlZGdlLnNlYXJjaCcsCiAgICAgICAgJ3F1aWxsLmtub3dsZWRnZS50YWdzJywKICAgICAgICAncXVpbGwudGVtcGxhdGVzJywKICAgICAgICAncXVpbGwudGVtcGxhdGVzLnJlbmRlcmVyJywKICAgICAgICAncXVpbGwucHJvdmlkZXJzJywKICAgICAgICAncXVpbGwucHJvdmlkZXJzLmJhc2UnLAogICAgICAgICdxdWlsbC5wcm92aWRlcnMuZGVlcHNlZWsnLAogICAgICAgICdxdWlsbC5wcm92aWRlcnMuZmFjdG9yeScsCiAgICAgICAgJ3F1aWxsLnByb3ZpZGVycy5zcGVlY2gnLAogICAgICAgICMgLS0tIOacrOWcsOivremfs+ivhuWIq++8iHYwLjMg6buY6K6k5ZCO56uv77yJLS0tCiAgICAgICAgJ2Zhc3Rlcl93aGlzcGVyJywKICAgICAgICAnZmFzdGVyX3doaXNwZXIuYXVkaW8nLAogICAgICAgICdmYXN0ZXJfd2hpc3Blci5jb3JlJywKICAgICAgICAnZmFzdGVyX3doaXNwZXIuZmVhdHVyZV9leHRyYWN0b3InLAogICAgICAgICdmYXN0ZXJfd2hpc3Blci50b2tlbml6ZXInLAogICAgICAgICdmYXN0ZXJfd2hpc3Blci50cmFuc2NyaWJlJywKICAgICAgICAnZmFzdGVyX3doaXNwZXIudmFkJywKICAgICAgICAnZmFzdGVyX3doaXNwZXIudXRpbHMnLAogICAgICAgICdjdHJhbnNsYXRlMicsCiAgICAgICAgJ2F2JywKICAgICAgICAnb25ueHJ1bnRpbWUnLAogICAgICAgICMg55+l6K+G5Zu+6LCx77yIa25vd2xlZGdlL2dyYXBoLnB5IOWHveaVsOWGhSBpbXBvcnTvvIzmmL7lvI/lo7DmmI7noa7kv53ov5vljIXvvIkKICAgICAgICAnc2tsZWFybi5mZWF0dXJlX2V4dHJhY3Rpb24udGV4dCcsCiAgICAgICAgJ3NrbGVhcm4ubWV0cmljcy5wYWlyd2lzZScsCiAgICBdLAogICAgaG9va3NwYXRoPVtdLAogICAgaG9va3Njb25maWc9e30sCiAgICBydW50aW1lX2hvb2tzPVtdLAogICAgZXhjbHVkZXM9WwogICAgICAgICMgdjAuMyDlhajlhoXnva7vvJpvcGVuYWktd2hpc3Blci90b3JjaCDkuI3ov5vljIXvvIjor63pn7Pov5DooYzml7bkuLogZmFzdGVyLXdoaXNwZXLvvIkKICAgICAgICAjIOazqOaEj++8mnNrbGVhcm4oc2NpcHkpIOiiq+efpeivhuWbvuiwseWKn+iDveS9v+eUqO+8jOW/hemhu+S/neeVmQogICAgICAgICd0b3JjaCcsICd0b3JjaHZpc2lvbicsICd0b3JjaGF1ZGlvJywKICAgICAgICAnd2hpc3BlcicsICd0cmFuc2Zvcm1lcnMnLCAndGlrdG9rZW4nLAogICAgICAgICdpbWFnZWlvX2ZmbXBlZycsICAgIyB3aGVlbCDlhoXlkKvph43lpI0gZmZtcGVnLmV4Ze+8iDgzTULvvInvvIxmcm96ZW4g55SoIHRvb2xzL2ZmbXBlZwogICAgICAgICdoZl94ZXQnLCAgICAgICAgICAgIyBIRiB4ZXQg5LiL6L295Yqg6YCf5Zmo77yM56a757q/5Yqg6L2955So5LiN5YiwCiAgICAgICAgJ21hdHBsb3RsaWInLCAnUElMLl90a2ludGVyX2ZpbmRlcicsCiAgICAgICAgJ0lQeXRob24nLCAnanVweXRlcicsICdub3RlYm9vaycsCiAgICAgICAgJ3BhbmRhcycsICd0ZW5zb3JmbG93JywgJ3RlbnNvcmJvYXJkJywgJ2tlcmFzJywKICAgICAgICAnc3ltcHknLCAncGxvdGx5JywgJ2Jva2VoJywKICAgICAgICAndG9ybmFkbycsICdub3NlJywgJ3B5dGVzdCcsCiAgICAgICAgJ2JsYWNrJywgJ215cHknLCAncHlsaW50JywKICAgICAgICAnc3BoaW54JywgJ2RvY3V0aWxzJywKICAgICAgICAnbnVtYmEnLCAnbGx2bWxpdGUnLAogICAgXSwKICAgIHdpbl9ub19wcmVmZXJfcmVkaXJlY3RzPUZhbHNlLAogICAgd2luX3ByaXZhdGVfYXNzZW1ibGllcz1GYWxzZSwKICAgIGNpcGhlcj1ibG9ja19jaXBoZXIsCiAgICBub2FyY2hpdmU9RmFsc2UsCikKCnB5eiA9IFBZWihhLnB1cmUsIGEuemlwcGVkX2RhdGEsIGNpcGhlcj1ibG9ja19jaXBoZXIpCgpleGUgPSBFWEUoCiAgICBweXosCiAgICBhLnNjcmlwdHMsCiAgICBbXSwKICAgIGV4Y2x1ZGVfYmluYXJpZXM9VHJ1ZSwgICAjIG9uZWRpcu+8muS+nei1luaUviBfaW50ZXJuYWzvvIznpoHnlKggb25lZmlsZQogICAgbmFtZT0nUXVpbGwnLAogICAgZGVidWc9RmFsc2UsCiAgICBib290bG9hZGVyX2lnbm9yZV9zaWduYWxzPUZhbHNlLAogICAgc3RyaXA9RmFsc2UsCiAgICB1cHg9VHJ1ZSwKICAgIGNvbnNvbGU9RmFsc2UsICAgICAgICAjIOaXoOm7keiJsuWRveS7pOihjOeql+WPowogICAgZGlzYWJsZV93aW5kb3dlZF90cmFjZWJhY2s9RmFsc2UsCiAgICBhcmd2X2VtdWxhdGlvbj1GYWxzZSwKICAgIHRhcmdldF9hcmNoPU5vbmUsCiAgICBjb2Rlc2lnbl9pZGVudGl0eT1Ob25lLAogICAgZW50aXRsZW1lbnRzX2ZpbGU9Tm9uZSwKICAgIGljb249Tm9uZSwKKQoKY29sbCA9IENPTExFQ1QoCiAgICBleGUsCiAgICBhLmJpbmFyaWVzLAogICAgYS56aXBmaWxlcywKICAgIGEuZGF0YXMsCiAgICBzdHJpcD1GYWxzZSwKICAgIHVweD1UcnVlLAogICAgdXB4X2V4Y2x1ZGU9W10sCiAgICBuYW1lPSdRdWlsbCcsCikK
+# -*- mode: python ; coding: utf-8 -*-
+"""
+PyInstaller spec for Quill v0.3.0 (portable, all-bundled).
+
+- onedir 布局（禁用 onefile，消除 %TEMP% 解压）
+- datas: frontend/dist + tools/ffmpeg + tools/ytdlp + tools/models/faster-whisper-small-int8
+- excludes: torch / openai-whisper / transformers 等重型依赖
+  （语音识别运行时 = faster-whisper/CTranslate2，随包内置）
+
+Build with:
+  pyinstaller quill.spec --clean --noconfirm
+"""
+
+import os
+from pathlib import Path
+
+from PyInstaller.utils.hooks import collect_all
+
+PROJECT_ROOT = Path(os.getcwd())
+SRC_DIR = PROJECT_ROOT / 'src'
+FRONTEND_DIST = PROJECT_ROOT / 'frontend' / 'dist'
+TOOLS_DIR = PROJECT_ROOT / 'tools'
+
+block_cipher = None
+
+# ---------------------------------------------------------------- datas ----
+_datas = [
+    # --- 前端构建产物 ---
+    (str(FRONTEND_DIST / 'index.html'), 'frontend/dist'),
+    (str(FRONTEND_DIST / 'qwebchannel.js'), 'frontend/dist'),
+    (str(FRONTEND_DIST / 'assets'), 'frontend/dist/assets'),
+]
+
+# --- 外部工具（FFmpeg / yt-dlp 独立 exe）---
+if (TOOLS_DIR / 'ffmpeg' / 'ffmpeg.exe').exists():
+    _datas.append((str(TOOLS_DIR / 'ffmpeg' / 'ffmpeg.exe'), 'tools/ffmpeg'))
+    ffprobe = TOOLS_DIR / 'ffmpeg' / 'ffprobe.exe'
+    if ffprobe.exists():
+        _datas.append((str(ffprobe), 'tools/ffmpeg'))
+else:
+    raise SystemExit('tools/ffmpeg/ffmpeg.exe 不存在：请先运行 build-v3.bat 的 tools 准备步骤')
+
+if (TOOLS_DIR / 'ytdlp' / 'yt-dlp.exe').exists():
+    _datas.append((str(TOOLS_DIR / 'ytdlp' / 'yt-dlp.exe'), 'tools/ytdlp'))
+else:
+    raise SystemExit('tools/ytdlp/yt-dlp.exe 不存在：请先运行 build-v3.bat 的 tools 准备步骤')
+
+# --- 内置 faster-whisper small int8 模型（整目录）---
+FW_MODEL_DIR = TOOLS_DIR / 'models' / 'faster-whisper-small-int8'
+if (FW_MODEL_DIR / 'model.bin').exists():
+    for f in FW_MODEL_DIR.iterdir():
+        if f.is_file():
+            _datas.append((str(f), 'tools/models/faster-whisper-small-int8'))
+else:
+    raise SystemExit('tools/models/faster-whisper-small-int8/model.bin 不存在：请先转换模型')
+
+# --- faster-whisper / ctranslate2 / av(PyAV) / onnxruntime 运行时资源 ---
+for pkg in ('faster_whisper', 'ctranslate2', 'av', 'onnxruntime'):
+    d, b, h = collect_all(pkg)
+    _datas += d
+
+a = Analysis(
+    [str(SRC_DIR / 'quill' / 'app.py')],
+    pathex=[str(SRC_DIR), str(PROJECT_ROOT)],
+    binaries=[],
+    datas=_datas,
+    hiddenimports=[
+        # --- Qt ---
+        'PyQt6.QtWebEngineWidgets',
+        'PyQt6.QtWebEngineCore',
+        'PyQt6.QtWebChannel',
+        'PyQt6.QtWidgets',
+        'PyQt6.QtCore',
+        'PyQt6.QtGui',
+        # --- quill 实际模块（v0.2 spec 中的 quill.storage 等已不存在，已修正）---
+        'quill.app',
+        'quill.paths',
+        'quill.bridge',
+        'quill.splash',
+        'quill.env_check',
+        'quill.env_dialog',
+        'quill.config',
+        'quill.models',
+        'quill.store',
+        'quill.extractor',
+        'quill.batch',
+        'quill.utils',
+        'quill.adapters',
+        'quill.adapters.base',
+        'quill.adapters.article',
+        'quill.adapters.bilibili',
+        'quill.adapters.douyin',
+        'quill.adapters.registry',
+        'quill.knowledge',
+        'quill.knowledge.graph',
+        'quill.knowledge.notes',
+        'quill.knowledge.search',
+        'quill.knowledge.tags',
+        'quill.templates',
+        'quill.templates.renderer',
+        'quill.providers',
+        'quill.providers.base',
+        'quill.providers.deepseek',
+        'quill.providers.factory',
+        'quill.providers.speech',
+        # --- 本地语音识别（v0.3 默认后端）---
+        'faster_whisper',
+        'faster_whisper.audio',
+        'faster_whisper.core',
+        'faster_whisper.feature_extractor',
+        'faster_whisper.tokenizer',
+        'faster_whisper.transcribe',
+        'faster_whisper.vad',
+        'faster_whisper.utils',
+        'ctranslate2',
+        'av',
+        'onnxruntime',
+        # 知识图谱（knowledge/graph.py 函数内 import，显式声明确保进包）
+        'sklearn.feature_extraction.text',
+        'sklearn.metrics.pairwise',
+    ],
+    hookspath=[],
+    hooksconfig={},
+    runtime_hooks=[],
+    excludes=[
+        # v0.3 全内置：openai-whisper/torch 不进包（语音运行时为 faster-whisper）
+        # 注意：sklearn(scipy) 被知识图谱功能使用，必须保留
+        'torch', 'torchvision', 'torchaudio',
+        'whisper', 'transformers', 'tiktoken',
+        'imageio_ffmpeg',   # wheel 内含重复 ffmpeg.exe（83MB），frozen 用 tools/ffmpeg
+        'hf_xet',           # HF xet 下载加速器，离线加载用不到
+        'matplotlib', 'PIL._tkinter_finder',
+        'IPython', 'jupyter', 'notebook',
+        'pandas', 'tensorflow', 'tensorboard', 'keras',
+        'sympy', 'plotly', 'bokeh',
+        'tornado', 'nose', 'pytest',
+        'black', 'mypy', 'pylint',
+        'sphinx', 'docutils',
+        'numba', 'llvmlite',
+    ],
+    win_no_prefer_redirects=False,
+    win_private_assemblies=False,
+    cipher=block_cipher,
+    noarchive=False,
+)
+
+pyz = PYZ(a.pure, a.zipped_data, cipher=block_cipher)
+
+exe = EXE(
+    pyz,
+    a.scripts,
+    [],
+    exclude_binaries=True,   # onedir：依赖放 _internal，禁用 onefile
+    name='Quill',
+    debug=False,
+    bootloader_ignore_signals=False,
+    strip=False,
+    upx=True,
+    console=False,        # 无黑色命令行窗口
+    disable_windowed_traceback=False,
+    argv_emulation=False,
+    target_arch=None,
+    codesign_identity=None,
+    entitlements_file=None,
+    icon=None,
+)
+
+coll = COLLECT(
+    exe,
+    a.binaries,
+    a.zipfiles,
+    a.datas,
+    strip=False,
+    upx=True,
+    upx_exclude=[],
+    name='Quill',
+)

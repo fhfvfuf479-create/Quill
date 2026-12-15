@@ -1,1 +1,67 @@
-QGVjaG8gb2ZmCnJlbSA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KcmVtIFF1aWxsIHYwLjMuMCBwb3J0YWJsZSBidWlsZCBzY3JpcHQgKG9uZWRpciwgYWxsLWJ1bmRsZWQpCnJlbSDkuqfnianvvJpkaXN0XFF1aWxsXO+8iOS+v+aQuuebruW9le+8ieS4jiBkaXN0XFF1aWxsLXYwLjMuMC1wb3J0YWJsZS56aXAKcmVtID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQpzZXRsb2NhbApjZCAvZCAiJX5kcDAiCgpzZXQgUFlUSE9OPSV+ZHAwLnZlbnYzMTRcU2NyaXB0c1xweXRob24uZXhlCmlmIG5vdCBleGlzdCAiJVBZVEhPTiUiICgKICAgIGVjaG8gW0VSUk9SXSB2ZW52IG5vdCBmb3VuZDogJVBZVEhPTiUKICAgIGVjaG8gUGxlYXNlIGNyZWF0ZSBpdCBmaXJzdDogdXYgdmVudiAudmVudjMxNCBeJl4mIHV2IHBpcCBpbnN0YWxsIC4uLgogICAgZXhpdCAvYiAxCikKCmVjaG8gWzEvNV0gQ2hlY2tpbmcgUHlJbnN0YWxsZXIuLi4KJVBZVEhPTiUgLWMgImltcG9ydCBQeUluc3RhbGxlciIgMj5udWwKaWYgZXJyb3JsZXZlbCAxICgKICAgICVQWVRIT04lIC1tIHBpcCBpbnN0YWxsIHB5aW5zdGFsbGVyCikKCmVjaG8gWzIvNV0gQ2hlY2tpbmcgZnJvbnRlbmQgYnVpbGQuLi4KaWYgbm90IGV4aXN0ICJmcm9udGVuZFxkaXN0XGluZGV4Lmh0bWwiICgKICAgIGVjaG8gICBmcm9udGVuZC9kaXN0IG1pc3NpbmcsIGJ1aWxkaW5nLi4uCiAgICBwdXNoZCBmcm9udGVuZAogICAgY2FsbCBucG0gaW5zdGFsbAogICAgY2FsbCBucG0gcnVuIGJ1aWxkCiAgICBwb3BkCikgZWxzZSAoCiAgICBlY2hvICAgZnJvbnRlbmQvZGlzdCBPSwopCgplY2hvIFszLzVdIFJ1bm5pbmcgUHlJbnN0YWxsZXIgKG9uZWRpcikuLi4KJVBZVEhPTiUgLW0gUHlJbnN0YWxsZXIgcXVpbGwuc3BlYyAtLWNsZWFuIC0tbm9jb25maXJtCmlmIGVycm9ybGV2ZWwgMSAoCiAgICBlY2hvIFtFUlJPUl0gUHlJbnN0YWxsZXIgZmFpbGVkCiAgICBleGl0IC9iIDEKKQoKZWNobyBbNC81XSBQcnVuaW5nIFF0V2ViRW5naW5lIGxvY2FsZXMgKyBkZXZ0b29scyByZXNvdXJjZXMuLi4Kc2V0ICJMT0NBTEVTPSV+ZHAwZGlzdFxRdWlsbFxfaW50ZXJuYWxcUHlRdDZcUXQ2XHRyYW5zbGF0aW9uc1xxdHdlYmVuZ2luZV9sb2NhbGVzIgppZiBleGlzdCAiJUxPQ0FMRVMlIiAoCiAgICBmb3IgJSVmIGluICgiJUxPQ0FMRVMlXCoucGFrIikgZG8gKAogICAgICAgIGlmIC9pIG5vdCAiJSV+bmYiPT0iZW4tVVMiIGlmIC9pIG5vdCAiJSV+bmYiPT0iemgtQ04iIGlmIC9pIG5vdCAiJSV+bmYiPT0iemgtVFciICgKICAgICAgICAgICAgZGVsICIlJWYiCiAgICAgICAgKQogICAgKQogICAgZWNobyAgIGxvY2FsZXMgcHJ1bmVkCikgZWxzZSAoCiAgICBlY2hvICAgbG9jYWxlcyBkaXIgbm90IGZvdW5kLCBza2lwCikKcmVtIGRldnRvb2xzIOiwg+ivlei1hOa6kOS7heW8gOWPkeeUqO+8iDgzTULvvInvvIzlj5HluIPljIXliKDpmaQKc2V0ICJRVFJFUz0lfmRwMGRpc3RcUXVpbGxcX2ludGVybmFsXFB5UXQ2XFF0NlxyZXNvdXJjZXMiCmlmIGV4aXN0ICIlUVRSRVMlXHF0d2ViZW5naW5lX2RldnRvb2xzX3Jlc291cmNlcy5kZWJ1Zy5wYWsiIGRlbCAiJVFUUkVTJVxxdHdlYmVuZ2luZV9kZXZ0b29sc19yZXNvdXJjZXMuZGVidWcucGFrIgppZiBleGlzdCAiJVFUUkVTJVxxdHdlYmVuZ2luZV9kZXZ0b29sc19yZXNvdXJjZXMucGFrIiBkZWwgIiVRVFJFUyVccXR3ZWJlbmdpbmVfZGV2dG9vbHNfcmVzb3VyY2VzLnBhayIKZWNobyAgIGRldnRvb2xzIHJlc291cmNlcyBwcnVuZWQKCmVjaG8gWzUvNV0gQ3JlYXRpbmcgcG9ydGFibGUgemlwLi4uCnBvd2Vyc2hlbGwgLU5vUHJvZmlsZSAtQ29tbWFuZCAiaWYgKFRlc3QtUGF0aCAnZGlzdFxRdWlsbC12MC4zLjAtcG9ydGFibGUuemlwJykgeyBSZW1vdmUtSXRlbSAnZGlzdFxRdWlsbC12MC4zLjAtcG9ydGFibGUuemlwJyAtRm9yY2UgfTsgQ29tcHJlc3MtQXJjaGl2ZSAtUGF0aCAnZGlzdFxRdWlsbFwqJyAtRGVzdGluYXRpb25QYXRoICdkaXN0XFF1aWxsLXYwLjMuMC1wb3J0YWJsZS56aXAnIC1Gb3JjZSIKCmVjaG8uCmVjaG8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CmVjaG8gQnVpbGQgY29tcGxldGU6CmVjaG8gICBwb3J0YWJsZSBkaXIgOiBkaXN0XFF1aWxsXAplY2hvICAgemlwICAgICAgICAgIDogZGlzdFxRdWlsbC12MC4zLjAtcG9ydGFibGUuemlwCmVjaG8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CmVuZGxvY2FsCg==
+@echo off
+rem =====================================================================
+rem Quill v0.3.0 portable build script (onedir, all-bundled)
+rem 产物：dist\Quill\（便携目录）与 dist\Quill-v0.3.0-portable.zip
+rem =====================================================================
+setlocal
+cd /d "%~dp0"
+
+set PYTHON=%~dp0.venv314\Scripts\python.exe
+if not exist "%PYTHON%" (
+    echo [ERROR] venv not found: %PYTHON%
+    echo Please create it first: uv venv .venv314 ^&^& uv pip install ...
+    exit /b 1
+)
+
+echo [1/5] Checking PyInstaller...
+%PYTHON% -c "import PyInstaller" 2>nul
+if errorlevel 1 (
+    %PYTHON% -m pip install pyinstaller
+)
+
+echo [2/5] Checking frontend build...
+if not exist "frontend\dist\index.html" (
+    echo   frontend/dist missing, building...
+    pushd frontend
+    call npm install
+    call npm run build
+    popd
+) else (
+    echo   frontend/dist OK
+)
+
+echo [3/5] Running PyInstaller (onedir)...
+%PYTHON% -m PyInstaller quill.spec --clean --noconfirm
+if errorlevel 1 (
+    echo [ERROR] PyInstaller failed
+    exit /b 1
+)
+
+echo [4/5] Pruning QtWebEngine locales + devtools resources...
+set "LOCALES=%~dp0dist\Quill\_internal\PyQt6\Qt6\translations\qtwebengine_locales"
+if exist "%LOCALES%" (
+    for %%f in ("%LOCALES%\*.pak") do (
+        if /i not "%%~nf"=="en-US" if /i not "%%~nf"=="zh-CN" if /i not "%%~nf"=="zh-TW" (
+            del "%%f"
+        )
+    )
+    echo   locales pruned
+) else (
+    echo   locales dir not found, skip
+)
+rem devtools 调试资源仅开发用（83MB），发布包删除
+set "QTRES=%~dp0dist\Quill\_internal\PyQt6\Qt6\resources"
+if exist "%QTRES%\qtwebengine_devtools_resources.debug.pak" del "%QTRES%\qtwebengine_devtools_resources.debug.pak"
+if exist "%QTRES%\qtwebengine_devtools_resources.pak" del "%QTRES%\qtwebengine_devtools_resources.pak"
+echo   devtools resources pruned
+
+echo [5/5] Creating portable zip...
+powershell -NoProfile -Command "if (Test-Path 'dist\Quill-v0.3.0-portable.zip') { Remove-Item 'dist\Quill-v0.3.0-portable.zip' -Force }; Compress-Archive -Path 'dist\Quill\*' -DestinationPath 'dist\Quill-v0.3.0-portable.zip' -Force"
+
+echo.
+echo ============================================================
+echo Build complete:
+echo   portable dir : dist\Quill\
+echo   zip          : dist\Quill-v0.3.0-portable.zip
+echo ============================================================
+endlocal

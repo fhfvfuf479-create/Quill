@@ -1,1 +1,45 @@
-IiIiClByb3ZpZGVyIEZhY3RvcnkKQ3JlYXRlcyBMTE0gcHJvdmlkZXJzIGJhc2VkIG9uIGNvbmZpZ3VyYXRpb24KIiIiCgpmcm9tIHF1aWxsLm1vZGVscyBpbXBvcnQgUHJvdmlkZXJDb25maWcKZnJvbSBxdWlsbC5wcm92aWRlcnMuYmFzZSBpbXBvcnQgQmFzZUxMTVByb3ZpZGVyCmZyb20gcXVpbGwucHJvdmlkZXJzLmRlZXBzZWVrIGltcG9ydCBEZWVwU2Vla1Byb3ZpZGVyCgoKIyBSZWdpc3RyeSBvZiBhdmFpbGFibGUgcHJvdmlkZXJzClBST1ZJREVSX1JFR0lTVFJZOiBkaWN0W3N0ciwgdHlwZVtCYXNlTExNUHJvdmlkZXJdXSA9IHsKICAgICJkZWVwc2VlayI6IERlZXBTZWVrUHJvdmlkZXIsCiAgICAib3BlbmFpIjogRGVlcFNlZWtQcm92aWRlciwgICMgT3BlbkFJIHVzZXMgc2FtZSBpbnRlcmZhY2UKICAgICJxd2VuIjogRGVlcFNlZWtQcm92aWRlciwgICAgIyBRd2VuIGFsc28gdXNlcyBPcGVuQUktY29tcGF0aWJsZSBBUEkKfQoKCmRlZiBjcmVhdGVfcHJvdmlkZXIoY29uZmlnOiBQcm92aWRlckNvbmZpZykgLT4gQmFzZUxMTVByb3ZpZGVyOgogICAgIiIiCiAgICBDcmVhdGUgYSBwcm92aWRlciBpbnN0YW5jZSBiYXNlZCBvbiBjb25maWd1cmF0aW9uCgogICAgQXJnczoKICAgICAgICBjb25maWc6IFByb3ZpZGVyIGNvbmZpZ3VyYXRpb24KCiAgICBSZXR1cm5zOgogICAgICAgIFByb3ZpZGVyIGluc3RhbmNlCgogICAgUmFpc2VzOgogICAgICAgIFZhbHVlRXJyb3I6IElmIHByb3ZpZGVyIG5hbWUgaXMgbm90IHJlZ2lzdGVyZWQKICAgICIiIgogICAgcHJvdmlkZXJfY2xhc3MgPSBQUk9WSURFUl9SRUdJU1RSWS5nZXQoY29uZmlnLm5hbWUubG93ZXIoKSkKCiAgICBpZiBwcm92aWRlcl9jbGFzcyBpcyBOb25lOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoCiAgICAgICAgICAgIGYiVW5rbm93biBwcm92aWRlcjoge2NvbmZpZy5uYW1lfS4gIgogICAgICAgICAgICBmIkF2YWlsYWJsZSBwcm92aWRlcnM6IHtsaXN0KFBST1ZJREVSX1JFR0lTVFJZLmtleXMoKSl9IgogICAgICAgICkKCiAgICByZXR1cm4gcHJvdmlkZXJfY2xhc3MoY29uZmlnKQoKCmRlZiBnZXRfYXZhaWxhYmxlX3Byb3ZpZGVycygpIC0+IGxpc3Rbc3RyXToKICAgICIiIlJldHVybiBsaXN0IG9mIGF2YWlsYWJsZSBwcm92aWRlciBuYW1lcyIiIgogICAgcmV0dXJuIGxpc3QoUFJPVklERVJfUkVHSVNUUlkua2V5cygpKQ==
+"""
+Provider Factory
+Creates LLM providers based on configuration
+"""
+
+from quill.models import ProviderConfig
+from quill.providers.base import BaseLLMProvider
+from quill.providers.deepseek import DeepSeekProvider
+
+
+# Registry of available providers
+PROVIDER_REGISTRY: dict[str, type[BaseLLMProvider]] = {
+    "deepseek": DeepSeekProvider,
+    "openai": DeepSeekProvider,  # OpenAI uses same interface
+    "qwen": DeepSeekProvider,    # Qwen also uses OpenAI-compatible API
+}
+
+
+def create_provider(config: ProviderConfig) -> BaseLLMProvider:
+    """
+    Create a provider instance based on configuration
+
+    Args:
+        config: Provider configuration
+
+    Returns:
+        Provider instance
+
+    Raises:
+        ValueError: If provider name is not registered
+    """
+    provider_class = PROVIDER_REGISTRY.get(config.name.lower())
+
+    if provider_class is None:
+        raise ValueError(
+            f"Unknown provider: {config.name}. "
+            f"Available providers: {list(PROVIDER_REGISTRY.keys())}"
+        )
+
+    return provider_class(config)
+
+
+def get_available_providers() -> list[str]:
+    """Return list of available provider names"""
+    return list(PROVIDER_REGISTRY.keys())

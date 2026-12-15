@@ -1,1 +1,134 @@
-IyBRdWlsbCB2MC4zLjAg5L6/5pC654mICgo+IOS7juinhumikeWSjOaWh+eroOS4reaPkOWPluefpeivhu+8jOeUn+aIkOe7k+aehOWMlueslOiusOW5tuWvvOWHuuWIsCBPYnNpZGlhbgoKKirlvIDnrrHljbPnlKgqKu+8mkZGbXBlZ+OAgXl0LWRscOOAgVdoaXNwZXIg6K+t6Z+z6K+G5Yir5qih5Z6L5bey5YWo6YOo5YaF572u77yM6Kej5Y6L5Y2z55So77yM6L+Q6KGM5YWo56iL6Zu25LiL6L2944CB6Zu26IGU572R5L6d6LWW77yIQUkg5pGY6KaB6ZyA6Ieq6YWNIExMTSBBUEnvvIzkuLrlj6/pgInlip/og73vvInjgIIKCi0tLQoKIyMg5b+r6YCf5byA5aeLCgoxLiDlsIYgYFF1aWxsLXYwLjMuMC1wb3J0YWJsZS56aXBgIOino+WOi+WIsCoq5Lu75oSP55uu5b2VKirvvIjmlK/mjIHkuK3mlofot6/lvoTvvIzlpoIgYEQ6XOi9r+S7tlxRdWlsbFxg77yJCjIuIOWPjOWHuyBgUXVpbGwuZXhlYCDov5DooYwKMy4g77yI5Y+v6YCJ77yJ57yW6L6R5ZCM55uu5b2V55qEIGBjb25maWcuanNvbmDvvIzloavlhaUgRGVlcFNlZWsgQVBJIEtleSDku6XlkK/nlKggQUkg5pGY6KaBCgo+IOaXoOmcgOWuieijhSBQeXRob27vvIzml6DpnIDogZTnvZHkuIvovb3ku7vkvZXnu4Tku7bjgILljbjovb0gPSDnm7TmjqXliKDpmaTop6Pljovlh7rnmoTmlofku7blpLnjgIIKCiMjIyBTbWFydFNjcmVlbiDlronlhajmj5DnpLrvvIjph43opoHvvIkKCuacrOeoi+W6j+eahCBleGUgKirmnKrlgZrku6PnoIHnrb7lkI0qKu+8jOmmluasoei/kOihjOaXtiBXaW5kb3dzIFNtYXJ0U2NyZWVuIOWPr+iDveW8ueWHuuiTneiJsuaLpuaIquahhu+8mgoKYGBgCldpbmRvd3Mg5bey5L+d5oqk5L2g55qE55S16ISRCk1pY3Jvc29mdCBEZWZlbmRlciBTbWFydFNjcmVlbiDpmLvmraLkuobml6Dms5Xor4bliKvnmoTlupTnlKjlkK/liqguLi4KYGBgCgoqKuWkhOeQhuaWueW8jyoq77yaCgoxLiDngrnlh7vmj5DnpLrmoYbkuK3nmoQgKipg5pu05aSa5L+h5oGvYCoqCjIuIOWHuueOsCAqKmDku43opoHov5DooYxgKiog5oyJ6ZKu5ZCO54K55Ye75a6D5Y2z5Y+v5q2j5bi45ZCv5YqoCgo+IOi/meaYr+aXoOetvuWQjSBleGUg55qE5q2j5bi4546w6LGh77yM5LiO56iL5bqP5pys6Lqr5piv5ZCm5a6J5YWo5peg5YWz44CC6Iul5L2g55qE5p2A5q+S6L2v5Lu26K+v5oql77yM5Y+v5bCGIFF1aWxsIOaJgOWcqOebruW9leWKoOWFpeeZveWQjeWNleOAggoKLS0tCgojIyDkvr/mkLrnm67lvZXor7TmmI4KCuaJgOacieaVsOaNrumDveWGmeWFpSBleGUg5omA5Zyo55uu5b2V77yMKirmlL7lnKggRCDnm5jjgIFFIOebmOaIliBVIOebmOihjOS4uuWujOWFqOS4gOiHtCoq77yM5LiN5Lya5ZCRIGAlQVBQREFUQSVg44CBYEM6XFVzZXJzXC4uLmAg562J57O757uf5L2N572u5YaZ5YWl5Lu75L2V5paH5Lu244CCCgpgYGAKUXVpbGwvICAgICAgICAgICAgICAgICAgICAgICAg4oaQIOino+WOi+WQjueahOaVtOS4quaWh+S7tuWkuQrilJzilIDilIAgUXVpbGwuZXhlICAgICAgICAgICAgICAgICDihpAg5Y+M5Ye76L+Q6KGMCuKUnOKUgOKUgCBjb25maWcuanNvbiAgICAgICAgICAgICAgIOKGkCDnlKjmiLfphY3nva7vvIjlj6/miYvmlLnvvJpBUEkgS2V544CB5a+85Ye66Lev5b6E562J77yJCuKUnOKUgOKUgCBSRUFETUUubWQgLyBMSUNFTlNFCuKUnOKUgOKUgCBBcHBEYXRhLyAgICAgICAgICAgICAgICAgIOKGkCDlupTnlKjov5DooYzmlbDmja4K4pSCICAg4pSc4pSA4pSAIGNhY2hlLyAgICAgICAgICAgICAgICDihpAg44CQ5Y+v6ZqP5pe25Yig44CR57yT5a2Y77yad2ViZW5naW5lIC8g6K+t6Z+z5qih5Z6LIC8gaGYgLyDkuIvovb3mrovnlZkK4pSCICAg4pSc4pSA4pSAIGxvZ3MvICAgICAgICAgICAgICAgICDihpAg6L+Q6KGM5pel5b+X77yIc3RhcnR1cC5sb2cg562J77yM5o6S5p+l6Zeu6aKY55So77yJCuKUgiAgIOKUlOKUgOKUgCBkYXRhLyAgICAgICAgICAgICAgICAg4oaQIOOAkOS4jeWPr+WIoOOAkeeUqOaIt+aVsOaNru+8mnF1aWxsX2hpc3RvcnkuanNvbu+8iOWOhuWPsuiusOW9le+8ieOAgeabtOaWsOe8k+WtmArilJTilIDilIAgX2ludGVybmFsLyAgICAgICAgICAgICAgICDihpAg56iL5bqP5L6d6LWW77yI5Yu/5Yqo77yJ77yaUHl0aG9uIOi/kOihjOaXtuOAgVF044CBZmZtcGVn44CBeXQtZGxw44CB5qih5Z6LCmBgYAoKIyMjIGNhY2hlIOS4jiBkYXRhIOeahOWIhuWxguWOn+WImQoKfCDnm67lvZUgfCDmgKfotKggfCDor7TmmI4gfAp8LS0tLS0tfC0tLS0tLXwtLS0tLS18CnwgYEFwcERhdGEvY2FjaGUvYCB8ICoq5Y+v6ZqP5pe25Yig6ZmkKiogfCDliKDpmaTlkI7ph43lkK/oh6rliqjph43lu7rvvIjlhoXnva7mqKHlnovkvY3kuo4gYF9pbnRlcm5hbGDvvIzkuI3lj5flvbHlk43vvIkgfAp8IGBBcHBEYXRhL2xvZ3MvYCB8IOWPr+WIoOmZpCB8IOS7heaXpeW/lyB8CnwgYEFwcERhdGEvZGF0YS9gIHwgKirkuI3lj6/liKDpmaQqKiB8IOWIoOmZpOS8mioq5Lii5aSx5YWo6YOo5Y6G5Y+y6K6w5b2VKirvvIjmmoLml6DkupHnq6/lpIfku73vvIkgfAoKKirljbjovb0qKu+8muWIoOmZpOaVtOS4qiBRdWlsbCDmlofku7blpLnljbPlj6/vvIzkuI3nlZnms6jlhozooajmrovnlZnjgIHkuI3nlZnns7vnu5/lnoPlnL7jgIIKCioq5Y2V5a6e5L6LKirvvJrnqIvluo/kvb/nlKjmlofku7bplIHpmLLmraLlj4zlvIDvvIzph43lpI3lkK/liqjkvJrmj5DnpLoiUXVpbGwg5bey5Zyo6L+Q6KGMIuOAggoKLS0tCgojIyDkvZPnp6/ooagKCuWFqOWGhee9rueahOS7o+S7t+aYr+S9k+enr++8jOWunua1i+aVsOaNruWmguS4i++8iFdpbiB4NjTvvInvvJoKCnwg6aG555uuIHwg5L2T56evIHwg6K+05piOIHwKfC0tLS0tLXwtLS0tLS18LS0tLS0tfAp8IOWPkeW4gyB6aXAgfCB+NTM1IE1CIHwg5LiL6L295L2T56evIHwKfCDop6PljovlkI7mgLvljaDnlKggfCB+MS4wNSBHQiB8IOehrOebmOWNoOeUqCB8Cnwg4pSUIFB5UXQ2IC8gUXRXZWJFbmdpbmUgfCB+MzYyIE1CIHwg5qGM6Z2i5aOzICsg5YaF5bWM5rWP6KeI5Zmo5YaF5qC4IHwKfCDilJQgV2hpc3BlciBzbWFsbCBpbnQ4IOaooeWeiyB8IH4yNDggTUIgfCDor63pn7Por4bliKvvvIhmYXN0ZXItd2hpc3BlciAvIENUcmFuc2xhdGUyIGludDgg6YeP5YyW77yM5Lit6Iux5paH5Y+v55So77yJIHwKfCDilJQgRkZtcGVnIHwgfjg3IE1CIHwg6Z+z6aKR5o+Q5Y+WIHwKfCDilJQgeXQtZGxwIHwgfjE3IE1CIHwg5aSa5bmz5Y+w6KeG6aKR5LiL6L29IHwKfCDilJQgQ1RyYW5zbGF0ZTIgKyBvbm54cnVudGltZSB8IH45OCBNQiB8IOacrOWcsOaOqOeQhui/kOihjOaXtiB8Cnwg4pSUIFNjaVB5IC8gc2Npa2l0LWxlYXJuIHwgfjc4IE1CIHwg55+l6K+G5Zu+6LCx5Yqf6IO95L6d6LWWIHwKfCDilJQgUHl0aG9uIOi/kOihjOaXtuWPiuWFtuS7luS+nei1liB8IH7lhbbkvZkgfCBQeXRob24gMy4xNCArIOWQhOexu+W6kyB8Cgo+IOivremfs+aooeWei+m7mOiupOWGhee9riAqKnNtYWxsIGludDgqKu+8iOS9k+enry/nsr7luqblubPooaHvvIzkuK3mloflj6/nlKjvvInjgILlpoLpnIDmm7Tpq5jnsr7luqbvvIzlj6/oh6rooYzkuIvovb0KPiBmYXN0ZXItd2hpc3BlciDnmoQgbWVkaXVtL2xhcmdlIOaooeWei+aUvuWFpSBgQXBwRGF0YS9jYWNoZS9tb2RlbHMvYCDlkI7lnKjorr7nva7kuK3liIfmjaLjgIIKCi0tLQoKIyMg6YWN572u6K+05piOCgrnvJbovpHop6Pljovnm67lvZXkuIvnmoQgYGNvbmZpZy5qc29uYO+8iOS5n+WPr+WcqOW6lOeUqCLorr7nva4i6aG15L+u5pS577yJ77yaCgp8IOmFjee9rumhuSB8IOivtOaYjiB8CnwtLS0tLS0tLXwtLS0tLS18CnwgYHByb3ZpZGVyc2AgLyBgYWN0aXZlX3Byb3ZpZGVyX2lkYCB8IExMTSDkvpvlupTllYbvvIhEZWVwU2VlayAvIOS7u+aEjyBPcGVuQUkg5YW85a655o6l5Y+j77yJ77yM5aGr5YWlIGBhcGlfa2V5YCDlkI7ljbPlj6/nlKggQUkg5pGY6KaBIHwKfCBgc3BlZWNoX3Byb3ZpZGVyYCB8IGB3aGlzcGVyYCA9IOacrOWcsOemu+e6v+ivhuWIq++8iOm7mOiupO+8jOmbtuiBlOe9ke+8ie+8m+S5n+WPr+WIh+aNouWcqOe6v+ivremfs+aOpeWPoyB8CnwgYHdoaXNwZXJfbW9kZWxgIHwg6buY6K6kIGBzbWFsbGDvvIjlr7nlupTlhoXnva7mqKHlnovvvIkgfAp8IGBub3Rlc19zYXZlX3BhdGhgIHwg56yU6K6w5a+85Ye655uu5b2V77yI5aaCIE9ic2lkaWFuIFZhdWx0IOi3r+W+hO+8iSB8CnwgYGJpbGliaWxpX3Nlc3NkYXRhYCB8IOWPr+mAie+8jELnq5npq5jmuIXop4bpopHmj5Dlj5bnlKggfAoKPiBBSSDmkZjopoHlip/og73pnIDopoHosIPnlKggTExNIEFQSe+8iOiBlOe9ke+8ie+8jOi/meaYr+WUr+S4gOeahOWPr+mAieiBlOe9keS+nei1lu+8m+S4jemFjee9ruaXtuaPkOWPlueahOWOn+aWh+i9rOW9leS7jeWujOaVtOWPr+eUqOOAggoKLS0tCgojIyB2MC4zIOebuOavlCB2MC4yIOeahOS4u+imgeWPmOWMlgoKLSAqKuWQr+WKqOaPkOmAnyoq77yac3BsYXNoIOWKqOeUu+S4juS4u+eql+WPoy/pobXpnaLliqDovb3lubbooYzvvIzmtojpmaTliqjnlLvnu5PmnZ/lkI7nmoTnqbrnqpfvvJvnjq/looPmo4DmtYvnp7vliLDnqpflj6PmmL7npLrlkI7lvILmraXmiafooYwKLSAqKuS+v+aQuuebruW9lSoq77ya5YWo6YOo5YaZ5YWl5pS25pWb5YiwIGV4ZSDlkIznm67lvZXnmoQgYEFwcERhdGEvYO+8iGNhY2hlIC8gbG9ncyAvIGRhdGEg5LiJ5YiG77yJ77yM5LiN5YaN5rGh5p+TIGAlQVBQREFUQSVgIOS4jueUqOaIt+S4u+ebruW9lQotICoq5YWo5YaF572u6Zu25LiL6L29KirvvJpmZm1wZWcgLyB5dC1kbHAgLyBmYXN0ZXItd2hpc3BlciBzbWFsbCBpbnQ4IOWFqOmDqOaJk+i/m+WMhe+8jOaWree9kemmluWQr+mbtuS4i+i9vembtuaKpemUmQotICoqb25lZGlyIOWPluS7oyBvbmVmaWxlKirvvJrkuI3lho3lkJEgYCVURU1QJWAg6Kej5Y6L77yM5ZCv5Yqo5pu05b+r44CB5pu056ym5ZCI5L6/5pC65a6a5L2NCi0gKirljZXlrp7kvovplIEqKu+8mumYsuatouWPjOW8gOWvvOiHtOeahOaVsOaNruernuS6iQotICoq5pen5pWw5o2u6Z2Z6buY6L+B56e7KirvvJrpppbmrKHlkK/liqjoh6rliqjlsIYgdjAuMiDnmoTljoblj7LorrDlvZUgLyDmm7TmlrDnvJPlrZggLyB3aGlzcGVyIOaXp+aooeWei+i/geenu+WIsOaWsOS9jee9ru+8iOWPquWkjeWItuOAgeS4jeWIoOmZpOaXp+aWh+S7tu+8iQoKLS0tCgojIyDluLjop4Hpl67popgKCioqUe+8mummluasoeWQr+WKqOavlOWQjue7reWQr+WKqOaFou+8nyoqCkHvvJrpppbmrKHlkK/liqggUXRXZWJFbmdpbmUg6ZyA6KaB5Yid5aeL5YyWIGBBcHBEYXRhL2NhY2hlL3dlYmVuZ2luZWDvvIzlsZ7mraPluLjnjrDosaHjgIIKCioqUe+8muWPjOWHu+WQjuayoeacieWPjeW6lO+8nyoqCkHvvJrmo4Dmn6XmmK/lkKbooqvmnYDmr5Lova/ku7bmi6bmiKrvvJvmn6XnnIsgYEFwcERhdGEvbG9ncy9gIOS4i+aXpeW/l++8m+ehruiupOino+WOi+i3r+W+hOacieWGmeadg+mZkO+8iOmBv+WFjSBgQzpcUHJvZ3JhbSBGaWxlc1xgIOetieWPl+S/neaKpOebruW9le+8ieOAggoKKipR77ya5pS+5Zyo5Lit5paH6Lev5b6E5LiL5pyJ6Zeu6aKY5ZCX77yfKioKQe+8muayoeacie+8jOW3suWFqOa1geeoi+Wunua1i+aUr+aMgeS4reaWh+S4juepuuagvOi3r+W+hOOAggoKKipR77ya5pat572R6IO955So5ZCX77yfKioKQe+8muiDveOAguinhumikeS4i+i9veOAgemfs+mikei9rOW9leWFqOmDqOacrOWcsOWujOaIkO+8jOmbtuiBlOe9keS+nei1lu+8m+S7hSBBSSDmkZjopoHpnIDopoHogZTnvZHosIPnlKggQVBJ44CCCgoqKlHvvJror6/liKDkuoYgYEFwcERhdGEvZGF0YS9g77yfKioKQe+8muWOhuWPsuiusOW9leS8muS4ouWkse+8jOaaguaXoOaBouWkjeaJi+auteOAgmBjYWNoZS9gIOWPr+aUvuW/g+WIoO+8jGBkYXRhL2Ag6K+35Yu/5Yig44CCCgotLS0KCiMjIOiuuOWPrwoKW01JVCBMaWNlbnNlXShMSUNFTlNFKQo=
+# Quill v0.3.0 便携版
+
+> 从视频和文章中提取知识，生成结构化笔记并导出到 Obsidian
+
+**开箱即用**：FFmpeg、yt-dlp、Whisper 语音识别模型已全部内置，解压即用，运行全程零下载、零联网依赖（AI 摘要需自配 LLM API，为可选功能）。
+
+---
+
+## 快速开始
+
+1. 将 `Quill-v0.3.0-portable.zip` 解压到**任意目录**（支持中文路径，如 `D:\软件\Quill\`）
+2. 双击 `Quill.exe` 运行
+3. （可选）编辑同目录的 `config.json`，填入 DeepSeek API Key 以启用 AI 摘要
+
+> 无需安装 Python，无需联网下载任何组件。卸载 = 直接删除解压出的文件夹。
+
+### SmartScreen 安全提示（重要）
+
+本程序的 exe **未做代码签名**，首次运行时 Windows SmartScreen 可能弹出蓝色拦截框：
+
+```
+Windows 已保护你的电脑
+Microsoft Defender SmartScreen 阻止了无法识别的应用启动...
+```
+
+**处理方式**：
+
+1. 点击提示框中的 **`更多信息`**
+2. 出现 **`仍要运行`** 按钮后点击它即可正常启动
+
+> 这是无签名 exe 的正常现象，与程序本身是否安全无关。若你的杀毒软件误报，可将 Quill 所在目录加入白名单。
+
+---
+
+## 便携目录说明
+
+所有数据都写入 exe 所在目录，**放在 D 盘、E 盘或 U 盘行为完全一致**，不会向 `%APPDATA%`、`C:\Users\...` 等系统位置写入任何文件。
+
+```
+Quill/                        ← 解压后的整个文件夹
+├── Quill.exe                 ← 双击运行
+├── config.json               ← 用户配置（可手改：API Key、导出路径等）
+├── README.md / LICENSE
+├── AppData/                  ← 应用运行数据
+│   ├── cache/                ← 【可随时删】缓存：webengine / 语音模型 / hf / 下载残留
+│   ├── logs/                 ← 运行日志（startup.log 等，排查问题用）
+│   └── data/                 ← 【不可删】用户数据：quill_history.json（历史记录）、更新缓存
+└── _internal/                ← 程序依赖（勿动）：Python 运行时、Qt、ffmpeg、yt-dlp、模型
+```
+
+### cache 与 data 的分层原则
+
+| 目录 | 性质 | 说明 |
+|------|------|------|
+| `AppData/cache/` | **可随时删除** | 删除后重启自动重建（内置模型位于 `_internal`，不受影响） |
+| `AppData/logs/` | 可删除 | 仅日志 |
+| `AppData/data/` | **不可删除** | 删除会**丢失全部历史记录**（暂无云端备份） |
+
+**卸载**：删除整个 Quill 文件夹即可，不留注册表残留、不留系统垃圾。
+
+**单实例**：程序使用文件锁防止双开，重复启动会提示"Quill 已在运行"。
+
+---
+
+## 体积表
+
+全内置的代价是体积，实测数据如下（Win x64）：
+
+| 项目 | 体积 | 说明 |
+|------|------|------|
+| 发布 zip | ~535 MB | 下载体积 |
+| 解压后总占用 | ~1.05 GB | 硬盘占用 |
+| └ PyQt6 / QtWebEngine | ~362 MB | 桌面壳 + 内嵌浏览器内核 |
+| └ Whisper small int8 模型 | ~248 MB | 语音识别（faster-whisper / CTranslate2 int8 量化，中英文可用） |
+| └ FFmpeg | ~87 MB | 音频提取 |
+| └ yt-dlp | ~17 MB | 多平台视频下载 |
+| └ CTranslate2 + onnxruntime | ~98 MB | 本地推理运行时 |
+| └ SciPy / scikit-learn | ~78 MB | 知识图谱功能依赖 |
+| └ Python 运行时及其他依赖 | ~其余 | Python 3.14 + 各类库 |
+
+> 语音模型默认内置 **small int8**（体积/精度平衡，中文可用）。如需更高精度，可自行下载
+> faster-whisper 的 medium/large 模型放入 `AppData/cache/models/` 后在设置中切换。
+
+---
+
+## 配置说明
+
+编辑解压目录下的 `config.json`（也可在应用"设置"页修改）：
+
+| 配置项 | 说明 |
+|--------|------|
+| `providers` / `active_provider_id` | LLM 供应商（DeepSeek / 任意 OpenAI 兼容接口），填入 `api_key` 后即可用 AI 摘要 |
+| `speech_provider` | `whisper` = 本地离线识别（默认，零联网）；也可切换在线语音接口 |
+| `whisper_model` | 默认 `small`（对应内置模型） |
+| `notes_save_path` | 笔记导出目录（如 Obsidian Vault 路径） |
+| `bilibili_sessdata` | 可选，B站高清视频提取用 |
+
+> AI 摘要功能需要调用 LLM API（联网），这是唯一的可选联网依赖；不配置时提取的原文转录仍完整可用。
+
+---
+
+## v0.3 相比 v0.2 的主要变化
+
+- **启动提速**：splash 动画与主窗口/页面加载并行，消除动画结束后的空窗；环境检测移到窗口显示后异步执行
+- **便携目录**：全部写入收敛到 exe 同目录的 `AppData/`（cache / logs / data 三分），不再污染 `%APPDATA%` 与用户主目录
+- **全内置零下载**：ffmpeg / yt-dlp / faster-whisper small int8 全部打进包，断网首启零下载零报错
+- **onedir 取代 onefile**：不再向 `%TEMP%` 解压，启动更快、更符合便携定位
+- **单实例锁**：防止双开导致的数据竞争
+- **旧数据静默迁移**：首次启动自动将 v0.2 的历史记录 / 更新缓存 / whisper 旧模型迁移到新位置（只复制、不删除旧文件）
+
+---
+
+## 常见问题
+
+**Q：首次启动比后续启动慢？**
+A：首次启动 QtWebEngine 需要初始化 `AppData/cache/webengine`，属正常现象。
+
+**Q：双击后没有反应？**
+A：检查是否被杀毒软件拦截；查看 `AppData/logs/` 下日志；确认解压路径有写权限（避免 `C:\Program Files\` 等受保护目录）。
+
+**Q：放在中文路径下有问题吗？**
+A：没有，已全流程实测支持中文与空格路径。
+
+**Q：断网能用吗？**
+A：能。视频下载、音频转录全部本地完成，零联网依赖；仅 AI 摘要需要联网调用 API。
+
+**Q：误删了 `AppData/data/`？**
+A：历史记录会丢失，暂无恢复手段。`cache/` 可放心删，`data/` 请勿删。
+
+---
+
+## 许可
+
+[MIT License](LICENSE)

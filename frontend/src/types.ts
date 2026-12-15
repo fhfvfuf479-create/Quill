@@ -1,1 +1,167 @@
-LyoqCiAqIFR5cGVTY3JpcHQgdHlwZSBkZWZpbml0aW9ucyBmb3IgUXVpbGwgZnJvbnRlbmQuCiAqIE1pcnJvcnMgdGhlIFB5dGhvbiBiYWNrZW5kIGRhdGEgc3RydWN0dXJlcy4KICovCgpleHBvcnQgaW50ZXJmYWNlIE5vdGVNZXRhIHsKICBmaWxlX3BhdGg6IHN0cmluZzsKICB0aXRsZTogc3RyaW5nOwogIHBsYXRmb3JtOiBzdHJpbmc7CiAgdGFnczogc3RyaW5nW107CiAgc3VtbWFyeTogc3RyaW5nOwogIHNvdXJjZV91cmw6IHN0cmluZzsKICBhdXRob3I6IHN0cmluZzsKICBjYXB0dXJlZF9hdDogc3RyaW5nOwogIG1vZGlmaWVkX3RpbWU6IG51bWJlcjsKICBzbmlwcGV0Pzogc3RyaW5nOyAgLy8gT25seSBwcmVzZW50IGluIHNlYXJjaCByZXN1bHRzCn0KCmV4cG9ydCBpbnRlcmZhY2UgVGFnSW5mbyB7CiAgdGFnOiBzdHJpbmc7CiAgY291bnQ6IG51bWJlcjsKfQoKZXhwb3J0IGludGVyZmFjZSBIaXN0b3J5SXRlbSB7CiAgdXJsOiBzdHJpbmc7CiAgdGl0bGU6IHN0cmluZzsKICBmaWxlX3BhdGg6IHN0cmluZzsKICBzdGF0dXM6ICdzdWNjZXNzJyB8ICdmYWlsZWQnOwogIGVycm9yOiBzdHJpbmc7CiAgdGltZXN0YW1wOiBzdHJpbmc7Cn0KCmV4cG9ydCBpbnRlcmZhY2UgUHJvdmlkZXJJbmZvIHsKICBpZDogc3RyaW5nOwogIG5hbWU6IHN0cmluZzsKICByZW1hcms6IHN0cmluZzsKICB3ZWJzaXRlOiBzdHJpbmc7CiAgYXBpX2tleTogc3RyaW5nOwogIGdldF9rZXlfdXJsOiBzdHJpbmc7CiAgYmFzZV91cmw6IHN0cmluZzsKICBtb2RlbDogc3RyaW5nOwogIGVuYWJsZWQ6IGJvb2xlYW47CiAgaXNfZnVsbF91cmw6IGJvb2xlYW47Cn0KCmV4cG9ydCBpbnRlcmZhY2UgUXVpbGxDb25maWcgewogIG5vdGVzX3NhdmVfcGF0aDogc3RyaW5nOwogIG9ic2lkaWFuX3N1YmZvbGRlcjogc3RyaW5nIHwgbnVsbDsKICBvcGVuX21ldGhvZDogc3RyaW5nOwogIGN1c3RvbV9vcGVuX3BhdGg6IHN0cmluZzsKICBwcm92aWRlcnM6IFByb3ZpZGVySW5mb1tdOwogIGFjdGl2ZV9wcm92aWRlcl9pZDogc3RyaW5nOwogIHNwZWVjaF9wcm92aWRlcjogc3RyaW5nOwogIHdoaXNwZXJfbW9kZWw6IHN0cmluZzsKICBzcGVlY2hfbWF4X2R1cmF0aW9uOiBudW1iZXI7CiAgd2hpc3Blcl9jYWNoZV9kaXI6IHN0cmluZzsKICBzaWxpY29uZmxvd19hcGlfa2V5OiBzdHJpbmc7CiAgYmlsaWJpbGlfc2Vzc2RhdGE6IHN0cmluZzsKICB0ZW1wX2Rpcjogc3RyaW5nOwogIGVuYWJsZV90b2RvczogYm9vbGVhbjsKICBpbmNsdWRlX3Jhd190cmFuc2NyaXB0OiBib29sZWFuOwogIG1heF9rZXlfcG9pbnRzOiBudW1iZXI7CiAgbWF4X3F1b3RlczogbnVtYmVyOwogIG1heF90YWdzOiBudW1iZXI7CiAgcmVjZW50X25vdGVzX2NvdW50OiBudW1iZXI7CiAgY3VzdG9tX3BsYXllcl9wYXRoOiBzdHJpbmc7CiAgc2F2ZV9oaXN0b3J5OiBib29sZWFuOwogIGhpc3RvcnlfZmlsZTogc3RyaW5nOwogIC8vIExlZ2FjeSBmaWVsZHMgKGtlcHQgZm9yIGNvbXBhdGliaWxpdHkpCiAgbGxtX3Byb3ZpZGVyPzogc3RyaW5nOwogIGRlZXBzZWVrX2FwaV9rZXk/OiBzdHJpbmc7CiAgZGVlcHNlZWtfYmFzZV91cmw/OiBzdHJpbmc7CiAgZGVlcHNlZWtfbW9kZWw/OiBzdHJpbmc7Cn0KCmV4cG9ydCBpbnRlcmZhY2UgU3RhdHMgewogIHRvdGFsX25vdGVzOiBudW1iZXI7CiAgdGhpc19tb250aDogbnVtYmVyOwogIHRvdGFsX3RhZ3M6IG51bWJlcjsKICBwbGF0Zm9ybV9kaXN0cmlidXRpb246IFJlY29yZDxzdHJpbmcsIG51bWJlcj47CiAgbW9zdF91c2VkX3RhZ3M6IFRhZ0luZm9bXTsKfQoKZXhwb3J0IGludGVyZmFjZSBHcmFwaE5vZGUgewogIGlkOiBzdHJpbmc7CiAgdGl0bGU6IHN0cmluZzsKICB0YWdzOiBzdHJpbmdbXTsKICBwbGF0Zm9ybTogc3RyaW5nOwogIG1vZGlmaWVkX3RpbWU6IG51bWJlcjsKfQoKZXhwb3J0IGludGVyZmFjZSBHcmFwaEVkZ2UgewogIHNvdXJjZTogc3RyaW5nOwogIHRhcmdldDogc3RyaW5nOwogIHR5cGU6ICd0YWcnIHwgJ3NlbWFudGljJzsKICB3ZWlnaHQ6IG51bWJlcjsKICBzaGFyZWRfdGFncz86IHN0cmluZ1tdOwp9CgpleHBvcnQgaW50ZXJmYWNlIEdyYXBoRGF0YSB7CiAgbm9kZXM6IEdyYXBoTm9kZVtdOwogIGVkZ2VzOiBHcmFwaEVkZ2VbXTsKfQoKZXhwb3J0IGludGVyZmFjZSBFeHRyYWN0aW9uUmVzdWx0IHsKICBmaWxlX3BhdGg6IHN0cmluZzsKICB0aXRsZTogc3RyaW5nOwogIHdhcm5pbmc/OiBzdHJpbmc7Cn0KCmV4cG9ydCBpbnRlcmZhY2UgQmF0Y2hTdW1tYXJ5IHsKICB0b3RhbDogbnVtYmVyOwogIHN1Y2Nlc3M6IG51bWJlcjsKICBmYWlsZWQ6IG51bWJlcjsKICBlbGFwc2VkX3NlY29uZHM6IG51bWJlcjsKICByZXN1bHRzOiBBcnJheTx7CiAgICB1cmw6IHN0cmluZzsKICAgIHN1Y2Nlc3M6IGJvb2xlYW47CiAgICBmaWxlX3BhdGg6IHN0cmluZzsKICAgIHRpdGxlOiBzdHJpbmc7CiAgICBlcnJvcjogc3RyaW5nOwogIH0+Owp9CgpleHBvcnQgaW50ZXJmYWNlIFVwZGF0ZUluZm8gewogIGxhdGVzdF92ZXJzaW9uOiBzdHJpbmc7CiAgZG93bmxvYWRfdXJsOiBzdHJpbmc7Cn0KCmV4cG9ydCBpbnRlcmZhY2UgVXJsUHJldmlldyB7CiAgdXJsOiBzdHJpbmc7CiAgcGxhdGZvcm06IHN0cmluZzsKICB0aXRsZTogc3RyaW5nOwogIGF1dGhvcjogc3RyaW5nOwogIGVycm9yPzogc3RyaW5nOwp9CgpleHBvcnQgaW50ZXJmYWNlIER1cGxpY2F0ZUNoZWNrIHsKICBkdXBsaWNhdGU6IGJvb2xlYW47CiAgbm90ZT86IE5vdGVNZXRhOwogIHJlYXNvbj86IHN0cmluZzsKfQoKZXhwb3J0IGludGVyZmFjZSBCYWNrbGluayB7CiAgZmlsZV9wYXRoOiBzdHJpbmc7CiAgdGl0bGU6IHN0cmluZzsKICBzbmlwcGV0OiBzdHJpbmc7Cn0KCmV4cG9ydCBpbnRlcmZhY2UgTm90ZUdyb3VwIHsKICBrZXk6IHN0cmluZzsKICBub3RlczogTm90ZU1ldGFbXTsKfQoKZXhwb3J0IGludGVyZmFjZSBUcmFzaEl0ZW0gZXh0ZW5kcyBOb3RlTWV0YSB7CiAgdHJhc2hfcGF0aDogc3RyaW5nOwogIG9yaWdpbmFsX3BhdGg6IHN0cmluZzsKICBkZWxldGVkX2F0OiBudW1iZXI7Cn0KCmV4cG9ydCBpbnRlcmZhY2UgRGlmZlJlc3VsdCB7CiAgc3VjY2VzczogYm9vbGVhbjsKICBkaWZmX2h0bWw/OiBzdHJpbmc7CiAgYWRkZWRfbGluZXM/OiBudW1iZXI7CiAgcmVtb3ZlZF9saW5lcz86IG51bWJlcjsKICBlcnJvcj86IHN0cmluZzsKfQo=
+/**
+ * TypeScript type definitions for Quill frontend.
+ * Mirrors the Python backend data structures.
+ */
+
+export interface NoteMeta {
+  file_path: string;
+  title: string;
+  platform: string;
+  tags: string[];
+  summary: string;
+  source_url: string;
+  author: string;
+  captured_at: string;
+  modified_time: number;
+  snippet?: string;  // Only present in search results
+}
+
+export interface TagInfo {
+  tag: string;
+  count: number;
+}
+
+export interface HistoryItem {
+  url: string;
+  title: string;
+  file_path: string;
+  status: 'success' | 'failed';
+  error: string;
+  timestamp: string;
+}
+
+export interface ProviderInfo {
+  id: string;
+  name: string;
+  remark: string;
+  website: string;
+  api_key: string;
+  get_key_url: string;
+  base_url: string;
+  model: string;
+  enabled: boolean;
+  is_full_url: boolean;
+}
+
+export interface QuillConfig {
+  notes_save_path: string;
+  obsidian_subfolder: string | null;
+  open_method: string;
+  custom_open_path: string;
+  providers: ProviderInfo[];
+  active_provider_id: string;
+  speech_provider: string;
+  whisper_model: string;
+  speech_max_duration: number;
+  whisper_cache_dir: string;
+  siliconflow_api_key: string;
+  bilibili_sessdata: string;
+  temp_dir: string;
+  enable_todos: boolean;
+  include_raw_transcript: boolean;
+  max_key_points: number;
+  max_quotes: number;
+  max_tags: number;
+  recent_notes_count: number;
+  custom_player_path: string;
+  save_history: boolean;
+  history_file: string;
+  // Legacy fields (kept for compatibility)
+  llm_provider?: string;
+  deepseek_api_key?: string;
+  deepseek_base_url?: string;
+  deepseek_model?: string;
+}
+
+export interface Stats {
+  total_notes: number;
+  this_month: number;
+  total_tags: number;
+  platform_distribution: Record<string, number>;
+  most_used_tags: TagInfo[];
+}
+
+export interface GraphNode {
+  id: string;
+  title: string;
+  tags: string[];
+  platform: string;
+  modified_time: number;
+}
+
+export interface GraphEdge {
+  source: string;
+  target: string;
+  type: 'tag' | 'semantic';
+  weight: number;
+  shared_tags?: string[];
+}
+
+export interface GraphData {
+  nodes: GraphNode[];
+  edges: GraphEdge[];
+}
+
+export interface ExtractionResult {
+  file_path: string;
+  title: string;
+  warning?: string;
+}
+
+export interface BatchSummary {
+  total: number;
+  success: number;
+  failed: number;
+  elapsed_seconds: number;
+  results: Array<{
+    url: string;
+    success: boolean;
+    file_path: string;
+    title: string;
+    error: string;
+  }>;
+}
+
+export interface UpdateInfo {
+  latest_version: string;
+  download_url: string;
+}
+
+export interface UrlPreview {
+  url: string;
+  platform: string;
+  title: string;
+  author: string;
+  error?: string;
+}
+
+export interface DuplicateCheck {
+  duplicate: boolean;
+  note?: NoteMeta;
+  reason?: string;
+}
+
+export interface Backlink {
+  file_path: string;
+  title: string;
+  snippet: string;
+}
+
+export interface NoteGroup {
+  key: string;
+  notes: NoteMeta[];
+}
+
+export interface TrashItem extends NoteMeta {
+  trash_path: string;
+  original_path: string;
+  deleted_at: number;
+}
+
+export interface DiffResult {
+  success: boolean;
+  diff_html?: string;
+  added_lines?: number;
+  removed_lines?: number;
+  error?: string;
+}

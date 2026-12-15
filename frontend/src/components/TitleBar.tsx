@@ -1,1 +1,211 @@
-aW1wb3J0IHsgdXNlU3RhdGUgfSBmcm9tICdyZWFjdCcKaW1wb3J0IHsgY2FsbFZvaWQgfSBmcm9tICcuLi9ob29rcy91c2VCYWNrZW5kJwppbXBvcnQgUXVpbGxJY29uIGZyb20gJy4vUXVpbGxJY29uJwoKLyoqCiAqIEN1c3RvbSB0aXRsZSBiYXIgZm9yIHRoZSBmcmFtZWxlc3Mgd2luZG93LgogKgogKiBMYXlvdXQ6CiAqICAgW2JyYW5kIGFyZWFdIOKUgOKUgOKUgCBbZHJhZyBhcmVhXSDilIDilIDilIAgW3dpbmRvdyBjb250cm9sc10KICoKICogRGVzaWduIG5vdGVzOgogKiAgIOKAoiBIZWlnaHQgPSAzNiBweCAoc2xpbW1lciwgY2xvc2VyIHRvIG5hdGl2ZSBXaW5kb3dzIDExIHRpdGxlIGJhcikKICogICDigKIgQnJhbmQgYXJlYTogMTZweCBsZWZ0IHBhZGRpbmcsIGJhbGFuY2VkIHNwYWNpbmcgYmV0d2VlbiBpY29uIGFuZCBuYW1lCiAqICAg4oCiIERyYWcgYXJlYSBpcyBgZmxleC0xYCBzbyBicmFuZCAmIGNvbnRyb2xzIGRvbid0IG92ZXJsYXAgaXQKICogICDigKIgV2luZG93IGNvbnRyb2xzOiA0NnB4LXdpZGUgaGl0IGFyZWFzIChtYXRjaGVzIG5hdGl2ZSBXaW5kb3dzIGhpdCB0YXJnZXRzKQogKiAgICAgd2l0aCByb3VuZGVkIGhvdmVyIGNvcm5lcnMgYW5kIGEgc29saWQgcmVkIGNsb3NlIGJ1dHRvbgogKi8KZXhwb3J0IGRlZmF1bHQgZnVuY3Rpb24gVGl0bGVCYXIoKSB7CiAgY29uc3QgW3Nob3dRdWl0Q29uZmlybSwgc2V0U2hvd1F1aXRDb25maXJtXSA9IHVzZVN0YXRlKGZhbHNlKQoKICBjb25zdCBoYW5kbGVEcmFnID0gKGU6IFJlYWN0Lk1vdXNlRXZlbnQpID0+IHsKICAgIGUucHJldmVudERlZmF1bHQoKQogICAgZS5zdG9wUHJvcGFnYXRpb24oKQogICAgY2FsbFZvaWQoJ3N0YXJ0X3dpbmRvd19kcmFnJykKICB9CgogIGNvbnN0IGhhbmRsZURyYWdCcmFuZCA9IChlOiBSZWFjdC5Nb3VzZUV2ZW50KSA9PiB7CiAgICBlLnByZXZlbnREZWZhdWx0KCkKICAgIGUuc3RvcFByb3BhZ2F0aW9uKCkKICAgIGNhbGxWb2lkKCdzdGFydF93aW5kb3dfZHJhZycpCiAgfQoKICBjb25zdCBoYW5kbGVCdG5Nb3VzZURvd24gPSAoZTogUmVhY3QuTW91c2VFdmVudCkgPT4gewogICAgLy8gQ1JJVElDQUw6IHN0b3Agb3V0ZXIgb25Nb3VzZURvd24gd2hpY2ggdHJpZ2dlcnMgc3RhcnRfd2luZG93X2RyYWcuCiAgICAvLyBJZiBkcmFnIHN0YXJ0cywgYnV0dG9uIGNsaWNrIGlzIHN3YWxsb3dlZC4KICAgIGUuc3RvcFByb3BhZ2F0aW9uKCkKICAgIGUucHJldmVudERlZmF1bHQoKQogIH0KCiAgY29uc3QgaGFuZGxlTWluaW1pemUgPSAoZT86IFJlYWN0Lk1vdXNlRXZlbnQpID0+IHsKICAgIGlmIChlKSB7IGUuc3RvcFByb3BhZ2F0aW9uKCk7IGUucHJldmVudERlZmF1bHQoKSB9CiAgICBjYWxsVm9pZCgnbWluaW1pemVfd2luZG93JykKICB9CiAgY29uc3QgaGFuZGxlTWF4aW1pemUgPSAoZT86IFJlYWN0Lk1vdXNlRXZlbnQpID0+IHsKICAgIGlmIChlKSB7IGUuc3RvcFByb3BhZ2F0aW9uKCk7IGUucHJldmVudERlZmF1bHQoKSB9CiAgICBjYWxsVm9pZCgndG9nZ2xlX21heGltaXplJykKICB9CiAgY29uc3QgaGFuZGxlQ2xvc2UgPSAoZT86IFJlYWN0Lk1vdXNlRXZlbnQpID0+IHsKICAgIGlmIChlKSB7IGUuc3RvcFByb3BhZ2F0aW9uKCk7IGUucHJldmVudERlZmF1bHQoKSB9CiAgICBzZXRTaG93UXVpdENvbmZpcm0odHJ1ZSkKICB9CgogIGNvbnN0IGNvbmZpcm1RdWl0ID0gKCkgPT4gewogICAgY29uc29sZS5sb2coJ1tUaXRsZUJhcl0gY29uZmlybSBxdWl0JykKICAgIDsod2luZG93IGFzIGFueSkuX19zaG91bGRRdWl0ID0gdHJ1ZQogICAgY2FsbFZvaWQoJ2Nsb3NlX3dpbmRvdycpLmNhdGNoKCgpID0+IHt9KQogIH0KCiAgLy8gU2hhcmVkIGNsYXNzZXMgZm9yIHRoZSB0aHJlZSB3aW5kb3cgY29udHJvbCBidXR0b25zLgogIC8vIEtlZXAgdGhlbSBpbiBhIHNpbmdsZSB2YXJpYWJsZSB0byBndWFyYW50ZWUgdmlzdWFsIGNvbnNpc3RlbmN5LgogIGNvbnN0IFdJTl9DVFJMX0JUTiA9IFsKICAgICdyZWxhdGl2ZSB3LVs0NnB4XSBoLWZ1bGwnLAogICAgJ2ZsZXggaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyJywKICAgICd0ZXh0LXRleHQtc2Vjb25kYXJ5JywKICAgICd0cmFuc2l0aW9uLVtiYWNrZ3JvdW5kLWNvbG9yLGNvbG9yXSBkdXJhdGlvbi0xMDAnLAogICAgJ2hvdmVyOmJnLXN1cmZhY2UtdGVydGlhcnkgaG92ZXI6dGV4dC10ZXh0JywKICAgICdhY3RpdmU6YmctYm9yZGVyJywKICBdLmpvaW4oJyAnKQoKICByZXR1cm4gKAogICAgPD4KICAgICAgPGRpdgogICAgICAgIGNsYXNzTmFtZT0iZmxleCBpdGVtcy1jZW50ZXIgaC1bMzZweF0gYmctc3VyZmFjZSBib3JkZXItYiBib3JkZXItYm9yZGVyIHNlbGVjdC1ub25lIgogICAgICAgIG9uTW91c2VEb3duPXtoYW5kbGVEcmFnfQogICAgICAgIHN0eWxlPXt7IFdlYmtpdFVzZXJTZWxlY3Q6ICdub25lJywgY3Vyc29yOiAnZGVmYXVsdCcgfX0KICAgICAgPgogICAgICAgIHsvKiBMb2dvICsgYnJhbmQgbmFtZSDigJMgZHJhZ2dhYmxlIHRvbyAqL30KICAgICAgICA8ZGl2CiAgICAgICAgICBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVyIGdhcC0yIHB4LTQgaC1mdWxsIgogICAgICAgICAgb25Nb3VzZURvd249e2hhbmRsZURyYWdCcmFuZH0KICAgICAgICAgIHN0eWxlPXt7IGN1cnNvcjogJ2RlZmF1bHQnIH19CiAgICAgICAgPgogICAgICAgICAgPFF1aWxsSWNvbiBzaXplPXsxNn0gY29sb3I9IiNERjZGMkEiIC8+CiAgICAgICAgICA8c3BhbgogICAgICAgICAgICBjbGFzc05hbWU9InRleHQtWzEzcHhdIGZvbnQtbWVkaXVtIHRleHQtdGV4dCB0cmFja2luZy1bMC4wMmVtXSIKICAgICAgICAgICAgc3R5bGU9e3sgbWFyZ2luVG9wOiAnMXB4JyB9fQogICAgICAgICAgPgogICAgICAgICAgICBRdWlsbAogICAgICAgICAgPC9zcGFuPgogICAgICAgIDwvZGl2PgoKICAgICAgICB7LyogTWFpbiBkcmFnZ2FibGUgc3BhY2VyIGJldHdlZW4gYnJhbmQgYW5kIGNvbnRyb2xzICovfQogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4LTEgaC1mdWxsIiAvPgoKICAgICAgICB7LyogV2luZG93IGNvbnRyb2xzIOKAkyBlYWNoIGJ1dHRvbiBpcyB0aGUgZnVsbCAzNnB4IGhlaWdodCBmb3IgZWFzeSBjbGlja3MgKi99CiAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggaXRlbXMtc3RyZXRjaCBoLWZ1bGwiPgogICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICB0eXBlPSJidXR0b24iCiAgICAgICAgICAgIG9uTW91c2VEb3duPXtoYW5kbGVCdG5Nb3VzZURvd259CiAgICAgICAgICAgIG9uQ2xpY2s9e2hhbmRsZU1pbmltaXplfQogICAgICAgICAgICBjbGFzc05hbWU9e1dJTl9DVFJMX0JUTn0KICAgICAgICAgICAgdGl0bGU9IuacgOWwj+WMliIKICAgICAgICAgICAgYXJpYS1sYWJlbD0i5pyA5bCP5YyWIgogICAgICAgICAgPgogICAgICAgICAgICA8c3ZnIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIgdmlld0JveD0iMCAwIDEyIDEyIj4KICAgICAgICAgICAgICA8cmVjdCB4PSIxIiB5PSI1LjUiIHdpZHRoPSIxMCIgaGVpZ2h0PSIxLjEiIGZpbGw9ImN1cnJlbnRDb2xvciIgcng9IjAuNSIgLz4KICAgICAgICAgICAgPC9zdmc+CiAgICAgICAgICA8L2J1dHRvbj4KCiAgICAgICAgICA8YnV0dG9uCiAgICAgICAgICAgIHR5cGU9ImJ1dHRvbiIKICAgICAgICAgICAgb25Nb3VzZURvd249e2hhbmRsZUJ0bk1vdXNlRG93bn0KICAgICAgICAgICAgb25DbGljaz17aGFuZGxlTWF4aW1pemV9CiAgICAgICAgICAgIGNsYXNzTmFtZT17V0lOX0NUUkxfQlROfQogICAgICAgICAgICB0aXRsZT0i5pyA5aSn5YyWL+i/mOWOnyIKICAgICAgICAgICAgYXJpYS1sYWJlbD0i5pyA5aSn5YyWIgogICAgICAgICAgPgogICAgICAgICAgICA8c3ZnIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIgdmlld0JveD0iMCAwIDEyIDEyIiBmaWxsPSJub25lIj4KICAgICAgICAgICAgICA8cmVjdAogICAgICAgICAgICAgICAgeD0iMS44IiB5PSIxLjgiIHdpZHRoPSI4LjQiIGhlaWdodD0iOC40IgogICAgICAgICAgICAgICAgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZVdpZHRoPSIxLjEiIHJ4PSIxLjEiCiAgICAgICAgICAgICAgLz4KICAgICAgICAgICAgPC9zdmc+CiAgICAgICAgICA8L2J1dHRvbj4KCiAgICAgICAgICA8YnV0dG9uCiAgICAgICAgICAgIHR5cGU9ImJ1dHRvbiIKICAgICAgICAgICAgb25Nb3VzZURvd249e2hhbmRsZUJ0bk1vdXNlRG93bn0KICAgICAgICAgICAgb25DbGljaz17aGFuZGxlQ2xvc2V9CiAgICAgICAgICAgIGNsYXNzTmFtZT17WwogICAgICAgICAgICAgICdyZWxhdGl2ZSB3LVs0NnB4XSBoLWZ1bGwnLAogICAgICAgICAgICAgICdmbGV4IGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWNlbnRlcicsCiAgICAgICAgICAgICAgJ3RleHQtdGV4dC1zZWNvbmRhcnknLAogICAgICAgICAgICAgICd0cmFuc2l0aW9uLVtiYWNrZ3JvdW5kLWNvbG9yLGNvbG9yXSBkdXJhdGlvbi0xMDAnLAogICAgICAgICAgICAgICdob3ZlcjpiZy1bI0U4MTEyM10gaG92ZXI6dGV4dC13aGl0ZScsCiAgICAgICAgICAgICAgJ2FjdGl2ZTpiZy1bI2M0MWEyOV0gYWN0aXZlOnRleHQtd2hpdGUnLAogICAgICAgICAgICBdLmpvaW4oJyAnKX0KICAgICAgICAgICAgdGl0bGU9IuWFs+mXrSIKICAgICAgICAgICAgYXJpYS1sYWJlbD0i5YWz6ZetIgogICAgICAgICAgPgogICAgICAgICAgICA8c3ZnIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIgdmlld0JveD0iMCAwIDEyIDEyIj4KICAgICAgICAgICAgICA8cGF0aAogICAgICAgICAgICAgICAgZD0iTTIuMCAyLjAgTCAxMC4wIDEwLjAgTSAxMC4wIDIuMCBMIDIuMCAxMC4wIgogICAgICAgICAgICAgICAgc3Ryb2tlPSJjdXJyZW50Q29sb3IiCiAgICAgICAgICAgICAgICBzdHJva2VXaWR0aD0iMS4yNSIKICAgICAgICAgICAgICAgIHN0cm9rZUxpbmVjYXA9InJvdW5kIgogICAgICAgICAgICAgIC8+CiAgICAgICAgICAgIDwvc3ZnPgogICAgICAgICAgPC9idXR0b24+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvZGl2PgoKICAgICAgey8qIOmAgOWHuuehruiupOWvueivneahhiAqL30KICAgICAge3Nob3dRdWl0Q29uZmlybSAmJiAoCiAgICAgICAgPGRpdgogICAgICAgICAgY2xhc3NOYW1lPSJmaXhlZCBpbnNldC0wIHotWzk5OTldIGZsZXggaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIgogICAgICAgICAgc3R5bGU9e3sgYmFja2dyb3VuZENvbG9yOiAncmdiYSgwLDAsMCwwLjM1KScgfX0KICAgICAgICAgIG9uTW91c2VEb3duPXsoZSkgPT4geyBlLnN0b3BQcm9wYWdhdGlvbigpOyBlLnByZXZlbnREZWZhdWx0KCkgfX0KICAgICAgICA+CiAgICAgICAgICA8ZGl2CiAgICAgICAgICAgIGNsYXNzTmFtZT0iYmctc3VyZmFjZSByb3VuZGVkLXhsIHNoYWRvdy0yeGwgYm9yZGVyIGJvcmRlci1ib3JkZXIiCiAgICAgICAgICAgIHN0eWxlPXt7IHdpZHRoOiAnMzQwcHgnLCBtYXhXaWR0aDogJzkwdncnIH19CiAgICAgICAgICAgIG9uTW91c2VEb3duPXsoZSkgPT4gZS5zdG9wUHJvcGFnYXRpb24oKX0KICAgICAgICAgID4KICAgICAgICAgICAgey8qIOagh+mimCAqL30KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVyIGdhcC0zIHB4LTUgcHQtNSBwYi0zIj4KICAgICAgICAgICAgICA8ZGl2CiAgICAgICAgICAgICAgICBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIHJvdW5kZWQtZnVsbCBzaHJpbmstMCIKICAgICAgICAgICAgICAgIHN0eWxlPXt7IHdpZHRoOiAzNiwgaGVpZ2h0OiAzNiwgYmFja2dyb3VuZENvbG9yOiAncmdiYSgyMzIsMTcsMzUsMC4xKScgfX0KICAgICAgICAgICAgICA+CiAgICAgICAgICAgICAgICA8c3ZnIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgdmlld0JveD0iMCAwIDE4IDE4IiBmaWxsPSJub25lIj4KICAgICAgICAgICAgICAgICAgPHBhdGgKICAgICAgICAgICAgICAgICAgICBkPSJNOSAyIEwxNiAxNC41IEwyIDE0LjUgWiIKICAgICAgICAgICAgICAgICAgICBzdHJva2U9IiNFODExMjMiIHN0cm9rZVdpZHRoPSIxLjUiIHN0cm9rZUxpbmVqb2luPSJyb3VuZCIKICAgICAgICAgICAgICAgICAgLz4KICAgICAgICAgICAgICAgICAgPGxpbmUgeDE9IjkiIHkxPSI3IiB4Mj0iOSIgeTI9IjEwLjUiIHN0cm9rZT0iI0U4MTEyMyIgc3Ryb2tlV2lkdGg9IjEuNSIgc3Ryb2tlTGluZWNhcD0icm91bmQiIC8+CiAgICAgICAgICAgICAgICAgIDxjaXJjbGUgY3g9IjkiIGN5PSIxMi41IiByPSIwLjgiIGZpbGw9IiNFODExMjMiIC8+CiAgICAgICAgICAgICAgICA8L3N2Zz4KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICA8ZGl2PgogICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InRleHQtWzE1cHhdIGZvbnQtc2VtaWJvbGQgdGV4dC10ZXh0Ij7pgIDlh7ogUXVpbGw8L2Rpdj4KICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJ0ZXh0LVsxMnB4XSB0ZXh0LXRleHQtc2Vjb25kYXJ5IG10LTAuNSI+56Gu5a6a6KaB5YWz6Zet6L2v5Lu25ZCX77yfPC9kaXY+CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDwvZGl2PgoKICAgICAgICAgICAgey8qIOaMiemSriAqL30KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXgganVzdGlmeS1lbmQgZ2FwLTIgcHgtNSBwYi01IHB0LTEiPgogICAgICAgICAgICAgIDxidXR0b24KICAgICAgICAgICAgICAgIHR5cGU9ImJ1dHRvbiIKICAgICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IHNldFNob3dRdWl0Q29uZmlybShmYWxzZSl9CiAgICAgICAgICAgICAgICBjbGFzc05hbWU9InB4LTQgcHktMS41IHRleHQtWzEzcHhdIHJvdW5kZWQtbGcgYm9yZGVyIGJvcmRlci1ib3JkZXIgdGV4dC10ZXh0LXNlY29uZGFyeSB0cmFuc2l0aW9uLWNvbG9ycyBob3ZlcjpiZy1zdXJmYWNlLXRlcnRpYXJ5IGhvdmVyOnRleHQtdGV4dCIKICAgICAgICAgICAgICA+CiAgICAgICAgICAgICAgICDlj5bmtogKICAgICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgICAgICA8YnV0dG9uCiAgICAgICAgICAgICAgICB0eXBlPSJidXR0b24iCiAgICAgICAgICAgICAgICBvbkNsaWNrPXtjb25maXJtUXVpdH0KICAgICAgICAgICAgICAgIGNsYXNzTmFtZT0icHgtNCBweS0xLjUgdGV4dC1bMTNweF0gcm91bmRlZC1sZyB0ZXh0LXdoaXRlIHRyYW5zaXRpb24tY29sb3JzIgogICAgICAgICAgICAgICAgc3R5bGU9e3sgYmFja2dyb3VuZENvbG9yOiAnI0U4MTEyMycgfX0KICAgICAgICAgICAgICAgIG9uTW91c2VFbnRlcj17KGUpID0+IHsgZS5jdXJyZW50VGFyZ2V0LnN0eWxlLmJhY2tncm91bmRDb2xvciA9ICcjYzQxYTI5JyB9fQogICAgICAgICAgICAgICAgb25Nb3VzZUxlYXZlPXsoZSkgPT4geyBlLmN1cnJlbnRUYXJnZXQuc3R5bGUuYmFja2dyb3VuZENvbG9yID0gJyNFODExMjMnIH19CiAgICAgICAgICAgICAgPgogICAgICAgICAgICAgICAg6YCA5Ye6CiAgICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgICl9CiAgICA8Lz4KICApCn0K
+import { useState } from 'react'
+import { callVoid } from '../hooks/useBackend'
+import QuillIcon from './QuillIcon'
+
+/**
+ * Custom title bar for the frameless window.
+ *
+ * Layout:
+ *   [brand area] ─── [drag area] ─── [window controls]
+ *
+ * Design notes:
+ *   • Height = 36 px (slimmer, closer to native Windows 11 title bar)
+ *   • Brand area: 16px left padding, balanced spacing between icon and name
+ *   • Drag area is `flex-1` so brand & controls don't overlap it
+ *   • Window controls: 46px-wide hit areas (matches native Windows hit targets)
+ *     with rounded hover corners and a solid red close button
+ */
+export default function TitleBar() {
+  const [showQuitConfirm, setShowQuitConfirm] = useState(false)
+
+  const handleDrag = (e: React.MouseEvent) => {
+    e.preventDefault()
+    e.stopPropagation()
+    callVoid('start_window_drag')
+  }
+
+  const handleDragBrand = (e: React.MouseEvent) => {
+    e.preventDefault()
+    e.stopPropagation()
+    callVoid('start_window_drag')
+  }
+
+  const handleBtnMouseDown = (e: React.MouseEvent) => {
+    // CRITICAL: stop outer onMouseDown which triggers start_window_drag.
+    // If drag starts, button click is swallowed.
+    e.stopPropagation()
+    e.preventDefault()
+  }
+
+  const handleMinimize = (e?: React.MouseEvent) => {
+    if (e) { e.stopPropagation(); e.preventDefault() }
+    callVoid('minimize_window')
+  }
+  const handleMaximize = (e?: React.MouseEvent) => {
+    if (e) { e.stopPropagation(); e.preventDefault() }
+    callVoid('toggle_maximize')
+  }
+  const handleClose = (e?: React.MouseEvent) => {
+    if (e) { e.stopPropagation(); e.preventDefault() }
+    setShowQuitConfirm(true)
+  }
+
+  const confirmQuit = () => {
+    console.log('[TitleBar] confirm quit')
+    ;(window as any).__shouldQuit = true
+    callVoid('close_window').catch(() => {})
+  }
+
+  // Shared classes for the three window control buttons.
+  // Keep them in a single variable to guarantee visual consistency.
+  const WIN_CTRL_BTN = [
+    'relative w-[46px] h-full',
+    'flex items-center justify-center',
+    'text-text-secondary',
+    'transition-[background-color,color] duration-100',
+    'hover:bg-surface-tertiary hover:text-text',
+    'active:bg-border',
+  ].join(' ')
+
+  return (
+    <>
+      <div
+        className="flex items-center h-[36px] bg-surface border-b border-border select-none"
+        onMouseDown={handleDrag}
+        style={{ WebkitUserSelect: 'none', cursor: 'default' }}
+      >
+        {/* Logo + brand name – draggable too */}
+        <div
+          className="flex items-center gap-2 px-4 h-full"
+          onMouseDown={handleDragBrand}
+          style={{ cursor: 'default' }}
+        >
+          <QuillIcon size={16} color="#DF6F2A" />
+          <span
+            className="text-[13px] font-medium text-text tracking-[0.02em]"
+            style={{ marginTop: '1px' }}
+          >
+            Quill
+          </span>
+        </div>
+
+        {/* Main draggable spacer between brand and controls */}
+        <div className="flex-1 h-full" />
+
+        {/* Window controls – each button is the full 36px height for easy clicks */}
+        <div className="flex items-stretch h-full">
+          <button
+            type="button"
+            onMouseDown={handleBtnMouseDown}
+            onClick={handleMinimize}
+            className={WIN_CTRL_BTN}
+            title="最小化"
+            aria-label="最小化"
+          >
+            <svg width="12" height="12" viewBox="0 0 12 12">
+              <rect x="1" y="5.5" width="10" height="1.1" fill="currentColor" rx="0.5" />
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            onMouseDown={handleBtnMouseDown}
+            onClick={handleMaximize}
+            className={WIN_CTRL_BTN}
+            title="最大化/还原"
+            aria-label="最大化"
+          >
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+              <rect
+                x="1.8" y="1.8" width="8.4" height="8.4"
+                stroke="currentColor" strokeWidth="1.1" rx="1.1"
+              />
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            onMouseDown={handleBtnMouseDown}
+            onClick={handleClose}
+            className={[
+              'relative w-[46px] h-full',
+              'flex items-center justify-center',
+              'text-text-secondary',
+              'transition-[background-color,color] duration-100',
+              'hover:bg-[#E81123] hover:text-white',
+              'active:bg-[#c41a29] active:text-white',
+            ].join(' ')}
+            title="关闭"
+            aria-label="关闭"
+          >
+            <svg width="12" height="12" viewBox="0 0 12 12">
+              <path
+                d="M2.0 2.0 L 10.0 10.0 M 10.0 2.0 L 2.0 10.0"
+                stroke="currentColor"
+                strokeWidth="1.25"
+                strokeLinecap="round"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      {/* 退出确认对话框 */}
+      {showQuitConfirm && (
+        <div
+          className="fixed inset-0 z-[9999] flex items-center justify-center"
+          style={{ backgroundColor: 'rgba(0,0,0,0.35)' }}
+          onMouseDown={(e) => { e.stopPropagation(); e.preventDefault() }}
+        >
+          <div
+            className="bg-surface rounded-xl shadow-2xl border border-border"
+            style={{ width: '340px', maxWidth: '90vw' }}
+            onMouseDown={(e) => e.stopPropagation()}
+          >
+            {/* 标题 */}
+            <div className="flex items-center gap-3 px-5 pt-5 pb-3">
+              <div
+                className="flex items-center justify-center rounded-full shrink-0"
+                style={{ width: 36, height: 36, backgroundColor: 'rgba(232,17,35,0.1)' }}
+              >
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <path
+                    d="M9 2 L16 14.5 L2 14.5 Z"
+                    stroke="#E81123" strokeWidth="1.5" strokeLinejoin="round"
+                  />
+                  <line x1="9" y1="7" x2="9" y2="10.5" stroke="#E81123" strokeWidth="1.5" strokeLinecap="round" />
+                  <circle cx="9" cy="12.5" r="0.8" fill="#E81123" />
+                </svg>
+              </div>
+              <div>
+                <div className="text-[15px] font-semibold text-text">退出 Quill</div>
+                <div className="text-[12px] text-text-secondary mt-0.5">确定要关闭软件吗？</div>
+              </div>
+            </div>
+
+            {/* 按钮 */}
+            <div className="flex justify-end gap-2 px-5 pb-5 pt-1">
+              <button
+                type="button"
+                onClick={() => setShowQuitConfirm(false)}
+                className="px-4 py-1.5 text-[13px] rounded-lg border border-border text-text-secondary transition-colors hover:bg-surface-tertiary hover:text-text"
+              >
+                取消
+              </button>
+              <button
+                type="button"
+                onClick={confirmQuit}
+                className="px-4 py-1.5 text-[13px] rounded-lg text-white transition-colors"
+                style={{ backgroundColor: '#E81123' }}
+                onMouseEnter={(e) => { e.currentTarget.style.backgroundColor = '#c41a29' }}
+                onMouseLeave={(e) => { e.currentTarget.style.backgroundColor = '#E81123' }}
+              >
+                退出
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+    </>
+  )
+}

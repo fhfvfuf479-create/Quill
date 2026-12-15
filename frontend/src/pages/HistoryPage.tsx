@@ -1,1 +1,145 @@
-aW1wb3J0IHsgdXNlU3RhdGUsIHVzZUVmZmVjdCwgdXNlQ2FsbGJhY2sgfSBmcm9tICdyZWFjdCcKaW1wb3J0IHsgY2FsbCB9IGZyb20gJy4uL2hvb2tzL3VzZUJhY2tlbmQnCmltcG9ydCBDb25maXJtRGlhbG9nIGZyb20gJy4uL2NvbXBvbmVudHMvQ29uZmlybURpYWxvZycKaW1wb3J0IHR5cGUgeyBIaXN0b3J5SXRlbSB9IGZyb20gJy4uL3R5cGVzJwoKdHlwZSBGaWx0ZXJTdGF0dXMgPSAnYWxsJyB8ICdzdWNjZXNzJyB8ICdmYWlsZWQnCgpleHBvcnQgZGVmYXVsdCBmdW5jdGlvbiBIaXN0b3J5UGFnZSgpIHsKICBjb25zdCBbaGlzdG9yeSwgc2V0SGlzdG9yeV0gPSB1c2VTdGF0ZTxIaXN0b3J5SXRlbVtdPihbXSkKICBjb25zdCBbZmlsdGVyLCBzZXRGaWx0ZXJdID0gdXNlU3RhdGU8RmlsdGVyU3RhdHVzPignYWxsJykKICBjb25zdCBbbG9hZGluZywgc2V0TG9hZGluZ10gPSB1c2VTdGF0ZSh0cnVlKQogIGNvbnN0IFtjb25maXJtQ2xlYXIsIHNldENvbmZpcm1DbGVhcl0gPSB1c2VTdGF0ZShmYWxzZSkKCiAgY29uc3QgbG9hZEhpc3RvcnkgPSB1c2VDYWxsYmFjayhhc3luYyAoKSA9PiB7CiAgICBzZXRMb2FkaW5nKHRydWUpCiAgICB0cnkgewogICAgICBjb25zdCBkYXRhID0gYXdhaXQgY2FsbDxIaXN0b3J5SXRlbVtdPignZ2V0X2hpc3RvcnknKQogICAgICBzZXRIaXN0b3J5KEFycmF5LmlzQXJyYXkoZGF0YSkgPyBkYXRhIDogW10pCiAgICB9IGNhdGNoIHsKICAgICAgc2V0SGlzdG9yeShbXSkKICAgIH0gZmluYWxseSB7CiAgICAgIHNldExvYWRpbmcoZmFsc2UpCiAgICB9CiAgfSwgW10pCgogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBsb2FkSGlzdG9yeSgpCiAgfSwgW2xvYWRIaXN0b3J5XSkKCiAgY29uc3QgaGFuZGxlRGVsZXRlID0gYXN5bmMgKHRpbWVzdGFtcDogc3RyaW5nKSA9PiB7CiAgICBhd2FpdCBjYWxsKCdkZWxldGVfaGlzdG9yeScsIHRpbWVzdGFtcCkKICAgIGxvYWRIaXN0b3J5KCkKICB9CgogIGNvbnN0IGhhbmRsZUNsZWFyID0gKCkgPT4gewogICAgc2V0Q29uZmlybUNsZWFyKHRydWUpCiAgfQoKICBjb25zdCBmaWx0ZXJlZCA9IGZpbHRlciA9PT0gJ2FsbCcgPyBoaXN0b3J5IDogaGlzdG9yeS5maWx0ZXIoKGgpID0+IGguc3RhdHVzID09PSBmaWx0ZXIpCgogIHJldHVybiAoCiAgICA8ZGl2IGNsYXNzTmFtZT0ibWF4LXctM3hsIG14LWF1dG8gcC04Ij4KICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVyIGp1c3RpZnktYmV0d2VlbiBtYi02Ij4KICAgICAgICA8aDEgY2xhc3NOYW1lPSJ0ZXh0LTJ4bCBmb250LWJvbGQgdGV4dC10ZXh0Ij7ljoblj7LorrDlvZU8L2gxPgogICAgICAgIHtoaXN0b3J5Lmxlbmd0aCA+IDAgJiYgKAogICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICBvbkNsaWNrPXtoYW5kbGVDbGVhcn0KICAgICAgICAgICAgY2xhc3NOYW1lPSJ0ZXh0LXNtIHRleHQtcmVkLTUwMCBob3Zlcjp0ZXh0LXJlZC02MDAiCiAgICAgICAgICA+CiAgICAgICAgICAgIOa4heepuuWFqOmDqAogICAgICAgICAgPC9idXR0b24+CiAgICAgICAgKX0KICAgICAgPC9kaXY+CgogICAgICB7LyogRmlsdGVyICovfQogICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBnYXAtMiBtYi00Ij4KICAgICAgICB7KFsnYWxsJywgJ3N1Y2Nlc3MnLCAnZmFpbGVkJ10gYXMgRmlsdGVyU3RhdHVzW10pLm1hcCgoZikgPT4gKAogICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICBrZXk9e2Z9CiAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IHNldEZpbHRlcihmKX0KICAgICAgICAgICAgY2xhc3NOYW1lPXtgcHgtMyBweS0xLjUgcm91bmRlZC1sZyB0ZXh0LXNtIHRyYW5zaXRpb24tY29sb3JzICR7CiAgICAgICAgICAgICAgZmlsdGVyID09PSBmCiAgICAgICAgICAgICAgICA/ICdiZy1wcmltYXJ5IHRleHQtd2hpdGUnCiAgICAgICAgICAgICAgICA6ICdiZy1zdXJmYWNlLXRlcnRpYXJ5IHRleHQtdGV4dC1zZWNvbmRhcnkgaG92ZXI6YmctcHJpbWFyeS1saWdodCcKICAgICAgICAgICAgfWB9CiAgICAgICAgICA+CiAgICAgICAgICAgIHtmID09PSAnYWxsJyA/ICflhajpg6gnIDogZiA9PT0gJ3N1Y2Nlc3MnID8gJ+aIkOWKnycgOiAn5aSx6LSlJ30KICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICkpfQogICAgICA8L2Rpdj4KCiAgICAgIHsvKiBMaXN0ICovfQogICAgICB7bG9hZGluZyA/ICgKICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBqdXN0aWZ5LWNlbnRlciBweS0xMiI+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0idy04IGgtOCBib3JkZXItMiBib3JkZXItcHJpbWFyeSBib3JkZXItdC10cmFuc3BhcmVudCByb3VuZGVkLWZ1bGwgYW5pbWF0ZS1zcGluIiAvPgogICAgICAgIDwvZGl2PgogICAgICApIDogZmlsdGVyZWQubGVuZ3RoID09PSAwID8gKAogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJ0ZXh0LWNlbnRlciBweS0xMiB0ZXh0LXRleHQtdGVydGlhcnkiPgogICAgICAgICAgPHA+5pqC5peg6K6w5b2VPC9wPgogICAgICAgIDwvZGl2PgogICAgICApIDogKAogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJzcGFjZS15LTIiPgogICAgICAgICAge2ZpbHRlcmVkLm1hcCgoaXRlbSwgaWR4KSA9PiAoCiAgICAgICAgICAgIDxkaXYKICAgICAgICAgICAgICBrZXk9e2lkeH0KICAgICAgICAgICAgICBjbGFzc05hbWU9ImJnLXN1cmZhY2UgYm9yZGVyIGJvcmRlci1ib3JkZXIgcm91bmRlZC14bCBwLTQgZmxleCBpdGVtcy1zdGFydCBnYXAtMyIKICAgICAgICAgICAgPgogICAgICAgICAgICAgIHsvKiBTdGF0dXMgaWNvbiAqL30KICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT17YG10LTAuNSAke2l0ZW0uc3RhdHVzID09PSAnc3VjY2VzcycgPyAndGV4dC1ncmVlbi01MDAnIDogJ3RleHQtcmVkLTUwMCd9YH0+CiAgICAgICAgICAgICAgICB7aXRlbS5zdGF0dXMgPT09ICdzdWNjZXNzJyA/ICgKICAgICAgICAgICAgICAgICAgPHN2ZyB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSI+CiAgICAgICAgICAgICAgICAgICAgPHBhdGggZD0iTTUgMTNsNCA0TDE5IDciIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2VXaWR0aD0iMiIgc3Ryb2tlTGluZWNhcD0icm91bmQiIHN0cm9rZUxpbmVqb2luPSJyb3VuZCIgLz4KICAgICAgICAgICAgICAgICAgPC9zdmc+CiAgICAgICAgICAgICAgICApIDogKAogICAgICAgICAgICAgICAgICA8c3ZnIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj4KICAgICAgICAgICAgICAgICAgICA8cGF0aCBkPSJNNiA2bDEyIDEyTTE4IDZMNiAxOCIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZVdpZHRoPSIyIiBzdHJva2VMaW5lY2FwPSJyb3VuZCIgLz4KICAgICAgICAgICAgICAgICAgPC9zdmc+CiAgICAgICAgICAgICAgICApfQogICAgICAgICAgICAgIDwvZGl2PgoKICAgICAgICAgICAgICB7LyogQ29udGVudCAqL30KICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleC0xIG1pbi13LTAiPgogICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LXNtIGZvbnQtbWVkaXVtIHRleHQtdGV4dCB0cnVuY2F0ZSI+CiAgICAgICAgICAgICAgICAgIHtpdGVtLnRpdGxlIHx8ICflpITnkIblpLHotKUnfQogICAgICAgICAgICAgICAgPC9wPgogICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LXhzIHRleHQtdGV4dC10ZXJ0aWFyeSB0cnVuY2F0ZSBtdC0wLjUiPntpdGVtLnVybH08L3A+CiAgICAgICAgICAgICAgICB7aXRlbS5lcnJvciAmJiAoCiAgICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0idGV4dC14cyB0ZXh0LXJlZC01MDAgbXQtMSB0cnVuY2F0ZSI+e2l0ZW0uZXJyb3J9PC9wPgogICAgICAgICAgICAgICAgKX0KICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0idGV4dC14cyB0ZXh0LXRleHQtdGVydGlhcnkgbXQtMSI+CiAgICAgICAgICAgICAgICAgIHtuZXcgRGF0ZShpdGVtLnRpbWVzdGFtcCkudG9Mb2NhbGVTdHJpbmcoJ3poLUNOJyl9CiAgICAgICAgICAgICAgICA8L3A+CiAgICAgICAgICAgICAgPC9kaXY+CgogICAgICAgICAgICAgIHsvKiBEZWxldGUgKi99CiAgICAgICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICAgICAgb25DbGljaz17KCkgPT4gaGFuZGxlRGVsZXRlKGl0ZW0udGltZXN0YW1wKX0KICAgICAgICAgICAgICAgIGNsYXNzTmFtZT0idGV4dC10ZXh0LXRlcnRpYXJ5IGhvdmVyOnRleHQtcmVkLTUwMCBmbGV4LXNocmluay0wIgogICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgIDxzdmcgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiPgogICAgICAgICAgICAgICAgICA8cGF0aCBkPSJNMyA2aDE4TTggNlY0aDh2Mk0xOSA2bC0xIDE0SDZMNSA2TTEwIDExdjZNMTQgMTF2NiIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZVdpZHRoPSIyIiBzdHJva2VMaW5lY2FwPSJyb3VuZCIgc3Ryb2tlTGluZWpvaW49InJvdW5kIiAvPgogICAgICAgICAgICAgICAgPC9zdmc+CiAgICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgKSl9CiAgICAgICAgPC9kaXY+CiAgICAgICl9CgogICAgICB7LyogQ29uZmlybSBDbGVhciBEaWFsb2cgKi99CiAgICAgIDxDb25maXJtRGlhbG9nCiAgICAgICAgb3Blbj17Y29uZmlybUNsZWFyfQogICAgICAgIHRpdGxlPSLmuIXnqbrljoblj7LorrDlvZUiCiAgICAgICAgbWVzc2FnZT17YOehruWumuimgea4heepuuaJgOacieWOhuWPsuiusOW9leWQl++8n+WFsSAke2hpc3RvcnkubGVuZ3RofSDmnaHorrDlvZXjgILmraTmk43kvZzml6Dms5XmkqTplIDjgIJgfQogICAgICAgIGNvbmZpcm1UZXh0PSLmuIXnqboiCiAgICAgICAgZGFuZ2VyCiAgICAgICAgb25Db25maXJtPXthc3luYyAoKSA9PiB7CiAgICAgICAgICBzZXRDb25maXJtQ2xlYXIoZmFsc2UpCiAgICAgICAgICBhd2FpdCBjYWxsKCdjbGVhcl9oaXN0b3J5JykKICAgICAgICAgIGxvYWRIaXN0b3J5KCkKICAgICAgICB9fQogICAgICAgIG9uQ2FuY2VsPXsoKSA9PiBzZXRDb25maXJtQ2xlYXIoZmFsc2UpfQogICAgICAvPgogICAgPC9kaXY+CiAgKQp9
+import { useState, useEffect, useCallback } from 'react'
+import { call } from '../hooks/useBackend'
+import ConfirmDialog from '../components/ConfirmDialog'
+import type { HistoryItem } from '../types'
+
+type FilterStatus = 'all' | 'success' | 'failed'
+
+export default function HistoryPage() {
+  const [history, setHistory] = useState<HistoryItem[]>([])
+  const [filter, setFilter] = useState<FilterStatus>('all')
+  const [loading, setLoading] = useState(true)
+  const [confirmClear, setConfirmClear] = useState(false)
+
+  const loadHistory = useCallback(async () => {
+    setLoading(true)
+    try {
+      const data = await call<HistoryItem[]>('get_history')
+      setHistory(Array.isArray(data) ? data : [])
+    } catch {
+      setHistory([])
+    } finally {
+      setLoading(false)
+    }
+  }, [])
+
+  useEffect(() => {
+    loadHistory()
+  }, [loadHistory])
+
+  const handleDelete = async (timestamp: string) => {
+    await call('delete_history', timestamp)
+    loadHistory()
+  }
+
+  const handleClear = () => {
+    setConfirmClear(true)
+  }
+
+  const filtered = filter === 'all' ? history : history.filter((h) => h.status === filter)
+
+  return (
+    <div className="max-w-3xl mx-auto p-8">
+      <div className="flex items-center justify-between mb-6">
+        <h1 className="text-2xl font-bold text-text">历史记录</h1>
+        {history.length > 0 && (
+          <button
+            onClick={handleClear}
+            className="text-sm text-red-500 hover:text-red-600"
+          >
+            清空全部
+          </button>
+        )}
+      </div>
+
+      {/* Filter */}
+      <div className="flex gap-2 mb-4">
+        {(['all', 'success', 'failed'] as FilterStatus[]).map((f) => (
+          <button
+            key={f}
+            onClick={() => setFilter(f)}
+            className={`px-3 py-1.5 rounded-lg text-sm transition-colors ${
+              filter === f
+                ? 'bg-primary text-white'
+                : 'bg-surface-tertiary text-text-secondary hover:bg-primary-light'
+            }`}
+          >
+            {f === 'all' ? '全部' : f === 'success' ? '成功' : '失败'}
+          </button>
+        ))}
+      </div>
+
+      {/* List */}
+      {loading ? (
+        <div className="flex justify-center py-12">
+          <div className="w-8 h-8 border-2 border-primary border-t-transparent rounded-full animate-spin" />
+        </div>
+      ) : filtered.length === 0 ? (
+        <div className="text-center py-12 text-text-tertiary">
+          <p>暂无记录</p>
+        </div>
+      ) : (
+        <div className="space-y-2">
+          {filtered.map((item, idx) => (
+            <div
+              key={idx}
+              className="bg-surface border border-border rounded-xl p-4 flex items-start gap-3"
+            >
+              {/* Status icon */}
+              <div className={`mt-0.5 ${item.status === 'success' ? 'text-green-500' : 'text-red-500'}`}>
+                {item.status === 'success' ? (
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M5 13l4 4L19 7" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                ) : (
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+                  </svg>
+                )}
+              </div>
+
+              {/* Content */}
+              <div className="flex-1 min-w-0">
+                <p className="text-sm font-medium text-text truncate">
+                  {item.title || '处理失败'}
+                </p>
+                <p className="text-xs text-text-tertiary truncate mt-0.5">{item.url}</p>
+                {item.error && (
+                  <p className="text-xs text-red-500 mt-1 truncate">{item.error}</p>
+                )}
+                <p className="text-xs text-text-tertiary mt-1">
+                  {new Date(item.timestamp).toLocaleString('zh-CN')}
+                </p>
+              </div>
+
+              {/* Delete */}
+              <button
+                onClick={() => handleDelete(item.timestamp)}
+                className="text-text-tertiary hover:text-red-500 flex-shrink-0"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                  <path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6M10 11v6M14 11v6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </button>
+            </div>
+          ))}
+        </div>
+      )}
+
+      {/* Confirm Clear Dialog */}
+      <ConfirmDialog
+        open={confirmClear}
+        title="清空历史记录"
+        message={`确定要清空所有历史记录吗？共 ${history.length} 条记录。此操作无法撤销。`}
+        confirmText="清空"
+        danger
+        onConfirm={async () => {
+          setConfirmClear(false)
+          await call('clear_history')
+          loadHistory()
+        }}
+        onCancel={() => setConfirmClear(false)}
+      />
+    </div>
+  )
+}

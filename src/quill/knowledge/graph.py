@@ -1,1 +1,152 @@
-IiIiCktub3dsZWRnZSBncmFwaCBidWlsZGVyLgpDcmVhdGVzIG5vdGUgcmVsYXRpb25zaGlwIGVkZ2VzIHZpYSB0d28gbWV0aG9kczoKICAxLiBUYWctYmFzZWQgKHNvbGlkKTogbm90ZXMgc2hhcmluZyBjb21tb24gdGFncwogIDIuIFNlbWFudGljIChkYXNoZWQpOiBURi1JREYgY29zaW5lIHNpbWlsYXJpdHkgYWJvdmUgdGhyZXNob2xkLCBubyBzaGFyZWQgdGFncwoKVXNlcyBzY2lraXQtbGVhcm4gVGZpZGZWZWN0b3JpemVyIGZvciBzZW1hbnRpYyBzaW1pbGFyaXR5LgpGb3IgPCA1MDAgbm90ZXMsIGNvbXB1dGF0aW9uIGNvbXBsZXRlcyBpbiA8IDFzIChyZWFsLXRpbWUgb24gcGFnZSBvcGVuKS4KIiIiCgpmcm9tIGRhdGFjbGFzc2VzIGltcG9ydCBkYXRhY2xhc3MsIGZpZWxkCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aApmcm9tIHR5cGluZyBpbXBvcnQgT3B0aW9uYWwKCmZyb20gcXVpbGwua25vd2xlZGdlLm5vdGVzIGltcG9ydCBOb3RlTWV0YSwgbG9hZF9hbGxfbm90ZXMKCgpAZGF0YWNsYXNzCmNsYXNzIEdyYXBoRGF0YToKICAgICIiIlNlcmlhbGl6ZWQgZ3JhcGggZGF0YSBmb3IgZnJvbnRlbmQgdmlzdWFsaXphdGlvbi4iIiIKICAgIG5vZGVzOiBsaXN0W2RpY3RdID0gZmllbGQoZGVmYXVsdF9mYWN0b3J5PWxpc3QpCiAgICBlZGdlczogbGlzdFtkaWN0XSA9IGZpZWxkKGRlZmF1bHRfZmFjdG9yeT1saXN0KQoKICAgIGRlZiB0b19kaWN0KHNlbGYpIC0+IGRpY3Q6CiAgICAgICAgcmV0dXJuIHsibm9kZXMiOiBzZWxmLm5vZGVzLCAiZWRnZXMiOiBzZWxmLmVkZ2VzfQoKCmRlZiBfYnVpbGRfdGFnX2VkZ2VzKG5vdGVzOiBsaXN0W05vdGVNZXRhXSkgLT4gbGlzdFtkaWN0XToKICAgICIiIkJ1aWxkIGVkZ2VzIGJldHdlZW4gbm90ZXMgdGhhdCBzaGFyZSBhdCBsZWFzdCBvbmUgdGFnLiIiIgogICAgZWRnZXM6IGxpc3RbZGljdF0gPSBbXQogICAgc2Vlbjogc2V0W3R1cGxlW3N0ciwgc3RyXV0gPSBzZXQoKQoKICAgIGZvciBpLCBhIGluIGVudW1lcmF0ZShub3Rlcyk6CiAgICAgICAgZm9yIGosIGIgaW4gZW51bWVyYXRlKG5vdGVzKToKICAgICAgICAgICAgaWYgaSA+PSBqOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgc2hhcmVkID0gc2V0KGEudGFncykgJiBzZXQoYi50YWdzKQogICAgICAgICAgICBpZiBub3Qgc2hhcmVkOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAga2V5ID0gKGEuZmlsZV9wYXRoLCBiLmZpbGVfcGF0aCkKICAgICAgICAgICAgaWYga2V5IGluIHNlZW46CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBzZWVuLmFkZChrZXkpCiAgICAgICAgICAgIGVkZ2VzLmFwcGVuZCh7CiAgICAgICAgICAgICAgICAic291cmNlIjogYS5maWxlX3BhdGgsCiAgICAgICAgICAgICAgICAidGFyZ2V0IjogYi5maWxlX3BhdGgsCiAgICAgICAgICAgICAgICAidHlwZSI6ICJ0YWciLAogICAgICAgICAgICAgICAgIndlaWdodCI6IGxlbihzaGFyZWQpLAogICAgICAgICAgICAgICAgInNoYXJlZF90YWdzIjogbGlzdChzaGFyZWQpLAogICAgICAgICAgICB9KQoKICAgIHJldHVybiBlZGdlcwoKCmRlZiBfYnVpbGRfc2VtYW50aWNfZWRnZXMoCiAgICBub3RlczogbGlzdFtOb3RlTWV0YV0sCiAgICB0aHJlc2hvbGQ6IGZsb2F0LAogICAgZXhpc3RpbmdfcGFpcnM6IHNldFt0dXBsZVtzdHIsIHN0cl1dLAopIC0+IGxpc3RbZGljdF06CiAgICAiIiIKICAgIEJ1aWxkIGVkZ2VzIGJhc2VkIG9uIFRGLUlERiBjb3NpbmUgc2ltaWxhcml0eS4KICAgIE9ubHkgY29ubmVjdHMgbm90ZXMgd2l0aCBubyBzaGFyZWQgdGFncyAoYXZvaWRzIHJlZHVuZGFudCBlZGdlcykuCiAgICAiIiIKICAgIGlmIGxlbihub3RlcykgPCAyOgogICAgICAgIHJldHVybiBbXQoKICAgIHRyeToKICAgICAgICBmcm9tIHNrbGVhcm4uZmVhdHVyZV9leHRyYWN0aW9uLnRleHQgaW1wb3J0IFRmaWRmVmVjdG9yaXplcgogICAgICAgIGZyb20gc2tsZWFybi5tZXRyaWNzLnBhaXJ3aXNlIGltcG9ydCBjb3NpbmVfc2ltaWxhcml0eQogICAgZXhjZXB0IEltcG9ydEVycm9yOgogICAgICAgICMgc2Npa2l0LWxlYXJuIG5vdCBpbnN0YWxsZWQgLSBza2lwIHNlbWFudGljIGVkZ2VzCiAgICAgICAgcmV0dXJuIFtdCgogICAgIyBVc2Ugbm90ZSBjb250ZW50IGZvciB2ZWN0b3JpemF0aW9uIChzdW1tYXJ5ICsga2V5IHBvaW50cyBpZiBhdmFpbGFibGUpCiAgICBkb2N1bWVudHMgPSBbbi5jb250ZW50IG9yIG4uc3VtbWFyeSBvciBuLnRpdGxlIGZvciBuIGluIG5vdGVzXQoKICAgICMgRmlsdGVyIG91dCBlbXB0eSBkb2N1bWVudHMKICAgIGlmIG5vdCBhbnkoZG9jLnN0cmlwKCkgZm9yIGRvYyBpbiBkb2N1bWVudHMpOgogICAgICAgIHJldHVybiBbXQoKICAgIHRyeToKICAgICAgICB2ZWN0b3JpemVyID0gVGZpZGZWZWN0b3JpemVyKG1heF9mZWF0dXJlcz01MDAwLCBzdG9wX3dvcmRzPU5vbmUpCiAgICAgICAgdGZpZGZfbWF0cml4ID0gdmVjdG9yaXplci5maXRfdHJhbnNmb3JtKGRvY3VtZW50cykKICAgICAgICBzaW1fbWF0cml4ID0gY29zaW5lX3NpbWlsYXJpdHkodGZpZGZfbWF0cml4KQogICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICByZXR1cm4gW10KCiAgICBlZGdlczogbGlzdFtkaWN0XSA9IFtdCiAgICBuID0gbGVuKG5vdGVzKQogICAgZm9yIGkgaW4gcmFuZ2Uobik6CiAgICAgICAgZm9yIGogaW4gcmFuZ2UoaSArIDEsIG4pOgogICAgICAgICAgICAjIFNraXAgaWYgYWxyZWFkeSBjb25uZWN0ZWQgYnkgdGFncwogICAgICAgICAgICBwYWlyID0gKG5vdGVzW2ldLmZpbGVfcGF0aCwgbm90ZXNbal0uZmlsZV9wYXRoKQogICAgICAgICAgICBpZiBwYWlyIGluIGV4aXN0aW5nX3BhaXJzOgogICAgICAgICAgICAgICAgY29udGludWUKCiAgICAgICAgICAgIHNpbWlsYXJpdHkgPSBmbG9hdChzaW1fbWF0cml4W2ldW2pdKQogICAgICAgICAgICBpZiBzaW1pbGFyaXR5ID49IHRocmVzaG9sZDoKICAgICAgICAgICAgICAgIGVkZ2VzLmFwcGVuZCh7CiAgICAgICAgICAgICAgICAgICAgInNvdXJjZSI6IG5vdGVzW2ldLmZpbGVfcGF0aCwKICAgICAgICAgICAgICAgICAgICAidGFyZ2V0Ijogbm90ZXNbal0uZmlsZV9wYXRoLAogICAgICAgICAgICAgICAgICAgICJ0eXBlIjogInNlbWFudGljIiwKICAgICAgICAgICAgICAgICAgICAid2VpZ2h0Ijogcm91bmQoc2ltaWxhcml0eSwgMyksCiAgICAgICAgICAgICAgICB9KQoKICAgIHJldHVybiBlZGdlcwoKCmRlZiBidWlsZF9ncmFwaCgKICAgIG5vdGVzX2Rpcjogc3RyIHwgUGF0aCwKICAgIHNlbWFudGljX3RocmVzaG9sZDogZmxvYXQgPSAwLjMsCikgLT4gZGljdDoKICAgICIiIgogICAgQnVpbGQgdGhlIGNvbXBsZXRlIGtub3dsZWRnZSBncmFwaCAodGFnICsgc2VtYW50aWMgZWRnZXMpLgoKICAgIEFyZ3M6CiAgICAgICAgbm90ZXNfZGlyOiBEaXJlY3RvcnkgY29udGFpbmluZyAubWQgZmlsZXMKICAgICAgICBzZW1hbnRpY190aHJlc2hvbGQ6IE1pbiBjb3NpbmUgc2ltaWxhcml0eSBmb3Igc2VtYW50aWMgZWRnZXMgKGRlZmF1bHQgMC4zKQoKICAgIFJldHVybnM6CiAgICAgICAgRGljdCB3aXRoICJub2RlcyIgYW5kICJlZGdlcyIgZm9yIGZyb250ZW5kIGdyYXBoIHZpc3VhbGl6YXRpb24uCiAgICAiIiIKICAgIG5vdGVzID0gbG9hZF9hbGxfbm90ZXMobm90ZXNfZGlyLCBpbmNsdWRlX2NvbnRlbnQ9VHJ1ZSkKCiAgICBpZiBub3Qgbm90ZXM6CiAgICAgICAgcmV0dXJuIEdyYXBoRGF0YSgpLnRvX2RpY3QoKQoKICAgICMgQnVpbGQgbm9kZXMKICAgIG5vZGVzID0gW10KICAgIGZvciBub3RlIGluIG5vdGVzOgogICAgICAgIG5vZGVzLmFwcGVuZCh7CiAgICAgICAgICAgICJpZCI6IG5vdGUuZmlsZV9wYXRoLAogICAgICAgICAgICAidGl0bGUiOiBub3RlLnRpdGxlIG9yICLmnKrlkb3lkI0iLAogICAgICAgICAgICAidGFncyI6IG5vdGUudGFncywKICAgICAgICAgICAgInBsYXRmb3JtIjogbm90ZS5wbGF0Zm9ybSwKICAgICAgICAgICAgIm1vZGlmaWVkX3RpbWUiOiBub3RlLm1vZGlmaWVkX3RpbWUsCiAgICAgICAgfSkKCiAgICAjIEJ1aWxkIHRhZyBlZGdlcyBmaXJzdAogICAgdGFnX2VkZ2VzID0gX2J1aWxkX3RhZ19lZGdlcyhub3RlcykKCiAgICAjIFRyYWNrIGV4aXN0aW5nIHBhaXJzIHRvIGF2b2lkIGR1cGxpY2F0ZSBzZW1hbnRpYyBlZGdlcwogICAgZXhpc3RpbmdfcGFpcnM6IHNldFt0dXBsZVtzdHIsIHN0cl1dID0gc2V0KCkKICAgIGZvciBlZGdlIGluIHRhZ19lZGdlczoKICAgICAgICBleGlzdGluZ19wYWlycy5hZGQoKGVkZ2VbInNvdXJjZSJdLCBlZGdlWyJ0YXJnZXQiXSkpCgogICAgIyBCdWlsZCBzZW1hbnRpYyBlZGdlcyAob25seSBmb3Igbm90ZXMgd2l0aG91dCB0YWcgY29ubmVjdGlvbikKICAgIHNlbWFudGljX2VkZ2VzID0gX2J1aWxkX3NlbWFudGljX2VkZ2VzKG5vdGVzLCBzZW1hbnRpY190aHJlc2hvbGQsIGV4aXN0aW5nX3BhaXJzKQoKICAgIGVkZ2VzID0gdGFnX2VkZ2VzICsgc2VtYW50aWNfZWRnZXMKCiAgICByZXR1cm4geyJub2RlcyI6IG5vZGVzLCAiZWRnZXMiOiBlZGdlc30K
+"""
+Knowledge graph builder.
+Creates note relationship edges via two methods:
+  1. Tag-based (solid): notes sharing common tags
+  2. Semantic (dashed): TF-IDF cosine similarity above threshold, no shared tags
+
+Uses scikit-learn TfidfVectorizer for semantic similarity.
+For < 500 notes, computation completes in < 1s (real-time on page open).
+"""
+
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import Optional
+
+from quill.knowledge.notes import NoteMeta, load_all_notes
+
+
+@dataclass
+class GraphData:
+    """Serialized graph data for frontend visualization."""
+    nodes: list[dict] = field(default_factory=list)
+    edges: list[dict] = field(default_factory=list)
+
+    def to_dict(self) -> dict:
+        return {"nodes": self.nodes, "edges": self.edges}
+
+
+def _build_tag_edges(notes: list[NoteMeta]) -> list[dict]:
+    """Build edges between notes that share at least one tag."""
+    edges: list[dict] = []
+    seen: set[tuple[str, str]] = set()
+
+    for i, a in enumerate(notes):
+        for j, b in enumerate(notes):
+            if i >= j:
+                continue
+            shared = set(a.tags) & set(b.tags)
+            if not shared:
+                continue
+            key = (a.file_path, b.file_path)
+            if key in seen:
+                continue
+            seen.add(key)
+            edges.append({
+                "source": a.file_path,
+                "target": b.file_path,
+                "type": "tag",
+                "weight": len(shared),
+                "shared_tags": list(shared),
+            })
+
+    return edges
+
+
+def _build_semantic_edges(
+    notes: list[NoteMeta],
+    threshold: float,
+    existing_pairs: set[tuple[str, str]],
+) -> list[dict]:
+    """
+    Build edges based on TF-IDF cosine similarity.
+    Only connects notes with no shared tags (avoids redundant edges).
+    """
+    if len(notes) < 2:
+        return []
+
+    try:
+        from sklearn.feature_extraction.text import TfidfVectorizer
+        from sklearn.metrics.pairwise import cosine_similarity
+    except ImportError:
+        # scikit-learn not installed - skip semantic edges
+        return []
+
+    # Use note content for vectorization (summary + key points if available)
+    documents = [n.content or n.summary or n.title for n in notes]
+
+    # Filter out empty documents
+    if not any(doc.strip() for doc in documents):
+        return []
+
+    try:
+        vectorizer = TfidfVectorizer(max_features=5000, stop_words=None)
+        tfidf_matrix = vectorizer.fit_transform(documents)
+        sim_matrix = cosine_similarity(tfidf_matrix)
+    except Exception:
+        return []
+
+    edges: list[dict] = []
+    n = len(notes)
+    for i in range(n):
+        for j in range(i + 1, n):
+            # Skip if already connected by tags
+            pair = (notes[i].file_path, notes[j].file_path)
+            if pair in existing_pairs:
+                continue
+
+            similarity = float(sim_matrix[i][j])
+            if similarity >= threshold:
+                edges.append({
+                    "source": notes[i].file_path,
+                    "target": notes[j].file_path,
+                    "type": "semantic",
+                    "weight": round(similarity, 3),
+                })
+
+    return edges
+
+
+def build_graph(
+    notes_dir: str | Path,
+    semantic_threshold: float = 0.3,
+) -> dict:
+    """
+    Build the complete knowledge graph (tag + semantic edges).
+
+    Args:
+        notes_dir: Directory containing .md files
+        semantic_threshold: Min cosine similarity for semantic edges (default 0.3)
+
+    Returns:
+        Dict with "nodes" and "edges" for frontend graph visualization.
+    """
+    notes = load_all_notes(notes_dir, include_content=True)
+
+    if not notes:
+        return GraphData().to_dict()
+
+    # Build nodes
+    nodes = []
+    for note in notes:
+        nodes.append({
+            "id": note.file_path,
+            "title": note.title or "未命名",
+            "tags": note.tags,
+            "platform": note.platform,
+            "modified_time": note.modified_time,
+        })
+
+    # Build tag edges first
+    tag_edges = _build_tag_edges(notes)
+
+    # Track existing pairs to avoid duplicate semantic edges
+    existing_pairs: set[tuple[str, str]] = set()
+    for edge in tag_edges:
+        existing_pairs.add((edge["source"], edge["target"]))
+
+    # Build semantic edges (only for notes without tag connection)
+    semantic_edges = _build_semantic_edges(notes, semantic_threshold, existing_pairs)
+
+    edges = tag_edges + semantic_edges
+
+    return {"nodes": nodes, "edges": edges}

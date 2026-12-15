@@ -1,1 +1,1 @@
-IiIiU291cmNlIGFkYXB0ZXJzIGZvciBkaWZmZXJlbnQgY29udGVudCB0eXBlcyIiIg==
+"""Source adapters for different content types"""

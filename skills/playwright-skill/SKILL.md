@@ -1,1 +1,75 @@
-LS0tCm5hbWU6IHBsYXl3cmlnaHQtc2tpbGwtdjIKZGVzY3JpcHRpb246IEJyb3dzZXIgYXV0b21hdGlvbiBmb3Igd2ViIHByb2plY3RzIHVzaW5nIHBsYXl3cmlnaHQtY2xpLiBVc2Ugd2hlbiB0ZXN0aW5nIHdlYiBhcHBzLCBhdXRvbWF0aW5nIGJyb3dzZXIgdGFza3MsIGZvcm0gZmlsbGluZywgc2NyZWVuc2hvdCBjYXB0dXJpbmcsIHJlc3BvbnNpdmUgZGVzaWduIGNoZWNrcywgVVggdmFsaWRhdGlvbiwgb3IgY29tcGxleCBsb2dpbiBmbG93IGF1dG9tYXRpb24uCnZlcnNpb246IDIuMC4wCmFsbG93ZWQtdG9vbHM6IEJhc2gocGxheXdyaWdodC1jbGk6KiksIEJhc2goYmluL29wZW4pLCBCYXNoKGJpbi9jbG9zZSksIEJhc2goYmluL2NsaWNrLWNzcyksIEJhc2goYmluL2ZpbGwtY3NzKSwgQmFzaChiaW4vdXBsb2FkKSwgQmFzaChiaW4vYXV0aC1zYXZlKSwgQmFzaChiaW4vYXV0aC1sb2FkKSwgQmFzaChiaW4vY29udGV4dCksIEJhc2goYmluL2luamVjdC1jYXB0dXJlKSwgQmFzaChiaW4vY2FjaGUtcXVlcnkpCi0tLQoKIyBQbGF5d3JpZ2h0IFNraWxsIHYyCkJyb3dzZXIgYXV0b21hdGlvbiB1c2luZyBgcGxheXdyaWdodC1jbGlgIChNaWNyb3NvZnQncyBvZmZpY2lhbCBQbGF5d3JpZ2h0IENMSSkuIE5vIGRhZW1vbiBtYW5hZ2VtZW50IHJlcXVpcmVkIOKAlCB0aGUgYnJvd3NlciBzdGFydHMgYW5kIHN0b3BzIGF1dG9tYXRpY2FsbHkuCgojIyAxLiBTZXNzaW9uIFN0YXJ0dXAgJiBJc29sYXRpb24KQWx3YXlzIHN0YXJ0IHdpdGggYGJpbi9vcGVuYCAobm90IGJhcmUgYHBsYXl3cmlnaHQtY2xpIG9wZW5gKToKYGBgYmFzaApiaW4vb3BlbiAtLWhlYWRlZApwbGF5d3JpZ2h0LWNsaSBnb3RvIDx1cmw+CmBgYAoKU2Vzc2lvbiBpc29sYXRpb246IFdoZW4gQ0xBVURFX1NFU1NJT05fSUQgaXMgc2V0LCBlYWNoIGFnZW50IGdldHMgaXRzIG93biBzZXNzaW9uLiBQYXJhbGxlbCBhZ2VudHMgbmV2ZXIgaW50ZXJmZXJlLgoKQmVmb3JlIG9wZW5pbmcsIGNoZWNrIGlmIHlvdSBhbHJlYWR5IGhhdmUgb25lOgpgYGBiYXNoCnBsYXl3cmlnaHQtY2xpIGxpc3QgICAgIyBzZWUgYWxsIG9wZW4gc2Vzc2lvbnMKYGBgCgpBdCB0aGUgZW5kIG9mIGEgdGFzaywgY2xlYW4gdXAgd2l0aDoKYGBgYmFzaApiaW4vY2xvc2UKYGBgCgojIyAyLiBSZWFkaW5nIFNuYXBzaG90cwpBZnRlciBldmVyeSBjb21tYW5kLCBzdGRvdXQgY29udGFpbnMgYSBsaW5rIHRvIHRoZSBjdXJyZW50IGFjY2Vzc2liaWxpdHkgdHJlZSBzbmFwc2hvdC4gQWx3YXlzIHJlYWQgdGhlIHNuYXBzaG90IGZpbGUgdG8gc2VlIHdoYXQncyBvbiB0aGUgcGFnZToKYGBgClJlYWQgLnBsYXl3cmlnaHQtY2xpL3BhZ2UtPHRpbWVzdGFtcD4ueW1sCmBgYAoKVGhlIHNuYXBzaG90IGNvbnRhaW5zIGFsbCBpbnRlcmFjdGl2ZSBlbGVtZW50cyB3aXRoIFtyZWY9ZU5dIGlkZW50aWZpZXJzIHVzZWQgZm9yIGNsaWNraW5nLCBmaWxsaW5nLCBhbmQgaG92ZXJpbmcuCgojIyAzLiBDb3JlIENvbW1hbmRzCiMjIyBOYXZpZ2F0aW9uCmBgYGJhc2gKcGxheXdyaWdodC1jbGkgZ290byA8dXJsPiAgICAgICAgICAjIG5hdmlnYXRlIHRvIFVSTApwbGF5d3JpZ2h0LWNsaSBnby1iYWNrICAgICAgICAgICAgICMgYnJvd3NlciBiYWNrCnBsYXl3cmlnaHQtY2xpIGdvLWZvcndhcmQgICAgICAgICAgIyBicm93c2VyIGZvcndhcmQKcGxheXdyaWdodC1jbGkgcmVsb2FkICAgICAgICAgICAgICAjIHJlbG9hZCBwYWdlCmBgYAoKIyMjIEludGVyYWN0aW5nIHdpdGggRWxlbWVudHMgKHVzZSByZWYgZnJvbSBzbmFwc2hvdCkKYGBgYmFzaApwbGF5d3JpZ2h0LWNsaSBjbGljayA8cmVmPiAgICAgICAgICMgY2xpY2sgZWxlbWVudApwbGF5d3JpZ2h0LWNsaSBmaWxsIDxyZWY+IDx2YWx1ZT4gICMgZmlsbCBpbnB1dCAoY2xlYXJzIGZpcnN0KQpwbGF5d3JpZ2h0LWNsaSB0eXBlIDx0ZXh0PiAgICAgICAgICMgdHlwZSB0ZXh0IChhcHBlbmRzKQpwbGF5d3JpZ2h0LWNsaSBwcmVzcyA8a2V5PiAgICAgICAgICMgcHJlc3Mga2V5OiBFbnRlciwgVGFiLCBFc2NhcGUsIENvbnRyb2wrQQpwbGF5d3JpZ2h0LWNsaSBob3ZlciA8cmVmPiAgICAgICAgICMgaG92ZXIgdG8gcmV2ZWFsIG1lbnVzL3Rvb2x0aXBzCnBsYXl3cmlnaHQtY2xpIHNlbGVjdCA8cmVmPiA8dmFsPiAgIyBzZWxlY3QgZHJvcGRvd24gb3B0aW9uCmBgYAoKIyMjIE9ic2VydmF0aW9uCmBgYGJhc2gKcGxheXdyaWdodC1jbGkgc25hcHNob3QgICAgICAgICAgICAjIGNhcHR1cmUgYWNjZXNzaWJpbGl0eSB0cmVlCnBsYXl3cmlnaHQtY2xpIHNjcmVlbnNob3QgICAgICAgICAgIyB0YWtlIHNjcmVlbnNob3QKYGBgCgojIyMgRGlhbG9ncwpgYGBiYXNoCnBsYXl3cmlnaHQtY2xpIGRpYWxvZy1hY2NlcHQgICAgICAgIyBhY2NlcHQgYWxlcnQvY29uZmlybS9wcm9tcHQKcGxheXdyaWdodC1jbGkgZGlhbG9nLWRpc21pc3MgICAgICAjIGRpc21pc3MgZGlhbG9nCmBgYAoKIyMgNC4gUmVjb3ZlcnkKfCBQcm9ibGVtIHwgU29sdXRpb24gfAp8LS0tLS0tLS0tfC0tLS0tLS0tLS18CnwgQnJvd3NlciBzdHVjayAvIGRhZW1vbiBodW5nIHwgcGxheXdyaWdodC1jbGkga2lsbC1hbGwgdGhlbiBiaW4vb3BlbiAtLWhlYWRlZCB8CnwgTm8gc2Vzc2lvbiBvcGVuIHwgYmluL29wZW4gLS1oZWFkZWQgfAp8IEF1dGggZXhwaXJlZCB8IGJpbi9hdXRoLWxvYWQgPHByb2ZpbGU+IHRoZW4gcmVsb2FkIHwKfCBFbGVtZW50IHJlZiBub3QgZm91bmQgfCBwbGF5d3JpZ2h0LWNsaSBzbmFwc2hvdCB0aGVuIHJlYWQgbmV3IHNuYXBzaG90IHwK
+---
+name: playwright-skill-v2
+description: Browser automation for web projects using playwright-cli. Use when testing web apps, automating browser tasks, form filling, screenshot capturing, responsive design checks, UX validation, or complex login flow automation.
+version: 2.0.0
+allowed-tools: Bash(playwright-cli:*), Bash(bin/open), Bash(bin/close), Bash(bin/click-css), Bash(bin/fill-css), Bash(bin/upload), Bash(bin/auth-save), Bash(bin/auth-load), Bash(bin/context), Bash(bin/inject-capture), Bash(bin/cache-query)
+---
+
+# Playwright Skill v2
+Browser automation using `playwright-cli` (Microsoft's official Playwright CLI). No daemon management required — the browser starts and stops automatically.
+
+## 1. Session Startup & Isolation
+Always start with `bin/open` (not bare `playwright-cli open`):
+```bash
+bin/open --headed
+playwright-cli goto <url>
+```
+
+Session isolation: When CLAUDE_SESSION_ID is set, each agent gets its own session. Parallel agents never interfere.
+
+Before opening, check if you already have one:
+```bash
+playwright-cli list    # see all open sessions
+```
+
+At the end of a task, clean up with:
+```bash
+bin/close
+```
+
+## 2. Reading Snapshots
+After every command, stdout contains a link to the current accessibility tree snapshot. Always read the snapshot file to see what's on the page:
+```
+Read .playwright-cli/page-<timestamp>.yml
+```
+
+The snapshot contains all interactive elements with [ref=eN] identifiers used for clicking, filling, and hovering.
+
+## 3. Core Commands
+### Navigation
+```bash
+playwright-cli goto <url>          # navigate to URL
+playwright-cli go-back             # browser back
+playwright-cli go-forward          # browser forward
+playwright-cli reload              # reload page
+```
+
+### Interacting with Elements (use ref from snapshot)
+```bash
+playwright-cli click <ref>         # click element
+playwright-cli fill <ref> <value>  # fill input (clears first)
+playwright-cli type <text>         # type text (appends)
+playwright-cli press <key>         # press key: Enter, Tab, Escape, Control+A
+playwright-cli hover <ref>         # hover to reveal menus/tooltips
+playwright-cli select <ref> <val>  # select dropdown option
+```
+
+### Observation
+```bash
+playwright-cli snapshot            # capture accessibility tree
+playwright-cli screenshot          # take screenshot
+```
+
+### Dialogs
+```bash
+playwright-cli dialog-accept       # accept alert/confirm/prompt
+playwright-cli dialog-dismiss      # dismiss dialog
+```
+
+## 4. Recovery
+| Problem | Solution |
+|---------|----------|
+| Browser stuck / daemon hung | playwright-cli kill-all then bin/open --headed |
+| No session open | bin/open --headed |
+| Auth expired | bin/auth-load <profile> then reload |
+| Element ref not found | playwright-cli snapshot then read new snapshot |

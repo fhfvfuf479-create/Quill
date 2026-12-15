@@ -1,1 +1,86 @@
-IyBDaGFuZ2Vsb2cKCuacrOaWh+S7tuiusOW9lSBRdWlsbCDpobnnm67nmoTniYjmnKzlj5jmm7Tljoblj7LjgIIKCuagvOW8j+WfuuS6jiBbS2VlcCBhIENoYW5nZWxvZ10oaHR0cHM6Ly9rZWVwYWNoYW5nZWxvZy5jb20vemgtQ04vMS4xLjAvKe+8jOeJiOacrOWPt+mBteW+qiBb6K+t5LmJ5YyW54mI5pysXShodHRwczovL3NlbXZlci5vcmcvbGFuZy96aC1DTi8p44CCCgojIyBbMC4zLjBdIC0gMjAyNi0wOS0wNwoKIyMjIOaWsOWingoKLSAqKuS+v+aQuueJiOWumuS9jSoq77ya5Y+R5biD5YyF6Kej5Y6L5Y2z55So77yMRkZtcGVnIC8geXQtZGxwIC8gZmFzdGVyLXdoaXNwZXIgc21hbGwgaW50OCDmqKHlnovlhajpg6jlhoXnva7vvIzov5DooYzlhajnqIvpm7bkuIvovb3jgIHpm7bogZTnvZHkvp3otZbvvIhMTE0gQVBJIOiwg+eUqOmZpOWklu+8jOS4uueUqOaIt+iHqumFjeeahOWPr+mAiemhue+8iQotICoq6Lev5b6E5Lit5p6iIGBwYXRocy5weWAqKu+8mue7n+S4gOaPkOS+myBgYXBwX3Jvb3QoKWAgLyBgY2FjaGVfZGlyKClgIC8gYGRhdGFfZGlyKClgIC8gYGxvZ3NfZGlyKClgIOetie+8jGZyb3plbiDmqKHlvI/ln7rkuo4gZXhlIOaJgOWcqOebruW9le+8m+aXp+S9jee9ruaVsOaNru+8iGB+Ly5xdWlsbF91cGRhdGVfY2FjaGUuanNvbmDjgIFgfi8uY2FjaGUvd2hpc3BlcmAg562J77yJ6Z2Z6buY6L+B56e777yM5LiN5YGa56C05Z2P5oCn5Yig6ZmkCi0gKirkvr/mkLrnm67lvZUqKu+8muaJgOacieWGmeWFpeaUtuaVm+WIsCBleGUg5ZCM55uu5b2VIGBBcHBEYXRhL2DvvIhjYWNoZSAvIGxvZ3MgLyBkYXRhIOS4ieWIhu+8ie+8jOS4jeWGjeaxoeafkyBgJUFQUERBVEElYOOAgeeUqOaIt+S4u+ebruW9leS4jiBgJVRFTVAlYO+8m1dlYkVuZ2luZSBgcGVyc2lzdGVudERhdGFQYXRoYCDmjIflkJEgYEFwcERhdGEvY2FjaGUvd2ViZW5naW5lYO+8m2BIRl9IT01FYCAvIGBUT1JDSF9IT01FYCDph43lrprlkJEKLSAqKuWNleWunuS+i+mUgSoq77yaUUxvY2tGaWxl77yIYEFwcERhdGEvcXVpbGwubG9ja2DvvInvvIzlj4zlvIDmi6bmiKrlubbmj5DnpLoKLSAqKuWQr+WKqOaJk+eCuSoq77yac3BsYXNoIOWHuueOsCAvIOS4u+eql+WPo+WIm+W7uiAvIOmhtemdouWKoOi9veWujOaIkCAvIOeql+WPo+WPr+ingeeahOavq+enkue6p+aXtumXtOaIs+WGmeWFpSBgQXBwRGF0YS9sb2dzL3N0YXJ0dXAubG9nYAotICoqZmFzdGVyLXdoaXNwZXIg6K+t6Z+z5byV5pOOKirvvJpgcHJvdmlkZXJzL3NwZWVjaC5weWAg5paw5aKeIGBGYXN0ZXJXaGlzcGVyUHJvdmlkZXJg77yIQ1RyYW5zbGF0ZTLvvIxQeUFWIOino+eggemfs+mike+8ie+8jOWGhee9riBzbWFsbCBpbnQ4IOaooeWei++8jOS4reaWh+WPr+eUqO+8m+WOnyBvcGVuYWktd2hpc3BlciDkv53nlZnkuLrlj6/pgInlm57pgIAKLSAqKmBidWlsZC12My5iYXRgKirvvJp2MC4zIOS+v+aQuueJiOS4gOmUruaJk+WMheiEmuacrO+8iG9uZWRpciArIFF0V2ViRW5naW5lIGxvY2FsZXMvZGV2dG9vbHMg6LWE5rqQ6KOB5YmqICsg5Lqn5Ye65Y+R5biDIHppcO+8iQoKIyMjIOWPmOabtAoKLSAqKuWQr+WKqOaPkOmAn++8iOaXtuW6j+mHjeaOku+8iSoq77yaZmZtcGVnIOaOoua1i+enu+iHs+WQjuWPsOe6v+eoi++8iOaPkOWPluWJjeW4pui2heaXtuetieW+heWFnOW6le+8ie+8m01haW5XaW5kb3cg5LiOIHNwbGFzaCDlubbooYzliJvlu7rjgIHliY3nq6/pooTliqDovb3vvJtlbnZfY2hlY2sg56e75Yiw56qX5Y+j5pi+56S65ZCO5byC5q2l5omn6KGM77yM5raI6ZmkIuWKqOeUu+e7k+adnyDihpIg5Li756qX5Y+j5Ye6546wIueahOaVsOenkuepuueqlwotICoqb25lZGlyIOWPluS7oyBvbmVmaWxlKirvvJrkuI3lho3lkJEgYCVURU1QJWAg6Kej5Y6L77yM5ZCv5Yqo5pu05b+r44CB5pu056ym5ZCI5L6/5pC65a6a5L2NCi0gKiplbnZfY2hlY2sg57K+566AKirvvJrliKDpmaTns7vnu58gUHl0aG9uIC8g5pys5py65L6d6LWW5qOA5rWL77yM5pS55Li657qv5pys5Zyw5a6M5pW05oCn6Ieq5qOA77yIZmZtcGVnIC8geXQtZGxwIC8g5qih5Z6L5paH5Lu25a2Y5Zyo5LiU5Y+v5omn6KGM77yJ77yM5byC5bi45pe25ZCv5Yqo5ZCO5o+Q56S66ICM6Z2e5ZCv5Yqo5YmN5oum5oiqCi0gKipxdWlsbC5zcGVjIOmHjeWGmSoq77yab25lZGlyIOW4g+WxgO+8m2RhdGFzIOaUtuW9lSBmcm9udGVuZC9kaXN0ICsgdG9vbHMvZmZtcGVnICsgdG9vbHMveXRkbHAgKyBmYXN0ZXItd2hpc3BlciDmqKHlnovvvJtleGNsdWRlcyB0b3JjaCAvIG9wZW5haS13aGlzcGVyIC8gdHJhbnNmb3JtZXJzIOetiemHjeWei+S+nei1lu+8m2hpZGRlbmltcG9ydHMg5L+u5q2j5Li65a6e6ZmF5qih5Z2XCi0gKirnvJPlrZjkuI7kuLTml7bnm67lvZXkvr/mkLrljJYqKu+8muaKlumfs+mAgumFjeWZqOS4tOaXtuebruW9lSDihpIgYEFwcERhdGEvY2FjaGUvdG1wYO+8m2ZmbXBlZyAvIHl0LWRscCDlt6XlhbfnvJPlrZgg4oaSIGBBcHBEYXRhL2NhY2hlL3Rvb2xzYO+8m3doaXNwZXIg5qih5Z6L57yT5a2YIOKGkiBgQXBwRGF0YS9jYWNoZS9tb2RlbHNg77ybQ0xJIOWOhuWPsuaWh+S7tiDihpIgYEFwcERhdGEvZGF0YS9gCi0gKirphY3nva7lubblj5HlronlhagqKu+8mmF1dG9fZml4IOS4jeWGjeS4jueUqOaIt+aTjeS9nOW5tuWPkeWGmSBjb25maWfvvIzmlLnkuLrmj5DnpLrogIzpnZ7oh6rliqjkv67lpI0KLSBweXByb2plY3Qg54mI5pys5Y+35Y2H6IezIDAuMy4w77yM5L6d6LWW5paw5aKeIGBmYXN0ZXItd2hpc3Blcj49MS4wLjBgCgojIyMg5L+u5aSNCgotICoqbG9hZEZpbmlzaGVkIOernuaAgeWPjOS/nemZqSoq77ya6L+e5o6l5L+h5Y+35ZCO56uL5Y2z5qOA5p+lIGBpc0xvYWRpbmcoKWAgKyA0IOenkui2heaXtuW8uuWItuaYvuekuu+8jOmYsuWDteWwuOeql+WPowotICoq6Lez6L+H5Yqo55S75LiN55m95bGPKirvvJrngrnlh7vot7Pov4flj6rnu5PmnZ/liqjnlLvvvIznqpflj6Pku43nrYnlvoXpobXpnaLliqDovb3lrozmiJAKLSAqKui3qOe6v+eoiyBVSSDltKnmuoMqKu+8muW3peS9nOe6v+eoi+eahCBlbnZfY2hlY2sg5by556qX5LiA5b6L57uP5L+h5Y+35Zue5Li757q/56iL5Yib5bu6CgojIyMg5bey55+l6Zeu6aKYCgotIOWFqOWGhee9ruW4puadpeS9k+enr+S7o+S7t++8muWPkeW4gyB6aXAgfjUzNSBNQu+8iOS9k+enr+ihqOingSBSRUFETUXvvIkKLSBleGUg5pyq5YGa5Luj56CB562+5ZCN77yMU21hcnRTY3JlZW4g6aaW5qyh6L+Q6KGM6ZyAIuabtOWkmuS/oeaBryDihpIg5LuN6KaB6L+Q6KGMIgotIELnq5nlrZfluZXojrflj5bpnIDopoHnlKjmiLfmiYvliqjphY3nva4gU0VTU0RBVEEgY29va2llCi0g5rWL6K+V6KaG55uW546H5LiN6LazCgojIyBbMC4yLjBdIC0gMjAyNi0wOC0xMQoKIyMjIOaWsOWingoKLSAqKuefpeivhuWbvuiwsSoq77ya5Y+v6KeG5YyW56yU6K6w5YWz6IGU5ZKM5qCH562+572R57ucCi0gKirmibnph4/mj5Dlj5YqKu+8muaUr+aMgeWkmuS4qiBVUkwg5om56YeP5aSE55CGCi0gKirnrJTorrDlm57mlLbnq5kqKu+8muWIoOmZpOeahOeslOiusOWPr+aBouWkjQotICoq546v5aKD5qOA5rWL5a+56K+d5qGGKirvvJrlkK/liqjml7boh6rliqjmo4DmtYvkvp3otZbvvIzljp/nlJ8gUXQg5by556qX5pi+56S657uT5p6cCi0gKirlkK/liqjnlLvpnaIqKu+8muW4pui/m+W6puadoeeahCBTcGxhc2gg56qX5Y+jCi0gKirns7vnu5/miZjnm5gqKu+8muacgOWwj+WMluWIsOaJmOebmO+8jOWQjuWPsOi/kOihjAotICoq6Lev5b6E5p+l5om+57uf5LiAKirvvJrmlrDlop4gYF9nZXRfYnVuZGxlX2RpcigpYCDlh73mlbDvvIznu5/kuIDnrqHnkIYgYnVuZGxlIOi1hOa6kOi3r+W+hOafpeaJvumAu+i+kQotICoqV2hpc3BlciDmqKHlnovlhoXnva4qKu+8muWwhiB0aW55LnB077yINzJNQu+8ieaJk+WMheWIsOW6lOeUqOS4re+8jOaXoOmcgOiBlOe9keS4i+i9vQotICoqRkZtcGVnIC8geXQtZGxwIOWGhee9rioq77ya5omT5YyF5pe26Ieq5Yqo5YyF5ZCr6Z2Z5oCB5LqM6L+b5Yi277yM5byA566x5Y2z55SoCgojIyMg5Y+Y5pu0CgotICoq6aG555uu57uT5p6E6YeN5p6EKirvvJrku44gYHNyYy9gIOaJgeW5s+e7k+aehOi/geenu+WIsCBgc3JjL3F1aWxsL2Ag5YyF57uT5p6ECi0gKirliY3nq6/ljYfnuqcqKu+8mlJlYWN0IDE4ICsgVHlwZVNjcmlwdCArIFRhaWx3aW5kIENTUyArIEZyYW1lciBNb3Rpb24KLSAqKuWJjeWQjuerr+mAmuS/oSoq77ya57uf5LiA5L2/55SoIFFXZWJDaGFubmVsIEJyaWRnZSDmqKHlvI8KLSAqKumFjee9rueuoeeQhioq77ya5paw5aKeIGBkaXNwbGF5YOOAgWBleHBvcnRg44CBYGV4dHJhY3Rpb25gIOmFjee9ruWIhuWMugotICoqUHlJbnN0YWxsZXIg6YWN572uKirvvJpxdWlsbC5zcGVjIOWinuWKoCBXaGlzcGVyIGhpZGRlbmltcG9ydHMg5ZKM5qih5Z6L5paH5Lu2IGRhdGFzCgojIyMg5L+u5aSNCgotICoqRkZtcGVnIOajgOa1i+Wksei0pSoq77ya5L+u5aSNIEdVSSDov5vnqIvkuK0gc3VicHJvY2VzcyDosIPnlKggZmZtcGVnIOaXtue8uuWwkSBgQ1JFQVRFX05PX1dJTkRPV2Ag5ZKMIGBjd2RgIOWvvOiHtOajgOa1i+Wksei0peeahOmXrumimO+8iOa2ieWPiiBgZW52X2NoZWNrLnB5YOOAgWBhcHAucHlg44CBYGZmbXBlZ19zZXR1cC5weWDvvIkKLSAqKldoaXNwZXIg5qih5Z6L5om+5LiN5YiwKirvvJpmcm96ZW4g5qih5byP5LiL5LuOIDUg5Liq5YCZ6YCJ6Lev5b6E5p+l5om+IGB0aW55LnB0YO+8jOehruS/neaJk+WMheWQjuiDveato+ehruWumuS9jQotICoq546v5aKD5qOA5rWL5byC5bi45L+h5oGv57y65aSxKirvvJpGRm1wZWcg5qOA5rWL5aSx6LSl5pe25pi+56S65YW35L2T5byC5bi457G75Z6LCgojIyMg5bey55+l6Zeu6aKYCgotIFdoaXNwZXIgYHRpbnlgIOaooeWei+S4reaWh+ivhuWIq+WHhuehrueOh+aciemZkO+8jOWPr+WNh+e6p+S4uiBgYmFzZWAg5oiWIGBzbWFsbGDvvIjkvZPnp6/lop7lpKfvvIkKLSBC56uZ5a2X5bmV6I635Y+W6ZyA6KaB55So5oi35omL5Yqo6YWN572uIFNFU1NEQVRBIGNvb2tpZQotIOa1i+ivleimhueblueOh+S4jei2s++8iOS8sOiuoSA8IDMwJe+8iQoKIyMgWzAuMS4wXSAtIDIwMjYtMDctMjAKCiMjIyDliJ3lp4vlj5HluIMKCi0gKirlpJrlubPlj7DlhoXlrrnmj5Dlj5YqKu+8muaUr+aMgeaKlumfs+OAgULnq5njgIHnvZHpobXmlofnq6AKLSAqKkFJIOaRmOimgeeUn+aIkCoq77yaRGVlcFNlZWsgQVBJIOaPkOWPluWFs+mUruingueCueOAgemHkeWPpeOAgeagh+etvuOAgeW+heWKnuS6i+mhuQotICoq6K+t6Z+z6K+G5YirKirvvJrmnKzlnLAgV2hpc3BlciDmqKHlnovvvIzlhY3otLnor4bliKvop4bpopHor63pn7MKLSAqKk9ic2lkaWFuIOmbhuaIkCoq77ya6Ieq5Yqo5L+d5a2Y5Li6IE1hcmtkb3duIOeslOiusAotICoq5Z+656GA56yU6K6w566h55CGKirvvJrliJvlu7rjgIHnvJbovpHjgIHliKDpmaTjgIHmkJzntKIKLSAqKumFjee9rueuoeeQhioq77yaR1VJIOiuvue9rumhtemdogotICoqUHlRdDYg5qGM6Z2i5bqU55SoKirvvJrml6DovrnmoYbnqpflj6PjgIHoh6rlrprkuYnmoIfpopjmoI8K
+# Changelog
+
+本文件记录 Quill 项目的版本变更历史。
+
+格式基于 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
+
+## [0.3.0] - 2026-09-07
+
+### 新增
+
+- **便携版定位**：发布包解压即用，FFmpeg / yt-dlp / faster-whisper small int8 模型全部内置，运行全程零下载、零联网依赖（LLM API 调用除外，为用户自配的可选项）
+- **路径中枢 `paths.py`**：统一提供 `app_root()` / `cache_dir()` / `data_dir()` / `logs_dir()` 等，frozen 模式基于 exe 所在目录；旧位置数据（`~/.quill_update_cache.json`、`~/.cache/whisper` 等）静默迁移，不做破坏性删除
+- **便携目录**：所有写入收敛到 exe 同目录 `AppData/`（cache / logs / data 三分），不再污染 `%APPDATA%`、用户主目录与 `%TEMP%`；WebEngine `persistentDataPath` 指向 `AppData/cache/webengine`；`HF_HOME` / `TORCH_HOME` 重定向
+- **单实例锁**：QLockFile（`AppData/quill.lock`），双开拦截并提示
+- **启动打点**：splash 出现 / 主窗口创建 / 页面加载完成 / 窗口可见的毫秒级时间戳写入 `AppData/logs/startup.log`
+- **faster-whisper 语音引擎**：`providers/speech.py` 新增 `FasterWhisperProvider`（CTranslate2，PyAV 解码音频），内置 small int8 模型，中文可用；原 openai-whisper 保留为可选回退
+- **`build-v3.bat`**：v0.3 便携版一键打包脚本（onedir + QtWebEngine locales/devtools 资源裁剪 + 产出发布 zip）
+
+### 变更
+
+- **启动提速（时序重排）**：ffmpeg 探测移至后台线程（提取前带超时等待兜底）；MainWindow 与 splash 并行创建、前端预加载；env_check 移到窗口显示后异步执行，消除"动画结束 → 主窗口出现"的数秒空窗
+- **onedir 取代 onefile**：不再向 `%TEMP%` 解压，启动更快、更符合便携定位
+- **env_check 精简**：删除系统 Python / 本机依赖检测，改为纯本地完整性自检（ffmpeg / yt-dlp / 模型文件存在且可执行），异常时启动后提示而非启动前拦截
+- **quill.spec 重写**：onedir 布局；datas 收录 frontend/dist + tools/ffmpeg + tools/ytdlp + faster-whisper 模型；excludes torch / openai-whisper / transformers 等重型依赖；hiddenimports 修正为实际模块
+- **缓存与临时目录便携化**：抖音适配器临时目录 → `AppData/cache/tmp`；ffmpeg / yt-dlp 工具缓存 → `AppData/cache/tools`；whisper 模型缓存 → `AppData/cache/models`；CLI 历史文件 → `AppData/data/`
+- **配置并发安全**：auto_fix 不再与用户操作并发写 config，改为提示而非自动修复
+- pyproject 版本号升至 0.3.0，依赖新增 `faster-whisper>=1.0.0`
+
+### 修复
+
+- **loadFinished 竞态双保险**：连接信号后立即检查 `isLoading()` + 4 秒超时强制显示，防僵尸窗口
+- **跳过动画不白屏**：点击跳过只结束动画，窗口仍等待页面加载完成
+- **跨线程 UI 崩溃**：工作线程的 env_check 弹窗一律经信号回主线程创建
+
+### 已知问题
+
+- 全内置带来体积代价：发布 zip ~535 MB（体积表见 README）
+- exe 未做代码签名，SmartScreen 首次运行需"更多信息 → 仍要运行"
+- B站字幕获取需要用户手动配置 SESSDATA cookie
+- 测试覆盖率不足
+
+## [0.2.0] - 2026-08-11
+
+### 新增
+
+- **知识图谱**：可视化笔记关联和标签网络
+- **批量提取**：支持多个 URL 批量处理
+- **笔记回收站**：删除的笔记可恢复
+- **环境检测对话框**：启动时自动检测依赖，原生 Qt 弹窗显示结果
+- **启动画面**：带进度条的 Splash 窗口
+- **系统托盘**：最小化到托盘，后台运行
+- **路径查找统一**：新增 `_get_bundle_dir()` 函数，统一管理 bundle 资源路径查找逻辑
+- **Whisper 模型内置**：将 tiny.pt（72MB）打包到应用中，无需联网下载
+- **FFmpeg / yt-dlp 内置**：打包时自动包含静态二进制，开箱即用
+
+### 变更
+
+- **项目结构重构**：从 `src/` 扁平结构迁移到 `src/quill/` 包结构
+- **前端升级**：React 18 + TypeScript + Tailwind CSS + Framer Motion
+- **前后端通信**：统一使用 QWebChannel Bridge 模式
+- **配置管理**：新增 `display`、`export`、`extraction` 配置分区
+- **PyInstaller 配置**：quill.spec 增加 Whisper hiddenimports 和模型文件 datas
+
+### 修复
+
+- **FFmpeg 检测失败**：修复 GUI 进程中 subprocess 调用 ffmpeg 时缺少 `CREATE_NO_WINDOW` 和 `cwd` 导致检测失败的问题（涉及 `env_check.py`、`app.py`、`ffmpeg_setup.py`）
+- **Whisper 模型找不到**：frozen 模式下从 5 个候选路径查找 `tiny.pt`，确保打包后能正确定位
+- **环境检测异常信息缺失**：FFmpeg 检测失败时显示具体异常类型
+
+### 已知问题
+
+- Whisper `tiny` 模型中文识别准确率有限，可升级为 `base` 或 `small`（体积增大）
+- B站字幕获取需要用户手动配置 SESSDATA cookie
+- 测试覆盖率不足（估计 < 30%）
+
+## [0.1.0] - 2026-07-20
+
+### 初始发布
+
+- **多平台内容提取**：支持抖音、B站、网页文章
+- **AI 摘要生成**：DeepSeek API 提取关键观点、金句、标签、待办事项
+- **语音识别**：本地 Whisper 模型，免费识别视频语音
+- **Obsidian 集成**：自动保存为 Markdown 笔记
+- **基础笔记管理**：创建、编辑、删除、搜索
+- **配置管理**：GUI 设置页面
+- **PyQt6 桌面应用**：无边框窗口、自定义标题栏

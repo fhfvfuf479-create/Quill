@@ -1,1 +1,164 @@
-IiIiCk5vdGUgcGFyc2luZyBtb2R1bGUgLSBleHRyYWN0cyBtZXRhZGF0YSBmcm9tIFF1aWxsLWdlbmVyYXRlZCBNYXJrZG93biBub3Rlcy4KClF1aWxsIG5vdGVzIHVzZSBhIE1hcmtkb3duLWJhc2VkIGZvcm1hdCAobm90IFlBTUwgZnJvbnRtYXR0ZXIpOgogICAgIyBUaXRsZQogICAgPiDmnaXmupDvvJp1cmwKICAgID4g5L2c6ICF77yaYXV0aG9yCiAgICA+IOmHh+mbhuaXtumXtO+8mnRpbWUKICAgID4g5bmz5Y+w77yacGxhdGZvcm0KICAgICMjIOaRmOimgQogICAgLi4uCiAgICAjIyDmoIfnrb4KICAgICN0YWcxICN0YWcyCiIiIgoKaW1wb3J0IHJlCmZyb20gZGF0YWNsYXNzZXMgaW1wb3J0IGRhdGFjbGFzcywgZmllbGQKZnJvbSBkYXRldGltZSBpbXBvcnQgZGF0ZXRpbWUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmZyb20gdHlwaW5nIGltcG9ydCBPcHRpb25hbAoKCkBkYXRhY2xhc3MKY2xhc3MgTm90ZU1ldGE6CiAgICAiIiJOb3RlIG1ldGFkYXRhIGV4dHJhY3RlZCBmcm9tIGEgTWFya2Rvd24gZmlsZS4iIiIKICAgIGZpbGVfcGF0aDogc3RyCiAgICB0aXRsZTogc3RyID0gIiIKICAgIHBsYXRmb3JtOiBzdHIgPSAiIgogICAgdGFnczogbGlzdFtzdHJdID0gZmllbGQoZGVmYXVsdF9mYWN0b3J5PWxpc3QpCiAgICBzdW1tYXJ5OiBzdHIgPSAiIgogICAgc291cmNlX3VybDogc3RyID0gIiIKICAgIGF1dGhvcjogc3RyID0gIiIKICAgIGNhcHR1cmVkX2F0OiBzdHIgPSAiIgogICAgbW9kaWZpZWRfdGltZTogZmxvYXQgPSAwLjAKICAgIGNvbnRlbnQ6IHN0ciA9ICIiICAjIEZ1bGwgY29udGVudCAob25seSB3aGVuIGluY2x1ZGVfY29udGVudD1UcnVlKQoKICAgIGRlZiB0b19kaWN0KHNlbGYpIC0+IGRpY3Q6CiAgICAgICAgcmV0dXJuIHsKICAgICAgICAgICAgImZpbGVfcGF0aCI6IHNlbGYuZmlsZV9wYXRoLAogICAgICAgICAgICAidGl0bGUiOiBzZWxmLnRpdGxlLAogICAgICAgICAgICAicGxhdGZvcm0iOiBzZWxmLnBsYXRmb3JtLAogICAgICAgICAgICAidGFncyI6IHNlbGYudGFncywKICAgICAgICAgICAgInN1bW1hcnkiOiBzZWxmLnN1bW1hcnksCiAgICAgICAgICAgICJzb3VyY2VfdXJsIjogc2VsZi5zb3VyY2VfdXJsLAogICAgICAgICAgICAiYXV0aG9yIjogc2VsZi5hdXRob3IsCiAgICAgICAgICAgICJjYXB0dXJlZF9hdCI6IHNlbGYuY2FwdHVyZWRfYXQsCiAgICAgICAgICAgICJtb2RpZmllZF90aW1lIjogc2VsZi5tb2RpZmllZF90aW1lLAogICAgICAgIH0KCgpkZWYgX2V4dHJhY3Rfc2VjdGlvbihjb250ZW50OiBzdHIsIHNlY3Rpb25fbmFtZTogc3RyKSAtPiBzdHI6CiAgICAiIiJFeHRyYWN0IHRoZSB0ZXh0IGNvbnRlbnQgdW5kZXIgYSAjIyBzZWN0aW9uIGhlYWRpbmcuIiIiCiAgICAjIE1hdGNoICMjIHNlY3Rpb25fbmFtZSBmb2xsb3dlZCBieSBjb250ZW50IHVudGlsIG5leHQgIyMgb3IgZW5kCiAgICBwYXR0ZXJuID0gcmYiIyNccyp7cmUuZXNjYXBlKHNlY3Rpb25fbmFtZSl9XHMqXG4oLio/KSg/PVxuIyNcc3wkKSIKICAgIG1hdGNoID0gcmUuc2VhcmNoKHBhdHRlcm4sIGNvbnRlbnQsIHJlLkRPVEFMTCkKICAgIGlmIG1hdGNoOgogICAgICAgIHJldHVybiBtYXRjaC5ncm91cCgxKS5zdHJpcCgpCiAgICByZXR1cm4gIiIKCgpkZWYgcGFyc2Vfbm90ZShjb250ZW50OiBzdHIsIGZpbGVfcGF0aDogc3RyID0gIiIsIG1vZGlmaWVkX3RpbWU6IGZsb2F0ID0gMC4wLAogICAgICAgICAgICAgICBpbmNsdWRlX2NvbnRlbnQ6IGJvb2wgPSBGYWxzZSkgLT4gTm90ZU1ldGE6CiAgICAiIiIKICAgIFBhcnNlIGEgUXVpbGwgTWFya2Rvd24gbm90ZSBhbmQgZXh0cmFjdCBtZXRhZGF0YS4KCiAgICBBcmdzOgogICAgICAgIGNvbnRlbnQ6IEZ1bGwgTWFya2Rvd24gdGV4dCBvZiB0aGUgbm90ZQogICAgICAgIGZpbGVfcGF0aDogUGF0aCB0byB0aGUgbm90ZSBmaWxlCiAgICAgICAgbW9kaWZpZWRfdGltZTogRmlsZSBtb2RpZmljYXRpb24gdGltZXN0YW1wCiAgICAgICAgaW5jbHVkZV9jb250ZW50OiBXaGV0aGVyIHRvIGluY2x1ZGUgZnVsbCBjb250ZW50IGluIHRoZSByZXN1bHQKCiAgICBSZXR1cm5zOgogICAgICAgIE5vdGVNZXRhIHdpdGggZXh0cmFjdGVkIG1ldGFkYXRhCiAgICAiIiIKICAgIG1ldGEgPSBOb3RlTWV0YShmaWxlX3BhdGg9ZmlsZV9wYXRoLCBtb2RpZmllZF90aW1lPW1vZGlmaWVkX3RpbWUpCiAgICBpZiBpbmNsdWRlX2NvbnRlbnQ6CiAgICAgICAgbWV0YS5jb250ZW50ID0gY29udGVudAoKICAgIGlmIG5vdCBjb250ZW50OgogICAgICAgIHJldHVybiBtZXRhCgogICAgIyBUaXRsZTogZmlyc3QgIiMgIiBoZWFkaW5nCiAgICB0aXRsZV9tYXRjaCA9IHJlLm1hdGNoKHIiXiNccysoLispJCIsIGNvbnRlbnQsIHJlLk1VTFRJTElORSkKICAgIGlmIHRpdGxlX21hdGNoOgogICAgICAgIG1ldGEudGl0bGUgPSB0aXRsZV9tYXRjaC5ncm91cCgxKS5zdHJpcCgpCiAgICBlbGlmIGZpbGVfcGF0aDoKICAgICAgICBtZXRhLnRpdGxlID0gUGF0aChmaWxlX3BhdGgpLnN0ZW0KCiAgICAjIEJsb2NrcXVvdGUgbWV0YWRhdGE6ICI+IOadpea6kO+8mnh4eCIsICI+IOS9nOiAhe+8mnh4eCIsIGV0Yy4KICAgIGZvciBsaW5lIGluIGNvbnRlbnQuc3BsaXQoIlxuIik6CiAgICAgICAgbGluZSA9IGxpbmUuc3RyaXAoKQogICAgICAgIGlmIG5vdCBsaW5lLnN0YXJ0c3dpdGgoIj4iKToKICAgICAgICAgICAgY29udGludWUKICAgICAgICB0ZXh0ID0gbGluZS5sc3RyaXAoIj4iKS5zdHJpcCgpCiAgICAgICAgaWYgdGV4dC5zdGFydHN3aXRoKCLmnaXmupDvvJoiKToKICAgICAgICAgICAgbWV0YS5zb3VyY2VfdXJsID0gdGV4dFtsZW4oIuadpea6kO+8miIpOl0uc3RyaXAoKQogICAgICAgIGVsaWYgdGV4dC5zdGFydHN3aXRoKCLkvZzogIXvvJoiKToKICAgICAgICAgICAgbWV0YS5hdXRob3IgPSB0ZXh0W2xlbigi5L2c6ICF77yaIik6XS5zdHJpcCgpCiAgICAgICAgZWxpZiB0ZXh0LnN0YXJ0c3dpdGgoIumHh+mbhuaXtumXtO+8miIpOgogICAgICAgICAgICBtZXRhLmNhcHR1cmVkX2F0ID0gdGV4dFtsZW4oIumHh+mbhuaXtumXtO+8miIpOl0uc3RyaXAoKQogICAgICAgIGVsaWYgdGV4dC5zdGFydHN3aXRoKCLlubPlj7DvvJoiKToKICAgICAgICAgICAgbWV0YS5wbGF0Zm9ybSA9IHRleHRbbGVuKCLlubPlj7DvvJoiKTpdLnN0cmlwKCkKCiAgICAjIFN1bW1hcnkKICAgIG1ldGEuc3VtbWFyeSA9IF9leHRyYWN0X3NlY3Rpb24oY29udGVudCwgIuaRmOimgSIpCgogICAgIyBUYWdzOiAiIyMg5qCH562+IiBzZWN0aW9uIGNvbnRhaW5zICIjdGFnMSAjdGFnMiIgZm9ybWF0CiAgICB0YWdzX3NlY3Rpb24gPSBfZXh0cmFjdF9zZWN0aW9uKGNvbnRlbnQsICLmoIfnrb4iKQogICAgaWYgdGFnc19zZWN0aW9uIGFuZCB0YWdzX3NlY3Rpb24gIT0gIuaXoOagh+etviI6CiAgICAgICAgbWV0YS50YWdzID0gcmUuZmluZGFsbChyIiMoW15ccyNdKykiLCB0YWdzX3NlY3Rpb24pCgogICAgcmV0dXJuIG1ldGEKCgpkZWYgbG9hZF9ub3RlKGZpbGVfcGF0aDogc3RyIHwgUGF0aCwgaW5jbHVkZV9jb250ZW50OiBib29sID0gRmFsc2UpIC0+IE5vdGVNZXRhOgogICAgIiIiCiAgICBMb2FkIGEgc2luZ2xlIG5vdGUgZmlsZSBhbmQgcGFyc2UgaXRzIG1ldGFkYXRhLgoKICAgIEFyZ3M6CiAgICAgICAgZmlsZV9wYXRoOiBQYXRoIHRvIHRoZSAubWQgZmlsZQogICAgICAgIGluY2x1ZGVfY29udGVudDogV2hldGhlciB0byBpbmNsdWRlIGZ1bGwgY29udGVudAoKICAgIFJldHVybnM6CiAgICAgICAgTm90ZU1ldGEgd2l0aCBleHRyYWN0ZWQgbWV0YWRhdGEKICAgICIiIgogICAgcGF0aCA9IFBhdGgoZmlsZV9wYXRoKQogICAgaWYgbm90IHBhdGguZXhpc3RzKCkgb3Igbm90IHBhdGguaXNfZmlsZSgpOgogICAgICAgIHJldHVybiBOb3RlTWV0YShmaWxlX3BhdGg9c3RyKHBhdGgpKQoKICAgIGNvbnRlbnQgPSBwYXRoLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKQogICAgc3RhdCA9IHBhdGguc3RhdCgpCiAgICByZXR1cm4gcGFyc2Vfbm90ZSgKICAgICAgICBjb250ZW50PWNvbnRlbnQsCiAgICAgICAgZmlsZV9wYXRoPXN0cihwYXRoKSwKICAgICAgICBtb2RpZmllZF90aW1lPXN0YXQuc3RfbXRpbWUsCiAgICAgICAgaW5jbHVkZV9jb250ZW50PWluY2x1ZGVfY29udGVudCwKICAgICkKCgpkZWYgbG9hZF9hbGxfbm90ZXMobm90ZXNfZGlyOiBzdHIgfCBQYXRoLCBpbmNsdWRlX2NvbnRlbnQ6IGJvb2wgPSBGYWxzZSkgLT4gbGlzdFtOb3RlTWV0YV06CiAgICAiIiIKICAgIExvYWQgYWxsIE1hcmtkb3duIG5vdGVzIGZyb20gYSBkaXJlY3RvcnkgKG5vbi1yZWN1cnNpdmUpLgoKICAgIEFyZ3M6CiAgICAgICAgbm90ZXNfZGlyOiBEaXJlY3RvcnkgY29udGFpbmluZyAubWQgZmlsZXMKICAgICAgICBpbmNsdWRlX2NvbnRlbnQ6IFdoZXRoZXIgdG8gaW5jbHVkZSBmdWxsIGNvbnRlbnQgKHVzZXMgbW9yZSBtZW1vcnkpCgogICAgUmV0dXJuczoKICAgICAgICBMaXN0IG9mIE5vdGVNZXRhLCBzb3J0ZWQgYnkgbW9kaWZpZWRfdGltZSBkZXNjZW5kaW5nCiAgICAiIiIKICAgIGRpcmVjdG9yeSA9IFBhdGgobm90ZXNfZGlyKQogICAgaWYgbm90IGRpcmVjdG9yeS5leGlzdHMoKSBvciBub3QgZGlyZWN0b3J5LmlzX2RpcigpOgogICAgICAgIHJldHVybiBbXQoKICAgIG5vdGVzID0gW10KICAgIGZvciBtZF9maWxlIGluIGRpcmVjdG9yeS5nbG9iKCIqLm1kIik6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBub3RlID0gbG9hZF9ub3RlKG1kX2ZpbGUsIGluY2x1ZGVfY29udGVudD1pbmNsdWRlX2NvbnRlbnQpCiAgICAgICAgICAgIG5vdGVzLmFwcGVuZChub3RlKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgIGNvbnRpbnVlCgogICAgbm90ZXMuc29ydChrZXk9bGFtYmRhIG46IG4ubW9kaWZpZWRfdGltZSwgcmV2ZXJzZT1UcnVlKQogICAgcmV0dXJuIG5vdGVzCg==
+"""
+Note parsing module - extracts metadata from Quill-generated Markdown notes.
+
+Quill notes use a Markdown-based format (not YAML frontmatter):
+    # Title
+    > 来源：url
+    > 作者：author
+    > 采集时间：time
+    > 平台：platform
+    ## 摘要
+    ...
+    ## 标签
+    #tag1 #tag2
+"""
+
+import re
+from dataclasses import dataclass, field
+from datetime import datetime
+from pathlib import Path
+from typing import Optional
+
+
+@dataclass
+class NoteMeta:
+    """Note metadata extracted from a Markdown file."""
+    file_path: str
+    title: str = ""
+    platform: str = ""
+    tags: list[str] = field(default_factory=list)
+    summary: str = ""
+    source_url: str = ""
+    author: str = ""
+    captured_at: str = ""
+    modified_time: float = 0.0
+    content: str = ""  # Full content (only when include_content=True)
+
+    def to_dict(self) -> dict:
+        return {
+            "file_path": self.file_path,
+            "title": self.title,
+            "platform": self.platform,
+            "tags": self.tags,
+            "summary": self.summary,
+            "source_url": self.source_url,
+            "author": self.author,
+            "captured_at": self.captured_at,
+            "modified_time": self.modified_time,
+        }
+
+
+def _extract_section(content: str, section_name: str) -> str:
+    """Extract the text content under a ## section heading."""
+    # Match ## section_name followed by content until next ## or end
+    pattern = rf"##\s*{re.escape(section_name)}\s*\n(.*?)(?=\n##\s|$)"
+    match = re.search(pattern, content, re.DOTALL)
+    if match:
+        return match.group(1).strip()
+    return ""
+
+
+def parse_note(content: str, file_path: str = "", modified_time: float = 0.0,
+               include_content: bool = False) -> NoteMeta:
+    """
+    Parse a Quill Markdown note and extract metadata.
+
+    Args:
+        content: Full Markdown text of the note
+        file_path: Path to the note file
+        modified_time: File modification timestamp
+        include_content: Whether to include full content in the result
+
+    Returns:
+        NoteMeta with extracted metadata
+    """
+    meta = NoteMeta(file_path=file_path, modified_time=modified_time)
+    if include_content:
+        meta.content = content
+
+    if not content:
+        return meta
+
+    # Title: first "# " heading
+    title_match = re.match(r"^#\s+(.+)$", content, re.MULTILINE)
+    if title_match:
+        meta.title = title_match.group(1).strip()
+    elif file_path:
+        meta.title = Path(file_path).stem
+
+    # Blockquote metadata: "> 来源：xxx", "> 作者：xxx", etc.
+    for line in content.split("\n"):
+        line = line.strip()
+        if not line.startswith(">"):
+            continue
+        text = line.lstrip(">").strip()
+        if text.startswith("来源："):
+            meta.source_url = text[len("来源："):].strip()
+        elif text.startswith("作者："):
+            meta.author = text[len("作者："):].strip()
+        elif text.startswith("采集时间："):
+            meta.captured_at = text[len("采集时间："):].strip()
+        elif text.startswith("平台："):
+            meta.platform = text[len("平台："):].strip()
+
+    # Summary
+    meta.summary = _extract_section(content, "摘要")
+
+    # Tags: "## 标签" section contains "#tag1 #tag2" format
+    tags_section = _extract_section(content, "标签")
+    if tags_section and tags_section != "无标签":
+        meta.tags = re.findall(r"#([^\s#]+)", tags_section)
+
+    return meta
+
+
+def load_note(file_path: str | Path, include_content: bool = False) -> NoteMeta:
+    """
+    Load a single note file and parse its metadata.
+
+    Args:
+        file_path: Path to the .md file
+        include_content: Whether to include full content
+
+    Returns:
+        NoteMeta with extracted metadata
+    """
+    path = Path(file_path)
+    if not path.exists() or not path.is_file():
+        return NoteMeta(file_path=str(path))
+
+    content = path.read_text(encoding="utf-8")
+    stat = path.stat()
+    return parse_note(
+        content=content,
+        file_path=str(path),
+        modified_time=stat.st_mtime,
+        include_content=include_content,
+    )
+
+
+def load_all_notes(notes_dir: str | Path, include_content: bool = False) -> list[NoteMeta]:
+    """
+    Load all Markdown notes from a directory (non-recursive).
+
+    Args:
+        notes_dir: Directory containing .md files
+        include_content: Whether to include full content (uses more memory)
+
+    Returns:
+        List of NoteMeta, sorted by modified_time descending
+    """
+    directory = Path(notes_dir)
+    if not directory.exists() or not directory.is_dir():
+        return []
+
+    notes = []
+    for md_file in directory.glob("*.md"):
+        try:
+            note = load_note(md_file, include_content=include_content)
+            notes.append(note)
+        except Exception:
+            continue
+
+    notes.sort(key=lambda n: n.modified_time, reverse=True)
+    return notes

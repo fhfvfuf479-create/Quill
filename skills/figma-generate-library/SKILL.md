@@ -1,1 +1,61 @@
-LS0tCm5hbWU6IGZpZ21hLWdlbmVyYXRlLWxpYnJhcnkKZGVzY3JpcHRpb246ICJCdWlsZCBvciB1cGRhdGUgYSBwcm9mZXNzaW9uYWwtZ3JhZGUgZGVzaWduIHN5c3RlbSBpbiBGaWdtYSBmcm9tIGEgY29kZWJhc2UuIFVzZSB3aGVuIHRoZSB1c2VyIHdhbnRzIHRvIGNyZWF0ZSB2YXJpYWJsZXMvdG9rZW5zLCBidWlsZCBjb21wb25lbnQgbGlicmFyaWVzLCBzZXQgdXAgdGhlbWluZyAobGlnaHQvZGFyayBtb2RlcyksIGRvY3VtZW50IGZvdW5kYXRpb25zLCBvciByZWNvbmNpbGUgZ2FwcyBiZXR3ZWVuIGNvZGUgYW5kIEZpZ21hLiBUaGlzIHNraWxsIHRlYWNoZXMgV0hBVCB0byBidWlsZCBhbmQgaW4gV0hBVCBPUkRFUiDigJQgaXQgY29tcGxlbWVudHMgdGhlIGZpZ21hLXVzZSBza2lsbCB3aGljaCB0ZWFjaGVzIEhPVyB0byBjYWxsIHRoZSBQbHVnaW4gQVBJLiBCb3RoIHNraWxscyBzaG91bGQgYmUgbG9hZGVkIHRvZ2V0aGVyLiIKLS0tCgojIERlc2lnbiBTeXN0ZW0gQnVpbGRlciDigJQgRmlnbWEgTUNQIFNraWxsCgpCdWlsZCBwcm9mZXNzaW9uYWwtZ3JhZGUgZGVzaWduIHN5c3RlbXMgaW4gRmlnbWEgdGhhdCBtYXRjaCBjb2RlLiBUaGlzIHNraWxsIG9yY2hlc3RyYXRlcyBtdWx0aS1waGFzZSB3b3JrZmxvd3MgYWNyb3NzIDIw4oCTMTAwKyB1c2VfZmlnbWEgY2FsbHMsIGVuZm9yY2luZyBxdWFsaXR5IHBhdHRlcm5zIGZyb20gcmVhbC13b3JsZCBkZXNpZ24gc3lzdGVtcyAoTWF0ZXJpYWwgMywgUG9sYXJpcywgRmlnbWEgVUkzLCBTaW1wbGUgRFMpLgoKKipQcmVyZXF1aXNpdGVzKio6IFRoZSBmaWdtYS11c2Ugc2tpbGwgTVVTVCBhbHNvIGJlIGxvYWRlZCBmb3IgZXZlcnkgdXNlX2ZpZ21hIGNhbGwuIEl0IHByb3ZpZGVzIFBsdWdpbiBBUEkgc3ludGF4IHJ1bGVzLiBUaGlzIHNraWxsIHByb3ZpZGVzIGRlc2lnbiBzeXN0ZW0gZG9tYWluIGtub3dsZWRnZSBhbmQgd29ya2Zsb3cgb3JjaGVzdHJhdGlvbi4KCiMjIDEuIFRoZSBPbmUgUnVsZSBUaGF0IE1hdHRlcnMgTW9zdAoKKipUaGlzIGlzIE5FVkVSIGEgb25lLXNob3QgdGFzay4qKiBCdWlsZGluZyBhIGRlc2lnbiBzeXN0ZW0gcmVxdWlyZXMgMjDigJMxMDArIHVzZV9maWdtYSBjYWxscyBhY3Jvc3MgbXVsdGlwbGUgcGhhc2VzLCB3aXRoIG1hbmRhdG9yeSB1c2VyIGNoZWNrcG9pbnRzIGJldHdlZW4gdGhlbS4gQnJlYWsgZXZlcnkgb3BlcmF0aW9uIHRvIHRoZSBzbWFsbGVzdCB1c2VmdWwgdW5pdCwgdmFsaWRhdGUsIGdldCBmZWVkYmFjaywgcHJvY2VlZC4KCiMjIDIuIE1hbmRhdG9yeSBXb3JrZmxvdwoKRXZlcnkgZGVzaWduIHN5c3RlbSBidWlsZCBmb2xsb3dzIHRoaXMgcGhhc2Ugb3JkZXIuIFNraXBwaW5nIG9yIHJlb3JkZXJpbmcgcGhhc2VzIGNhdXNlcyBzdHJ1Y3R1cmFsIGZhaWx1cmVzOgoKUGhhc2UgMDogRElTQ09WRVJZIChhbHdheXMgZmlyc3Qg4oCUIG5vIHVzZV9maWdtYSB3cml0ZXMgeWV0KQogMGEuIEFuYWx5emUgY29kZWJhc2Ug4oaSIGV4dHJhY3QgdG9rZW5zLCBjb21wb25lbnRzLCBuYW1pbmcgY29udmVudGlvbnMKIDBiLiBJbnNwZWN0IEZpZ21hIGZpbGUg4oaSIHBhZ2VzLCB2YXJpYWJsZXMsIGNvbXBvbmVudHMsIHN0eWxlcywgZXhpc3RpbmcgY29udmVudGlvbnMKIDBjLiBTZWFyY2ggc3Vic2NyaWJlZCBsaWJyYXJpZXMg4oaSIHVzZSBzZWFyY2hfZGVzaWduX3N5c3RlbSBmb3IgcmV1c2FibGUgYXNzZXRzCiAwZC4gTG9jayB2MSBzY29wZSDihpIgYWdyZWUgb24gZXhhY3QgdG9rZW4gc2V0ICsgY29tcG9uZW50IGxpc3QgYmVmb3JlIGFueSBjcmVhdGlvbgogMGUuIE1hcCBjb2RlIOKGkiBGaWdtYSDihpIgcmVzb2x2ZSBjb25mbGljdHMgKGNvZGUgYW5kIEZpZ21hIGRpc2FncmVlID0gYXNrIHVzZXIpCiBVU0VSIENIRUNLUE9JTlQ6IHByZXNlbnQgZnVsbCBwbGFuLCBhd2FpdCBleHBsaWNpdCBhcHByb3ZhbAoKUGhhc2UgMTogRk9VTkRBVElPTlMgKHRva2VucyBmaXJzdCDigJQgYWx3YXlzIGJlZm9yZSBjb21wb25lbnRzKQogIDFhLiBDcmVhdGUgdmFyaWFibGUgY29sbGVjdGlvbnMgYW5kIG1vZGVzCiAgMWIuIENyZWF0ZSBwcmltaXRpdmUgdmFyaWFibGVzIChyYXcgdmFsdWVzLCAxIG1vZGUpCiAgMWMuIENyZWF0ZSBzZW1hbnRpYyB2YXJpYWJsZXMgKGFsaWFzZWQgdG8gcHJpbWl0aXZlcywgbW9kZS1hd2FyZSkKICAxZC4gU2V0IHNjb3BlcyBvbiBBTEwgdmFyaWFibGVzCiAgMWUuIFNldCBjb2RlIHN5bnRheCBvbiBBTEwgdmFyaWFibGVzCiAgMWYuIENyZWF0ZSBlZmZlY3Qgc3R5bGVzIChzaGFkb3dzKSBhbmQgdGV4dCBzdHlsZXMgKHR5cG9ncmFwaHkpCiAgRXhpdCBjcml0ZXJpYTogZXZlcnkgdG9rZW4gZnJvbSBhZ3JlZWQgcGxhbiBleGlzdHMsIGFsbCBzY29wZXMgc2V0LCBjb2RlIHN5bnRheCBzZXQKICBVU0VSIENIRUNLUE9JTlQ6IHNob3cgdmFyaWFibGUgc3VtbWFyeSwgYXdhaXQgYXBwcm92YWwKClBoYXNlIDI6IEZJTEUgU1RSVUNUVVJFIChiZWZvcmUgY29tcG9uZW50cykKICAyYS4gQ3JlYXRlIHBhZ2Ugc2tlbGV0b246IENvdmVyIOKGkiBHZXR0aW5nIFN0YXJ0ZWQg4oaSIEZvdW5kYXRpb25zIOKGkiBDb21wb25lbnRzIOKGkiBVdGlsaXRpZXMKICAyYi4gQ3JlYXRlIGZvdW5kYXRpb25zIGRvY3VtZW50YXRpb24gcGFnZXMgKGNvbG9yIHN3YXRjaGVzLCB0eXBlIHNwZWNpbWVucywgc3BhY2luZyBiYXJzKQogIEV4aXQgY3JpdGVyaWE6IGFsbCBwbGFubmVkIHBhZ2VzIGV4aXN0LCBmb3VuZGF0aW9ucyBkb2NzIGFyZSBuYXZpZ2FibGUKICBVU0VSIENIRUNLUE9JTlQ6IHNob3cgcGFnZSBsaXN0ICsgc2NyZWVuc2hvdCwgYXdhaXQgYXBwcm92YWwKClBoYXNlIDM6IENPTVBPTkVOVFMgKG9uZSBhdCBhIHRpbWUg4oCUIG5ldmVyIGJhdGNoKQogIEZvciBFQUNIIGNvbXBvbmVudCAoaW4gZGVwZW5kZW5jeSBvcmRlcjogYXRvbXMgYmVmb3JlIG1vbGVjdWxlcyk6CiAgICAzYS4gQ3JlYXRlIGRlZGljYXRlZCBwYWdlCiAgICAzYi4gQnVpbGQgYmFzZSBjb21wb25lbnQgd2l0aCBhdXRvLWxheW91dCArIGZ1bGwgdmFyaWFibGUgYmluZGluZ3MKICAgIDNjLiBDcmVhdGUgYWxsIHZhcmlhbnQgY29tYmluYXRpb25zIChjb21iaW5lQXNWYXJpYW50cyArIGdyaWQgbGF5b3V0KQogICAgM2QuIEFkZCBjb21wb25lbnQgcHJvcGVydGllcyAoVEVYVCwgQk9PTEVBTiwgSU5TVEFOQ0VfU1dBUCkKICAgIDNlLiBMaW5rIHByb3BlcnRpZXMgdG8gY2hpbGQgbm9kZXMKICAgIDNmLiBBZGQgcGFnZSBkb2N1bWVudGF0aW9uICh0aXRsZSwgZGVzY3JpcHRpb24sIHVzYWdlIG5vdGVzKQogICAgM2cuIFZhbGlkYXRlOiBnZXRfbWV0YWRhdGEgKyBnZXRfc2NyZWVuc2hvdAogICAgVVNFUiBDSEVDS1BPSU5UIHBlciBjb21wb25lbnQ6IHNob3cgc2NyZWVuc2hvdCwgYXdhaXQgYXBwcm92YWwgYmVmb3JlIG5leHQKClBoYXNlIDQ6IElOVEVHUkFUSU9OICsgUUEgKGZpbmFsIHBhc3MpCiAgNGEuIEZpbmFsaXplIGFsbCBDb2RlIENvbm5lY3QgbWFwcGluZ3MKICA0Yi4gQWNjZXNzaWJpbGl0eSBhdWRpdCAoY29udHJhc3QsIG1pbiB0b3VjaCB0YXJnZXRzLCBmb2N1cyB2aXNpYmlsaXR5KQogIDRjLiBOYW1pbmcgYXVkaXQgKG5vIGR1cGxpY2F0ZXMsIG5vIHVubmFtZWQgbm9kZXMsIGNvbnNpc3RlbnQgY2FzaW5nKQogIDRkLiBVbnJlc29sdmVkIGJpbmRpbmdzIGF1ZGl0IChubyBoYXJkY29kZWQgZmlsbHMvc3Ryb2tlcyByZW1haW5pbmcpCiAgNGUuIEZpbmFsIHJldmlldyBzY3JlZW5zaG90cyBvZiBldmVyeSBwYWdlCiAgVVNFUiBDSEVDS1BPSU5UOiBjb21wbGV0ZSBzaWduLW9mZgo=
+---
+name: figma-generate-library
+description: "Build or update a professional-grade design system in Figma from a codebase. Use when the user wants to create variables/tokens, build component libraries, set up theming (light/dark modes), document foundations, or reconcile gaps between code and Figma. This skill teaches WHAT to build and in WHAT ORDER — it complements the figma-use skill which teaches HOW to call the Plugin API. Both skills should be loaded together."
+---
+
+# Design System Builder — Figma MCP Skill
+
+Build professional-grade design systems in Figma that match code. This skill orchestrates multi-phase workflows across 20–100+ use_figma calls, enforcing quality patterns from real-world design systems (Material 3, Polaris, Figma UI3, Simple DS).
+
+**Prerequisites**: The figma-use skill MUST also be loaded for every use_figma call. It provides Plugin API syntax rules. This skill provides design system domain knowledge and workflow orchestration.
+
+## 1. The One Rule That Matters Most
+
+**This is NEVER a one-shot task.** Building a design system requires 20–100+ use_figma calls across multiple phases, with mandatory user checkpoints between them. Break every operation to the smallest useful unit, validate, get feedback, proceed.
+
+## 2. Mandatory Workflow
+
+Every design system build follows this phase order. Skipping or reordering phases causes structural failures:
+
+Phase 0: DISCOVERY (always first — no use_figma writes yet)
+ 0a. Analyze codebase → extract tokens, components, naming conventions
+ 0b. Inspect Figma file → pages, variables, components, styles, existing conventions
+ 0c. Search subscribed libraries → use search_design_system for reusable assets
+ 0d. Lock v1 scope → agree on exact token set + component list before any creation
+ 0e. Map code → Figma → resolve conflicts (code and Figma disagree = ask user)
+ USER CHECKPOINT: present full plan, await explicit approval
+
+Phase 1: FOUNDATIONS (tokens first — always before components)
+  1a. Create variable collections and modes
+  1b. Create primitive variables (raw values, 1 mode)
+  1c. Create semantic variables (aliased to primitives, mode-aware)
+  1d. Set scopes on ALL variables
+  1e. Set code syntax on ALL variables
+  1f. Create effect styles (shadows) and text styles (typography)
+  Exit criteria: every token from agreed plan exists, all scopes set, code syntax set
+  USER CHECKPOINT: show variable summary, await approval
+
+Phase 2: FILE STRUCTURE (before components)
+  2a. Create page skeleton: Cover → Getting Started → Foundations → Components → Utilities
+  2b. Create foundations documentation pages (color swatches, type specimens, spacing bars)
+  Exit criteria: all planned pages exist, foundations docs are navigable
+  USER CHECKPOINT: show page list + screenshot, await approval
+
+Phase 3: COMPONENTS (one at a time — never batch)
+  For EACH component (in dependency order: atoms before molecules):
+    3a. Create dedicated page
+    3b. Build base component with auto-layout + full variable bindings
+    3c. Create all variant combinations (combineAsVariants + grid layout)
+    3d. Add component properties (TEXT, BOOLEAN, INSTANCE_SWAP)
+    3e. Link properties to child nodes
+    3f. Add page documentation (title, description, usage notes)
+    3g. Validate: get_metadata + get_screenshot
+    USER CHECKPOINT per component: show screenshot, await approval before next
+
+Phase 4: INTEGRATION + QA (final pass)
+  4a. Finalize all Code Connect mappings
+  4b. Accessibility audit (contrast, min touch targets, focus visibility)
+  4c. Naming audit (no duplicates, no unnamed nodes, consistent casing)
+  4d. Unresolved bindings audit (no hardcoded fills/strokes remaining)
+  4e. Final review screenshots of every page
+  USER CHECKPOINT: complete sign-off

@@ -1,1 +1,43 @@
-aW50ZXJmYWNlIFByb3BzIHsKICBzaXplPzogbnVtYmVyCiAgY29sb3I/OiBzdHJpbmcKICBjbGFzc05hbWU/OiBzdHJpbmcKfQoKZXhwb3J0IGRlZmF1bHQgZnVuY3Rpb24gUXVpbGxJY29uKHsgc2l6ZSA9IDIyLCBjb2xvciA9ICcjREY2RjJBJywgY2xhc3NOYW1lID0gJycgfTogUHJvcHMpIHsKICByZXR1cm4gKAogICAgPHN2ZwogICAgICB3aWR0aD17c2l6ZX0KICAgICAgaGVpZ2h0PXtzaXplfQogICAgICB2aWV3Qm94PSIwIDAgMzIgMzIiCiAgICAgIGZpbGw9Im5vbmUiCiAgICAgIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICAgICAgY2xhc3NOYW1lPXtjbGFzc05hbWV9CiAgICAgIHN0eWxlPXt7IG9iamVjdEZpdDogJ2NvbnRhaW4nLCBkaXNwbGF5OiAnYmxvY2snIH19CiAgICAgIGRyYWdnYWJsZT17ZmFsc2V9CiAgICA+CiAgICAgIHsvKiBRdWlsbCBmZWF0aGVyIHBlbiBpY29uICovfQogICAgICA8cGF0aAogICAgICAgIGQ9Ik0yNCA0QzE2IDYgMTAgMTIgOCAyMEM3IDI0IDYgMjYgNCAyOEw2IDI4QzcgMjYgOCAyNCA5IDIyQzExIDE2IDE0IDEyIDIwIDhMMTYgMTJDMTggMTAgMjAgOCAyMiA2TDI0IDRaIgogICAgICAgIGZpbGw9e2NvbG9yfQogICAgICAgIG9wYWNpdHk9IjAuOSIKICAgICAgLz4KICAgICAgPHBhdGgKICAgICAgICBkPSJNMjAgOEwyOCA0TDI0IDEyIgogICAgICAgIHN0cm9rZT17Y29sb3J9CiAgICAgICAgc3Ryb2tlV2lkdGg9IjEuNSIKICAgICAgICBzdHJva2VMaW5lY2FwPSJyb3VuZCIKICAgICAgICBzdHJva2VMaW5lam9pbj0icm91bmQiCiAgICAgICAgZmlsbD0ibm9uZSIKICAgICAgLz4KICAgICAgPHBhdGgKICAgICAgICBkPSJNMTIgMjBDMTQgMTYgMTYgMTQgMjAgMTIiCiAgICAgICAgc3Ryb2tlPXtjb2xvcn0KICAgICAgICBzdHJva2VXaWR0aD0iMSIKICAgICAgICBzdHJva2VMaW5lY2FwPSJyb3VuZCIKICAgICAgICBvcGFjaXR5PSIwLjYiCiAgICAgIC8+CiAgICAgIDxjaXJjbGUgY3g9IjciIGN5PSIyNSIgcj0iMS41IiBmaWxsPXtjb2xvcn0gLz4KICAgIDwvc3ZnPgogICkKfQo=
+interface Props {
+  size?: number
+  color?: string
+  className?: string
+}
+
+export default function QuillIcon({ size = 22, color = '#DF6F2A', className = '' }: Props) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 32 32"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      className={className}
+      style={{ objectFit: 'contain', display: 'block' }}
+      draggable={false}
+    >
+      {/* Quill feather pen icon */}
+      <path
+        d="M24 4C16 6 10 12 8 20C7 24 6 26 4 28L6 28C7 26 8 24 9 22C11 16 14 12 20 8L16 12C18 10 20 8 22 6L24 4Z"
+        fill={color}
+        opacity="0.9"
+      />
+      <path
+        d="M20 8L28 4L24 12"
+        stroke={color}
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        fill="none"
+      />
+      <path
+        d="M12 20C14 16 16 14 20 12"
+        stroke={color}
+        strokeWidth="1"
+        strokeLinecap="round"
+        opacity="0.6"
+      />
+      <circle cx="7" cy="25" r="1.5" fill={color} />
+    </svg>
+  )
+}

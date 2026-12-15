@@ -1,1 +1,213 @@
-IiIiCkJhdGNoIFByb2Nlc3NvcgpIYW5kbGVzIGJhdGNoIFVSTCBwcm9jZXNzaW5nIGZyb20gZmlsZXMgb3IgY2xpcGJvYXJkCiIiIgoKaW1wb3J0IGFzeW5jaW8KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmZyb20gdHlwaW5nIGltcG9ydCBPcHRpb25hbAoKZnJvbSByaWNoLmNvbnNvbGUgaW1wb3J0IENvbnNvbGUKZnJvbSByaWNoLnByb2dyZXNzIGltcG9ydCBQcm9ncmVzcywgU3Bpbm5lckNvbHVtbiwgVGV4dENvbHVtbiwgQmFyQ29sdW1uLCBUYXNrUHJvZ3Jlc3NDb2x1bW4KZnJvbSByaWNoLnRhYmxlIGltcG9ydCBUYWJsZQoKZnJvbSBxdWlsbC5jb25maWcgaW1wb3J0IENvbmZpZ01hbmFnZXIKZnJvbSBxdWlsbC51dGlscyBpbXBvcnQgZXh0cmFjdF91cmwsIGRldGVjdF9wbGF0Zm9ybQpmcm9tIHF1aWxsLmFkYXB0ZXJzLnJlZ2lzdHJ5IGltcG9ydCBBZGFwdGVyUmVnaXN0cnkKZnJvbSBxdWlsbC5leHRyYWN0b3IgaW1wb3J0IEtub3dsZWRnZUV4dHJhY3Rvcgpmcm9tIHF1aWxsLnN0b3JlIGltcG9ydCBPYnNpZGlhblN0b3JlCmZyb20gcXVpbGwubW9kZWxzIGltcG9ydCBQcm92aWRlckNvbmZpZywgRXh0cmFjdGlvbkNvbmZpZwoKY29uc29sZSA9IENvbnNvbGUoKQoKCmNsYXNzIEJhdGNoUHJvY2Vzc29yOgogICAgIiIiCiAgICBCYXRjaCBwcm9jZXNzb3IgZm9yIG11bHRpcGxlIFVSTHMKICAgIFN1cHBvcnRzIGxvYWRpbmcgZnJvbSBmaWxlLCBjbGlwYm9hcmQsIG9yIGludGVyYWN0aXZlIGlucHV0CiAgICAiIiIKCiAgICBkZWYgX19pbml0X18oc2VsZiwgY29uZmlnX21hbmFnZXI6IENvbmZpZ01hbmFnZXIpOgogICAgICAgIHNlbGYuY29uZmlnID0gY29uZmlnX21hbmFnZXIubG9hZCgpCgogICAgICAgICMgU2V0dXAgY29tcG9uZW50cwogICAgICAgIHNlbGYuc3BlZWNoX3Byb3ZpZGVyID0gc2VsZi5fY3JlYXRlX3NwZWVjaF9wcm92aWRlcigpCiAgICAgICAgc2VsZi5hZGFwdGVyX3JlZ2lzdHJ5ID0gQWRhcHRlclJlZ2lzdHJ5KAogICAgICAgICAgICBzcGVlY2hfcHJvdmlkZXI9c2VsZi5zcGVlY2hfcHJvdmlkZXIsCiAgICAgICAgICAgIGJpbGliaWxpX3Nlc3NkYXRhPXNlbGYuY29uZmlnLmJpbGliaWxpX3Nlc3NkYXRhCiAgICAgICAgKQoKICAgICAgICBwcm92aWRlcl9jb25maWcgPSBzZWxmLl9idWlsZF9wcm92aWRlcl9jb25maWcoKQogICAgICAgIGV4dHJhY3Rpb25fY29uZmlnID0gRXh0cmFjdGlvbkNvbmZpZygKICAgICAgICAgICAgZW5hYmxlX3RvZG9zPXNlbGYuY29uZmlnLmVuYWJsZV90b2RvcywKICAgICAgICAgICAgaW5jbHVkZV9yYXdfdHJhbnNjcmlwdD1zZWxmLmNvbmZpZy5pbmNsdWRlX3Jhd190cmFuc2NyaXB0LAogICAgICAgICAgICBtYXhfa2V5X3BvaW50cz1zZWxmLmNvbmZpZy5tYXhfa2V5X3BvaW50cywKICAgICAgICAgICAgbWF4X3F1b3Rlcz1zZWxmLmNvbmZpZy5tYXhfcXVvdGVzLAogICAgICAgICAgICBtYXhfdGFncz1zZWxmLmNvbmZpZy5tYXhfdGFncwogICAgICAgICkKCiAgICAgICAgc2VsZi5leHRyYWN0b3IgPSBLbm93bGVkZ2VFeHRyYWN0b3IocHJvdmlkZXJfY29uZmlnLCBleHRyYWN0aW9uX2NvbmZpZykKICAgICAgICBzZWxmLnN0b3JlID0gT2JzaWRpYW5TdG9yZShzZWxmLmNvbmZpZy5ub3Rlc19zYXZlX3BhdGgpCgogICAgZGVmIF9idWlsZF9wcm92aWRlcl9jb25maWcoc2VsZikgLT4gUHJvdmlkZXJDb25maWc6CiAgICAgICAgIiIiQnVpbGQgUHJvdmlkZXJDb25maWcgZnJvbSBhY3RpdmUgcHJvdmlkZXIsIGZhbGxiYWNrIHRvIGxlZ2FjeSBmaWVsZHMuIiIiCiAgICAgICAgYWN0aXZlID0gc2VsZi5jb25maWdfbWFuYWdlci5nZXRfYWN0aXZlX3Byb3ZpZGVyKCkKICAgICAgICBpZiBhY3RpdmU6CiAgICAgICAgICAgIHJldHVybiBQcm92aWRlckNvbmZpZygKICAgICAgICAgICAgICAgIG5hbWU9YWN0aXZlLm5hbWUsCiAgICAgICAgICAgICAgICBhcGlfa2V5PWFjdGl2ZS5hcGlfa2V5LAogICAgICAgICAgICAgICAgYmFzZV91cmw9YWN0aXZlLmJhc2VfdXJsLAogICAgICAgICAgICAgICAgbW9kZWw9YWN0aXZlLm1vZGVsLAogICAgICAgICAgICApCiAgICAgICAgIyBMZWdhY3kgZmFsbGJhY2sKICAgICAgICByZXR1cm4gUHJvdmlkZXJDb25maWcoCiAgICAgICAgICAgIG5hbWU9c2VsZi5jb25maWcubGxtX3Byb3ZpZGVyLAogICAgICAgICAgICBhcGlfa2V5PXNlbGYuY29uZmlnLmRlZXBzZWVrX2FwaV9rZXksCiAgICAgICAgICAgIGJhc2VfdXJsPXNlbGYuY29uZmlnLmRlZXBzZWVrX2Jhc2VfdXJsLAogICAgICAgICAgICBtb2RlbD1zZWxmLmNvbmZpZy5kZWVwc2Vla19tb2RlbCwKICAgICAgICApCgogICAgZGVmIF9jcmVhdGVfc3BlZWNoX3Byb3ZpZGVyKHNlbGYpOgogICAgICAgICIiIkNyZWF0ZSBzcGVlY2ggcmVjb2duaXRpb24gcHJvdmlkZXIgYmFzZWQgb24gY29uZmlnIiIiCiAgICAgICAgaWYgc2VsZi5jb25maWcuc3BlZWNoX3Byb3ZpZGVyID09ICJ3aGlzcGVyIjoKICAgICAgICAgICAgZnJvbSBxdWlsbC5wcm92aWRlcnMuc3BlZWNoIGltcG9ydCBXaGlzcGVyUHJvdmlkZXIKICAgICAgICAgICAgcmV0dXJuIFdoaXNwZXJQcm92aWRlcihtb2RlbF9zaXplPXNlbGYuY29uZmlnLndoaXNwZXJfbW9kZWwpCiAgICAgICAgZWxpZiBzZWxmLmNvbmZpZy5zcGVlY2hfcHJvdmlkZXIgPT0gInNpbGljb25mbG93IjoKICAgICAgICAgICAgZnJvbSBxdWlsbC5wcm92aWRlcnMuc3BlZWNoIGltcG9ydCBTaWxpY29uRmxvd1Byb3ZpZGVyCiAgICAgICAgICAgIHJldHVybiBTaWxpY29uRmxvd1Byb3ZpZGVyKGFwaV9rZXk9c2VsZi5jb25maWcuc2lsaWNvbmZsb3dfYXBpX2tleSkKICAgICAgICByZXR1cm4gTm9uZQoKICAgIGFzeW5jIGRlZiBwcm9jZXNzX3VybHMoc2VsZiwgdXJsczogbGlzdFtzdHJdKSAtPiBsaXN0W2RpY3RdOgogICAgICAgICIiIgogICAgICAgIFByb2Nlc3MgbXVsdGlwbGUgVVJMcwoKICAgICAgICBBcmdzOgogICAgICAgICAgICB1cmxzOiBMaXN0IG9mIFVSTHMgdG8gcHJvY2VzcwoKICAgICAgICBSZXR1cm5zOgogICAgICAgICAgICBMaXN0IG9mIHJlc3VsdHMgd2l0aCBzdWNjZXNzL2ZhaWx1cmUgaW5mbwogICAgICAgICIiIgogICAgICAgIHJlc3VsdHMgPSBbXQoKICAgICAgICBjb25zb2xlLnByaW50KGYiXG5bYm9sZCBjeWFuXeaJuemHj+WkhOeQhiB7bGVuKHVybHMpfSDkuKrpk77mjqVbL2JvbGQgY3lhbl1cbiIpCgogICAgICAgIHdpdGggUHJvZ3Jlc3MoCiAgICAgICAgICAgIFNwaW5uZXJDb2x1bW4oKSwKICAgICAgICAgICAgVGV4dENvbHVtbigiW3Byb2dyZXNzLmRlc2NyaXB0aW9uXXt0YXNrLmRlc2NyaXB0aW9ufSIpLAogICAgICAgICAgICBCYXJDb2x1bW4oKSwKICAgICAgICAgICAgVGFza1Byb2dyZXNzQ29sdW1uKCksCiAgICAgICAgICAgIGNvbnNvbGU9Y29uc29sZSwKICAgICAgICApIGFzIHByb2dyZXNzOgogICAgICAgICAgICB0YXNrID0gcHJvZ3Jlc3MuYWRkX3Rhc2soIuWkhOeQhuS4rS4uLiIsIHRvdGFsPWxlbih1cmxzKSkKCiAgICAgICAgICAgIGZvciBpLCB1cmwgaW4gZW51bWVyYXRlKHVybHMsIDEpOgogICAgICAgICAgICAgICAgcmVzdWx0ID0gewogICAgICAgICAgICAgICAgICAgICJ1cmwiOiB1cmwsCiAgICAgICAgICAgICAgICAgICAgInN1Y2Nlc3MiOiBGYWxzZSwKICAgICAgICAgICAgICAgICAgICAiZmlsZV9wYXRoIjogTm9uZSwKICAgICAgICAgICAgICAgICAgICAiZXJyb3IiOiBOb25lLAogICAgICAgICAgICAgICAgICAgICJ0aXRsZSI6IE5vbmUKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICAgICAgcHJvZ3Jlc3MudXBkYXRlKHRhc2ssIGRlc2NyaXB0aW9uPWYiW3tpfS97bGVuKHVybHMpfV0g5aSE55CG5LitLi4uIikKCiAgICAgICAgICAgICAgICAgICAgIyBFeHRyYWN0IGNvbnRlbnQKICAgICAgICAgICAgICAgICAgICBjb250ZW50LCBzb3VyY2VfaW5mbyA9IGF3YWl0IHNlbGYuYWRhcHRlcl9yZWdpc3RyeS5leHRyYWN0KHVybCkKCiAgICAgICAgICAgICAgICAgICAgaWYgbGVuKGNvbnRlbnQpIDwgNTA6CiAgICAgICAgICAgICAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZiLlhoXlrrnlpKrnn60gKHtsZW4oY29udGVudCl9IOWtl+espinvvIzlj6/og73mj5Dlj5blpLHotKUiKQoKICAgICAgICAgICAgICAgICAgICAjIEFJIGV4dHJhY3QKICAgICAgICAgICAgICAgICAgICBub3RlID0gYXdhaXQgc2VsZi5leHRyYWN0b3IuZXh0cmFjdChjb250ZW50LCBzb3VyY2VfaW5mbykKCiAgICAgICAgICAgICAgICAgICAgIyBTYXZlIHRvIE9ic2lkaWFuCiAgICAgICAgICAgICAgICAgICAgZmlsZV9wYXRoID0gc2VsZi5zdG9yZS53cml0ZV9ub3RlKG5vdGUpCgogICAgICAgICAgICAgICAgICAgIHJlc3VsdFsic3VjY2VzcyJdID0gVHJ1ZQogICAgICAgICAgICAgICAgICAgIHJlc3VsdFsiZmlsZV9wYXRoIl0gPSBzdHIoZmlsZV9wYXRoKQogICAgICAgICAgICAgICAgICAgIHJlc3VsdFsidGl0bGUiXSA9IHNvdXJjZV9pbmZvLnRpdGxlCgogICAgICAgICAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgICAgICAgICAgICAgIHJlc3VsdFsiZXJyb3IiXSA9IHN0cihlKQoKICAgICAgICAgICAgICAgIHJlc3VsdHMuYXBwZW5kKHJlc3VsdCkKICAgICAgICAgICAgICAgIHByb2dyZXNzLnVwZGF0ZSh0YXNrLCBhZHZhbmNlPTEpCgogICAgICAgICMgUHJpbnQgc3VtbWFyeQogICAgICAgIHNlbGYuX3ByaW50X3N1bW1hcnkocmVzdWx0cykKCiAgICAgICAgcmV0dXJuIHJlc3VsdHMKCiAgICBkZWYgX3ByaW50X3N1bW1hcnkoc2VsZiwgcmVzdWx0czogbGlzdFtkaWN0XSkgLT4gTm9uZToKICAgICAgICAiIiJQcmludCBwcm9jZXNzaW5nIHN1bW1hcnkiIiIKICAgICAgICBjb25zb2xlLnByaW50KGYiXG5bYm9sZF3lpITnkIblrozmiJDvvIFbL2JvbGRdXG4iKQoKICAgICAgICB0YWJsZSA9IFRhYmxlKHRpdGxlPSLlpITnkIbnu5PmnpwiKQogICAgICAgIHRhYmxlLmFkZF9jb2x1bW4oIiMiLCBzdHlsZT0iY3lhbiIsIHdpZHRoPTQpCiAgICAgICAgdGFibGUuYWRkX2NvbHVtbigi5qCH6aKYIiwgc3R5bGU9IndoaXRlIiwgd2lkdGg9NDApCiAgICAgICAgdGFibGUuYWRkX2NvbHVtbigi54q25oCBIiwgc3R5bGU9ImdyZWVuIiwgd2lkdGg9OCkKICAgICAgICB0YWJsZS5hZGRfY29sdW1uKCLmlofku7Yv6ZSZ6K+vIiwgd2lkdGg9NTApCgogICAgICAgIHN1Y2Nlc3NfY291bnQgPSAwCiAgICAgICAgZm9yIGksIHJlc3VsdCBpbiBlbnVtZXJhdGUocmVzdWx0cywgMSk6CiAgICAgICAgICAgIGlmIHJlc3VsdFsic3VjY2VzcyJdOgogICAgICAgICAgICAgICAgc3VjY2Vzc19jb3VudCArPSAxCiAgICAgICAgICAgICAgICBzdGF0dXMgPSAiW2dyZWVuXeKckyDmiJDlip9bL2dyZWVuXSIKICAgICAgICAgICAgICAgIGluZm8gPSBQYXRoKHJlc3VsdFsiZmlsZV9wYXRoIl0pLm5hbWUKICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgIHN0YXR1cyA9ICJbcmVkXeKclyDlpLHotKVbL3JlZF0iCiAgICAgICAgICAgICAgICBpbmZvID0gcmVzdWx0WyJlcnJvciJdWzo1MF0gaWYgcmVzdWx0WyJlcnJvciJdIGVsc2UgIuacquefpemUmeivryIKCiAgICAgICAgICAgIHRpdGxlID0gKHJlc3VsdFsidGl0bGUiXSBvciByZXN1bHRbInVybCJdKVs6NDBdCiAgICAgICAgICAgIHRhYmxlLmFkZF9yb3coc3RyKGkpLCB0aXRsZSwgc3RhdHVzLCBpbmZvKQoKICAgICAgICBjb25zb2xlLnByaW50KHRhYmxlKQogICAgICAgIGNvbnNvbGUucHJpbnQoZiJcbltib2xkXeaIkOWKnzoge3N1Y2Nlc3NfY291bnR9L3tsZW4ocmVzdWx0cyl9Wy9ib2xkXSIpCgogICAgQHN0YXRpY21ldGhvZAogICAgZGVmIGxvYWRfdXJsc19mcm9tX2ZpbGUoZmlsZV9wYXRoOiBzdHIgfCBQYXRoKSAtPiBsaXN0W3N0cl06CiAgICAgICAgIiIiCiAgICAgICAgTG9hZCBVUkxzIGZyb20gdGV4dCBmaWxlCiAgICAgICAgRWFjaCBsaW5lIGNhbiBjb250YWluIGEgVVJMIG9yIHNoYXJlIHRleHQgd2l0aCBVUkwgZW1iZWRkZWQKICAgICAgICAiIiIKICAgICAgICBmaWxlX3BhdGggPSBQYXRoKGZpbGVfcGF0aCkKICAgICAgICBpZiBub3QgZmlsZV9wYXRoLmV4aXN0cygpOgogICAgICAgICAgICByYWlzZSBGaWxlTm90Rm91bmRFcnJvcihmIuaWh+S7tuS4jeWtmOWcqDoge2ZpbGVfcGF0aH0iKQoKICAgICAgICB1cmxzID0gW10KICAgICAgICB3aXRoIG9wZW4oZmlsZV9wYXRoLCAiciIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgICAgIGZvciBsaW5lIGluIGY6CiAgICAgICAgICAgICAgICBsaW5lID0gbGluZS5zdHJpcCgpCiAgICAgICAgICAgICAgICBpZiBub3QgbGluZSBvciBsaW5lLnN0YXJ0c3dpdGgoIiMiKToKICAgICAgICAgICAgICAgICAgICBjb250aW51ZQoKICAgICAgICAgICAgICAgICMgRXh0cmFjdCBVUkwgZnJvbSBsaW5lIChtYXkgY29udGFpbiBzaGFyZSB0ZXh0KQogICAgICAgICAgICAgICAgdXJsID0gZXh0cmFjdF91cmwobGluZSkKICAgICAgICAgICAgICAgIGlmIHVybDoKICAgICAgICAgICAgICAgICAgICB1cmxzLmFwcGVuZCh1cmwpCgogICAgICAgIHJldHVybiB1cmxzCgogICAgQHN0YXRpY21ldGhvZAogICAgZGVmIGxvYWRfdXJsc19mcm9tX3RleHQodGV4dDogc3RyKSAtPiBsaXN0W3N0cl06CiAgICAgICAgIiIiCiAgICAgICAgTG9hZCBVUkxzIGZyb20gcGFzdGVkIHRleHQKICAgICAgICBTdXBwb3J0cyBtdWx0aXBsZSBVUkxzIGluIG9uZSB0ZXh0IGJsb2NrCiAgICAgICAgIiIiCiAgICAgICAgaW1wb3J0IHJlCiAgICAgICAgIyBGaW5kIGFsbCBVUkxzIGluIHRleHQKICAgICAgICB1cmxfcGF0dGVybiA9IHInaHR0cHM/Oi8vW15cczw+Int9fFxcXmBcW1xdXSsnCiAgICAgICAgdXJscyA9IHJlLmZpbmRhbGwodXJsX3BhdHRlcm4sIHRleHQpCgogICAgICAgICMgQ2xlYW4gdXAgVVJMcwogICAgICAgIGNsZWFuZWQgPSBbXQogICAgICAgIGZvciB1cmwgaW4gdXJsczoKICAgICAgICAgICAgdXJsID0gdXJsLnJzdHJpcCgnLiw7OiE/KScpCiAgICAgICAgICAgICMgUmVtb3ZlIGNvbW1vbiB0cmFpbGluZyBzaGFyZSB0ZXh0CiAgICAgICAgICAgIGZvciBzZXAgaW4gWyflpI3liLbmraTpk77mjqUnLCAn5omT5byARG916Z+zJywgJ+aJk+W8gOaKlumfsyddOgogICAgICAgICAgICAgICAgaWYgc2VwIGluIHVybDoKICAgICAgICAgICAgICAgICAgICB1cmwgPSB1cmwuc3BsaXQoc2VwKVswXS5yc3RyaXAoKQogICAgICAgICAgICBjbGVhbmVkLmFwcGVuZCh1cmwpCgogICAgICAgIHJldHVybiBjbGVhbmVk
+"""
+Batch Processor
+Handles batch URL processing from files or clipboard
+"""
+
+import asyncio
+from pathlib import Path
+from typing import Optional
+
+from rich.console import Console
+from rich.progress import Progress, SpinnerColumn, TextColumn, BarColumn, TaskProgressColumn
+from rich.table import Table
+
+from quill.config import ConfigManager
+from quill.utils import extract_url, detect_platform
+from quill.adapters.registry import AdapterRegistry
+from quill.extractor import KnowledgeExtractor
+from quill.store import ObsidianStore
+from quill.models import ProviderConfig, ExtractionConfig
+
+console = Console()
+
+
+class BatchProcessor:
+    """
+    Batch processor for multiple URLs
+    Supports loading from file, clipboard, or interactive input
+    """
+
+    def __init__(self, config_manager: ConfigManager):
+        self.config = config_manager.load()
+
+        # Setup components
+        self.speech_provider = self._create_speech_provider()
+        self.adapter_registry = AdapterRegistry(
+            speech_provider=self.speech_provider,
+            bilibili_sessdata=self.config.bilibili_sessdata
+        )
+
+        provider_config = self._build_provider_config()
+        extraction_config = ExtractionConfig(
+            enable_todos=self.config.enable_todos,
+            include_raw_transcript=self.config.include_raw_transcript,
+            max_key_points=self.config.max_key_points,
+            max_quotes=self.config.max_quotes,
+            max_tags=self.config.max_tags
+        )
+
+        self.extractor = KnowledgeExtractor(provider_config, extraction_config)
+        self.store = ObsidianStore(self.config.notes_save_path)
+
+    def _build_provider_config(self) -> ProviderConfig:
+        """Build ProviderConfig from active provider, fallback to legacy fields."""
+        active = self.config_manager.get_active_provider()
+        if active:
+            return ProviderConfig(
+                name=active.name,
+                api_key=active.api_key,
+                base_url=active.base_url,
+                model=active.model,
+            )
+        # Legacy fallback
+        return ProviderConfig(
+            name=self.config.llm_provider,
+            api_key=self.config.deepseek_api_key,
+            base_url=self.config.deepseek_base_url,
+            model=self.config.deepseek_model,
+        )
+
+    def _create_speech_provider(self):
+        """Create speech recognition provider based on config"""
+        if self.config.speech_provider == "whisper":
+            from quill.providers.speech import WhisperProvider
+            return WhisperProvider(model_size=self.config.whisper_model)
+        elif self.config.speech_provider == "siliconflow":
+            from quill.providers.speech import SiliconFlowProvider
+            return SiliconFlowProvider(api_key=self.config.siliconflow_api_key)
+        return None
+
+    async def process_urls(self, urls: list[str]) -> list[dict]:
+        """
+        Process multiple URLs
+
+        Args:
+            urls: List of URLs to process
+
+        Returns:
+            List of results with success/failure info
+        """
+        results = []
+
+        console.print(f"\n[bold cyan]批量处理 {len(urls)} 个链接[/bold cyan]\n")
+
+        with Progress(
+            SpinnerColumn(),
+            TextColumn("[progress.description]{task.description}"),
+            BarColumn(),
+            TaskProgressColumn(),
+            console=console,
+        ) as progress:
+            task = progress.add_task("处理中...", total=len(urls))
+
+            for i, url in enumerate(urls, 1):
+                result = {
+                    "url": url,
+                    "success": False,
+                    "file_path": None,
+                    "error": None,
+                    "title": None
+                }
+
+                try:
+                    progress.update(task, description=f"[{i}/{len(urls)}] 处理中...")
+
+                    # Extract content
+                    content, source_info = await self.adapter_registry.extract(url)
+
+                    if len(content) < 50:
+                        raise ValueError(f"内容太短 ({len(content)} 字符)，可能提取失败")
+
+                    # AI extract
+                    note = await self.extractor.extract(content, source_info)
+
+                    # Save to Obsidian
+                    file_path = self.store.write_note(note)
+
+                    result["success"] = True
+                    result["file_path"] = str(file_path)
+                    result["title"] = source_info.title
+
+                except Exception as e:
+                    result["error"] = str(e)
+
+                results.append(result)
+                progress.update(task, advance=1)
+
+        # Print summary
+        self._print_summary(results)
+
+        return results
+
+    def _print_summary(self, results: list[dict]) -> None:
+        """Print processing summary"""
+        console.print(f"\n[bold]处理完成！[/bold]\n")
+
+        table = Table(title="处理结果")
+        table.add_column("#", style="cyan", width=4)
+        table.add_column("标题", style="white", width=40)
+        table.add_column("状态", style="green", width=8)
+        table.add_column("文件/错误", width=50)
+
+        success_count = 0
+        for i, result in enumerate(results, 1):
+            if result["success"]:
+                success_count += 1
+                status = "[green]✓ 成功[/green]"
+                info = Path(result["file_path"]).name
+            else:
+                status = "[red]✗ 失败[/red]"
+                info = result["error"][:50] if result["error"] else "未知错误"
+
+            title = (result["title"] or result["url"])[:40]
+            table.add_row(str(i), title, status, info)
+
+        console.print(table)
+        console.print(f"\n[bold]成功: {success_count}/{len(results)}[/bold]")
+
+    @staticmethod
+    def load_urls_from_file(file_path: str | Path) -> list[str]:
+        """
+        Load URLs from text file
+        Each line can contain a URL or share text with URL embedded
+        """
+        file_path = Path(file_path)
+        if not file_path.exists():
+            raise FileNotFoundError(f"文件不存在: {file_path}")
+
+        urls = []
+        with open(file_path, "r", encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if not line or line.startswith("#"):
+                    continue
+
+                # Extract URL from line (may contain share text)
+                url = extract_url(line)
+                if url:
+                    urls.append(url)
+
+        return urls
+
+    @staticmethod
+    def load_urls_from_text(text: str) -> list[str]:
+        """
+        Load URLs from pasted text
+        Supports multiple URLs in one text block
+        """
+        import re
+        # Find all URLs in text
+        url_pattern = r'https?://[^\s<>"{}|\\^`\[\]]+'
+        urls = re.findall(url_pattern, text)
+
+        # Clean up URLs
+        cleaned = []
+        for url in urls:
+            url = url.rstrip('.,;:!?)')
+            # Remove common trailing share text
+            for sep in ['复制此链接', '打开Dou音', '打开抖音']:
+                if sep in url:
+                    url = url.split(sep)[0].rstrip()
+            cleaned.append(url)
+
+        return cleaned

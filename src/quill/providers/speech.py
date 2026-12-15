@@ -1,1 +1,341 @@
-IiIiClNwZWVjaCBSZWNvZ25pdGlvbiBQcm92aWRlciBBYnN0cmFjdGlvbgpTdXBwb3J0cyBtdWx0aXBsZSBiYWNrZW5kczogU2lsaWNvbkZsb3cgQVBJLCBmYXN0ZXItd2hpc3BlciAoQ1RyYW5zbGF0ZTIpLCBMb2NhbCBXaGlzcGVyCgp2MC4zIOWFqOWGhee9ru+8mum7mOiupOWQjuerr+S4uiBmYXN0ZXItd2hpc3Blcu+8iHNtYWxsIGludDjvvIzpmo/ljIXlhoXnva7vvIzkuK3mloflj6/nlKjvvInvvJsK5Y6fIG9wZW5haS13aGlzcGVyICh0aW55LnB0KSDkv53nlZnkuLrlj6/pgInlm57pgIDjgIIKIiIiCgppbXBvcnQgb3MKaW1wb3J0IHN5cwpmcm9tIGFiYyBpbXBvcnQgQUJDLCBhYnN0cmFjdG1ldGhvZApmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKZnJvbSB0eXBpbmcgaW1wb3J0IE9wdGlvbmFsCgppbXBvcnQgcmVxdWVzdHMKCgpjbGFzcyBCYXNlU3BlZWNoUHJvdmlkZXIoQUJDKToKICAgICIiIkFic3RyYWN0IGJhc2UgY2xhc3MgZm9yIHNwZWVjaCByZWNvZ25pdGlvbiBwcm92aWRlcnMiIiIKCiAgICBAYWJzdHJhY3RtZXRob2QKICAgIGRlZiB0cmFuc2NyaWJlKHNlbGYsIGF1ZGlvX3BhdGg6IFBhdGgpIC0+IHN0cjoKICAgICAgICBwYXNzCgogICAgQGFic3RyYWN0bWV0aG9kCiAgICBkZWYgZ2V0X2luZm8oc2VsZikgLT4gZGljdDoKICAgICAgICBwYXNzCgoKY2xhc3MgU2lsaWNvbkZsb3dQcm92aWRlcihCYXNlU3BlZWNoUHJvdmlkZXIpOgogICAgIiIiU2lsaWNvbkZsb3cgU3BlZWNoIFJlY29nbml0aW9uIFByb3ZpZGVyIiIiCgogICAgQVBJX1VSTCA9ICJodHRwczovL2FwaS5zaWxpY29uZmxvdy5jbi92MS9hdWRpby90cmFuc2NyaXB0aW9ucyIKICAgIE1PREVMID0gIkZ1bkF1ZGlvTExNL1NlbnNlVm9pY2VTbWFsbCIKCiAgICBkZWYgX19pbml0X18oc2VsZiwgYXBpX2tleTogc3RyKToKICAgICAgICBzZWxmLmFwaV9rZXkgPSBhcGlfa2V5CgogICAgZGVmIHRyYW5zY3JpYmUoc2VsZiwgYXVkaW9fcGF0aDogUGF0aCkgLT4gc3RyOgogICAgICAgIHdpdGggb3BlbihhdWRpb19wYXRoLCAicmIiKSBhcyBhdWRpb19maWxlOgogICAgICAgICAgICBmaWxlcyA9IHsKICAgICAgICAgICAgICAgICJmaWxlIjogKGF1ZGlvX3BhdGgubmFtZSwgYXVkaW9fZmlsZSwgImF1ZGlvL21wZWciKSwKICAgICAgICAgICAgICAgICJtb2RlbCI6IChOb25lLCBzZWxmLk1PREVMKSwKICAgICAgICAgICAgfQogICAgICAgICAgICBoZWFkZXJzID0geyJBdXRob3JpemF0aW9uIjogZiJCZWFyZXIge3NlbGYuYXBpX2tleX0ifQogICAgICAgICAgICByZXNwb25zZSA9IHJlcXVlc3RzLnBvc3Qoc2VsZi5BUElfVVJMLCBmaWxlcz1maWxlcywgaGVhZGVycz1oZWFkZXJzLCB0aW1lb3V0PTMwMCkKICAgICAgICAgICAgcmVzcG9uc2UucmFpc2VfZm9yX3N0YXR1cygpCiAgICAgICAgICAgIHJldHVybiByZXNwb25zZS5qc29uKCkuZ2V0KCJ0ZXh0IiwgIiIpCgogICAgZGVmIGdldF9pbmZvKHNlbGYpIC0+IGRpY3Q6CiAgICAgICAgcmV0dXJuIHsibmFtZSI6ICJTaWxpY29uRmxvdyIsICJtb2RlbCI6IHNlbGYuTU9ERUwsICJ0eXBlIjogImNsb3VkIiwgImNvc3QiOiAiZnJlZSBxdW90YSJ9CgoKY2xhc3MgV2hpc3BlclByb3ZpZGVyKEJhc2VTcGVlY2hQcm92aWRlcik6CiAgICAiIiJMb2NhbCBXaGlzcGVyIFNwZWVjaCBSZWNvZ25pdGlvbiBQcm92aWRlciAtIHVzZXMgYnVuZGxlZCB0aW55IG1vZGVsIGZvciBzcGVlZC4iIiIKCiAgICBCVU5ETEVEX01PREVMX1NJWkUgPSAidGlueSIKCiAgICBkZWYgX19pbml0X18oc2VsZiwgbW9kZWxfc2l6ZTogc3RyID0gIiIsIGNhY2hlX2Rpcjogc3RyID0gIiIpOgogICAgICAgIHNlbGYuX21vZGVsID0gTm9uZQogICAgICAgIHNlbGYuX2F2YWlsYWJsZSA9IE5vbmUgICMgTm9uZSA9IHVua25vd24sIFRydWUgPSBhdmFpbGFibGUsIEZhbHNlID0gbm90IGluc3RhbGxlZAogICAgICAgIHNlbGYuY2FjaGVfZGlyID0gY2FjaGVfZGlyCiAgICAgICAgIyBBbHdheXMgdXNlIHRpbnkgbW9kZWwgLSBmYXN0ZXN0IHN0YXJ0dXAsIGdvb2QgZW5vdWdoIGZvciBDaGluZXNlCiAgICAgICAgc2VsZi5tb2RlbF9zaXplID0gc2VsZi5CVU5ETEVEX01PREVMX1NJWkUKCiAgICBkZWYgaXNfYXZhaWxhYmxlKHNlbGYpIC0+IGJvb2w6CiAgICAgICAgaWYgc2VsZi5fYXZhaWxhYmxlIGlzIE5vbmU6CiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIGltcG9ydCB3aGlzcGVyICAjIG5vcWE6IEY0MDEKICAgICAgICAgICAgICAgIHNlbGYuX2F2YWlsYWJsZSA9IFRydWUKICAgICAgICAgICAgZXhjZXB0IEltcG9ydEVycm9yOgogICAgICAgICAgICAgICAgc2VsZi5fYXZhaWxhYmxlID0gRmFsc2UKICAgICAgICByZXR1cm4gc2VsZi5fYXZhaWxhYmxlCgogICAgQGNsYXNzbWV0aG9kCiAgICBkZWYgZ2V0X2J1bmRsZWRfbW9kZWxfcGF0aChjbHMpIC0+IE9wdGlvbmFsW1BhdGhdOgogICAgICAgICIiIkZpbmQgdGhlIGJ1bmRsZWQgdGlueSBtb2RlbCBmaWxlLiIiIgogICAgICAgICMgRGV2ZWxvcG1lbnQgbGF5b3V0OiBzcmMvcXVpbGwvbW9kZWxzL3RpbnkucHQKICAgICAgICBidW5kbGVkID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudC5wYXJlbnQgLyAibW9kZWxzIiAvIGYie2Nscy5CVU5ETEVEX01PREVMX1NJWkV9LnB0IgogICAgICAgIGlmIGJ1bmRsZWQuZXhpc3RzKCk6CiAgICAgICAgICAgIHJldHVybiBidW5kbGVkCgogICAgICAgICMgUHlJbnN0YWxsZXIgb25lLWRpciBsYXlvdXRzOiBtb2RlbCBpcyBzaGlwcGVkIHVuZGVyIHRvb2xzL21vZGVscy8KICAgICAgICBpZiBnZXRhdHRyKHN5cywgImZyb3plbiIsIEZhbHNlKToKICAgICAgICAgICAgbWVpcGFzcyA9IFBhdGgoZ2V0YXR0cihzeXMsICJfTUVJUEFTUyIsIHN5cy5leGVjdXRhYmxlKSkucmVzb2x2ZSgpCiAgICAgICAgICAgIGNhbmRpZGF0ZXMgPSBbCiAgICAgICAgICAgICAgICBtZWlwYXNzIC8gInRvb2xzIiAvICJtb2RlbHMiIC8gZiJ7Y2xzLkJVTkRMRURfTU9ERUxfU0laRX0ucHQiLAogICAgICAgICAgICAgICAgbWVpcGFzcyAvICJxdWlsbCIgLyAibW9kZWxzIiAvIGYie2Nscy5CVU5ETEVEX01PREVMX1NJWkV9LnB0IiwKICAgICAgICAgICAgICAgIG1laXBhc3MucGFyZW50IC8gInRvb2xzIiAvICJtb2RlbHMiIC8gZiJ7Y2xzLkJVTkRMRURfTU9ERUxfU0laRX0ucHQiLAogICAgICAgICAgICAgICAgbWVpcGFzcy5wYXJlbnQgLyAiX2ludGVybmFsIiAvICJ0b29scyIgLyAibW9kZWxzIiAvIGYie2Nscy5CVU5ETEVEX01PREVMX1NJWkV9LnB0IiwKICAgICAgICAgICAgICAgIFBhdGgoc3lzLmV4ZWN1dGFibGUpLnJlc29sdmUoKS5wYXJlbnQgLyAiX2ludGVybmFsIiAvICJ0b29scyIgLyAibW9kZWxzIiAvIGYie2Nscy5CVU5ETEVEX01PREVMX1NJWkV9LnB0IiwKICAgICAgICAgICAgXQogICAgICAgICAgICBmb3IgY2FuZCBpbiBjYW5kaWRhdGVzOgogICAgICAgICAgICAgICAgaWYgY2FuZC5pc19maWxlKCk6CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIGNhbmQKICAgICAgICByZXR1cm4gTm9uZQoKICAgIGRlZiBfZ2V0X21vZGVsKHNlbGYpOgogICAgICAgIGlmIHNlbGYuX21vZGVsIGlzIE5vbmU6CiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIGltcG9ydCB3aGlzcGVyCiAgICAgICAgICAgIGV4Y2VwdCBJbXBvcnRFcnJvcjoKICAgICAgICAgICAgICAgIHNlbGYuX2F2YWlsYWJsZSA9IEZhbHNlCiAgICAgICAgICAgICAgICByYWlzZSBJbXBvcnRFcnJvcigiV2hpc3BlciBub3QgaW5zdGFsbGVkLiBSdW46IHBpcCBpbnN0YWxsIG9wZW5haS13aGlzcGVyIikKCiAgICAgICAgICAgICMgUHJpb3JpdHk6IGJ1bmRsZWQgbW9kZWwgPiBjdXN0b20gY2FjaGUgPiBzeXN0ZW0gY2FjaGUKICAgICAgICAgICAgYnVuZGxlZCA9IHNlbGYuZ2V0X2J1bmRsZWRfbW9kZWxfcGF0aCgpCiAgICAgICAgICAgIGlmIGJ1bmRsZWQ6CiAgICAgICAgICAgICAgICBwcmludChmIiAgW1doaXNwZXJdIOS9v+eUqOWGhee9ruaooeWeizoge2J1bmRsZWR9IikKICAgICAgICAgICAgICAgIHNlbGYuX21vZGVsID0gd2hpc3Blci5sb2FkX21vZGVsKHN0cihidW5kbGVkKSkKICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgICMgRmFsbGJhY2s6IGRvd25sb2FkL2xvYWQgZnJvbSBjYWNoZQogICAgICAgICAgICAgICAgIyBWMy0zIOS+v+aQuuWMlu+8mum7mOiupOe8k+WtmOebruW9leaUueS4uiBBcHBEYXRhL2NhY2hlL21vZGVscwogICAgICAgICAgICAgICAgIyDvvIjljp8gfi8uY2FjaGUvd2hpc3Blcu+8jOaXp+aooeWei+aWh+S7tueUsSBwYXRocy5taWdyYXRlX2xlZ2FjeV9kYXRhIOmdmem7mOi/geenu++8iQogICAgICAgICAgICAgICAgaWYgc2VsZi5jYWNoZV9kaXI6CiAgICAgICAgICAgICAgICAgICAgY2FjaGUgPSBQYXRoKHNlbGYuY2FjaGVfZGlyKQogICAgICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgICAgICBmcm9tIHF1aWxsLnBhdGhzIGltcG9ydCBtb2RlbHNfY2FjaGVfZGlyCiAgICAgICAgICAgICAgICAgICAgY2FjaGUgPSBtb2RlbHNfY2FjaGVfZGlyKCkKICAgICAgICAgICAgICAgIG1vZGVsX2ZpbGUgPSBjYWNoZSAvIGYie3NlbGYubW9kZWxfc2l6ZX0ucHQiCiAgICAgICAgICAgICAgICBpZiBtb2RlbF9maWxlLmV4aXN0cygpOgogICAgICAgICAgICAgICAgICAgIHByaW50KGYiICBbV2hpc3Blcl0g5Yqg6L2957yT5a2Y5qih5Z6LOiB7bW9kZWxfZmlsZX0iKQogICAgICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgICAgICBwcmludChmIiAgW1doaXNwZXJdIOmmluasoeS4i+i9veaooeWei+WIsDoge2NhY2hlfSIpCiAgICAgICAgICAgICAgICBzZWxmLl9tb2RlbCA9IHdoaXNwZXIubG9hZF9tb2RlbChzZWxmLm1vZGVsX3NpemUsIGRvd25sb2FkX3Jvb3Q9c3RyKGNhY2hlKSkKCiAgICAgICAgICAgIHNlbGYuX2F2YWlsYWJsZSA9IFRydWUKICAgICAgICByZXR1cm4gc2VsZi5fbW9kZWwKCiAgICBkZWYgX2Vuc3VyZV9mZm1wZWdfaW5fcGF0aChzZWxmKToKICAgICAgICAiIiJNYWtlIHN1cmUgZmZtcGVnIGlzIGF2YWlsYWJsZSBpbiBQQVRIIGZvciB3aGlzcGVyJ3Mgc3VicHJvY2VzcyBjYWxscy4iIiIKICAgICAgICBpbXBvcnQgc2h1dGlsCiAgICAgICAgaW1wb3J0IHN1YnByb2Nlc3MKCiAgICAgICAgZXhpc3RpbmcgPSBzaHV0aWwud2hpY2goImZmbXBlZyIpCiAgICAgICAgaWYgZXhpc3Rpbmc6CiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIHJlc3VsdCA9IHN1YnByb2Nlc3MucnVuKFtleGlzdGluZywgIi1mb3JtYXRzIl0sIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSwgdGltZW91dD01KQogICAgICAgICAgICAgICAgaWYgIndhdiIgaW4gcmVzdWx0LnN0ZG91dC5sb3dlcigpOgogICAgICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICAgICAgcGFzcwoKICAgICAgICAjIFRyeSBpbWFnZWlvLWZmbXBlZwogICAgICAgIHRyeToKICAgICAgICAgICAgaW1wb3J0IGltYWdlaW9fZmZtcGVnCiAgICAgICAgICAgIGZmbXBlZ19leGUgPSBpbWFnZWlvX2ZmbXBlZy5nZXRfZmZtcGVnX2V4ZSgpCiAgICAgICAgICAgIGZmbXBlZ19kaXIgPSBvcy5wYXRoLmRpcm5hbWUoZmZtcGVnX2V4ZSkKICAgICAgICAgICAgdGFyZ2V0ID0gb3MucGF0aC5qb2luKGZmbXBlZ19kaXIsICJmZm1wZWcuZXhlIikKICAgICAgICAgICAgaWYgbm90IG9zLnBhdGguZXhpc3RzKHRhcmdldCkgYW5kIG9zLnBhdGguaXNmaWxlKGZmbXBlZ19leGUpOgogICAgICAgICAgICAgICAgaW1wb3J0IHNodXRpbCBhcyBfc2h1dGlsCiAgICAgICAgICAgICAgICBfc2h1dGlsLmNvcHkyKGZmbXBlZ19leGUsIHRhcmdldCkKICAgICAgICAgICAgY3VycmVudF9wYXRoID0gb3MuZW52aXJvbi5nZXQoIlBBVEgiLCAiIikKICAgICAgICAgICAgY2xlYW5lZCA9IFtwIGZvciBwIGluIGN1cnJlbnRfcGF0aC5zcGxpdChvcy5wYXRoc2VwKQogICAgICAgICAgICAgICAgICAgICAgaWYgIlRyYWUiIG5vdCBpbiBwIGFuZCAidHJhZSIgbm90IGluIHAubG93ZXIoKV0KICAgICAgICAgICAgb3MuZW52aXJvblsiUEFUSCJdID0gZmZtcGVnX2RpciArIG9zLnBhdGhzZXAgKyBvcy5wYXRoc2VwLmpvaW4oY2xlYW5lZCkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICAgICAgcGFzcwoKICAgICAgICAjIFRyeSBvdXIgYnVuZGxlZCBmZm1wZWcKICAgICAgICB0cnk6CiAgICAgICAgICAgIGZyb20gcXVpbGwuZmZtcGVnX3NldHVwIGltcG9ydCBnZXRfZmZtcGVnX2V4ZQogICAgICAgICAgICBmZm1wZWdfZXhlID0gZ2V0X2ZmbXBlZ19leGUoKQogICAgICAgICAgICBpZiBmZm1wZWdfZXhlOgogICAgICAgICAgICAgICAgZmZtcGVnX2RpciA9IG9zLnBhdGguZGlybmFtZShmZm1wZWdfZXhlKQogICAgICAgICAgICAgICAgY3VycmVudF9wYXRoID0gb3MuZW52aXJvbi5nZXQoIlBBVEgiLCAiIikKICAgICAgICAgICAgICAgIGNsZWFuZWQgPSBbcCBmb3IgcCBpbiBjdXJyZW50X3BhdGguc3BsaXQob3MucGF0aHNlcCkKICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAiVHJhZSIgbm90IGluIHAgYW5kICJ0cmFlIiBub3QgaW4gcC5sb3dlcigpXQogICAgICAgICAgICAgICAgb3MuZW52aXJvblsiUEFUSCJdID0gZmZtcGVnX2RpciArIG9zLnBhdGhzZXAgKyBvcy5wYXRoc2VwLmpvaW4oY2xlYW5lZCkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICBwYXNzCgogICAgZGVmIHRyYW5zY3JpYmUoc2VsZiwgYXVkaW9fcGF0aDogUGF0aCkgLT4gc3RyOgogICAgICAgIGlmIG5vdCBzZWxmLmlzX2F2YWlsYWJsZSgpOgogICAgICAgICAgICBwcmludCgiICBXaGlzcGVyIOacquWuieijhe+8jOi3s+i/h+ivremfs+ivhuWIqyIpCiAgICAgICAgICAgIHJldHVybiAiIgogICAgICAgIHRyeToKICAgICAgICAgICAgc2VsZi5fZW5zdXJlX2ZmbXBlZ19pbl9wYXRoKCkKICAgICAgICAgICAgYXVkaW9fcGF0aCA9IFBhdGgoYXVkaW9fcGF0aCkgaWYgaXNpbnN0YW5jZShhdWRpb19wYXRoLCBzdHIpIGVsc2UgYXVkaW9fcGF0aAogICAgICAgICAgICBhdWRpb19zaXplID0gYXVkaW9fcGF0aC5zdGF0KCkuc3Rfc2l6ZSBpZiBhdWRpb19wYXRoLmV4aXN0cygpIGVsc2UgMAogICAgICAgICAgICBwcmludChmIiAgV2hpc3BlciDovazlvZU6IOaWh+S7tj17YXVkaW9fcGF0aC5uYW1lfSDlpKflsI89e2F1ZGlvX3NpemV95a2X6IqCIikKICAgICAgICAgICAgbW9kZWwgPSBzZWxmLl9nZXRfbW9kZWwoKQogICAgICAgICAgICByZXN1bHQgPSBtb2RlbC50cmFuc2NyaWJlKAogICAgICAgICAgICAgICAgc3RyKGF1ZGlvX3BhdGgpLAogICAgICAgICAgICAgICAgbGFuZ3VhZ2U9InpoIiwKICAgICAgICAgICAgICAgIGJlYW1fc2l6ZT0xLAogICAgICAgICAgICAgICAgYmVzdF9vZj0xLAogICAgICAgICAgICAgICAgZnAxNj1GYWxzZSwKICAgICAgICAgICAgICAgIHZlcmJvc2U9RmFsc2UKICAgICAgICAgICAgKQogICAgICAgICAgICB0ZXh0ID0gcmVzdWx0LmdldCgidGV4dCIsICIiKQogICAgICAgICAgICBwcmludChmIiAgV2hpc3BlciDovazlvZXlrozmiJA6IHtsZW4odGV4dCl9IOWtl+espiIpCiAgICAgICAgICAgIGlmIGxlbih0ZXh0KSA+IDA6CiAgICAgICAgICAgICAgICBwcmludChmIiAg6aKE6KeIOiB7dGV4dFs6MTAwXX0uLi4iKQogICAgICAgICAgICByZXR1cm4gdGV4dAogICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICAgICAgcHJpbnQoZiIgIFdoaXNwZXIg6K+G5Yir5aSx6LSlOiB7ZX0iKQogICAgICAgICAgICBpbXBvcnQgdHJhY2ViYWNrCiAgICAgICAgICAgIHRyYWNlYmFjay5wcmludF9leGMoKQogICAgICAgICAgICByZXR1cm4gIiIKCiAgICBkZWYgZ2V0X2luZm8oc2VsZikgLT4gZGljdDoKICAgICAgICByZXR1cm4gewogICAgICAgICAgICAibmFtZSI6ICJXaGlzcGVyIChMb2NhbCkiLAogICAgICAgICAgICAibW9kZWwiOiBmIndoaXNwZXIte3NlbGYubW9kZWxfc2l6ZX0iLAogICAgICAgICAgICAidHlwZSI6ICJsb2NhbCIsCiAgICAgICAgICAgICJjb3N0IjogImZyZWUiLAogICAgICAgICAgICAiYnVuZGxlZCI6IHNlbGYuZ2V0X2J1bmRsZWRfbW9kZWxfcGF0aCgpIGlzIG5vdCBOb25lLAogICAgICAgIH0KCgpjbGFzcyBGYXN0ZXJXaGlzcGVyUHJvdmlkZXIoQmFzZVNwZWVjaFByb3ZpZGVyKToKICAgICIiIkxvY2FsIGZhc3Rlci13aGlzcGVyIChDVHJhbnNsYXRlMikgcHJvdmlkZXIg4oCUIHYwLjMg5YWo5YaF572u6buY6K6k5ZCO56uv44CCCgogICAg5qih5Z6L77yad2hpc3Blci1zbWFsbCBpbnQ477yIQ1RyYW5zbGF0ZTIg5qC85byP55uu5b2V77yM6ZqP5Y+R5biD5YyF5YaF572u5LqOCiAgICB0b29scy9tb2RlbHMvZmFzdGVyLXdoaXNwZXItc21hbGwtaW50OC/vvInjgILpn7PpopHop6PnoIHkvb/nlKggUHlBVu+8iOWGhee9riBsaWJhdu+8ie+8jAogICAg5peg6ZyAIGZmbXBlZyDlrZDov5vnqIvvvIzlpKnnhLbmlK/mjIHkuK3mlofot6/lvoTjgIJtZWRpdW0vbGFyZ2Ug5qih5Z6L55So5oi35Y+v6Ieq6KGM5pS+5YWlCiAgICBBcHBEYXRhL2NhY2hlL21vZGVscy/jgIIKICAgICIiIgoKICAgIE1PREVMX05BTUUgPSAiZmFzdGVyLXdoaXNwZXItc21hbGwtaW50OCIKCiAgICBkZWYgX19pbml0X18oc2VsZiwgbW9kZWxfc2l6ZTogc3RyID0gIiIsIGNhY2hlX2Rpcjogc3RyID0gIiIpOgogICAgICAgIHNlbGYuX21vZGVsID0gTm9uZQogICAgICAgIHNlbGYuX2F2YWlsYWJsZSA9IE5vbmUKICAgICAgICBzZWxmLmNhY2hlX2RpciA9IGNhY2hlX2RpcgogICAgICAgIHNlbGYubW9kZWxfc2l6ZSA9IHNlbGYuTU9ERUxfTkFNRSAgIyDkvpsgZ2V0X2luZm8gLyBicmlkZ2Ug5pel5b+X5L2/55SoCgogICAgQGNsYXNzbWV0aG9kCiAgICBkZWYgZ2V0X2J1bmRsZWRfbW9kZWxfcGF0aChjbHMpIC0+IE9wdGlvbmFsW1BhdGhdOgogICAgICAgICIiIuafpeaJvuWGhee9riBpbnQ4IOaooeWei+ebruW9le+8iOS7pSBtb2RlbC5iaW4g5a2Y5Zyo5Li65YeG77yJ44CCIiIiCiAgICAgICAgbmFtZSA9IGNscy5NT0RFTF9OQU1FCiAgICAgICAgY2FuZGlkYXRlczogbGlzdFtQYXRoXSA9IFtdCgogICAgICAgICMg5byA5Y+R5biD5bGA77ya6aG555uu5qC5IHRvb2xzL21vZGVscy9mYXN0ZXItd2hpc3Blci1zbWFsbC1pbnQ4CiAgICAgICAgcHJvamVjdF9yb290ID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudC5wYXJlbnQucGFyZW50LnBhcmVudAogICAgICAgIGNhbmRpZGF0ZXMuYXBwZW5kKHByb2plY3Rfcm9vdCAvICJ0b29scyIgLyAibW9kZWxzIiAvIG5hbWUpCgogICAgICAgICMgUHlJbnN0YWxsZXIgb25lZGlyIOW4g+WxgAogICAgICAgIGlmIGdldGF0dHIoc3lzLCAiZnJvemVuIiwgRmFsc2UpOgogICAgICAgICAgICBtZWlwYXNzID0gUGF0aChnZXRhdHRyKHN5cywgIl9NRUlQQVNTIiwgc3lzLmV4ZWN1dGFibGUpKS5yZXNvbHZlKCkKICAgICAgICAgICAgZXhlX2RpciA9IFBhdGgoc3lzLmV4ZWN1dGFibGUpLnJlc29sdmUoKS5wYXJlbnQKICAgICAgICAgICAgY2FuZGlkYXRlcyArPSBbCiAgICAgICAgICAgICAgICBleGVfZGlyIC8gIl9pbnRlcm5hbCIgLyAidG9vbHMiIC8gIm1vZGVscyIgLyBuYW1lLAogICAgICAgICAgICAgICAgZXhlX2RpciAvICJ0b29scyIgLyAibW9kZWxzIiAvIG5hbWUsCiAgICAgICAgICAgICAgICBtZWlwYXNzIC8gInRvb2xzIiAvICJtb2RlbHMiIC8gbmFtZSwKICAgICAgICAgICAgICAgIG1laXBhc3MucGFyZW50IC8gInRvb2xzIiAvICJtb2RlbHMiIC8gbmFtZSwKICAgICAgICAgICAgXQoKICAgICAgICBmb3IgY2FuZCBpbiBjYW5kaWRhdGVzOgogICAgICAgICAgICBpZiAoY2FuZCAvICJtb2RlbC5iaW4iKS5pc19maWxlKCk6CiAgICAgICAgICAgICAgICByZXR1cm4gY2FuZAogICAgICAgIHJldHVybiBOb25lCgogICAgZGVmIGlzX2F2YWlsYWJsZShzZWxmKSAtPiBib29sOgogICAgICAgIGlmIHNlbGYuX2F2YWlsYWJsZSBpcyBOb25lOgogICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICBpbXBvcnQgZmFzdGVyX3doaXNwZXIgICMgbm9xYTogRjQwMQogICAgICAgICAgICAgICAgc2VsZi5fYXZhaWxhYmxlID0gVHJ1ZQogICAgICAgICAgICBleGNlcHQgSW1wb3J0RXJyb3I6CiAgICAgICAgICAgICAgICBzZWxmLl9hdmFpbGFibGUgPSBGYWxzZQogICAgICAgIHJldHVybiBzZWxmLl9hdmFpbGFibGUKCiAgICBkZWYgX2dldF9tb2RlbChzZWxmKToKICAgICAgICBpZiBzZWxmLl9tb2RlbCBpcyBOb25lOgogICAgICAgICAgICBmcm9tIGZhc3Rlcl93aGlzcGVyIGltcG9ydCBXaGlzcGVyTW9kZWwKCiAgICAgICAgICAgIHBhdGggPSBzZWxmLmdldF9idW5kbGVkX21vZGVsX3BhdGgoKQogICAgICAgICAgICBpZiBwYXRoOgogICAgICAgICAgICAgICAgcHJpbnQoZiIgIFtmYXN0ZXItd2hpc3Blcl0g5L2/55So5YaF572u5qih5Z6LOiB7cGF0aH0iKQogICAgICAgICAgICAgICAgc2VsZi5fbW9kZWwgPSBXaGlzcGVyTW9kZWwoc3RyKHBhdGgpLCBkZXZpY2U9ImNwdSIsIGNvbXB1dGVfdHlwZT0iaW50OCIpCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICAjIOeUqOaIt+iHquihjOaUvue9rueahOaooeWei+ebruW9le+8iEFwcERhdGEvY2FjaGUvbW9kZWxzL2Zhc3Rlci13aGlzcGVyLXNtYWxsLWludDjvvIkKICAgICAgICAgICAgICAgIGZyb20gcXVpbGwucGF0aHMgaW1wb3J0IG1vZGVsc19jYWNoZV9kaXIKICAgICAgICAgICAgICAgIGxvY2FsID0gbW9kZWxzX2NhY2hlX2RpcigpIC8gc2VsZi5NT0RFTF9OQU1FCiAgICAgICAgICAgICAgICBpZiAobG9jYWwgLyAibW9kZWwuYmluIikuaXNfZmlsZSgpOgogICAgICAgICAgICAgICAgICAgIHByaW50KGYiICBbZmFzdGVyLXdoaXNwZXJdIOS9v+eUqOacrOWcsOaooeWeizoge2xvY2FsfSIpCiAgICAgICAgICAgICAgICAgICAgc2VsZi5fbW9kZWwgPSBXaGlzcGVyTW9kZWwoc3RyKGxvY2FsKSwgZGV2aWNlPSJjcHUiLCBjb21wdXRlX3R5cGU9ImludDgiKQogICAgICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgICAgICAjIOS7heW8gOWPkeiAheWcuuaZr++8muaMieWQjeensOS7jiBIdWdnaW5nRmFjZSDliqDovb3vvIjkvJrogZTnvZHkuIvovb3vvIkKICAgICAgICAgICAgICAgICAgICBwcmludCgiICBbZmFzdGVyLXdoaXNwZXJdIOWGhee9ruaooeWei+e8uuWkse+8jOWwneivleS7jiBIdWdnaW5nRmFjZSDliqDovb0gc21hbGzvvIjpnIDogZTnvZHvvIkiKQogICAgICAgICAgICAgICAgICAgIHNlbGYuX21vZGVsID0gV2hpc3Blck1vZGVsKCJzbWFsbCIsIGRldmljZT0iY3B1IiwgY29tcHV0ZV90eXBlPSJpbnQ4IikKICAgICAgICByZXR1cm4gc2VsZi5fbW9kZWwKCiAgICBkZWYgdHJhbnNjcmliZShzZWxmLCBhdWRpb19wYXRoOiBQYXRoKSAtPiBzdHI6CiAgICAgICAgaWYgbm90IHNlbGYuaXNfYXZhaWxhYmxlKCk6CiAgICAgICAgICAgIHByaW50KCIgIGZhc3Rlci13aGlzcGVyIOacquWuieijhe+8jOi3s+i/h+ivremfs+ivhuWIqyIpCiAgICAgICAgICAgIHJldHVybiAiIgogICAgICAgIHRyeToKICAgICAgICAgICAgYXVkaW9fcGF0aCA9IFBhdGgoYXVkaW9fcGF0aCkgaWYgaXNpbnN0YW5jZShhdWRpb19wYXRoLCBzdHIpIGVsc2UgYXVkaW9fcGF0aAogICAgICAgICAgICBhdWRpb19zaXplID0gYXVkaW9fcGF0aC5zdGF0KCkuc3Rfc2l6ZSBpZiBhdWRpb19wYXRoLmV4aXN0cygpIGVsc2UgMAogICAgICAgICAgICBwcmludChmIiAgZmFzdGVyLXdoaXNwZXIg6L2s5b2VOiDmlofku7Y9e2F1ZGlvX3BhdGgubmFtZX0g5aSn5bCPPXthdWRpb19zaXplfeWtl+iKgiIpCiAgICAgICAgICAgIG1vZGVsID0gc2VsZi5fZ2V0X21vZGVsKCkKICAgICAgICAgICAgc2VnbWVudHMsIGluZm8gPSBtb2RlbC50cmFuc2NyaWJlKAogICAgICAgICAgICAgICAgc3RyKGF1ZGlvX3BhdGgpLAogICAgICAgICAgICAgICAgbGFuZ3VhZ2U9InpoIiwKICAgICAgICAgICAgICAgIGJlYW1fc2l6ZT0xLAogICAgICAgICAgICAgICAgdmFkX2ZpbHRlcj1UcnVlLAogICAgICAgICAgICApCiAgICAgICAgICAgIHRleHQgPSAiIi5qb2luKHNlZy50ZXh0IGZvciBzZWcgaW4gc2VnbWVudHMpLnN0cmlwKCkKICAgICAgICAgICAgcHJpbnQoZiIgIGZhc3Rlci13aGlzcGVyIOi9rOW9leWujOaIkDoge2xlbih0ZXh0KX0g5a2X56ymIChsYW5nPXtpbmZvLmxhbmd1YWdlfSkiKQogICAgICAgICAgICBpZiBsZW4odGV4dCkgPiAwOgogICAgICAgICAgICAgICAgcHJpbnQoZiIgIOmihOiniDoge3RleHRbOjEwMF19Li4uIikKICAgICAgICAgICAgcmV0dXJuIHRleHQKICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgICAgIHByaW50KGYiICBmYXN0ZXItd2hpc3BlciDor4bliKvlpLHotKU6IHtlfSIpCiAgICAgICAgICAgIGltcG9ydCB0cmFjZWJhY2sKICAgICAgICAgICAgdHJhY2ViYWNrLnByaW50X2V4YygpCiAgICAgICAgICAgIHJldHVybiAiIgoKICAgIGRlZiBnZXRfaW5mbyhzZWxmKSAtPiBkaWN0OgogICAgICAgIHJldHVybiB7CiAgICAgICAgICAgICJuYW1lIjogImZhc3Rlci13aGlzcGVyIChMb2NhbCkiLAogICAgICAgICAgICAibW9kZWwiOiAid2hpc3Blci1zbWFsbCBpbnQ4IChDVHJhbnNsYXRlMikiLAogICAgICAgICAgICAidHlwZSI6ICJsb2NhbCIsCiAgICAgICAgICAgICJjb3N0IjogImZyZWUiLAogICAgICAgICAgICAiYnVuZGxlZCI6IHNlbGYuZ2V0X2J1bmRsZWRfbW9kZWxfcGF0aCgpIGlzIG5vdCBOb25lLAogICAgICAgIH0KCgpjbGFzcyBTcGVlY2hQcm92aWRlckZhY3Rvcnk6CiAgICAiIiJGYWN0b3J5IGZvciBjcmVhdGluZyBzcGVlY2ggcmVjb2duaXRpb24gcHJvdmlkZXJzIiIiCgogICAgQHN0YXRpY21ldGhvZAogICAgZGVmIGNyZWF0ZShwcm92aWRlcl90eXBlOiBzdHIsICoqa3dhcmdzKSAtPiBCYXNlU3BlZWNoUHJvdmlkZXI6CiAgICAgICAgcHR5cGUgPSBwcm92aWRlcl90eXBlLmxvd2VyKCkKICAgICAgICBpZiBwdHlwZSA9PSAic2lsaWNvbmZsb3ciOgogICAgICAgICAgICBhcGlfa2V5ID0ga3dhcmdzLmdldCgiYXBpX2tleSIpIG9yIG9zLmdldGVudigiU0lMSUNPTkZMT1dfQVBJX0tFWSIpCiAgICAgICAgICAgIGlmIG5vdCBhcGlfa2V5OgogICAgICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcigiU2lsaWNvbkZsb3cgQVBJIGtleSByZXF1aXJlZCIpCiAgICAgICAgICAgIHJldHVybiBTaWxpY29uRmxvd1Byb3ZpZGVyKGFwaV9rZXkpCiAgICAgICAgZWxpZiBwdHlwZSBpbiAoIndoaXNwZXIiLCAiZmFzdGVyLXdoaXNwZXIiKToKICAgICAgICAgICAgIyB2MC4zIOWFqOWGhee9ru+8muacrOWcsOivremfs+ivhuWIq+S8mOWFiCBmYXN0ZXItd2hpc3Blcu+8iOmaj+WMheWGhee9ru+8ie+8jAogICAgICAgICAgICAjIOS4jeWPr+eUqOaXtuWbnumAgOWOnyBvcGVuYWktd2hpc3Blcu+8iOaXp+mFjee9riBzcGVlY2hfcHJvdmlkZXI9IndoaXNwZXIiIOaXoOmcgOaUueWKqO+8ieOAggogICAgICAgICAgICBmdyA9IEZhc3RlcldoaXNwZXJQcm92aWRlcigpCiAgICAgICAgICAgIGlmIGZ3LmlzX2F2YWlsYWJsZSgpOgogICAgICAgICAgICAgICAgcmV0dXJuIGZ3CiAgICAgICAgICAgIHJldHVybiBXaGlzcGVyUHJvdmlkZXIoKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZiJVbmtub3duIHByb3ZpZGVyOiB7cHJvdmlkZXJfdHlwZX0iKQ==
+"""
+Speech Recognition Provider Abstraction
+Supports multiple backends: SiliconFlow API, faster-whisper (CTranslate2), Local Whisper
+
+v0.3 全内置：默认后端为 faster-whisper（small int8，随包内置，中文可用）；
+原 openai-whisper (tiny.pt) 保留为可选回退。
+"""
+
+import os
+import sys
+from abc import ABC, abstractmethod
+from pathlib import Path
+from typing import Optional
+
+import requests
+
+
+class BaseSpeechProvider(ABC):
+    """Abstract base class for speech recognition providers"""
+
+    @abstractmethod
+    def transcribe(self, audio_path: Path) -> str:
+        pass
+
+    @abstractmethod
+    def get_info(self) -> dict:
+        pass
+
+
+class SiliconFlowProvider(BaseSpeechProvider):
+    """SiliconFlow Speech Recognition Provider"""
+
+    API_URL = "https://api.siliconflow.cn/v1/audio/transcriptions"
+    MODEL = "FunAudioLLM/SenseVoiceSmall"
+
+    def __init__(self, api_key: str):
+        self.api_key = api_key
+
+    def transcribe(self, audio_path: Path) -> str:
+        with open(audio_path, "rb") as audio_file:
+            files = {
+                "file": (audio_path.name, audio_file, "audio/mpeg"),
+                "model": (None, self.MODEL),
+            }
+            headers = {"Authorization": f"Bearer {self.api_key}"}
+            response = requests.post(self.API_URL, files=files, headers=headers, timeout=300)
+            response.raise_for_status()
+            return response.json().get("text", "")
+
+    def get_info(self) -> dict:
+        return {"name": "SiliconFlow", "model": self.MODEL, "type": "cloud", "cost": "free quota"}
+
+
+class WhisperProvider(BaseSpeechProvider):
+    """Local Whisper Speech Recognition Provider - uses bundled tiny model for speed."""
+
+    BUNDLED_MODEL_SIZE = "tiny"
+
+    def __init__(self, model_size: str = "", cache_dir: str = ""):
+        self._model = None
+        self._available = None  # None = unknown, True = available, False = not installed
+        self.cache_dir = cache_dir
+        # Always use tiny model - fastest startup, good enough for Chinese
+        self.model_size = self.BUNDLED_MODEL_SIZE
+
+    def is_available(self) -> bool:
+        if self._available is None:
+            try:
+                import whisper  # noqa: F401
+                self._available = True
+            except ImportError:
+                self._available = False
+        return self._available
+
+    @classmethod
+    def get_bundled_model_path(cls) -> Optional[Path]:
+        """Find the bundled tiny model file."""
+        # Development layout: src/quill/models/tiny.pt
+        bundled = Path(__file__).resolve().parent.parent / "models" / f"{cls.BUNDLED_MODEL_SIZE}.pt"
+        if bundled.exists():
+            return bundled
+
+        # PyInstaller one-dir layouts: model is shipped under tools/models/
+        if getattr(sys, "frozen", False):
+            meipass = Path(getattr(sys, "_MEIPASS", sys.executable)).resolve()
+            candidates = [
+                meipass / "tools" / "models" / f"{cls.BUNDLED_MODEL_SIZE}.pt",
+                meipass / "quill" / "models" / f"{cls.BUNDLED_MODEL_SIZE}.pt",
+                meipass.parent / "tools" / "models" / f"{cls.BUNDLED_MODEL_SIZE}.pt",
+                meipass.parent / "_internal" / "tools" / "models" / f"{cls.BUNDLED_MODEL_SIZE}.pt",
+                Path(sys.executable).resolve().parent / "_internal" / "tools" / "models" / f"{cls.BUNDLED_MODEL_SIZE}.pt",
+            ]
+            for cand in candidates:
+                if cand.is_file():
+                    return cand
+        return None
+
+    def _get_model(self):
+        if self._model is None:
+            try:
+                import whisper
+            except ImportError:
+                self._available = False
+                raise ImportError("Whisper not installed. Run: pip install openai-whisper")
+
+            # Priority: bundled model > custom cache > system cache
+            bundled = self.get_bundled_model_path()
+            if bundled:
+                print(f"  [Whisper] 使用内置模型: {bundled}")
+                self._model = whisper.load_model(str(bundled))
+            else:
+                # Fallback: download/load from cache
+                # V3-3 便携化：默认缓存目录改为 AppData/cache/models
+                # （原 ~/.cache/whisper，旧模型文件由 paths.migrate_legacy_data 静默迁移）
+                if self.cache_dir:
+                    cache = Path(self.cache_dir)
+                else:
+                    from quill.paths import models_cache_dir
+                    cache = models_cache_dir()
+                model_file = cache / f"{self.model_size}.pt"
+                if model_file.exists():
+                    print(f"  [Whisper] 加载缓存模型: {model_file}")
+                else:
+                    print(f"  [Whisper] 首次下载模型到: {cache}")
+                self._model = whisper.load_model(self.model_size, download_root=str(cache))
+
+            self._available = True
+        return self._model
+
+    def _ensure_ffmpeg_in_path(self):
+        """Make sure ffmpeg is available in PATH for whisper's subprocess calls."""
+        import shutil
+        import subprocess
+
+        existing = shutil.which("ffmpeg")
+        if existing:
+            try:
+                result = subprocess.run([existing, "-formats"], capture_output=True, text=True, timeout=5)
+                if "wav" in result.stdout.lower():
+                    return
+            except Exception:
+                pass
+
+        # Try imageio-ffmpeg
+        try:
+            import imageio_ffmpeg
+            ffmpeg_exe = imageio_ffmpeg.get_ffmpeg_exe()
+            ffmpeg_dir = os.path.dirname(ffmpeg_exe)
+            target = os.path.join(ffmpeg_dir, "ffmpeg.exe")
+            if not os.path.exists(target) and os.path.isfile(ffmpeg_exe):
+                import shutil as _shutil
+                _shutil.copy2(ffmpeg_exe, target)
+            current_path = os.environ.get("PATH", "")
+            cleaned = [p for p in current_path.split(os.pathsep)
+                      if "Trae" not in p and "trae" not in p.lower()]
+            os.environ["PATH"] = ffmpeg_dir + os.pathsep + os.pathsep.join(cleaned)
+            return
+        except Exception:
+            pass
+
+        # Try our bundled ffmpeg
+        try:
+            from quill.ffmpeg_setup import get_ffmpeg_exe
+            ffmpeg_exe = get_ffmpeg_exe()
+            if ffmpeg_exe:
+                ffmpeg_dir = os.path.dirname(ffmpeg_exe)
+                current_path = os.environ.get("PATH", "")
+                cleaned = [p for p in current_path.split(os.pathsep)
+                          if "Trae" not in p and "trae" not in p.lower()]
+                os.environ["PATH"] = ffmpeg_dir + os.pathsep + os.pathsep.join(cleaned)
+        except Exception:
+            pass
+
+    def transcribe(self, audio_path: Path) -> str:
+        if not self.is_available():
+            print("  Whisper 未安装，跳过语音识别")
+            return ""
+        try:
+            self._ensure_ffmpeg_in_path()
+            audio_path = Path(audio_path) if isinstance(audio_path, str) else audio_path
+            audio_size = audio_path.stat().st_size if audio_path.exists() else 0
+            print(f"  Whisper 转录: 文件={audio_path.name} 大小={audio_size}字节")
+            model = self._get_model()
+            result = model.transcribe(
+                str(audio_path),
+                language="zh",
+                beam_size=1,
+                best_of=1,
+                fp16=False,
+                verbose=False
+            )
+            text = result.get("text", "")
+            print(f"  Whisper 转录完成: {len(text)} 字符")
+            if len(text) > 0:
+                print(f"  预览: {text[:100]}...")
+            return text
+        except Exception as e:
+            print(f"  Whisper 识别失败: {e}")
+            import traceback
+            traceback.print_exc()
+            return ""
+
+    def get_info(self) -> dict:
+        return {
+            "name": "Whisper (Local)",
+            "model": f"whisper-{self.model_size}",
+            "type": "local",
+            "cost": "free",
+            "bundled": self.get_bundled_model_path() is not None,
+        }
+
+
+class FasterWhisperProvider(BaseSpeechProvider):
+    """Local faster-whisper (CTranslate2) provider — v0.3 全内置默认后端。
+
+    模型：whisper-small int8（CTranslate2 格式目录，随发布包内置于
+    tools/models/faster-whisper-small-int8/）。音频解码使用 PyAV（内置 libav），
+    无需 ffmpeg 子进程，天然支持中文路径。medium/large 模型用户可自行放入
+    AppData/cache/models/。
+    """
+
+    MODEL_NAME = "faster-whisper-small-int8"
+
+    def __init__(self, model_size: str = "", cache_dir: str = ""):
+        self._model = None
+        self._available = None
+        self.cache_dir = cache_dir
+        self.model_size = self.MODEL_NAME  # 供 get_info / bridge 日志使用
+
+    @classmethod
+    def get_bundled_model_path(cls) -> Optional[Path]:
+        """查找内置 int8 模型目录（以 model.bin 存在为准）。"""
+        name = cls.MODEL_NAME
+        candidates: list[Path] = []
+
+        # 开发布局：项目根 tools/models/faster-whisper-small-int8
+        project_root = Path(__file__).resolve().parent.parent.parent.parent
+        candidates.append(project_root / "tools" / "models" / name)
+
+        # PyInstaller onedir 布局
+        if getattr(sys, "frozen", False):
+            meipass = Path(getattr(sys, "_MEIPASS", sys.executable)).resolve()
+            exe_dir = Path(sys.executable).resolve().parent
+            candidates += [
+                exe_dir / "_internal" / "tools" / "models" / name,
+                exe_dir / "tools" / "models" / name,
+                meipass / "tools" / "models" / name,
+                meipass.parent / "tools" / "models" / name,
+            ]
+
+        for cand in candidates:
+            if (cand / "model.bin").is_file():
+                return cand
+        return None
+
+    def is_available(self) -> bool:
+        if self._available is None:
+            try:
+                import faster_whisper  # noqa: F401
+                self._available = True
+            except ImportError:
+                self._available = False
+        return self._available
+
+    def _get_model(self):
+        if self._model is None:
+            from faster_whisper import WhisperModel
+
+            path = self.get_bundled_model_path()
+            if path:
+                print(f"  [faster-whisper] 使用内置模型: {path}")
+                self._model = WhisperModel(str(path), device="cpu", compute_type="int8")
+            else:
+                # 用户自行放置的模型目录（AppData/cache/models/faster-whisper-small-int8）
+                from quill.paths import models_cache_dir
+                local = models_cache_dir() / self.MODEL_NAME
+                if (local / "model.bin").is_file():
+                    print(f"  [faster-whisper] 使用本地模型: {local}")
+                    self._model = WhisperModel(str(local), device="cpu", compute_type="int8")
+                else:
+                    # 仅开发者场景：按名称从 HuggingFace 加载（会联网下载）
+                    print("  [faster-whisper] 内置模型缺失，尝试从 HuggingFace 加载 small（需联网）")
+                    self._model = WhisperModel("small", device="cpu", compute_type="int8")
+        return self._model
+
+    def transcribe(self, audio_path: Path) -> str:
+        if not self.is_available():
+            print("  faster-whisper 未安装，跳过语音识别")
+            return ""
+        try:
+            audio_path = Path(audio_path) if isinstance(audio_path, str) else audio_path
+            audio_size = audio_path.stat().st_size if audio_path.exists() else 0
+            print(f"  faster-whisper 转录: 文件={audio_path.name} 大小={audio_size}字节")
+            model = self._get_model()
+            segments, info = model.transcribe(
+                str(audio_path),
+                language="zh",
+                beam_size=1,
+                vad_filter=True,
+            )
+            text = "".join(seg.text for seg in segments).strip()
+            print(f"  faster-whisper 转录完成: {len(text)} 字符 (lang={info.language})")
+            if len(text) > 0:
+                print(f"  预览: {text[:100]}...")
+            return text
+        except Exception as e:
+            print(f"  faster-whisper 识别失败: {e}")
+            import traceback
+            traceback.print_exc()
+            return ""
+
+    def get_info(self) -> dict:
+        return {
+            "name": "faster-whisper (Local)",
+            "model": "whisper-small int8 (CTranslate2)",
+            "type": "local",
+            "cost": "free",
+            "bundled": self.get_bundled_model_path() is not None,
+        }
+
+
+class SpeechProviderFactory:
+    """Factory for creating speech recognition providers"""
+
+    @staticmethod
+    def create(provider_type: str, **kwargs) -> BaseSpeechProvider:
+        ptype = provider_type.lower()
+        if ptype == "siliconflow":
+            api_key = kwargs.get("api_key") or os.getenv("SILICONFLOW_API_KEY")
+            if not api_key:
+                raise ValueError("SiliconFlow API key required")
+            return SiliconFlowProvider(api_key)
+        elif ptype in ("whisper", "faster-whisper"):
+            # v0.3 全内置：本地语音识别优先 faster-whisper（随包内置），
+            # 不可用时回退原 openai-whisper（旧配置 speech_provider="whisper" 无需改动）。
+            fw = FasterWhisperProvider()
+            if fw.is_available():
+                return fw
+            return WhisperProvider()
+        else:
+            raise ValueError(f"Unknown provider: {provider_type}")

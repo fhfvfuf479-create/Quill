@@ -1,1 +1,98 @@
-QGVjaG8gb2ZmCnNldGxvY2FsCnNldCAiUFJPSkVDVF9ESVI9JX5kcDAiCnNldCAiUFlUSE9OX0VYRT1DOlxVc2Vyc1xMZW5vdm9cLndvcmtidWRkeVxiaW5hcmllc1xweXRob25cdmVyc2lvbnNcMy4xMy4xMlxweXRob24uZXhlIgpzZXQgIk5PREVfRVhFPUM6XFVzZXJzXExlbm92b1wud29ya2J1ZGR5XGJpbmFyaWVzXG5vZGVcdmVyc2lvbnNcMjIuMjIuMlxub2RlLmV4ZSIKc2V0ICJWSVRFX0pTPSVQUk9KRUNUX0RJUiVmcm9udGVuZFxub2RlX21vZHVsZXNcdml0ZVxiaW5cdml0ZS5qcyIKc2V0ICJPVVRQVVRfRElSPSVQUk9KRUNUX0RJUiV2MC4yLjAiCnNldCAiRElTVF9ESVI9JVBST0pFQ1RfRElSJWRpc3QiCnNldCAiQlVJTERfRElSPSVQUk9KRUNUX0RJUiVidWlsZCIKc2V0ICJQWUlfU1BFQz0lUFJPSkVDVF9ESVIlcXVpbGwuc3BlYyIKCmVjaG8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KZWNobyAgIFF1aWxsIHYwLjIuMCAtIFBhY2thZ2luZwplY2hvID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CmVjaG8uCgpSRU0gPT09PT0gU3RlcCAxOiBCdWlsZCBmcm9udGVuZCA9PT09PQplY2hvIFsxLzRdIEJ1aWxkaW5nIGZyb250ZW5kLi4uCmNkIC9kICIlUFJPSkVDVF9ESVIlZnJvbnRlbmQiCiIlTk9ERV9FWEUlIiAiJVZJVEVfSlMlIiBidWlsZAppZiBlcnJvcmxldmVsIDEgKAogICAgZWNoby4KICAgIGVjaG8gW0VSUk9SXSBGcm9udGVuZCBidWlsZCBmYWlsZWQhCiAgICBwYXVzZQogICAgZ290byBFTkQKKQpjZCAvZCAiJVBST0pFQ1RfRElSJSIKZWNobyAgIE9LLgoKUkVNID09PT09IFN0ZXAgMjogRW5zdXJlIFB5SW5zdGFsbGVyIGlzIGF2YWlsYWJsZSA9PT09PQplY2hvLgplY2hvIFsyLzRdIENoZWNraW5nIFB5SW5zdGFsbGVyLi4uCiIlUFlUSE9OX0VYRSUiIC1jICJpbXBvcnQgUHlJbnN0YWxsZXIiIDI+bnVsCmlmIGVycm9ybGV2ZWwgMSAoCiAgICBlY2hvICAgTm90IGluc3RhbGxlZCwgcnVubmluZyBwaXAgaW5zdGFsbC4uLgogICAgIiVQWVRIT05fRVhFJSIgLW0gcGlwIGluc3RhbGwgcHlpbnN0YWxsZXIKICAgIGlmIGVycm9ybGV2ZWwgMSAoCiAgICAgICAgZWNobyBbRVJST1JdIEZhaWxlZCB0byBpbnN0YWxsIFB5SW5zdGFsbGVyCiAgICAgICAgcGF1c2UKICAgICAgICBnb3RvIEVORAogICAgKQopCmVjaG8gICBPSy4KClJFTSA9PT09PSBTdGVwIDM6IFJ1biBQeUluc3RhbGxlciA9PT09PQplY2hvLgplY2hvIFszLzRdIFJ1bm5pbmcgUHlJbnN0YWxsZXIgKHRoaXMgbWF5IHRha2UgNS0xNSBtaW4pLi4uCmlmIGV4aXN0ICIlRElTVF9ESVIlIiBybWRpciAvcyAvcSAiJURJU1RfRElSJSIKaWYgZXhpc3QgIiVCVUlMRF9ESVIlIiBybWRpciAvcyAvcSAiJUJVSUxEX0RJUiUiCgoiJVBZVEhPTl9FWEUlIiAtbSBQeUluc3RhbGxlciAiJVBZSV9TUEVDJSIgLS1jbGVhbiAtLW5vY29uZmlybQppZiBlcnJvcmxldmVsIDEgKAogICAgZWNoby4KICAgIGVjaG8gW0VSUk9SXSBQeUluc3RhbGxlciBidWlsZCBmYWlsZWQhCiAgICBwYXVzZQogICAgZ290byBFTkQKKQoKaWYgbm90IGV4aXN0ICIlRElTVF9ESVIlXFF1aWxsXFF1aWxsLmV4ZSIgKAogICAgZWNobyBbRVJST1JdIFF1aWxsLmV4ZSBub3QgZm91bmQgYWZ0ZXIgUHlJbnN0YWxsZXIgYnVpbGQhCiAgICBwYXVzZQogICAgZ290byBFTkQKKQplY2hvICAgT0suCgpSRU0gPT09PT0gU3RlcCA0OiBDb3B5IGZpbGVzIHRvIHYwLjIuMCBvdXRwdXQgPT09PT0KZWNoby4KZWNobyBbNC80XSBDb3B5aW5nIHRvICIlT1VUUFVUX0RJUiUiIC4uLgppZiBleGlzdCAiJU9VVFBVVF9ESVIlIiBybWRpciAvcyAvcSAiJU9VVFBVVF9ESVIlIgpta2RpciAiJU9VVFBVVF9ESVIlIgoKeGNvcHkgIiVESVNUX0RJUiVcUXVpbGxcKi4qIiAiJU9VVFBVVF9ESVIlXCIgL3MgL2UgL2kgL2ggL3kKaWYgZXJyb3JsZXZlbCAxICgKICAgIGVjaG8uCiAgICBlY2hvIFtFUlJPUl0geGNvcHkgZmFpbGVkLCB0cnlpbmcgcm9ib2NvcHkuLi4KICAgIHJvYm9jb3B5ICIlRElTVF9ESVIlXFF1aWxsIiAiJU9VVFBVVF9ESVIlIiAvZSAvaXMgL2l0CiAgICBSRU0gcm9ib2NvcHkgcmV0dXJucyAwLTcgYXMgc3VjY2VzcyBjb2Rlcywgbm90IGp1c3QgMAogICAgaWYgZXJyb3JsZXZlbCA4ICgKICAgICAgICBlY2hvIFtFUlJPUl0gRmFpbGVkIHRvIGNvcHkgZmlsZXMhCiAgICAgICAgcGF1c2UKICAgICAgICBnb3RvIEVORAogICAgKQopCgplY2hvLgplY2hvID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CmVjaG8gICBQYWNrYWdpbmcgY29tcGxldGUhCmVjaG8gICBPdXRwdXQgZm9sZGVyOiAlT1VUUFVUX0RJUiUKZWNobyAgIExhdW5jaDogICAgICAgICVPVVRQVVRfRElSJVxRdWlsbC5leGUKZWNobyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQpwYXVzZQpnb3RvIDpFT0YKCjpFTkQKZWNoby4KZWNobyBCdWlsZCBzdG9wcGVkIGR1ZSB0byBlcnJvci4KcGF1c2UKZW5kbG9jYWwK
+@echo off
+setlocal
+set "PROJECT_DIR=%~dp0"
+set "PYTHON_EXE=C:\Users\Lenovo\.workbuddy\binaries\python\versions\3.13.12\python.exe"
+set "NODE_EXE=C:\Users\Lenovo\.workbuddy\binaries\node\versions\22.22.2\node.exe"
+set "VITE_JS=%PROJECT_DIR%frontend\node_modules\vite\bin\vite.js"
+set "OUTPUT_DIR=%PROJECT_DIR%v0.2.0"
+set "DIST_DIR=%PROJECT_DIR%dist"
+set "BUILD_DIR=%PROJECT_DIR%build"
+set "PYI_SPEC=%PROJECT_DIR%quill.spec"
+
+echo ============================================
+echo   Quill v0.2.0 - Packaging
+echo ============================================
+echo.
+
+REM ===== Step 1: Build frontend =====
+echo [1/4] Building frontend...
+cd /d "%PROJECT_DIR%frontend"
+"%NODE_EXE%" "%VITE_JS%" build
+if errorlevel 1 (
+    echo.
+    echo [ERROR] Frontend build failed!
+    pause
+    goto END
+)
+cd /d "%PROJECT_DIR%"
+echo   OK.
+
+REM ===== Step 2: Ensure PyInstaller is available =====
+echo.
+echo [2/4] Checking PyInstaller...
+"%PYTHON_EXE%" -c "import PyInstaller" 2>nul
+if errorlevel 1 (
+    echo   Not installed, running pip install...
+    "%PYTHON_EXE%" -m pip install pyinstaller
+    if errorlevel 1 (
+        echo [ERROR] Failed to install PyInstaller
+        pause
+        goto END
+    )
+)
+echo   OK.
+
+REM ===== Step 3: Run PyInstaller =====
+echo.
+echo [3/4] Running PyInstaller (this may take 5-15 min)...
+if exist "%DIST_DIR%" rmdir /s /q "%DIST_DIR%"
+if exist "%BUILD_DIR%" rmdir /s /q "%BUILD_DIR%"
+
+"%PYTHON_EXE%" -m PyInstaller "%PYI_SPEC%" --clean --noconfirm
+if errorlevel 1 (
+    echo.
+    echo [ERROR] PyInstaller build failed!
+    pause
+    goto END
+)
+
+if not exist "%DIST_DIR%\Quill\Quill.exe" (
+    echo [ERROR] Quill.exe not found after PyInstaller build!
+    pause
+    goto END
+)
+echo   OK.
+
+REM ===== Step 4: Copy files to v0.2.0 output =====
+echo.
+echo [4/4] Copying to "%OUTPUT_DIR%" ...
+if exist "%OUTPUT_DIR%" rmdir /s /q "%OUTPUT_DIR%"
+mkdir "%OUTPUT_DIR%"
+
+xcopy "%DIST_DIR%\Quill\*.*" "%OUTPUT_DIR%\" /s /e /i /h /y
+if errorlevel 1 (
+    echo.
+    echo [ERROR] xcopy failed, trying robocopy...
+    robocopy "%DIST_DIR%\Quill" "%OUTPUT_DIR%" /e /is /it
+    REM robocopy returns 0-7 as success codes, not just 0
+    if errorlevel 8 (
+        echo [ERROR] Failed to copy files!
+        pause
+        goto END
+    )
+)
+
+echo.
+echo ============================================
+echo   Packaging complete!
+echo   Output folder: %OUTPUT_DIR%
+echo   Launch:        %OUTPUT_DIR%\Quill.exe
+echo ============================================
+pause
+goto :EOF
+
+:END
+echo.
+echo Build stopped due to error.
+pause
+endlocal

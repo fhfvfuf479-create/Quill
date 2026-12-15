@@ -1,1 +1,87 @@
-IiIiCk9ic2lkaWFuIFN0b3JlCldyaXRlcyBub3RlcyBkaXJlY3RseSB0byBPYnNpZGlhbiBWYXVsdAoiIiIKCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aApmcm9tIHR5cGluZyBpbXBvcnQgT3B0aW9uYWwKCmZyb20gcXVpbGwubW9kZWxzIGltcG9ydCBFeHRyYWN0ZWROb3RlCmZyb20gcXVpbGwudGVtcGxhdGVzLnJlbmRlcmVyIGltcG9ydCBOb3RlUmVuZGVyZXIsIGdlbmVyYXRlX2ZpbGVuYW1lCgoKY2xhc3MgT2JzaWRpYW5TdG9yZToKICAgICIiIgogICAgV3JpdGVzIG5vdGVzIHRvIE9ic2lkaWFuIFZhdWx0IGFzIE1hcmtkb3duIGZpbGVzCiAgICBObyBwbHVnaW5zIHJlcXVpcmVkIC0gZGlyZWN0bHkgd3JpdGVzIHRvIHRoZSB2YXVsdCBkaXJlY3RvcnkKICAgICIiIgoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCB2YXVsdF9wYXRoOiBzdHIgfCBQYXRoKToKICAgICAgICAiIiIKICAgICAgICBJbml0aWFsaXplIE9ic2lkaWFuIHN0b3JlCgogICAgICAgIEFyZ3M6CiAgICAgICAgICAgIHZhdWx0X3BhdGg6IFBhdGggdG8gT2JzaWRpYW4gdmF1bHQgcm9vdAogICAgICAgICIiIgogICAgICAgIHNlbGYudmF1bHRfcGF0aCA9IFBhdGgodmF1bHRfcGF0aCkKICAgICAgICBzZWxmLnJlbmRlcmVyID0gTm90ZVJlbmRlcmVyKCkKCiAgICBkZWYgd3JpdGVfbm90ZSgKICAgICAgICBzZWxmLAogICAgICAgIG5vdGU6IEV4dHJhY3RlZE5vdGUsCiAgICAgICAgc3ViZm9sZGVyOiBPcHRpb25hbFtzdHJdID0gTm9uZSwKICAgICAgICBmaWxlbmFtZTogT3B0aW9uYWxbc3RyXSA9IE5vbmUKICAgICkgLT4gUGF0aDoKICAgICAgICAiIiIKICAgICAgICBXcml0ZSBhIG5vdGUgdG8gdGhlIHZhdWx0CgogICAgICAgIEFyZ3M6CiAgICAgICAgICAgIG5vdGU6IFRoZSBleHRyYWN0ZWQgbm90ZSB0byB3cml0ZQogICAgICAgICAgICBzdWJmb2xkZXI6IE9wdGlvbmFsIHN1YmZvbGRlciB3aXRoaW4gdmF1bHQgKGUuZy4sICJJbmJveCIpCiAgICAgICAgICAgIGZpbGVuYW1lOiBPcHRpb25hbCBjdXN0b20gZmlsZW5hbWUgKHdpdGhvdXQgLm1kIGV4dGVuc2lvbikKCiAgICAgICAgUmV0dXJuczoKICAgICAgICAgICAgUGF0aCB0byB0aGUgY3JlYXRlZCBmaWxlCiAgICAgICAgIiIiCiAgICAgICAgIyBEZXRlcm1pbmUgdGFyZ2V0IGRpcmVjdG9yeQogICAgICAgIHRhcmdldF9kaXIgPSBzZWxmLnZhdWx0X3BhdGgKICAgICAgICBpZiBzdWJmb2xkZXI6CiAgICAgICAgICAgIHRhcmdldF9kaXIgPSB0YXJnZXRfZGlyIC8gc3ViZm9sZGVyCgogICAgICAgICMgRW5zdXJlIGRpcmVjdG9yeSBleGlzdHMKICAgICAgICB0YXJnZXRfZGlyLm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKCiAgICAgICAgIyBHZW5lcmF0ZSBmaWxlbmFtZQogICAgICAgIGlmIG5vdCBmaWxlbmFtZToKICAgICAgICAgICAgZmlsZW5hbWUgPSBnZW5lcmF0ZV9maWxlbmFtZShub3RlKQoKICAgICAgICAjIEFkZCAubWQgZXh0ZW5zaW9uCiAgICAgICAgZmlsZW5hbWUgPSBmaWxlbmFtZSBpZiBmaWxlbmFtZS5lbmRzd2l0aCgiLm1kIikgZWxzZSBmIntmaWxlbmFtZX0ubWQiCiAgICAgICAgZmlsZV9wYXRoID0gdGFyZ2V0X2RpciAvIGZpbGVuYW1lCgogICAgICAgICMgUmVuZGVyIG1hcmtkb3duCiAgICAgICAgY29udGVudCA9IHNlbGYucmVuZGVyZXIucmVuZGVyKG5vdGUpCgogICAgICAgICMgV3JpdGUgZmlsZQogICAgICAgIGZpbGVfcGF0aC53cml0ZV90ZXh0KGNvbnRlbnQsIGVuY29kaW5nPSJ1dGYtOCIpCgogICAgICAgIHJldHVybiBmaWxlX3BhdGgKCiAgICBkZWYgY2hlY2tfdmF1bHRfZXhpc3RzKHNlbGYpIC0+IGJvb2w6CiAgICAgICAgIiIiQ2hlY2sgaWYgdGhlIHZhdWx0IGRpcmVjdG9yeSBleGlzdHMiIiIKICAgICAgICByZXR1cm4gc2VsZi52YXVsdF9wYXRoLmV4aXN0cygpIGFuZCBzZWxmLnZhdWx0X3BhdGguaXNfZGlyKCkKCiAgICBkZWYgY3JlYXRlX3N1YmZvbGRlcihzZWxmLCBuYW1lOiBzdHIpIC0+IFBhdGg6CiAgICAgICAgIiIiQ3JlYXRlIGEgc3ViZm9sZGVyIGluIHRoZSB2YXVsdCIiIgogICAgICAgIHBhdGggPSBzZWxmLnZhdWx0X3BhdGggLyBuYW1lCiAgICAgICAgcGF0aC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICAgICAgcmV0dXJuIHBhdGgKCiAgICBkZWYgbGlzdF9ub3RlcyhzZWxmLCBzdWJmb2xkZXI6IE9wdGlvbmFsW3N0cl0gPSBOb25lKSAtPiBsaXN0W1BhdGhdOgogICAgICAgICIiIkxpc3QgYWxsIG1hcmtkb3duIG5vdGVzIGluIHZhdWx0L3N1YmZvbGRlciIiIgogICAgICAgIHRhcmdldF9kaXIgPSBzZWxmLnZhdWx0X3BhdGggLyBzdWJmb2xkZXIgaWYgc3ViZm9sZGVyIGVsc2Ugc2VsZi52YXVsdF9wYXRoCgogICAgICAgIGlmIG5vdCB0YXJnZXRfZGlyLmV4aXN0cygpOgogICAgICAgICAgICByZXR1cm4gW10KCiAgICAgICAgcmV0dXJuIGxpc3QodGFyZ2V0X2Rpci5nbG9iKCIqLm1kIikp
+"""
+Obsidian Store
+Writes notes directly to Obsidian Vault
+"""
+
+from pathlib import Path
+from typing import Optional
+
+from quill.models import ExtractedNote
+from quill.templates.renderer import NoteRenderer, generate_filename
+
+
+class ObsidianStore:
+    """
+    Writes notes to Obsidian Vault as Markdown files
+    No plugins required - directly writes to the vault directory
+    """
+
+    def __init__(self, vault_path: str | Path):
+        """
+        Initialize Obsidian store
+
+        Args:
+            vault_path: Path to Obsidian vault root
+        """
+        self.vault_path = Path(vault_path)
+        self.renderer = NoteRenderer()
+
+    def write_note(
+        self,
+        note: ExtractedNote,
+        subfolder: Optional[str] = None,
+        filename: Optional[str] = None
+    ) -> Path:
+        """
+        Write a note to the vault
+
+        Args:
+            note: The extracted note to write
+            subfolder: Optional subfolder within vault (e.g., "Inbox")
+            filename: Optional custom filename (without .md extension)
+
+        Returns:
+            Path to the created file
+        """
+        # Determine target directory
+        target_dir = self.vault_path
+        if subfolder:
+            target_dir = target_dir / subfolder
+
+        # Ensure directory exists
+        target_dir.mkdir(parents=True, exist_ok=True)
+
+        # Generate filename
+        if not filename:
+            filename = generate_filename(note)
+
+        # Add .md extension
+        filename = filename if filename.endswith(".md") else f"{filename}.md"
+        file_path = target_dir / filename
+
+        # Render markdown
+        content = self.renderer.render(note)
+
+        # Write file
+        file_path.write_text(content, encoding="utf-8")
+
+        return file_path
+
+    def check_vault_exists(self) -> bool:
+        """Check if the vault directory exists"""
+        return self.vault_path.exists() and self.vault_path.is_dir()
+
+    def create_subfolder(self, name: str) -> Path:
+        """Create a subfolder in the vault"""
+        path = self.vault_path / name
+        path.mkdir(parents=True, exist_ok=True)
+        return path
+
+    def list_notes(self, subfolder: Optional[str] = None) -> list[Path]:
+        """List all markdown notes in vault/subfolder"""
+        target_dir = self.vault_path / subfolder if subfolder else self.vault_path
+
+        if not target_dir.exists():
+            return []
+
+        return list(target_dir.glob("*.md"))

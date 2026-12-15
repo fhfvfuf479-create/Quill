@@ -1,1 +1,293 @@
-IiIiCkF1dG8tZG93bmxvYWQgYSB3b3JraW5nIGZmbXBlZyBiaW5hcnkgdG8gdGhlIHByb2plY3QncyB0b29scy8gZGlyZWN0b3J5LgpUaGlzIHJ1bnMgb24gZmlyc3QgbGF1bmNoIGFuZCBlbnN1cmVzIGEgZnVsbCBmZm1wZWcgKHdpdGggYXVkaW8gc3VwcG9ydCkgaXMgYXZhaWxhYmxlLAp3aXRob3V0IHJlcXVpcmluZyB1c2VycyB0byBpbnN0YWxsIGFueXRoaW5nIG1hbnVhbGx5LgoKRm9yIGZyb3plbiAoUHlJbnN0YWxsZXIpIGJ1aWxkcywgZmZtcGVnIGlzIHN0b3JlZCBpbiBhIHVzZXItd3JpdGFibGUKcGVyc2lzdGVudCBkaXJlY3RvcnkgKCVBUFBEQVRBJVxcUXVpbGxcXHRvb2xzXFwpIHNvIHRoYXQgZG93bmxvYWRzIHN1cnZpdmUKYXBwIHJlc3RhcnRzIGFuZCBkb24ndCBnZXQgYmxvY2tlZCBieSB0aGUgcmVhZC1vbmx5IHN5cy5fTUVJUEFTUy4KIiIiCgppbXBvcnQgb3MKaW1wb3J0IHN5cwppbXBvcnQgc2h1dGlsCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCB1cmxsaWIucmVxdWVzdAppbXBvcnQgemlwZmlsZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCgpkZWYgX2lzX2Zyb3plbigpIC0+IGJvb2w6CiAgICByZXR1cm4gZ2V0YXR0cihzeXMsICJmcm96ZW4iLCBGYWxzZSkKCgpkZWYgX2dldF9idW5kbGVfZGlyKCkgLT4gUGF0aDoKICAgICIiIlJldHVybiB0aGUgcm9vdCBkaXJlY3RvcnkgdGhhdCBjb250YWlucyBidW5kbGVkIHJlc291cmNlcy4KCiAgICBJbiBhIFB5SW5zdGFsbGVyIG9uZS1kaXIgYnVpbGQsIHN5cy5fTUVJUEFTUyBwb2ludHMgdG8gdGhlIF9pbnRlcm5hbAogICAgZm9sZGVyIG5leHQgdG8gdGhlIGV4ZWN1dGFibGUuIFdlIGFsc28gdG9sZXJhdGUgdGhlIGV4ZWN1dGFibGUncyBwYXJlbnQKICAgIGRpcmVjdG9yeSBmb3Igcm9idXN0bmVzcy4KICAgICIiIgogICAgaWYgX2lzX2Zyb3plbigpOgogICAgICAgIG1laXBhc3MgPSBQYXRoKGdldGF0dHIoc3lzLCAiX01FSVBBU1MiLCBzeXMuZXhlY3V0YWJsZSkpLnJlc29sdmUoKQogICAgICAgICMgSW4gUHlJbnN0YWxsZXIgNiBvbmUtZGlyLCBfTUVJUEFTUyBpcyBhbHJlYWR5IF9pbnRlcm5hbC4KICAgICAgICAjIEFsc28gY29uc2lkZXIgdGhlIGZvbGRlciB0aGF0IGNvbnRhaW5zIHRoZSAuZXhlIGl0c2VsZi4KICAgICAgICBjYW5kaWRhdGVzID0gW21laXBhc3MsIG1laXBhc3MucGFyZW50LCBQYXRoKHN5cy5leGVjdXRhYmxlKS5yZXNvbHZlKCkucGFyZW50XQogICAgICAgIGZvciBjYW5kIGluIGNhbmRpZGF0ZXM6CiAgICAgICAgICAgIGlmIChjYW5kIC8gInRvb2xzIiAvICJmZm1wZWciIC8gImZmbXBlZy5leGUiKS5pc19maWxlKCk6CiAgICAgICAgICAgICAgICByZXR1cm4gY2FuZAogICAgICAgICAgICBpZiAoY2FuZCAvICJfaW50ZXJuYWwiIC8gInRvb2xzIiAvICJmZm1wZWciIC8gImZmbXBlZy5leGUiKS5pc19maWxlKCk6CiAgICAgICAgICAgICAgICByZXR1cm4gY2FuZCAvICJfaW50ZXJuYWwiCiAgICAgICAgIyBGYWxsIGJhY2sgdG8gTUVJUEFTUyBldmVuIGlmIG5vIGZmbXBlZyB3YXMgZm91bmQgdGhlcmUuCiAgICAgICAgcmV0dXJuIG1laXBhc3MKICAgIHJldHVybiBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50LnBhcmVudC5wYXJlbnQKCgpkZWYgX2dldF91c2VyX2RhdGFfZGlyKCkgLT4gUGF0aDoKICAgICIiIkdldCBwZXJzaXN0ZW50LCB1c2VyLXdyaXRhYmxlIGRhdGEgZGlyZWN0b3J5LgoKICAgIFYzLTMg5L6/5pC65YyW77ya57uf5LiA5pS25pWb5Yiw5L6/5pC6IGNhY2hlIOebruW9le+8iEFwcERhdGEvY2FjaGUvdG9vbHPvvInvvIwKICAgIOS4jeWGjeWGmSAlQVBQREFUQSVcXFF1aWxsIOaIlumhueebruaguSAucXVpbGxfZGF0YeOAggogICAgIiIiCiAgICB0cnk6CiAgICAgICAgZnJvbSBxdWlsbC5wYXRocyBpbXBvcnQgY2FjaGVfZGlyCiAgICAgICAgcmV0dXJuIGNhY2hlX2RpcigpIC8gInRvb2xzIgogICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICBpZiBfaXNfZnJvemVuKCk6CiAgICAgICAgICAgIGJhc2UgPSBQYXRoKG9zLmVudmlyb24uZ2V0KCJBUFBEQVRBIiwgUGF0aC5ob21lKCkgLyAiQXBwRGF0YSIgLyAiUm9hbWluZyIpKQogICAgICAgICAgICByZXR1cm4gYmFzZSAvICJRdWlsbCIKICAgICAgICByZXR1cm4gUGF0aChfX2ZpbGVfXykucGFyZW50LnBhcmVudC5wYXJlbnQgLyAiLnF1aWxsX2RhdGEiCgoKZGVmIGdldF9mZm1wZWdfZGlyKCkgLT4gUGF0aDoKICAgICIiIkdldCB0aGUgZGlyZWN0b3J5IHdoZXJlIGZmbXBlZyBzaG91bGQgYmUgc3RvcmVkLgoKICAgIFByaW9yaXR5OgogICAgMS4gYnVuZGxlZCB0b29scy9mZm1wZWcgKGluc2lkZSBQeUluc3RhbGxlciBidW5kbGUgb3IgcHJvamVjdCByb290KQogICAgMi4gJUFQUERBVEElL1F1aWxsL3Rvb2xzL2ZmbXBlZyAoZG93bmxvYWRlZCBjYWNoZSwgc291cmNlLW1vZGUgZGV2KQogICAgIiIiCiAgICBidW5kbGVfZGlyID0gX2dldF9idW5kbGVfZGlyKCkKICAgIGJ1bmRsZWQgPSBidW5kbGVfZGlyIC8gInRvb2xzIiAvICJmZm1wZWciCiAgICBpZiBidW5kbGVkLmV4aXN0cygpOgogICAgICAgIHJldHVybiBidW5kbGVkCiAgICAjIEZhbGxiYWNrOiBwZXJzaXN0ZW50IC8gZGV2IGRpcgogICAgcmV0dXJuIF9nZXRfdXNlcl9kYXRhX2RpcigpIC8gInRvb2xzIiAvICJmZm1wZWciCgoKZGVmIGdldF9mZm1wZWdfZXhlKCkgLT4gc3RyOgogICAgIiIiRmluZCBhIHdvcmtpbmcgZmZtcGVnIGV4ZWN1dGFibGUuCgogICAgUHJpb3JpdHk6CiAgICAxLiBCdW5kbGVkIHRvb2xzL2ZmbXBlZy9mZm1wZWcuZXhlIChmcm96ZW4gb3Igc291cmNlIGRldikKICAgIDIuIFBlcnNpc3RlbnQgdXNlci1kYXRhIGRpciAoZG93bmxvYWRlZCAvIGNhY2hlZCkKICAgIDMuIGltYWdlaW8tZmZtcGVnIChpZiBpbnN0YWxsZWQpCiAgICA0LiBTeXN0ZW0gUEFUSAogICAgIiIiCiAgICAjIDEuIENoZWNrIGJ1bmRsZWQgZmZtcGVnIGZpcnN0CiAgICBidW5kbGVfZGlyID0gX2dldF9idW5kbGVfZGlyKCkKICAgIGJ1bmRsZWQgPSBidW5kbGVfZGlyIC8gInRvb2xzIiAvICJmZm1wZWciIC8gImZmbXBlZy5leGUiCiAgICBpZiBidW5kbGVkLmV4aXN0cygpOgogICAgICAgIHJldHVybiBzdHIoYnVuZGxlZCkKCiAgICAjIDIuIENoZWNrIHBlcnNpc3RlbnQgdXNlci1kYXRhIGRpcgogICAgdXNlcl9mZm1wZWcgPSBnZXRfZmZtcGVnX2RpcigpIC8gImZmbXBlZy5leGUiCiAgICBpZiB1c2VyX2ZmbXBlZy5leGlzdHMoKToKICAgICAgICByZXR1cm4gc3RyKHVzZXJfZmZtcGVnKQoKICAgICMgMy4gQ2hlY2sgaW1hZ2Vpby1mZm1wZWcgKGJ1bmRsZWQgaW4gZnJvemVuIG1vZGUpCiAgICB0cnk6CiAgICAgICAgaW1wb3J0IGltYWdlaW9fZmZtcGVnCiAgICAgICAgY2FuZGlkYXRlID0gaW1hZ2Vpb19mZm1wZWcuZ2V0X2ZmbXBlZ19leGUoKQogICAgICAgIGlmIG9zLnBhdGguaXNmaWxlKGNhbmRpZGF0ZSk6CiAgICAgICAgICAgICMgRW5zdXJlICJmZm1wZWcuZXhlIiBleGlzdHMgaW4gc2FtZSBkaXJlY3RvcnkgKGZvciB3aGlzcGVyIGNvbXBhdCkKICAgICAgICAgICAgZmZtcGVnX2RpciA9IG9zLnBhdGguZGlybmFtZShjYW5kaWRhdGUpCiAgICAgICAgICAgIGZmbXBlZ19leGUgPSBvcy5wYXRoLmpvaW4oZmZtcGVnX2RpciwgImZmbXBlZy5leGUiKQogICAgICAgICAgICBpZiBub3Qgb3MucGF0aC5leGlzdHMoZmZtcGVnX2V4ZSk6CiAgICAgICAgICAgICAgICBpbXBvcnQgc2h1dGlsIGFzIF9zaHV0aWwKICAgICAgICAgICAgICAgIF9zaHV0aWwuY29weTIoY2FuZGlkYXRlLCBmZm1wZWdfZXhlKQogICAgICAgICAgICByZXR1cm4gY2FuZGlkYXRlCiAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgIHBhc3MKCiAgICAjIDQuIENoZWNrIHN5c3RlbSBQQVRICiAgICBzeXN0ZW1fZmZtcGVnID0gc2h1dGlsLndoaWNoKCJmZm1wZWciKQogICAgaWYgc3lzdGVtX2ZmbXBlZzoKICAgICAgICB0cnk6CiAgICAgICAgICAgIGt3YXJncyA9IHsKICAgICAgICAgICAgICAgICJjYXB0dXJlX291dHB1dCI6IFRydWUsCiAgICAgICAgICAgICAgICAidGV4dCI6IFRydWUsCiAgICAgICAgICAgICAgICAiZXJyb3JzIjogInJlcGxhY2UiLAogICAgICAgICAgICAgICAgInRpbWVvdXQiOiAxMCwKICAgICAgICAgICAgICAgICJjd2QiOiBvcy5wYXRoLmRpcm5hbWUoc3lzdGVtX2ZmbXBlZyksCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgc3lzLnBsYXRmb3JtID09ICJ3aW4zMiI6CiAgICAgICAgICAgICAgICBrd2FyZ3NbImNyZWF0aW9uZmxhZ3MiXSA9IHN1YnByb2Nlc3MuQ1JFQVRFX05PX1dJTkRPVwogICAgICAgICAgICByZXN1bHQgPSBzdWJwcm9jZXNzLnJ1bigKICAgICAgICAgICAgICAgIFtzeXN0ZW1fZmZtcGVnLCAiLWZvcm1hdHMiXSwgKiprd2FyZ3MKICAgICAgICAgICAgKQogICAgICAgICAgICBvdXRwdXQgPSAocmVzdWx0LnN0ZG91dCBvciAiIikgKyAocmVzdWx0LnN0ZGVyciBvciAiIikKICAgICAgICAgICAgaWYgIndhdiIgaW4gb3V0cHV0Lmxvd2VyKCk6CiAgICAgICAgICAgICAgICByZXR1cm4gc3lzdGVtX2ZmbXBlZwogICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgIHBhc3MKCiAgICByZXR1cm4gIiIKCgpkZWYgZG93bmxvYWRfZmZtcGVnKCkgLT4gc3RyOgogICAgIiIiRG93bmxvYWQgYSBzdGF0aWMgZmZtcGVnIGJ1aWxkIHRvIHRoZSBwZXJzaXN0ZW50IHRvb2xzL2ZmbXBlZy8gZGlyLiIiIgogICAgZmZtcGVnX2RpciA9IGdldF9mZm1wZWdfZGlyKCkKICAgIGZmbXBlZ19leGUgPSBmZm1wZWdfZGlyIC8gImZmbXBlZy5leGUiCgogICAgaWYgZmZtcGVnX2V4ZS5leGlzdHMoKToKICAgICAgICByZXR1cm4gc3RyKGZmbXBlZ19leGUpCgogICAgZmZtcGVnX2Rpci5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCgogICAgIyBVUkwgZm9yIHN0YXRpYyBmZm1wZWcgYnVpbGQgKGd5YW4uZGV2IGVzc2VudGlhbHMgYnVpbGQpCiAgICB1cmwgPSAiaHR0cHM6Ly93d3cuZ3lhbi5kZXYvZmZtcGVnL2J1aWxkcy9mZm1wZWctcmVsZWFzZS1lc3NlbnRpYWxzLnppcCIKICAgIHppcF9wYXRoID0gZmZtcGVnX2RpciAvICJmZm1wZWcuemlwIgoKICAgIHRyeToKICAgICAgICBwcmludCgiICBbU0VUVVBdIERvd25sb2FkaW5nIGZmbXBlZyAob25lLXRpbWUsIH4zME1CKS4uLiIpCiAgICAgICAgdXJsbGliLnJlcXVlc3QudXJscmV0cmlldmUodXJsLCBzdHIoemlwX3BhdGgpKQogICAgICAgIHByaW50KCIgIFtTRVRVUF0gRG93bmxvYWQgY29tcGxldGUuIEV4dHJhY3RpbmcuLi4iKQoKICAgICAgICB3aXRoIHppcGZpbGUuWmlwRmlsZShzdHIoemlwX3BhdGgpLCAiciIpIGFzIHpmOgogICAgICAgICAgICB6Zi5leHRyYWN0YWxsKHN0cihmZm1wZWdfZGlyKSkKCiAgICAgICAgIyBGaW5kIGZmbXBlZy5leGUgaW4gZXh0cmFjdGVkIGZpbGVzCiAgICAgICAgemlwX25hbWUgPSAiZmZtcGVnLXJlbGVhc2UtZXNzZW50aWFscyIKICAgICAgICBleHRyYWN0ZWRfZXhlID0gZmZtcGVnX2RpciAvIHppcF9uYW1lIC8gImJpbiIgLyAiZmZtcGVnLmV4ZSIKCiAgICAgICAgaWYgZXh0cmFjdGVkX2V4ZS5leGlzdHMoKToKICAgICAgICAgICAgc2h1dGlsLm1vdmUoc3RyKGV4dHJhY3RlZF9leGUpLCBzdHIoZmZtcGVnX2V4ZSkpCgogICAgICAgICAgICBleHRyYWN0ZWRfcHJvYmUgPSBmZm1wZWdfZGlyIC8gemlwX25hbWUgLyAiYmluIiAvICJmZnByb2JlLmV4ZSIKICAgICAgICAgICAgaWYgZXh0cmFjdGVkX3Byb2JlLmV4aXN0cygpOgogICAgICAgICAgICAgICAgc2h1dGlsLm1vdmUoc3RyKGV4dHJhY3RlZF9wcm9iZSksIHN0cihmZm1wZWdfZGlyIC8gImZmcHJvYmUuZXhlIikpCgogICAgICAgICAgICBzaHV0aWwucm10cmVlKHN0cihmZm1wZWdfZGlyIC8gemlwX25hbWUpLCBpZ25vcmVfZXJyb3JzPVRydWUpCiAgICAgICAgICAgIHppcF9wYXRoLnVubGluaygpCgogICAgICAgICAgICBwcmludCgiICBbU0VUVVBdIGZmbXBlZyBpbnN0YWxsZWQgc3VjY2Vzc2Z1bGx5ISIpCiAgICAgICAgICAgIHJldHVybiBzdHIoZmZtcGVnX2V4ZSkKICAgICAgICBlbHNlOgogICAgICAgICAgICBmb3Igcm9vdCwgZGlycywgZmlsZXMgaW4gb3Mud2FsayhzdHIoZmZtcGVnX2RpcikpOgogICAgICAgICAgICAgICAgZm9yIGYgaW4gZmlsZXM6CiAgICAgICAgICAgICAgICAgICAgaWYgZi5sb3dlcigpID09ICJmZm1wZWcuZXhlIjoKICAgICAgICAgICAgICAgICAgICAgICAgZm91bmQgPSBQYXRoKHJvb3QpIC8gZgogICAgICAgICAgICAgICAgICAgICAgICBzaHV0aWwubW92ZShzdHIoZm91bmQpLCBzdHIoZmZtcGVnX2V4ZSkpCiAgICAgICAgICAgICAgICAgICAgICAgIHppcF9wYXRoLnVubGluayhtaXNzaW5nX29rPVRydWUpCiAgICAgICAgICAgICAgICAgICAgICAgIHByaW50KCIgIFtTRVRVUF0gZmZtcGVnIGluc3RhbGxlZCBzdWNjZXNzZnVsbHkhIikKICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHN0cihmZm1wZWdfZXhlKQoKICAgICAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKCJmZm1wZWcuZXhlIG5vdCBmb3VuZCBpbiBkb3dubG9hZGVkIGFyY2hpdmUiKQoKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICBwcmludChmIiAgW1NFVFVQXSBGYWlsZWQgdG8gZG93bmxvYWQgZmZtcGVnOiB7ZX0iKQogICAgICAgIHRyeToKICAgICAgICAgICAgemlwX3BhdGgudW5saW5rKG1pc3Npbmdfb2s9VHJ1ZSkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICBwYXNzCgogICAgICAgICMgRmFsbGJhY2s6IHRyeSBpbWFnZWlvLWZmbXBlZyAoYWxyZWFkeSBidW5kbGVkIGluIGZyb3plbiBtb2RlKQogICAgICAgIHRyeToKICAgICAgICAgICAgaW1wb3J0IGltYWdlaW9fZmZtcGVnCiAgICAgICAgICAgIGNhbmRpZGF0ZSA9IGltYWdlaW9fZmZtcGVnLmdldF9mZm1wZWdfZXhlKCkKICAgICAgICAgICAgaWYgb3MucGF0aC5pc2ZpbGUoY2FuZGlkYXRlKToKICAgICAgICAgICAgICAgIHJldHVybiBjYW5kaWRhdGUKICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICBwYXNzCgogICAgICAgIHJldHVybiAiIgoKCmRlZiBlbnN1cmVfZmZtcGVnKCkgLT4gc3RyOgogICAgIiIiRW5zdXJlIGEgd29ya2luZyBmZm1wZWcgaXMgYXZhaWxhYmxlLiBEb3dubG9hZCBpZiBuZWVkZWQuIiIiCiAgICBleGUgPSBnZXRfZmZtcGVnX2V4ZSgpCiAgICBpZiBleGU6CiAgICAgICAgcmV0dXJuIGV4ZQogICAgcmV0dXJuIGRvd25sb2FkX2ZmbXBlZygpCgoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KIyB5dC1kbHAgc3RhbmRhbG9uZSBleGUgZG93bmxvYWQgKGZvciBmcm96ZW4gdXNlcnMgd2l0aG91dCBzeXN0ZW0gUHl0aG9uKQojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKWVRfRExQX0RPV05MT0FEX1VSTCA9ICgKICAgICJodHRwczovL2dpdGh1Yi5jb20veXQtZGxwL3l0LWRscC9yZWxlYXNlcy9sYXRlc3QvZG93bmxvYWQveXQtZGxwLmV4ZSIKKQoKCmRlZiBnZXRfeXRkbHBfZGlyKCkgLT4gUGF0aDoKICAgICIiIkdldCB0aGUgZGlyZWN0b3J5IHdoZXJlIHl0LWRscCBzaG91bGQgYmUgc3RvcmVkLgoKICAgIFByaW9yaXR5OgogICAgMS4gYnVuZGxlZCB0b29scy95dGRscCAoaW5zaWRlIFB5SW5zdGFsbGVyIGJ1bmRsZSBvciBwcm9qZWN0IHJvb3QpCiAgICAyLiAlQVBQREFUQSUvUXVpbGwvdG9vbHMveXRkbHAgKGRvd25sb2FkZWQgY2FjaGUpCiAgICAiIiIKICAgIGJ1bmRsZV9kaXIgPSBfZ2V0X2J1bmRsZV9kaXIoKQogICAgYnVuZGxlZCA9IGJ1bmRsZV9kaXIgLyAidG9vbHMiIC8gInl0ZGxwIgogICAgaWYgYnVuZGxlZC5leGlzdHMoKToKICAgICAgICByZXR1cm4gYnVuZGxlZAogICAgcmV0dXJuIF9nZXRfdXNlcl9kYXRhX2RpcigpIC8gInRvb2xzIiAvICJ5dGRscCIKCgpkZWYgZ2V0X3l0ZGxwX2V4ZSgpIC0+IHN0cjoKICAgICIiIkZpbmQgYSB3b3JraW5nIHl0LWRscCBleGVjdXRhYmxlLgoKICAgIFByaW9yaXR5OgogICAgMS4gQnVuZGxlZCB0b29scy95dGRscC95dC1kbHAuZXhlIChmcm96ZW4gb3Igc291cmNlIGRldikKICAgIDIuIFBlcnNpc3RlbnQgdXNlci1kYXRhIGRpciAoZG93bmxvYWRlZCAvIGNhY2hlZCkKICAgIDMuIFN5c3RlbSBQQVRICiAgICAiIiIKICAgICMgMS4gQ2hlY2sgYnVuZGxlZCB5dC1kbHAgZmlyc3QKICAgIGJ1bmRsZV9kaXIgPSBfZ2V0X2J1bmRsZV9kaXIoKQogICAgYnVuZGxlZCA9IGJ1bmRsZV9kaXIgLyAidG9vbHMiIC8gInl0ZGxwIiAvICJ5dC1kbHAuZXhlIgogICAgaWYgYnVuZGxlZC5leGlzdHMoKToKICAgICAgICByZXR1cm4gc3RyKGJ1bmRsZWQpCgogICAgIyAyLiBDaGVjayBwZXJzaXN0ZW50IHVzZXItZGF0YSBkaXIKICAgIHVzZXJfeXRkbHAgPSBnZXRfeXRkbHBfZGlyKCkgLyAieXQtZGxwLmV4ZSIKICAgIGlmIHVzZXJfeXRkbHAuZXhpc3RzKCk6CiAgICAgICAgcmV0dXJuIHN0cih1c2VyX3l0ZGxwKQoKICAgICMgMy4gQ2hlY2sgc3lzdGVtIFBBVEgKICAgIHN5c3RlbV95dGRscCA9IHNodXRpbC53aGljaCgieXQtZGxwIikKICAgIGlmIHN5c3RlbV95dGRscCBhbmQgb3MucGF0aC5pc2ZpbGUoc3lzdGVtX3l0ZGxwKToKICAgICAgICByZXR1cm4gc3lzdGVtX3l0ZGxwCgogICAgcmV0dXJuICIiCgoKZGVmIGRvd25sb2FkX3l0ZGxwKCkgLT4gc3RyOgogICAgIiIiRG93bmxvYWQgeXQtZGxwIHN0YW5kYWxvbmUgZXhlIHRvIHBlcnNpc3RlbnQgdG9vbHMveXRkbHAvIGRpci4iIiIKICAgIHl0ZGxwX2RpciA9IGdldF95dGRscF9kaXIoKQogICAgeXRkbHBfZXhlID0geXRkbHBfZGlyIC8gInl0LWRscC5leGUiCgogICAgaWYgeXRkbHBfZXhlLmV4aXN0cygpOgogICAgICAgIHJldHVybiBzdHIoeXRkbHBfZXhlKQoKICAgIHl0ZGxwX2Rpci5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCgogICAgdHJ5OgogICAgICAgIHByaW50KCIgIFtTRVRVUF0gRG93bmxvYWRpbmcgeXQtZGxwIChvbmUtdGltZSkuLi4iKQogICAgICAgIHVybGxpYi5yZXF1ZXN0LnVybHJldHJpZXZlKFlUX0RMUF9ET1dOTE9BRF9VUkwsIHN0cih5dGRscF9leGUpKQogICAgICAgIHByaW50KCIgIFtTRVRVUF0geXQtZGxwIGRvd25sb2FkZWQgc3VjY2Vzc2Z1bGx5ISIpCiAgICAgICAgcmV0dXJuIHN0cih5dGRscF9leGUpCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgcHJpbnQoZiIgIFtTRVRVUF0gRmFpbGVkIHRvIGRvd25sb2FkIHl0LWRscDoge2V9IikKICAgICAgICB0cnk6CiAgICAgICAgICAgIHl0ZGxwX2V4ZS51bmxpbmsobWlzc2luZ19vaz1UcnVlKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgIHBhc3MKICAgICAgICByZXR1cm4gIiIKCgpkZWYgZW5zdXJlX3l0ZGxwKCkgLT4gc3RyOgogICAgIiIiRW5zdXJlIGEgd29ya2luZyB5dC1kbHAgaXMgYXZhaWxhYmxlLiBEb3dubG9hZCBpZiBuZWVkZWQuIiIiCiAgICBleGUgPSBnZXRfeXRkbHBfZXhlKCkKICAgIGlmIGV4ZToKICAgICAgICByZXR1cm4gZXhlCiAgICByZXR1cm4gZG93bmxvYWRfeXRkbHAoKQo=
+"""
+Auto-download a working ffmpeg binary to the project's tools/ directory.
+This runs on first launch and ensures a full ffmpeg (with audio support) is available,
+without requiring users to install anything manually.
+
+For frozen (PyInstaller) builds, ffmpeg is stored in a user-writable
+persistent directory (%APPDATA%\\Quill\\tools\\) so that downloads survive
+app restarts and don't get blocked by the read-only sys._MEIPASS.
+"""
+
+import os
+import sys
+import shutil
+import subprocess
+import urllib.request
+import zipfile
+from pathlib import Path
+
+
+def _is_frozen() -> bool:
+    return getattr(sys, "frozen", False)
+
+
+def _get_bundle_dir() -> Path:
+    """Return the root directory that contains bundled resources.
+
+    In a PyInstaller one-dir build, sys._MEIPASS points to the _internal
+    folder next to the executable. We also tolerate the executable's parent
+    directory for robustness.
+    """
+    if _is_frozen():
+        meipass = Path(getattr(sys, "_MEIPASS", sys.executable)).resolve()
+        # In PyInstaller 6 one-dir, _MEIPASS is already _internal.
+        # Also consider the folder that contains the .exe itself.
+        candidates = [meipass, meipass.parent, Path(sys.executable).resolve().parent]
+        for cand in candidates:
+            if (cand / "tools" / "ffmpeg" / "ffmpeg.exe").is_file():
+                return cand
+            if (cand / "_internal" / "tools" / "ffmpeg" / "ffmpeg.exe").is_file():
+                return cand / "_internal"
+        # Fall back to MEIPASS even if no ffmpeg was found there.
+        return meipass
+    return Path(__file__).resolve().parent.parent.parent
+
+
+def _get_user_data_dir() -> Path:
+    """Get persistent, user-writable data directory.
+
+    V3-3 便携化：统一收敛到便携 cache 目录（AppData/cache/tools），
+    不再写 %APPDATA%\\Quill 或项目根 .quill_data。
+    """
+    try:
+        from quill.paths import cache_dir
+        return cache_dir() / "tools"
+    except Exception:
+        if _is_frozen():
+            base = Path(os.environ.get("APPDATA", Path.home() / "AppData" / "Roaming"))
+            return base / "Quill"
+        return Path(__file__).parent.parent.parent / ".quill_data"
+
+
+def get_ffmpeg_dir() -> Path:
+    """Get the directory where ffmpeg should be stored.
+
+    Priority:
+    1. bundled tools/ffmpeg (inside PyInstaller bundle or project root)
+    2. %APPDATA%/Quill/tools/ffmpeg (downloaded cache, source-mode dev)
+    """
+    bundle_dir = _get_bundle_dir()
+    bundled = bundle_dir / "tools" / "ffmpeg"
+    if bundled.exists():
+        return bundled
+    # Fallback: persistent / dev dir
+    return _get_user_data_dir() / "tools" / "ffmpeg"
+
+
+def get_ffmpeg_exe() -> str:
+    """Find a working ffmpeg executable.
+
+    Priority:
+    1. Bundled tools/ffmpeg/ffmpeg.exe (frozen or source dev)
+    2. Persistent user-data dir (downloaded / cached)
+    3. imageio-ffmpeg (if installed)
+    4. System PATH
+    """
+    # 1. Check bundled ffmpeg first
+    bundle_dir = _get_bundle_dir()
+    bundled = bundle_dir / "tools" / "ffmpeg" / "ffmpeg.exe"
+    if bundled.exists():
+        return str(bundled)
+
+    # 2. Check persistent user-data dir
+    user_ffmpeg = get_ffmpeg_dir() / "ffmpeg.exe"
+    if user_ffmpeg.exists():
+        return str(user_ffmpeg)
+
+    # 3. Check imageio-ffmpeg (bundled in frozen mode)
+    try:
+        import imageio_ffmpeg
+        candidate = imageio_ffmpeg.get_ffmpeg_exe()
+        if os.path.isfile(candidate):
+            # Ensure "ffmpeg.exe" exists in same directory (for whisper compat)
+            ffmpeg_dir = os.path.dirname(candidate)
+            ffmpeg_exe = os.path.join(ffmpeg_dir, "ffmpeg.exe")
+            if not os.path.exists(ffmpeg_exe):
+                import shutil as _shutil
+                _shutil.copy2(candidate, ffmpeg_exe)
+            return candidate
+    except Exception:
+        pass
+
+    # 4. Check system PATH
+    system_ffmpeg = shutil.which("ffmpeg")
+    if system_ffmpeg:
+        try:
+            kwargs = {
+                "capture_output": True,
+                "text": True,
+                "errors": "replace",
+                "timeout": 10,
+                "cwd": os.path.dirname(system_ffmpeg),
+            }
+            if sys.platform == "win32":
+                kwargs["creationflags"] = subprocess.CREATE_NO_WINDOW
+            result = subprocess.run(
+                [system_ffmpeg, "-formats"], **kwargs
+            )
+            output = (result.stdout or "") + (result.stderr or "")
+            if "wav" in output.lower():
+                return system_ffmpeg
+        except Exception:
+            pass
+
+    return ""
+
+
+def download_ffmpeg() -> str:
+    """Download a static ffmpeg build to the persistent tools/ffmpeg/ dir."""
+    ffmpeg_dir = get_ffmpeg_dir()
+    ffmpeg_exe = ffmpeg_dir / "ffmpeg.exe"
+
+    if ffmpeg_exe.exists():
+        return str(ffmpeg_exe)
+
+    ffmpeg_dir.mkdir(parents=True, exist_ok=True)
+
+    # URL for static ffmpeg build (gyan.dev essentials build)
+    url = "https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip"
+    zip_path = ffmpeg_dir / "ffmpeg.zip"
+
+    try:
+        print("  [SETUP] Downloading ffmpeg (one-time, ~30MB)...")
+        urllib.request.urlretrieve(url, str(zip_path))
+        print("  [SETUP] Download complete. Extracting...")
+
+        with zipfile.ZipFile(str(zip_path), "r") as zf:
+            zf.extractall(str(ffmpeg_dir))
+
+        # Find ffmpeg.exe in extracted files
+        zip_name = "ffmpeg-release-essentials"
+        extracted_exe = ffmpeg_dir / zip_name / "bin" / "ffmpeg.exe"
+
+        if extracted_exe.exists():
+            shutil.move(str(extracted_exe), str(ffmpeg_exe))
+
+            extracted_probe = ffmpeg_dir / zip_name / "bin" / "ffprobe.exe"
+            if extracted_probe.exists():
+                shutil.move(str(extracted_probe), str(ffmpeg_dir / "ffprobe.exe"))
+
+            shutil.rmtree(str(ffmpeg_dir / zip_name), ignore_errors=True)
+            zip_path.unlink()
+
+            print("  [SETUP] ffmpeg installed successfully!")
+            return str(ffmpeg_exe)
+        else:
+            for root, dirs, files in os.walk(str(ffmpeg_dir)):
+                for f in files:
+                    if f.lower() == "ffmpeg.exe":
+                        found = Path(root) / f
+                        shutil.move(str(found), str(ffmpeg_exe))
+                        zip_path.unlink(missing_ok=True)
+                        print("  [SETUP] ffmpeg installed successfully!")
+                        return str(ffmpeg_exe)
+
+            raise RuntimeError("ffmpeg.exe not found in downloaded archive")
+
+    except Exception as e:
+        print(f"  [SETUP] Failed to download ffmpeg: {e}")
+        try:
+            zip_path.unlink(missing_ok=True)
+        except Exception:
+            pass
+
+        # Fallback: try imageio-ffmpeg (already bundled in frozen mode)
+        try:
+            import imageio_ffmpeg
+            candidate = imageio_ffmpeg.get_ffmpeg_exe()
+            if os.path.isfile(candidate):
+                return candidate
+        except Exception:
+            pass
+
+        return ""
+
+
+def ensure_ffmpeg() -> str:
+    """Ensure a working ffmpeg is available. Download if needed."""
+    exe = get_ffmpeg_exe()
+    if exe:
+        return exe
+    return download_ffmpeg()
+
+
+# ---------------------------------------------------------------------------
+# yt-dlp standalone exe download (for frozen users without system Python)
+# ---------------------------------------------------------------------------
+
+YT_DLP_DOWNLOAD_URL = (
+    "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe"
+)
+
+
+def get_ytdlp_dir() -> Path:
+    """Get the directory where yt-dlp should be stored.
+
+    Priority:
+    1. bundled tools/ytdlp (inside PyInstaller bundle or project root)
+    2. %APPDATA%/Quill/tools/ytdlp (downloaded cache)
+    """
+    bundle_dir = _get_bundle_dir()
+    bundled = bundle_dir / "tools" / "ytdlp"
+    if bundled.exists():
+        return bundled
+    return _get_user_data_dir() / "tools" / "ytdlp"
+
+
+def get_ytdlp_exe() -> str:
+    """Find a working yt-dlp executable.
+
+    Priority:
+    1. Bundled tools/ytdlp/yt-dlp.exe (frozen or source dev)
+    2. Persistent user-data dir (downloaded / cached)
+    3. System PATH
+    """
+    # 1. Check bundled yt-dlp first
+    bundle_dir = _get_bundle_dir()
+    bundled = bundle_dir / "tools" / "ytdlp" / "yt-dlp.exe"
+    if bundled.exists():
+        return str(bundled)
+
+    # 2. Check persistent user-data dir
+    user_ytdlp = get_ytdlp_dir() / "yt-dlp.exe"
+    if user_ytdlp.exists():
+        return str(user_ytdlp)
+
+    # 3. Check system PATH
+    system_ytdlp = shutil.which("yt-dlp")
+    if system_ytdlp and os.path.isfile(system_ytdlp):
+        return system_ytdlp
+
+    return ""
+
+
+def download_ytdlp() -> str:
+    """Download yt-dlp standalone exe to persistent tools/ytdlp/ dir."""
+    ytdlp_dir = get_ytdlp_dir()
+    ytdlp_exe = ytdlp_dir / "yt-dlp.exe"
+
+    if ytdlp_exe.exists():
+        return str(ytdlp_exe)
+
+    ytdlp_dir.mkdir(parents=True, exist_ok=True)
+
+    try:
+        print("  [SETUP] Downloading yt-dlp (one-time)...")
+        urllib.request.urlretrieve(YT_DLP_DOWNLOAD_URL, str(ytdlp_exe))
+        print("  [SETUP] yt-dlp downloaded successfully!")
+        return str(ytdlp_exe)
+    except Exception as e:
+        print(f"  [SETUP] Failed to download yt-dlp: {e}")
+        try:
+            ytdlp_exe.unlink(missing_ok=True)
+        except Exception:
+            pass
+        return ""
+
+
+def ensure_ytdlp() -> str:
+    """Ensure a working yt-dlp is available. Download if needed."""
+    exe = get_ytdlp_exe()
+    if exe:
+        return exe
+    return download_ytdlp()

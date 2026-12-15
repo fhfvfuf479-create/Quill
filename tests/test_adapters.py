@@ -1,1 +1,255 @@
-IiIiClVuaXQgdGVzdHMgZm9yIHF1aWxsLmFkYXB0ZXJzCkNvdmVycyBhZGFwdGVyIHJvdXRpbmcgbG9naWMsIGNhbl9oYW5kbGUgZGV0ZWN0aW9uLCBhbmQgQXJ0aWNsZUFkYXB0ZXIgaGVscGVycy4KTmV0d29yay1kZXBlbmRlbnQgZXh0cmFjdF9jb250ZW50KCkgbWV0aG9kcyBhcmUgbm90IHRlc3RlZCBoZXJlLgoiIiIKCmZyb20gYnM0IGltcG9ydCBCZWF1dGlmdWxTb3VwCmltcG9ydCBweXRlc3QKCmZyb20gcXVpbGwuYWRhcHRlcnMuYXJ0aWNsZSBpbXBvcnQgQXJ0aWNsZUFkYXB0ZXIKZnJvbSBxdWlsbC5hZGFwdGVycy5iaWxpYmlsaSBpbXBvcnQgQmlsaWJpbGlBZGFwdGVyCmZyb20gcXVpbGwuYWRhcHRlcnMuZG91eWluIGltcG9ydCBEb3V5aW5BZGFwdGVyCmZyb20gcXVpbGwuYWRhcHRlcnMucmVnaXN0cnkgaW1wb3J0IEFkYXB0ZXJSZWdpc3RyeQpmcm9tIHF1aWxsLm1vZGVscyBpbXBvcnQgU291cmNlVHlwZQoKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiMgQWRhcHRlclJlZ2lzdHJ5IC0gVVJMIHJvdXRpbmcKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KCmNsYXNzIFRlc3RBZGFwdGVyUmVnaXN0cnlSb3V0aW5nOgogICAgQHB5dGVzdC5maXh0dXJlCiAgICBkZWYgcmVnaXN0cnkoc2VsZik6CiAgICAgICAgcmV0dXJuIEFkYXB0ZXJSZWdpc3RyeSgpCgogICAgQHB5dGVzdC5tYXJrLmFzeW5jaW8KICAgIGFzeW5jIGRlZiB0ZXN0X3JvdXRlc19kb3V5aW5fdXJsKHNlbGYsIHJlZ2lzdHJ5KToKICAgICAgICB1cmwgPSAiaHR0cHM6Ly93d3cuZG91eWluLmNvbS92aWRlby83MTIzNDU2Nzg5MDEyMzQ1Njc4IgogICAgICAgIGFkYXB0ZXIgPSBhd2FpdCByZWdpc3RyeS5nZXRfYWRhcHRlcih1cmwpCiAgICAgICAgYXNzZXJ0IGlzaW5zdGFuY2UoYWRhcHRlciwgRG91eWluQWRhcHRlcikKCiAgICBAcHl0ZXN0Lm1hcmsuYXN5bmNpbwogICAgYXN5bmMgZGVmIHRlc3Rfcm91dGVzX2RvdXlpbl9zaG9ydF9saW5rKHNlbGYsIHJlZ2lzdHJ5KToKICAgICAgICB1cmwgPSAiaHR0cHM6Ly92LmRvdXlpbi5jb20vYWJjMTIzLyIKICAgICAgICBhZGFwdGVyID0gYXdhaXQgcmVnaXN0cnkuZ2V0X2FkYXB0ZXIodXJsKQogICAgICAgIGFzc2VydCBpc2luc3RhbmNlKGFkYXB0ZXIsIERvdXlpbkFkYXB0ZXIpCgogICAgQHB5dGVzdC5tYXJrLmFzeW5jaW8KICAgIGFzeW5jIGRlZiB0ZXN0X3JvdXRlc19iaWxpYmlsaV91cmwoc2VsZiwgcmVnaXN0cnkpOgogICAgICAgIHVybCA9ICJodHRwczovL3d3dy5iaWxpYmlsaS5jb20vdmlkZW8vQlYxeHg0MTFjN21EIgogICAgICAgIGFkYXB0ZXIgPSBhd2FpdCByZWdpc3RyeS5nZXRfYWRhcHRlcih1cmwpCiAgICAgICAgYXNzZXJ0IGlzaW5zdGFuY2UoYWRhcHRlciwgQmlsaWJpbGlBZGFwdGVyKQoKICAgIEBweXRlc3QubWFyay5hc3luY2lvCiAgICBhc3luYyBkZWYgdGVzdF9yb3V0ZXNfYjIzX3Nob3J0X2xpbmsoc2VsZiwgcmVnaXN0cnkpOgogICAgICAgIHVybCA9ICJodHRwczovL2IyMy50di9hYmMiCiAgICAgICAgYWRhcHRlciA9IGF3YWl0IHJlZ2lzdHJ5LmdldF9hZGFwdGVyKHVybCkKICAgICAgICBhc3NlcnQgaXNpbnN0YW5jZShhZGFwdGVyLCBCaWxpYmlsaUFkYXB0ZXIpCgogICAgQHB5dGVzdC5tYXJrLmFzeW5jaW8KICAgIGFzeW5jIGRlZiB0ZXN0X3JvdXRlc19hcnRpY2xlX3RvX2FydGljbGVfYWRhcHRlcihzZWxmLCByZWdpc3RyeSk6CiAgICAgICAgdXJsID0gImh0dHBzOi8vZXhhbXBsZS5jb20vYmxvZy9wb3N0IgogICAgICAgIGFkYXB0ZXIgPSBhd2FpdCByZWdpc3RyeS5nZXRfYWRhcHRlcih1cmwpCiAgICAgICAgYXNzZXJ0IGlzaW5zdGFuY2UoYWRhcHRlciwgQXJ0aWNsZUFkYXB0ZXIpCgogICAgQHB5dGVzdC5tYXJrLmFzeW5jaW8KICAgIGFzeW5jIGRlZiB0ZXN0X3JvdXRlc193ZWNoYXRfYXJ0aWNsZShzZWxmLCByZWdpc3RyeSk6CiAgICAgICAgdXJsID0gImh0dHBzOi8vbXAud2VpeGluLnFxLmNvbS9zL2FiYzEyMyIKICAgICAgICBhZGFwdGVyID0gYXdhaXQgcmVnaXN0cnkuZ2V0X2FkYXB0ZXIodXJsKQogICAgICAgIGFzc2VydCBpc2luc3RhbmNlKGFkYXB0ZXIsIEFydGljbGVBZGFwdGVyKQoKICAgIEBweXRlc3QubWFyay5hc3luY2lvCiAgICBhc3luYyBkZWYgdGVzdF9yb3V0ZXNfdW5rbm93bl91cmxfdG9fYXJ0aWNsZShzZWxmLCByZWdpc3RyeSk6CiAgICAgICAgdXJsID0gImh0dHBzOi8vcmFuZG9tLXNpdGUuZXhhbXBsZS5vcmcvcGFnZSIKICAgICAgICBhZGFwdGVyID0gYXdhaXQgcmVnaXN0cnkuZ2V0X2FkYXB0ZXIodXJsKQogICAgICAgIGFzc2VydCBpc2luc3RhbmNlKGFkYXB0ZXIsIEFydGljbGVBZGFwdGVyKQoKICAgIGRlZiB0ZXN0X2dldF9hbGxfcGxhdGZvcm1zKHNlbGYsIHJlZ2lzdHJ5KToKICAgICAgICBwbGF0Zm9ybXMgPSByZWdpc3RyeS5nZXRfYWxsX3BsYXRmb3JtcygpCiAgICAgICAgYXNzZXJ0ICJkb3V5aW4iIGluIHBsYXRmb3JtcwogICAgICAgIGFzc2VydCAiYmlsaWJpbGkiIGluIHBsYXRmb3JtcwogICAgICAgIGFzc2VydCAiYXJ0aWNsZSIgaW4gcGxhdGZvcm1zCgoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KIyBEb3V5aW5BZGFwdGVyLmNhbl9oYW5kbGUKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KCmNsYXNzIFRlc3REb3V5aW5DYW5IYW5kbGU6CiAgICBAcHl0ZXN0Lm1hcmsuYXN5bmNpbwogICAgYXN5bmMgZGVmIHRlc3RfZG91eWluX2NvbShzZWxmKToKICAgICAgICBhZGFwdGVyID0gRG91eWluQWRhcHRlcigpCiAgICAgICAgYXNzZXJ0IGF3YWl0IGFkYXB0ZXIuY2FuX2hhbmRsZSgiaHR0cHM6Ly93d3cuZG91eWluLmNvbS92aWRlby8xMjMiKQoKICAgIEBweXRlc3QubWFyay5hc3luY2lvCiAgICBhc3luYyBkZWYgdGVzdF9pZXNkb3V5aW5fY29tKHNlbGYpOgogICAgICAgIGFkYXB0ZXIgPSBEb3V5aW5BZGFwdGVyKCkKICAgICAgICBhc3NlcnQgYXdhaXQgYWRhcHRlci5jYW5faGFuZGxlKCJodHRwczovL3d3dy5pZXNkb3V5aW4uY29tL3NoYXJlL3giKQoKICAgIEBweXRlc3QubWFyay5hc3luY2lvCiAgICBhc3luYyBkZWYgdGVzdF9zaG9ydF9saW5rKHNlbGYpOgogICAgICAgIGFkYXB0ZXIgPSBEb3V5aW5BZGFwdGVyKCkKICAgICAgICBhc3NlcnQgYXdhaXQgYWRhcHRlci5jYW5faGFuZGxlKCJodHRwczovL3YuZG91eWluLmNvbS9hYmMvIikKCiAgICBAcHl0ZXN0Lm1hcmsuYXN5bmNpbwogICAgYXN5bmMgZGVmIHRlc3RfcmVqZWN0c19vdGhlcl91cmxzKHNlbGYpOgogICAgICAgIGFkYXB0ZXIgPSBEb3V5aW5BZGFwdGVyKCkKICAgICAgICBhc3NlcnQgbm90IGF3YWl0IGFkYXB0ZXIuY2FuX2hhbmRsZSgiaHR0cHM6Ly9leGFtcGxlLmNvbSIpCiAgICAgICAgYXNzZXJ0IG5vdCBhd2FpdCBhZGFwdGVyLmNhbl9oYW5kbGUoImh0dHBzOi8vYmlsaWJpbGkuY29tL3ZpZGVvL3giKQoKICAgIGRlZiB0ZXN0X3N1cHBvcnRlZF9wbGF0Zm9ybXMoc2VsZik6CiAgICAgICAgcGxhdGZvcm1zID0gRG91eWluQWRhcHRlci5nZXRfc3VwcG9ydGVkX3BsYXRmb3JtcygpCiAgICAgICAgYXNzZXJ0ICJkb3V5aW4iIGluIHBsYXRmb3JtcwoKICAgIGRlZiB0ZXN0X3NvdXJjZV90eXBlX2lzX3ZpZGVvKHNlbGYpOgogICAgICAgIGFzc2VydCBEb3V5aW5BZGFwdGVyLmdldF9zb3VyY2VfdHlwZSgpID09IFNvdXJjZVR5cGUuVklERU8KCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIEJpbGliaWxpQWRhcHRlci5jYW5faGFuZGxlCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCgpjbGFzcyBUZXN0QmlsaWJpbGlDYW5IYW5kbGU6CiAgICBAcHl0ZXN0Lm1hcmsuYXN5bmNpbwogICAgYXN5bmMgZGVmIHRlc3RfYmlsaWJpbGlfY29tKHNlbGYpOgogICAgICAgIGFkYXB0ZXIgPSBCaWxpYmlsaUFkYXB0ZXIoKQogICAgICAgIGFzc2VydCBhd2FpdCBhZGFwdGVyLmNhbl9oYW5kbGUoImh0dHBzOi8vd3d3LmJpbGliaWxpLmNvbS92aWRlby9CVjF4eCIpCgogICAgQHB5dGVzdC5tYXJrLmFzeW5jaW8KICAgIGFzeW5jIGRlZiB0ZXN0X2IyM190dihzZWxmKToKICAgICAgICBhZGFwdGVyID0gQmlsaWJpbGlBZGFwdGVyKCkKICAgICAgICBhc3NlcnQgYXdhaXQgYWRhcHRlci5jYW5faGFuZGxlKCJodHRwczovL2IyMy50di9hYmMiKQoKICAgIEBweXRlc3QubWFyay5hc3luY2lvCiAgICBhc3luYyBkZWYgdGVzdF9yZWplY3RzX290aGVyX3VybHMoc2VsZik6CiAgICAgICAgYWRhcHRlciA9IEJpbGliaWxpQWRhcHRlcigpCiAgICAgICAgYXNzZXJ0IG5vdCBhd2FpdCBhZGFwdGVyLmNhbl9oYW5kbGUoImh0dHBzOi8vZXhhbXBsZS5jb20iKQogICAgICAgIGFzc2VydCBub3QgYXdhaXQgYWRhcHRlci5jYW5faGFuZGxlKCJodHRwczovL2RvdXlpbi5jb20vdmlkZW8veCIpCgogICAgZGVmIHRlc3Rfc3VwcG9ydGVkX3BsYXRmb3JtcyhzZWxmKToKICAgICAgICBwbGF0Zm9ybXMgPSBCaWxpYmlsaUFkYXB0ZXIuZ2V0X3N1cHBvcnRlZF9wbGF0Zm9ybXMoKQogICAgICAgIGFzc2VydCAiYmlsaWJpbGkiIGluIHBsYXRmb3JtcwoKICAgIGRlZiB0ZXN0X3NvdXJjZV90eXBlX2lzX3ZpZGVvKHNlbGYpOgogICAgICAgIGFzc2VydCBCaWxpYmlsaUFkYXB0ZXIuZ2V0X3NvdXJjZV90eXBlKCkgPT0gU291cmNlVHlwZS5WSURFTwoKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiMgQXJ0aWNsZUFkYXB0ZXIuY2FuX2hhbmRsZSBhbmQgaGVscGVycwojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKY2xhc3MgVGVzdEFydGljbGVBZGFwdGVyQ2FuSGFuZGxlOgogICAgQHB5dGVzdC5tYXJrLmFzeW5jaW8KICAgIGFzeW5jIGRlZiB0ZXN0X2hhbmRsZXNfcmVndWxhcl91cmwoc2VsZik6CiAgICAgICAgYWRhcHRlciA9IEFydGljbGVBZGFwdGVyKCkKICAgICAgICBhc3NlcnQgYXdhaXQgYWRhcHRlci5jYW5faGFuZGxlKCJodHRwczovL2V4YW1wbGUuY29tL2Jsb2ciKQoKICAgIEBweXRlc3QubWFyay5hc3luY2lvCiAgICBhc3luYyBkZWYgdGVzdF9yZWplY3RzX3ZpZGVvX3BsYXRmb3JtcyhzZWxmKToKICAgICAgICBhZGFwdGVyID0gQXJ0aWNsZUFkYXB0ZXIoKQogICAgICAgIGFzc2VydCBub3QgYXdhaXQgYWRhcHRlci5jYW5faGFuZGxlKCJodHRwczovL3d3dy5iaWxpYmlsaS5jb20vdmlkZW8veCIpCiAgICAgICAgYXNzZXJ0IG5vdCBhd2FpdCBhZGFwdGVyLmNhbl9oYW5kbGUoImh0dHBzOi8vd3d3LmRvdXlpbi5jb20vdmlkZW8veCIpCiAgICAgICAgYXNzZXJ0IG5vdCBhd2FpdCBhZGFwdGVyLmNhbl9oYW5kbGUoImh0dHBzOi8vd3d3LnlvdXR1YmUuY29tL3dhdGNoP3Y9eCIpCgogICAgZGVmIHRlc3Rfc3VwcG9ydGVkX3BsYXRmb3JtcyhzZWxmKToKICAgICAgICBwbGF0Zm9ybXMgPSBBcnRpY2xlQWRhcHRlci5nZXRfc3VwcG9ydGVkX3BsYXRmb3JtcygpCiAgICAgICAgYXNzZXJ0ICJhcnRpY2xlIiBpbiBwbGF0Zm9ybXMKICAgICAgICBhc3NlcnQgIndlaXhpbiIgaW4gcGxhdGZvcm1zCgogICAgZGVmIHRlc3Rfc291cmNlX3R5cGVfaXNfYXJ0aWNsZShzZWxmKToKICAgICAgICBhc3NlcnQgQXJ0aWNsZUFkYXB0ZXIuZ2V0X3NvdXJjZV90eXBlKCkgPT0gU291cmNlVHlwZS5BUlRJQ0xFCgoKY2xhc3MgVGVzdEFydGljbGVBZGFwdGVySGVscGVyczoKICAgIGRlZiB0ZXN0X2V4dHJhY3RfdGl0bGVfb2dfdGl0bGUoc2VsZik6CiAgICAgICAgaHRtbCA9ICc8aHRtbD48aGVhZD48bWV0YSBwcm9wZXJ0eT0ib2c6dGl0bGUiIGNvbnRlbnQ9Ik9HIFRpdGxlIj48L2hlYWQ+PGJvZHk+PHRpdGxlPkZhbGxiYWNrPC90aXRsZT48L2JvZHk+PC9odG1sPicKICAgICAgICBzb3VwID0gQmVhdXRpZnVsU291cChodG1sLCAiaHRtbC5wYXJzZXIiKQogICAgICAgIGFkYXB0ZXIgPSBBcnRpY2xlQWRhcHRlcigpCiAgICAgICAgYXNzZXJ0IGFkYXB0ZXIuX2V4dHJhY3RfdGl0bGUoc291cCkgPT0gIk9HIFRpdGxlIgoKICAgIGRlZiB0ZXN0X2V4dHJhY3RfdGl0bGVfaDEoc2VsZik6CiAgICAgICAgaHRtbCA9ICc8aHRtbD48Ym9keT48aDE+SDEgVGl0bGU8L2gxPjx0aXRsZT5UYWcgVGl0bGU8L3RpdGxlPjwvYm9keT48L2h0bWw+JwogICAgICAgIHNvdXAgPSBCZWF1dGlmdWxTb3VwKGh0bWwsICJodG1sLnBhcnNlciIpCiAgICAgICAgYWRhcHRlciA9IEFydGljbGVBZGFwdGVyKCkKICAgICAgICBhc3NlcnQgYWRhcHRlci5fZXh0cmFjdF90aXRsZShzb3VwKSA9PSAiSDEgVGl0bGUiCgogICAgZGVmIHRlc3RfZXh0cmFjdF90aXRsZV9mYWxsYmFja190b190aXRsZV90YWcoc2VsZik6CiAgICAgICAgaHRtbCA9ICc8aHRtbD48aGVhZD48dGl0bGU+VGFnIFRpdGxlPC90aXRsZT48L2hlYWQ+PGJvZHk+PC9ib2R5PjwvaHRtbD4nCiAgICAgICAgc291cCA9IEJlYXV0aWZ1bFNvdXAoaHRtbCwgImh0bWwucGFyc2VyIikKICAgICAgICBhZGFwdGVyID0gQXJ0aWNsZUFkYXB0ZXIoKQogICAgICAgIGFzc2VydCBhZGFwdGVyLl9leHRyYWN0X3RpdGxlKHNvdXApID09ICJUYWcgVGl0bGUiCgogICAgZGVmIHRlc3RfZXh0cmFjdF90aXRsZV91bmtub3duX3doZW5fbWlzc2luZyhzZWxmKToKICAgICAgICBodG1sID0gJzxodG1sPjxib2R5PjwvYm9keT48L2h0bWw+JwogICAgICAgIHNvdXAgPSBCZWF1dGlmdWxTb3VwKGh0bWwsICJodG1sLnBhcnNlciIpCiAgICAgICAgYWRhcHRlciA9IEFydGljbGVBZGFwdGVyKCkKICAgICAgICBhc3NlcnQgYWRhcHRlci5fZXh0cmFjdF90aXRsZShzb3VwKSA9PSAi5pyq55+l5qCH6aKYIgoKICAgIGRlZiB0ZXN0X2V4dHJhY3RfYXV0aG9yX21ldGEoc2VsZik6CiAgICAgICAgaHRtbCA9ICc8aHRtbD48aGVhZD48bWV0YSBuYW1lPSJhdXRob3IiIGNvbnRlbnQ9IkF1dGhvciBOYW1lIj48L2hlYWQ+PC9odG1sPicKICAgICAgICBzb3VwID0gQmVhdXRpZnVsU291cChodG1sLCAiaHRtbC5wYXJzZXIiKQogICAgICAgIGFkYXB0ZXIgPSBBcnRpY2xlQWRhcHRlcigpCiAgICAgICAgYXNzZXJ0IGFkYXB0ZXIuX2V4dHJhY3RfYXV0aG9yKHNvdXApID09ICJBdXRob3IgTmFtZSIKCiAgICBkZWYgdGVzdF9leHRyYWN0X2F1dGhvcl9yZWwoc2VsZik6CiAgICAgICAgaHRtbCA9ICc8aHRtbD48Ym9keT48YSByZWw9ImF1dGhvciI+UmVsIEF1dGhvcjwvYT48L2JvZHk+PC9odG1sPicKICAgICAgICBzb3VwID0gQmVhdXRpZnVsU291cChodG1sLCAiaHRtbC5wYXJzZXIiKQogICAgICAgIGFkYXB0ZXIgPSBBcnRpY2xlQWRhcHRlcigpCiAgICAgICAgYXNzZXJ0IGFkYXB0ZXIuX2V4dHJhY3RfYXV0aG9yKHNvdXApID09ICJSZWwgQXV0aG9yIgoKICAgIGRlZiB0ZXN0X2V4dHJhY3RfYXV0aG9yX25vbmUoc2VsZik6CiAgICAgICAgaHRtbCA9ICc8aHRtbD48Ym9keT48cD5ubyBhdXRob3I8L3A+PC9ib2R5PjwvaHRtbD4nCiAgICAgICAgc291cCA9IEJlYXV0aWZ1bFNvdXAoaHRtbCwgImh0bWwucGFyc2VyIikKICAgICAgICBhZGFwdGVyID0gQXJ0aWNsZUFkYXB0ZXIoKQogICAgICAgIGFzc2VydCBhZGFwdGVyLl9leHRyYWN0X2F1dGhvcihzb3VwKSBpcyBOb25lCgogICAgZGVmIHRlc3RfZXh0cmFjdF9jb250ZW50X3JlbW92ZXNfc2NyaXB0cyhzZWxmKToKICAgICAgICBodG1sID0gJycnPGh0bWw+PGJvZHk+CiAgICAgICAgICAgIDxzY3JpcHQ+YWxlcnQoJ3gnKTwvc2NyaXB0PgogICAgICAgICAgICA8cD5SZWFsIGNvbnRlbnQ8L3A+CiAgICAgICAgICAgIDxzdHlsZT4ueHt9PC9zdHlsZT4KICAgICAgICA8L2JvZHk+PC9odG1sPicnJwogICAgICAgIHNvdXAgPSBCZWF1dGlmdWxTb3VwKGh0bWwsICJodG1sLnBhcnNlciIpCiAgICAgICAgYWRhcHRlciA9IEFydGljbGVBZGFwdGVyKCkKICAgICAgICBjb250ZW50ID0gYWRhcHRlci5fZXh0cmFjdF9jb250ZW50KHNvdXApCiAgICAgICAgYXNzZXJ0ICJSZWFsIGNvbnRlbnQiIGluIGNvbnRlbnQKICAgICAgICBhc3NlcnQgImFsZXJ0IiBub3QgaW4gY29udGVudAogICAgICAgIGFzc2VydCAiLnh7fSIgbm90IGluIGNvbnRlbnQKCiAgICBkZWYgdGVzdF9leHRyYWN0X2NvbnRlbnRfdXNlc19hcnRpY2xlX3RhZyhzZWxmKToKICAgICAgICBodG1sID0gJycnPGh0bWw+PGJvZHk+CiAgICAgICAgICAgIDxwPm91dHNpZGUgY29udGVudDwvcD4KICAgICAgICAgICAgPGFydGljbGU+PHA+YXJ0aWNsZSBjb250ZW50PC9wPjwvYXJ0aWNsZT4KICAgICAgICA8L2JvZHk+PC9odG1sPicnJwogICAgICAgIHNvdXAgPSBCZWF1dGlmdWxTb3VwKGh0bWwsICJodG1sLnBhcnNlciIpCiAgICAgICAgYWRhcHRlciA9IEFydGljbGVBZGFwdGVyKCkKICAgICAgICBjb250ZW50ID0gYWRhcHRlci5fZXh0cmFjdF9jb250ZW50KHNvdXApCiAgICAgICAgYXNzZXJ0ICJhcnRpY2xlIGNvbnRlbnQiIGluIGNvbnRlbnQKCiAgICBkZWYgdGVzdF9leHRyYWN0X2NvbnRlbnRfcmV0dXJuc19wbGFjZWhvbGRlcl93aGVuX2VtcHR5KHNlbGYpOgogICAgICAgIGh0bWwgPSAnPGh0bWw+PGJvZHk+PC9ib2R5PjwvaHRtbD4nCiAgICAgICAgc291cCA9IEJlYXV0aWZ1bFNvdXAoaHRtbCwgImh0bWwucGFyc2VyIikKICAgICAgICBhZGFwdGVyID0gQXJ0aWNsZUFkYXB0ZXIoKQogICAgICAgIGNvbnRlbnQgPSBhZGFwdGVyLl9leHRyYWN0X2NvbnRlbnQoc291cCkKICAgICAgICBhc3NlcnQgY29udGVudCAgIyBTaG91bGQgbm90IGJlIGVtcHR5IHN0cmluZwoKICAgIGRlZiB0ZXN0X2RldGVjdF9wbGF0Zm9ybV93ZWl4aW4oc2VsZik6CiAgICAgICAgYWRhcHRlciA9IEFydGljbGVBZGFwdGVyKCkKICAgICAgICBhc3NlcnQgYWRhcHRlci5fZGV0ZWN0X3BsYXRmb3JtKCJodHRwczovL21wLndlaXhpbi5xcS5jb20vcy9hYmMiKSA9PSAid2VpeGluIgoKICAgIGRlZiB0ZXN0X2RldGVjdF9wbGF0Zm9ybV96aGlodShzZWxmKToKICAgICAgICBhZGFwdGVyID0gQXJ0aWNsZUFkYXB0ZXIoKQogICAgICAgIGFzc2VydCBhZGFwdGVyLl9kZXRlY3RfcGxhdGZvcm0oImh0dHBzOi8vemh1YW5sYW4uemhpaHUuY29tL3AvMTIzIikgPT0gInpoaWh1IgoKICAgIGRlZiB0ZXN0X2RldGVjdF9wbGF0Zm9ybV9tZWRpdW0oc2VsZik6CiAgICAgICAgYWRhcHRlciA9IEFydGljbGVBZGFwdGVyKCkKICAgICAgICBhc3NlcnQgYWRhcHRlci5fZGV0ZWN0X3BsYXRmb3JtKCJodHRwczovL21lZGl1bS5jb20vcG9zdCIpID09ICJtZWRpdW0iCgogICAgZGVmIHRlc3RfZGV0ZWN0X3BsYXRmb3JtX2p1ZWppbihzZWxmKToKICAgICAgICBhZGFwdGVyID0gQXJ0aWNsZUFkYXB0ZXIoKQogICAgICAgIGFzc2VydCBhZGFwdGVyLl9kZXRlY3RfcGxhdGZvcm0oImh0dHBzOi8vanVlamluLmNuL3Bvc3QvMTIzIikgPT0gImp1ZWppbiIKCiAgICBkZWYgdGVzdF9kZXRlY3RfcGxhdGZvcm1fZGVmYXVsdF93ZWIoc2VsZik6CiAgICAgICAgYWRhcHRlciA9IEFydGljbGVBZGFwdGVyKCkKICAgICAgICBhc3NlcnQgYWRhcHRlci5fZGV0ZWN0X3BsYXRmb3JtKCJodHRwczovL2V4YW1wbGUuY29tL2Jsb2ciKSA9PSAid2ViIgo=
+"""
+Unit tests for quill.adapters
+Covers adapter routing logic, can_handle detection, and ArticleAdapter helpers.
+Network-dependent extract_content() methods are not tested here.
+"""
+
+from bs4 import BeautifulSoup
+import pytest
+
+from quill.adapters.article import ArticleAdapter
+from quill.adapters.bilibili import BilibiliAdapter
+from quill.adapters.douyin import DouyinAdapter
+from quill.adapters.registry import AdapterRegistry
+from quill.models import SourceType
+
+
+# ---------------------------------------------------------------------------
+# AdapterRegistry - URL routing
+# ---------------------------------------------------------------------------
+
+class TestAdapterRegistryRouting:
+    @pytest.fixture
+    def registry(self):
+        return AdapterRegistry()
+
+    @pytest.mark.asyncio
+    async def test_routes_douyin_url(self, registry):
+        url = "https://www.douyin.com/video/7123456789012345678"
+        adapter = await registry.get_adapter(url)
+        assert isinstance(adapter, DouyinAdapter)
+
+    @pytest.mark.asyncio
+    async def test_routes_douyin_short_link(self, registry):
+        url = "https://v.douyin.com/abc123/"
+        adapter = await registry.get_adapter(url)
+        assert isinstance(adapter, DouyinAdapter)
+
+    @pytest.mark.asyncio
+    async def test_routes_bilibili_url(self, registry):
+        url = "https://www.bilibili.com/video/BV1xx411c7mD"
+        adapter = await registry.get_adapter(url)
+        assert isinstance(adapter, BilibiliAdapter)
+
+    @pytest.mark.asyncio
+    async def test_routes_b23_short_link(self, registry):
+        url = "https://b23.tv/abc"
+        adapter = await registry.get_adapter(url)
+        assert isinstance(adapter, BilibiliAdapter)
+
+    @pytest.mark.asyncio
+    async def test_routes_article_to_article_adapter(self, registry):
+        url = "https://example.com/blog/post"
+        adapter = await registry.get_adapter(url)
+        assert isinstance(adapter, ArticleAdapter)
+
+    @pytest.mark.asyncio
+    async def test_routes_wechat_article(self, registry):
+        url = "https://mp.weixin.qq.com/s/abc123"
+        adapter = await registry.get_adapter(url)
+        assert isinstance(adapter, ArticleAdapter)
+
+    @pytest.mark.asyncio
+    async def test_routes_unknown_url_to_article(self, registry):
+        url = "https://random-site.example.org/page"
+        adapter = await registry.get_adapter(url)
+        assert isinstance(adapter, ArticleAdapter)
+
+    def test_get_all_platforms(self, registry):
+        platforms = registry.get_all_platforms()
+        assert "douyin" in platforms
+        assert "bilibili" in platforms
+        assert "article" in platforms
+
+
+# ---------------------------------------------------------------------------
+# DouyinAdapter.can_handle
+# ---------------------------------------------------------------------------
+
+class TestDouyinCanHandle:
+    @pytest.mark.asyncio
+    async def test_douyin_com(self):
+        adapter = DouyinAdapter()
+        assert await adapter.can_handle("https://www.douyin.com/video/123")
+
+    @pytest.mark.asyncio
+    async def test_iesdouyin_com(self):
+        adapter = DouyinAdapter()
+        assert await adapter.can_handle("https://www.iesdouyin.com/share/x")
+
+    @pytest.mark.asyncio
+    async def test_short_link(self):
+        adapter = DouyinAdapter()
+        assert await adapter.can_handle("https://v.douyin.com/abc/")
+
+    @pytest.mark.asyncio
+    async def test_rejects_other_urls(self):
+        adapter = DouyinAdapter()
+        assert not await adapter.can_handle("https://example.com")
+        assert not await adapter.can_handle("https://bilibili.com/video/x")
+
+    def test_supported_platforms(self):
+        platforms = DouyinAdapter.get_supported_platforms()
+        assert "douyin" in platforms
+
+    def test_source_type_is_video(self):
+        assert DouyinAdapter.get_source_type() == SourceType.VIDEO
+
+
+# ---------------------------------------------------------------------------
+# BilibiliAdapter.can_handle
+# ---------------------------------------------------------------------------
+
+class TestBilibiliCanHandle:
+    @pytest.mark.asyncio
+    async def test_bilibili_com(self):
+        adapter = BilibiliAdapter()
+        assert await adapter.can_handle("https://www.bilibili.com/video/BV1xx")
+
+    @pytest.mark.asyncio
+    async def test_b23_tv(self):
+        adapter = BilibiliAdapter()
+        assert await adapter.can_handle("https://b23.tv/abc")
+
+    @pytest.mark.asyncio
+    async def test_rejects_other_urls(self):
+        adapter = BilibiliAdapter()
+        assert not await adapter.can_handle("https://example.com")
+        assert not await adapter.can_handle("https://douyin.com/video/x")
+
+    def test_supported_platforms(self):
+        platforms = BilibiliAdapter.get_supported_platforms()
+        assert "bilibili" in platforms
+
+    def test_source_type_is_video(self):
+        assert BilibiliAdapter.get_source_type() == SourceType.VIDEO
+
+
+# ---------------------------------------------------------------------------
+# ArticleAdapter.can_handle and helpers
+# ---------------------------------------------------------------------------
+
+class TestArticleAdapterCanHandle:
+    @pytest.mark.asyncio
+    async def test_handles_regular_url(self):
+        adapter = ArticleAdapter()
+        assert await adapter.can_handle("https://example.com/blog")
+
+    @pytest.mark.asyncio
+    async def test_rejects_video_platforms(self):
+        adapter = ArticleAdapter()
+        assert not await adapter.can_handle("https://www.bilibili.com/video/x")
+        assert not await adapter.can_handle("https://www.douyin.com/video/x")
+        assert not await adapter.can_handle("https://www.youtube.com/watch?v=x")
+
+    def test_supported_platforms(self):
+        platforms = ArticleAdapter.get_supported_platforms()
+        assert "article" in platforms
+        assert "weixin" in platforms
+
+    def test_source_type_is_article(self):
+        assert ArticleAdapter.get_source_type() == SourceType.ARTICLE
+
+
+class TestArticleAdapterHelpers:
+    def test_extract_title_og_title(self):
+        html = '<html><head><meta property="og:title" content="OG Title"></head><body><title>Fallback</title></body></html>'
+        soup = BeautifulSoup(html, "html.parser")
+        adapter = ArticleAdapter()
+        assert adapter._extract_title(soup) == "OG Title"
+
+    def test_extract_title_h1(self):
+        html = '<html><body><h1>H1 Title</h1><title>Tag Title</title></body></html>'
+        soup = BeautifulSoup(html, "html.parser")
+        adapter = ArticleAdapter()
+        assert adapter._extract_title(soup) == "H1 Title"
+
+    def test_extract_title_fallback_to_title_tag(self):
+        html = '<html><head><title>Tag Title</title></head><body></body></html>'
+        soup = BeautifulSoup(html, "html.parser")
+        adapter = ArticleAdapter()
+        assert adapter._extract_title(soup) == "Tag Title"
+
+    def test_extract_title_unknown_when_missing(self):
+        html = '<html><body></body></html>'
+        soup = BeautifulSoup(html, "html.parser")
+        adapter = ArticleAdapter()
+        assert adapter._extract_title(soup) == "未知标题"
+
+    def test_extract_author_meta(self):
+        html = '<html><head><meta name="author" content="Author Name"></head></html>'
+        soup = BeautifulSoup(html, "html.parser")
+        adapter = ArticleAdapter()
+        assert adapter._extract_author(soup) == "Author Name"
+
+    def test_extract_author_rel(self):
+        html = '<html><body><a rel="author">Rel Author</a></body></html>'
+        soup = BeautifulSoup(html, "html.parser")
+        adapter = ArticleAdapter()
+        assert adapter._extract_author(soup) == "Rel Author"
+
+    def test_extract_author_none(self):
+        html = '<html><body><p>no author</p></body></html>'
+        soup = BeautifulSoup(html, "html.parser")
+        adapter = ArticleAdapter()
+        assert adapter._extract_author(soup) is None
+
+    def test_extract_content_removes_scripts(self):
+        html = '''<html><body>
+            <script>alert('x')</script>
+            <p>Real content</p>
+            <style>.x{}</style>
+        </body></html>'''
+        soup = BeautifulSoup(html, "html.parser")
+        adapter = ArticleAdapter()
+        content = adapter._extract_content(soup)
+        assert "Real content" in content
+        assert "alert" not in content
+        assert ".x{}" not in content
+
+    def test_extract_content_uses_article_tag(self):
+        html = '''<html><body>
+            <p>outside content</p>
+            <article><p>article content</p></article>
+        </body></html>'''
+        soup = BeautifulSoup(html, "html.parser")
+        adapter = ArticleAdapter()
+        content = adapter._extract_content(soup)
+        assert "article content" in content
+
+    def test_extract_content_returns_placeholder_when_empty(self):
+        html = '<html><body></body></html>'
+        soup = BeautifulSoup(html, "html.parser")
+        adapter = ArticleAdapter()
+        content = adapter._extract_content(soup)
+        assert content  # Should not be empty string
+
+    def test_detect_platform_weixin(self):
+        adapter = ArticleAdapter()
+        assert adapter._detect_platform("https://mp.weixin.qq.com/s/abc") == "weixin"
+
+    def test_detect_platform_zhihu(self):
+        adapter = ArticleAdapter()
+        assert adapter._detect_platform("https://zhuanlan.zhihu.com/p/123") == "zhihu"
+
+    def test_detect_platform_medium(self):
+        adapter = ArticleAdapter()
+        assert adapter._detect_platform("https://medium.com/post") == "medium"
+
+    def test_detect_platform_juejin(self):
+        adapter = ArticleAdapter()
+        assert adapter._detect_platform("https://juejin.cn/post/123") == "juejin"
+
+    def test_detect_platform_default_web(self):
+        adapter = ArticleAdapter()
+        assert adapter._detect_platform("https://example.com/blog") == "web"

@@ -1,1 +1,116 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VSZWYgfSBmcm9tICdyZWFjdCcKCmV4cG9ydCBpbnRlcmZhY2UgQ29udGV4dE1lbnVJdGVtIHsKICBpZDogc3RyaW5nCiAgbGFiZWw6IHN0cmluZwogIGljb24/OiBzdHJpbmcKICBvbkNsaWNrOiAoKSA9PiB2b2lkCiAgZGFuZ2VyPzogYm9vbGVhbgogIGRpc2FibGVkPzogYm9vbGVhbgogIHNlcGFyYXRvcj86IGJvb2xlYW4KICBjaGlsZHJlbj86IENvbnRleHRNZW51SXRlbVtdCn0KCmludGVyZmFjZSBQcm9wcyB7CiAgeDogbnVtYmVyCiAgeTogbnVtYmVyCiAgaXRlbXM6IENvbnRleHRNZW51SXRlbVtdCiAgb25DbG9zZTogKCkgPT4gdm9pZAp9CgpleHBvcnQgZGVmYXVsdCBmdW5jdGlvbiBDb250ZXh0TWVudSh7IHgsIHksIGl0ZW1zLCBvbkNsb3NlIH06IFByb3BzKSB7CiAgY29uc3QgcmVmID0gdXNlUmVmPEhUTUxEaXZFbGVtZW50PihudWxsKQoKICB1c2VFZmZlY3QoKCkgPT4gewogICAgY29uc3QgaGFuZGxlciA9IChlOiBNb3VzZUV2ZW50KSA9PiB7CiAgICAgIGlmIChyZWYuY3VycmVudCAmJiAhcmVmLmN1cnJlbnQuY29udGFpbnMoZS50YXJnZXQgYXMgTm9kZSkpIHsKICAgICAgICBvbkNsb3NlKCkKICAgICAgfQogICAgfQogICAgY29uc3Qga2V5SGFuZGxlciA9IChlOiBLZXlib2FyZEV2ZW50KSA9PiB7CiAgICAgIGlmIChlLmtleSA9PT0gJ0VzY2FwZScpIG9uQ2xvc2UoKQogICAgfQogICAgZG9jdW1lbnQuYWRkRXZlbnRMaXN0ZW5lcignbW91c2Vkb3duJywgaGFuZGxlcikKICAgIGRvY3VtZW50LmFkZEV2ZW50TGlzdGVuZXIoJ2tleWRvd24nLCBrZXlIYW5kbGVyKQogICAgcmV0dXJuICgpID0+IHsKICAgICAgZG9jdW1lbnQucmVtb3ZlRXZlbnRMaXN0ZW5lcignbW91c2Vkb3duJywgaGFuZGxlcikKICAgICAgZG9jdW1lbnQucmVtb3ZlRXZlbnRMaXN0ZW5lcigna2V5ZG93bicsIGtleUhhbmRsZXIpCiAgICB9CiAgfSwgW29uQ2xvc2VdKQoKICAvLyBBZGp1c3QgcG9zaXRpb24gdG8ga2VlcCBtZW51IG9uIHNjcmVlbgogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBpZiAocmVmLmN1cnJlbnQpIHsKICAgICAgY29uc3QgcmVjdCA9IHJlZi5jdXJyZW50LmdldEJvdW5kaW5nQ2xpZW50UmVjdCgpCiAgICAgIGNvbnN0IHZ3ID0gd2luZG93LmlubmVyV2lkdGgKICAgICAgY29uc3QgdmggPSB3aW5kb3cuaW5uZXJIZWlnaHQKICAgICAgbGV0IGFkalggPSB4CiAgICAgIGxldCBhZGpZID0geQogICAgICBpZiAoeCArIHJlY3Qud2lkdGggPiB2dykgYWRqWCA9IHZ3IC0gcmVjdC53aWR0aCAtIDgKICAgICAgaWYgKHkgKyByZWN0LmhlaWdodCA+IHZoKSBhZGpZID0gdmggLSByZWN0LmhlaWdodCAtIDgKICAgICAgaWYgKGFkalggPCAwKSBhZGpYID0gNAogICAgICBpZiAoYWRqWSA8IDApIGFkalkgPSA0CiAgICAgIHJlZi5jdXJyZW50LnN0eWxlLmxlZnQgPSBgJHthZGpYfXB4YAogICAgICByZWYuY3VycmVudC5zdHlsZS50b3AgPSBgJHthZGpZfXB4YAogICAgfQogIH0sIFt4LCB5XSkKCiAgY29uc3QgSWNvbiA9ICh7IG5hbWUgfTogeyBuYW1lOiBzdHJpbmcgfSkgPT4gewogICAgY29uc3QgY29tbW9uID0gJ3ctNCBoLTQnCiAgICBzd2l0Y2ggKG5hbWUpIHsKICAgICAgY2FzZSAndHJhc2gnOgogICAgICAgIHJldHVybiA8c3ZnIGNsYXNzTmFtZT17Y29tbW9ufSB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2VXaWR0aD0iMiI+PHBhdGggZD0iTTMgNmgxOE0xOSA2djE0YTIgMiAwIDAxLTIgMkg3YTIgMiAwIDAxLTItMlY2bTMgMFY0YTIgMiAwIDAxMi0yaDRhMiAyIDAgMDEyIDJ2MiIvPjwvc3ZnPgogICAgICBjYXNlICdmb2xkZXInOgogICAgICAgIHJldHVybiA8c3ZnIGNsYXNzTmFtZT17Y29tbW9ufSB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2VXaWR0aD0iMiI+PHBhdGggZD0iTTMgN2EyIDIgMCAwMTItMmg0bDIgMmg4YTIgMiAwIDAxMiAydjlhMiAyIDAgMDEtMiAySDVhMiAyIDAgMDEtMi0yVjd6Ii8+PC9zdmc+CiAgICAgIGNhc2UgJ3BkZic6CiAgICAgICAgcmV0dXJuIDxzdmcgY2xhc3NOYW1lPXtjb21tb259IHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZVdpZHRoPSIyIj48cGF0aCBkPSJNMTQgMkg2YTIgMiAwIDAwLTIgMnYxNmEyIDIgMCAwMDIgMmgxMmEyIDIgMCAwMDItMlY4bC02LTZ6Ii8+PHBhdGggZD0iTTE0IDJ2Nmg2Ii8+PC9zdmc+CiAgICAgIGNhc2UgJ3dvcmQnOgogICAgICAgIHJldHVybiA8c3ZnIGNsYXNzTmFtZT17Y29tbW9ufSB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2VXaWR0aD0iMiI+PHBhdGggZD0iTTE0IDJINmEyIDIgMCAwMC0yIDJ2MTZhMiAyIDAgMDAyIDJoMTJhMiAyIDAgMDAyLTJWOGwtNi02eiIvPjxwYXRoIGQ9Ik0xNCAydjZoNiIvPjwvc3ZnPgogICAgICBjYXNlICdlZGl0JzoKICAgICAgICByZXR1cm4gPHN2ZyBjbGFzc05hbWU9e2NvbW1vbn0gdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlV2lkdGg9IjIiPjxwYXRoIGQ9Ik0xMSA0SDRhMiAyIDAgMDAtMiAydjE0YTIgMiAwIDAwMiAyaDE0YTIgMiAwIDAwMi0ydi03Ii8+PHBhdGggZD0iTTE4LjUgMi41YTIuMTIxIDIuMTIxIDAgMDEzIDNMMTIgMTVsLTQgMSAxLTQgOS41LTkuNXoiLz48L3N2Zz4KICAgICAgY2FzZSAnY29weSc6CiAgICAgICAgcmV0dXJuIDxzdmcgY2xhc3NOYW1lPXtjb21tb259IHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZVdpZHRoPSIyIj48cmVjdCB4PSI5IiB5PSI5IiB3aWR0aD0iMTMiIGhlaWdodD0iMTMiIHJ4PSIyIi8+PHBhdGggZD0iTTUgMTVINGEyIDIgMCAwMS0yLTJWNGEyIDIgMCAwMTItMmg5YTIgMiAwIDAxMiAydjEiLz48L3N2Zz4KICAgICAgY2FzZSAnaW5mbyc6CiAgICAgICAgcmV0dXJuIDxzdmcgY2xhc3NOYW1lPXtjb21tb259IHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZVdpZHRoPSIyIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Ik0xMiAxNnYtNE0xMiA4aC4wMSIvPjwvc3ZnPgogICAgICBjYXNlICdjb21wcmVzcyc6CiAgICAgICAgcmV0dXJuIDxzdmcgY2xhc3NOYW1lPXtjb21tb259IHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZVdpZHRoPSIyIj48cGF0aCBkPSJNNCAxNGg2djZNMjAgMTBoLTZWNE0xNCAxMGwtNCA0TTEwIDZMNiAxMGw0IDQgNC00LTQtNHoiLz48L3N2Zz4KICAgICAgY2FzZSAnY29udmVydCc6CiAgICAgICAgcmV0dXJuIDxzdmcgY2xhc3NOYW1lPXtjb21tb259IHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZVdpZHRoPSIyIj48cGF0aCBkPSJNMTcgMWw0IDQtNCA0TTMgMTFWOWE0IDQgMCAwMTQtNGgxNE03IDIzbC00LTQgNC00TTIxIDEzdjJhNCA0IDAgMDEtNCA0SDMiLz48L3N2Zz4KICAgICAgY2FzZSAnZG93bmxvYWQnOgogICAgICAgIHJldHVybiA8c3ZnIGNsYXNzTmFtZT17Y29tbW9ufSB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2VXaWR0aD0iMiI+PHBhdGggZD0iTTIxIDE1djRhMiAyIDAgMDEtMiAySDVhMiAyIDAgMDEtMi0ydi00TTcgMTBsNSA1IDUtNU0xMiAxNVYzIi8+PC9zdmc+CiAgICAgIGRlZmF1bHQ6CiAgICAgICAgcmV0dXJuIG51bGwKICAgIH0KICB9CgogIHJldHVybiAoCiAgICA8ZGl2CiAgICAgIHJlZj17cmVmfQogICAgICBjbGFzc05hbWU9ImZpeGVkIHotNTAgYmctd2hpdGUgcm91bmRlZC14bCBzaGFkb3cteGwgYm9yZGVyIGJvcmRlci1ib3JkZXIgcHktMS41IG1pbi13LVsyMDBweF0iCiAgICAgIHN0eWxlPXt7IGxlZnQ6IHgsIHRvcDogeSB9fQogICAgICBvbkNsaWNrPXsoZSkgPT4gZS5zdG9wUHJvcGFnYXRpb24oKX0KICAgID4KICAgICAge2l0ZW1zLm1hcCgoaXRlbSkgPT4gKAogICAgICAgIDxkaXYga2V5PXtpdGVtLmlkfT4KICAgICAgICAgIHtpdGVtLnNlcGFyYXRvciA/ICgKICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9ImgtcHggYmctYm9yZGVyIG15LTEgbXgtMiIgLz4KICAgICAgICAgICkgOiAoCiAgICAgICAgICAgIDxidXR0b24KICAgICAgICAgICAgICBkaXNhYmxlZD17aXRlbS5kaXNhYmxlZH0KICAgICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiB7CiAgICAgICAgICAgICAgICBpdGVtLm9uQ2xpY2soKQogICAgICAgICAgICAgICAgb25DbG9zZSgpCiAgICAgICAgICAgICAgfX0KICAgICAgICAgICAgICBjbGFzc05hbWU9e2B3LWZ1bGwgdGV4dC1sZWZ0IHB4LTMgcHktMiB0ZXh0LXNtIGZsZXggaXRlbXMtY2VudGVyIGdhcC0yLjUgdHJhbnNpdGlvbi1jb2xvcnMKICAgICAgICAgICAgICAgICR7aXRlbS5kYW5nZXIgPyAndGV4dC1yZWQtNjAwIGhvdmVyOmJnLXJlZC01MCcgOiAndGV4dC10ZXh0IGhvdmVyOmJnLXN1cmZhY2UtdGVydGlhcnknfQogICAgICAgICAgICAgICAgJHtpdGVtLmRpc2FibGVkID8gJ29wYWNpdHktNDAgY3Vyc29yLW5vdC1hbGxvd2VkIGhvdmVyOmJnLXRyYW5zcGFyZW50JyA6ICcnfWB9CiAgICAgICAgICAgID4KICAgICAgICAgICAgICB7aXRlbS5pY29uICYmIDxJY29uIG5hbWU9e2l0ZW0uaWNvbn0gLz59CiAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJmbGV4LTEiPntpdGVtLmxhYmVsfTwvc3Bhbj4KICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICApfQogICAgICAgIDwvZGl2PgogICAgICApKX0KICAgIDwvZGl2PgogICkKfQ==
+import { useEffect, useRef } from 'react'
+
+export interface ContextMenuItem {
+  id: string
+  label: string
+  icon?: string
+  onClick: () => void
+  danger?: boolean
+  disabled?: boolean
+  separator?: boolean
+  children?: ContextMenuItem[]
+}
+
+interface Props {
+  x: number
+  y: number
+  items: ContextMenuItem[]
+  onClose: () => void
+}
+
+export default function ContextMenu({ x, y, items, onClose }: Props) {
+  const ref = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    const handler = (e: MouseEvent) => {
+      if (ref.current && !ref.current.contains(e.target as Node)) {
+        onClose()
+      }
+    }
+    const keyHandler = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose()
+    }
+    document.addEventListener('mousedown', handler)
+    document.addEventListener('keydown', keyHandler)
+    return () => {
+      document.removeEventListener('mousedown', handler)
+      document.removeEventListener('keydown', keyHandler)
+    }
+  }, [onClose])
+
+  // Adjust position to keep menu on screen
+  useEffect(() => {
+    if (ref.current) {
+      const rect = ref.current.getBoundingClientRect()
+      const vw = window.innerWidth
+      const vh = window.innerHeight
+      let adjX = x
+      let adjY = y
+      if (x + rect.width > vw) adjX = vw - rect.width - 8
+      if (y + rect.height > vh) adjY = vh - rect.height - 8
+      if (adjX < 0) adjX = 4
+      if (adjY < 0) adjY = 4
+      ref.current.style.left = `${adjX}px`
+      ref.current.style.top = `${adjY}px`
+    }
+  }, [x, y])
+
+  const Icon = ({ name }: { name: string }) => {
+    const common = 'w-4 h-4'
+    switch (name) {
+      case 'trash':
+        return <svg className={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M3 6h18M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a2 2 0 012-2h4a2 2 0 012 2v2"/></svg>
+      case 'folder':
+        return <svg className={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V7z"/></svg>
+      case 'pdf':
+        return <svg className={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6z"/><path d="M14 2v6h6"/></svg>
+      case 'word':
+        return <svg className={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6z"/><path d="M14 2v6h6"/></svg>
+      case 'edit':
+        return <svg className={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+      case 'copy':
+        return <svg className={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+      case 'info':
+        return <svg className={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+      case 'compress':
+        return <svg className={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M4 14h6v6M20 10h-6V4M14 10l-4 4M10 6L6 10l4 4 4-4-4-4z"/></svg>
+      case 'convert':
+        return <svg className={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M17 1l4 4-4 4M3 11V9a4 4 0 014-4h14M7 23l-4-4 4-4M21 13v2a4 4 0 01-4 4H3"/></svg>
+      case 'download':
+        return <svg className={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+      default:
+        return null
+    }
+  }
+
+  return (
+    <div
+      ref={ref}
+      className="fixed z-50 bg-white rounded-xl shadow-xl border border-border py-1.5 min-w-[200px]"
+      style={{ left: x, top: y }}
+      onClick={(e) => e.stopPropagation()}
+    >
+      {items.map((item) => (
+        <div key={item.id}>
+          {item.separator ? (
+            <div className="h-px bg-border my-1 mx-2" />
+          ) : (
+            <button
+              disabled={item.disabled}
+              onClick={() => {
+                item.onClick()
+                onClose()
+              }}
+              className={`w-full text-left px-3 py-2 text-sm flex items-center gap-2.5 transition-colors
+                ${item.danger ? 'text-red-600 hover:bg-red-50' : 'text-text hover:bg-surface-tertiary'}
+                ${item.disabled ? 'opacity-40 cursor-not-allowed hover:bg-transparent' : ''}`}
+            >
+              {item.icon && <Icon name={item.icon} />}
+              <span className="flex-1">{item.label}</span>
+            </button>
+          )}
+        </div>
+      ))}
+    </div>
+  )
+}

@@ -1,1 +1,2 @@
-ZGVjbGFyZSBjb25zdCBfZGVmYXVsdDogaW1wb3J0KCJ2aXRlIikuVXNlckNvbmZpZzsKZXhwb3J0IGRlZmF1bHQgX2RlZmF1bHQ7Cg==
+declare const _default: import("vite").UserConfig;
+export default _default;

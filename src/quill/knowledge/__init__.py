@@ -1,1 +1,4 @@
-IiIiCktub3dsZWRnZSBtYW5hZ2VtZW50IG1vZHVsZSBmb3IgUXVpbGwuClByb3ZpZGVzIG5vdGUgcGFyc2luZywgc2VhcmNoLCB0YWdzLCBhbmQga25vd2xlZGdlIGdyYXBoIGZlYXR1cmVzLgoiIiIK
+"""
+Knowledge management module for Quill.
+Provides note parsing, search, tags, and knowledge graph features.
+"""

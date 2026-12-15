@@ -1,1 +1,6 @@
-IiIiClF1aWxsIC0gS25vd2xlZGdlIGV4dHJhY3Rpb24gdG9vbApFeHRyYWN0IGtleSBpbnNpZ2h0cyBmcm9tIHZpZGVvcyBhbmQgYXJ0aWNsZXMgdG8gT2JzaWRpYW4KIiIiCgpfX3ZlcnNpb25fXyA9ICIwLjMuMCI=
+"""
+Quill - Knowledge extraction tool
+Extract key insights from videos and articles to Obsidian
+"""
+
+__version__ = "0.3.0"

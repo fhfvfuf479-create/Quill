@@ -1,1 +1,28 @@
-QGVjaG8gb2ZmCnNldCAiUFJPSkVDVF9ESVI9JX5kcDAiCnNldCAiUFlUSE9OX0VYRT1DOlxVc2Vyc1xMZW5vdm9cLndvcmtidWRkeVxiaW5hcmllc1xweXRob25cdmVyc2lvbnNcMy4xMy4xMlxweXRob24uZXhlIgpzZXQgIk5PREVfRVhFPUM6XFVzZXJzXExlbm92b1wud29ya2J1ZGR5XGJpbmFyaWVzXG5vZGVcdmVyc2lvbnNcMjIuMjIuMlxub2RlLmV4ZSIKc2V0ICJWSVRFX0pTPSVQUk9KRUNUX0RJUiVmcm9udGVuZFxub2RlX21vZHVsZXNcdml0ZVxiaW5cdml0ZS5qcyIKCmVjaG8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KZWNobyAgIFF1aWxsIHYwLjIuMAplY2hvID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CmVjaG8uCgplY2hvIFsxLzJdIEJ1aWxkaW5nIGZyb250ZW5kLi4uCmNkIC9kICIlUFJPSkVDVF9ESVIlZnJvbnRlbmQiCiIlTk9ERV9FWEUlIiAiJVZJVEVfSlMlIiBidWlsZAppZiBlcnJvcmxldmVsIDEgKAogICAgZWNoby4KICAgIGVjaG8gW0VSUk9SXSBCdWlsZCBmYWlsZWQhCiAgICBwYXVzZQogICAgZ290byBFTkQKKQpjZCAvZCAiJVBST0pFQ1RfRElSJSIKCmVjaG8uCmVjaG8gWzIvMl0gU3RhcnRpbmcgUXVpbGwuLi4KIiVQWVRIT05fRVhFJSIgLXUgIiVQUk9KRUNUX0RJUiVzcmNccXVpbGxcYXBwLnB5IgoKOkVORApwYXVzZQo=
+@echo off
+set "PROJECT_DIR=%~dp0"
+set "PYTHON_EXE=C:\Users\Lenovo\.workbuddy\binaries\python\versions\3.13.12\python.exe"
+set "NODE_EXE=C:\Users\Lenovo\.workbuddy\binaries\node\versions\22.22.2\node.exe"
+set "VITE_JS=%PROJECT_DIR%frontend\node_modules\vite\bin\vite.js"
+
+echo ============================================
+echo   Quill v0.2.0
+echo ============================================
+echo.
+
+echo [1/2] Building frontend...
+cd /d "%PROJECT_DIR%frontend"
+"%NODE_EXE%" "%VITE_JS%" build
+if errorlevel 1 (
+    echo.
+    echo [ERROR] Build failed!
+    pause
+    goto END
+)
+cd /d "%PROJECT_DIR%"
+
+echo.
+echo [2/2] Starting Quill...
+"%PYTHON_EXE%" -u "%PROJECT_DIR%src\quill\app.py"
+
+:END
+pause

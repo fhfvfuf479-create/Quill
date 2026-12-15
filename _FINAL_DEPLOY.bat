@@ -1,1 +1,41 @@
-QGVjaG8gb2ZmCmNoY3AgNjUwMDEgPm51bApzZXRsb2NhbAoKc2V0ICJQUk9KRUNUPSV+ZHAwIgpzZXQgIlBZVEhPTj1DOlxVc2Vyc1xMZW5vdm9cLndvcmtidWRkeVxiaW5hcmllc1xweXRob25cdmVyc2lvbnNcMy4xMy4xMlxweXRob24uZXhlIgpzZXQgIkRJU1Q9JVBST0pFQ1QlZGlzdFxRdWlsbCIKc2V0ICJUQVJHRVQ9RDpcQUlTb2Z0d2FyZVxRdWlsbFx2MC4yLjAiCgplY2hvLgplY2hvID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CmVjaG8gICBRdWlsbCB2MC4yLjAgLSBPbmUtQ2xpY2sgRmluYWwgRGVwbG95CmVjaG8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KZWNoby4KCmlmIG5vdCBleGlzdCAiJURJU1QlXFF1aWxsLmV4ZSIgKAogICAgZWNobyBbRVJST1JdIGRpc3RcUXVpbGxcUXVpbGwuZXhlIG5vdCBmb3VuZCEKICAgIHBhdXNlCiAgICBleGl0IC9iIDEKKQoKZWNobyBbMS8zXSBEb3dubG9hZGluZyBGRm1wZWcgKyB5dC1kbHAuLi4KIiVQWVRIT04lIiAiJVBST0pFQ1QlX2Rvd25sb2FkX2FuZF9idW5kbGUucHkiCmVjaG8uCgplY2hvIFsyLzNdIFJlbW92aW5nIG9sZCB0YXJnZXQuLi4KaWYgZXhpc3QgIiVUQVJHRVQlIiBybWRpciAvcyAvcSAiJVRBUkdFVCUiCgplY2hvIFszLzNdIENvcHlpbmcgdG8gJVRBUkdFVCUgLi4uCnJvYm9jb3B5ICIlRElTVCUiICIlVEFSR0VUJSIgL0UgL05GTCAvTkRMIC9OSkggL05KUyAvTkMgL05TIC9OUAoKZWNoby4KZWNobyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQplY2hvIERvbmUhIENoZWNrIHRoZXNlIGZpbGVzOgpkaXIgIiVUQVJHRVQlXFF1aWxsLmV4ZSIgMj5udWwgJiYgZWNobyAgIFF1aWxsLmV4ZTogT0sgfHwgZWNobyAgIFF1aWxsLmV4ZTogTUlTU0lORwpkaXIgIiVUQVJHRVQlXF9pbnRlcm5hbFx0b29sc1xmZm1wZWdcZmZtcGVnLmV4ZSIgMj5udWwgJiYgZWNobyAgIEZGbXBlZzogT0sgfHwgZWNobyAgIEZGbXBlZzogTUlTU0lORwpkaXIgIiVUQVJHRVQlXF9pbnRlcm5hbFx0b29sc1x5dGRscFx5dC1kbHAuZXhlIiAyPm51bCAmJiBlY2hvICAgeXQtZGxwOiBPSyB8fCBlY2hvICAgeXQtZGxwOiBNSVNTSU5HCmVjaG8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KZWNoby4KZWNobyBQcmVzcyBhbnkga2V5IHRvIGV4aXQuLi4KcGF1c2UgPm51bAo=
+@echo off
+chcp 65001 >nul
+setlocal
+
+set "PROJECT=%~dp0"
+set "PYTHON=C:\Users\Lenovo\.workbuddy\binaries\python\versions\3.13.12\python.exe"
+set "DIST=%PROJECT%dist\Quill"
+set "TARGET=D:\AISoftware\Quill\v0.2.0"
+
+echo.
+echo ============================================
+echo   Quill v0.2.0 - One-Click Final Deploy
+echo ============================================
+echo.
+
+if not exist "%DIST%\Quill.exe" (
+    echo [ERROR] dist\Quill\Quill.exe not found!
+    pause
+    exit /b 1
+)
+
+echo [1/3] Downloading FFmpeg + yt-dlp...
+"%PYTHON%" "%PROJECT%_download_and_bundle.py"
+echo.
+
+echo [2/3] Removing old target...
+if exist "%TARGET%" rmdir /s /q "%TARGET%"
+
+echo [3/3] Copying to %TARGET% ...
+robocopy "%DIST%" "%TARGET%" /E /NFL /NDL /NJH /NJS /NC /NS /NP
+
+echo.
+echo ============================================
+echo Done! Check these files:
+dir "%TARGET%\Quill.exe" 2>nul && echo   Quill.exe: OK || echo   Quill.exe: MISSING
+dir "%TARGET%\_internal\tools\ffmpeg\ffmpeg.exe" 2>nul && echo   FFmpeg: OK || echo   FFmpeg: MISSING
+dir "%TARGET%\_internal\tools\ytdlp\yt-dlp.exe" 2>nul && echo   yt-dlp: OK || echo   yt-dlp: MISSING
+echo ============================================
+echo.
+echo Press any key to exit...
+pause >nul

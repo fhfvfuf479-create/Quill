@@ -1,1 +1,198 @@
-IiIiCkNvbmZpZ3VyYXRpb24gTWFuYWdlcgpIYW5kbGVzIGFsbCBRdWlsbCBjb25maWd1cmF0aW9uOiBBUEkga2V5cywgY29va2llcywgdmF1bHQgcGF0aCwgZXRjLgpTdXBwb3J0cyBtdWx0aXBsZSBMTE0gcHJvdmlkZXJzCiIiIgoKaW1wb3J0IGpzb24KaW1wb3J0IHV1aWQKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmZyb20gdHlwaW5nIGltcG9ydCBPcHRpb25hbAoKZnJvbSBweWRhbnRpYyBpbXBvcnQgQmFzZU1vZGVsLCBGaWVsZAoKCmNsYXNzIFByb3ZpZGVySW5mbyhCYXNlTW9kZWwpOgogICAgIiIiU2luZ2xlIExMTSBwcm92aWRlciBjb25maWd1cmF0aW9uIiIiCiAgICBpZDogc3RyID0gRmllbGQoZGVmYXVsdF9mYWN0b3J5PWxhbWJkYTogc3RyKHV1aWQudXVpZDQoKSlbOjhdKQogICAgbmFtZTogc3RyID0gIiIgICMgRGlzcGxheSBuYW1lLCBlLmcuICJEZWVwU2VlayIKICAgIHJlbWFyazogc3RyID0gIiIgICMgTm90ZS9yZW1hcmsKICAgIHdlYnNpdGU6IHN0ciA9ICIiICAjIE9mZmljaWFsIHdlYnNpdGUKICAgIGFwaV9rZXk6IHN0ciA9ICIiCiAgICBnZXRfa2V5X3VybDogc3RyID0gIiIgICMgVVJMIHRvIGdldCBBUEkga2V5CiAgICBiYXNlX3VybDogc3RyID0gIiIgICMgQVBJIGJhc2UgVVJMCiAgICBtb2RlbDogc3RyID0gIiIgICMgTW9kZWwgbmFtZQogICAgZW5hYmxlZDogYm9vbCA9IFRydWUKICAgIGlzX2Z1bGxfdXJsOiBib29sID0gRmFsc2UgICMgV2hldGhlciBiYXNlX3VybCBpcyBhIGZ1bGwgVVJMCgoKY2xhc3MgUXVpbGxDb25maWcoQmFzZU1vZGVsKToKICAgICIiIk1haW4gY29uZmlndXJhdGlvbiBmb3IgUXVpbGwiIiIKCiAgICAjIE9ic2lkaWFuIC8gRmlsZSBzZXR0aW5ncwogICAgbm90ZXNfc2F2ZV9wYXRoOiBzdHIgPSByIkQ6XE9ic2lkaWFuIFZhdWx0XEtub3dsZWRnZSBCYXNlXFF1aWxsIEtCIgogICAgb2JzaWRpYW5fc3ViZm9sZGVyOiBPcHRpb25hbFtzdHJdID0gTm9uZQogICAgb3Blbl9tZXRob2Q6IHN0ciA9ICJvYnNpZGlhbiIgICMgIm9ic2lkaWFuIiwgImltYSIsICJjdXN0b20iCiAgICBjdXN0b21fb3Blbl9wYXRoOiBzdHIgPSAiIiAgIyBDdXN0b20gYXBwIHBhdGggZm9yIG9wZW5pbmcgZmlsZXMKICAgIGxhc3Rfc2F2ZV9kaXI6IHN0ciA9ICIiICAjIFJlbWVtYmVyIGxhc3Qgc2F2ZS1hcyBkaXJlY3RvcnkKCiAgICAjIExMTSBQcm92aWRlcnMgKG11bHRpcGxlIHN1cHBvcnRlZCkKICAgIHByb3ZpZGVyczogbGlzdFtQcm92aWRlckluZm9dID0gRmllbGQoZGVmYXVsdF9mYWN0b3J5PWxpc3QpCiAgICBhY3RpdmVfcHJvdmlkZXJfaWQ6IHN0ciA9ICIiICAjIEN1cnJlbnRseSBzZWxlY3RlZCBwcm92aWRlcgoKICAgICMgU3BlZWNoIHJlY29nbml0aW9uIHNldHRpbmdzCiAgICBzcGVlY2hfcHJvdmlkZXI6IHN0ciA9ICJ3aGlzcGVyIiAgIyAid2hpc3BlciIgb3IgInNpbGljb25mbG93IgogICAgd2hpc3Blcl9tb2RlbDogc3RyID0gInNtYWxsIiAgIyB0aW55LCBiYXNlLCBzbWFsbCwgbWVkaXVtLCBsYXJnZQogICAgc3BlZWNoX21heF9kdXJhdGlvbjogaW50ID0gMCAgIyBNYXggc2Vjb25kcyB0byBwcm9jZXNzICgwID0gbm8gbGltaXQsIGZ1bGwgdmlkZW8pCiAgICB3aGlzcGVyX2NhY2hlX2Rpcjogc3RyID0gIiIgICMgV2hpc3BlciBtb2RlbCBjYWNoZSBkaXIgKGVtcHR5ID0gZGVmYXVsdCB+Ly5jYWNoZS93aGlzcGVyKQogICAgc2lsaWNvbmZsb3dfYXBpX2tleTogc3RyID0gIiIKCiAgICAjIEJpbGliaWxpIHNldHRpbmdzCiAgICBiaWxpYmlsaV9zZXNzZGF0YTogc3RyID0gIiIgICMgQ29va2llIGZvciBC56uZ5a2X5bmVIGFjY2VzcwoKICAgICMgVGVtcC9kb3dubG9hZCBwYXRocwogICAgdGVtcF9kaXI6IHN0ciA9ICIiICAjIFRlbXAgZGlyZWN0b3J5IGZvciB2aWRlbyBkb3dubG9hZHMgKGVtcHR5ID0gRDpcLi4uXHF1aWxsLWNvcmVcdGVtcCkKCiAgICAjIEV4dHJhY3Rpb24gc2V0dGluZ3MKICAgIGVuYWJsZV90b2RvczogYm9vbCA9IFRydWUKICAgIGluY2x1ZGVfcmF3X3RyYW5zY3JpcHQ6IGJvb2wgPSBGYWxzZQogICAgbWF4X2tleV9wb2ludHM6IGludCA9IDE1CiAgICBtYXhfcXVvdGVzOiBpbnQgPSA4CiAgICBtYXhfdGFnczogaW50ID0gMTAKCiAgICAjIERpc3BsYXkgc2V0dGluZ3MKICAgIHJlY2VudF9ub3Rlc19jb3VudDogaW50ID0gNSAgIyAwLTEwLCAwPWhpZGUgcmVjZW50IG5vdGVzIHNlY3Rpb24KCiAgICAjIEN1c3RvbSB2aWRlbyBwbGF5ZXIgKGZvciBwcmV2aWV3KQogICAgY3VzdG9tX3BsYXllcl9wYXRoOiBzdHIgPSAiIiAgIyBDdXN0b20gdmlkZW8gcGxheWVyIGV4ZSBwYXRoIChlLmcuIHBvdHBsYXllcikKCiAgICAjIEhpc3Rvcnkgc2V0dGluZ3MKICAgIHNhdmVfaGlzdG9yeTogYm9vbCA9IFRydWUKICAgIGhpc3RvcnlfZmlsZTogc3RyID0gInF1aWxsX2hpc3RvcnkuanNvbiIKCiAgICAjIExlZ2FjeSBmaWVsZHMgKGZvciBiYWNrd2FyZCBjb21wYXRpYmlsaXR5KQogICAgbGxtX3Byb3ZpZGVyOiBzdHIgPSAiZGVlcHNlZWsiCiAgICBkZWVwc2Vla19hcGlfa2V5OiBzdHIgPSAiIgogICAgZGVlcHNlZWtfYmFzZV91cmw6IHN0ciA9ICJodHRwczovL2FwaS5kZWVwc2Vlay5jb20iCiAgICBkZWVwc2Vla19tb2RlbDogc3RyID0gImRlZXBzZWVrLWNoYXQiCiAgICBvYnNpZGlhbl9leGVfcGF0aDogc3RyID0gIiIKCgpjbGFzcyBDb25maWdNYW5hZ2VyOgogICAgIiIiTWFuYWdlcyBjb25maWd1cmF0aW9uIGxvYWRpbmcgYW5kIHNhdmluZyIiIgoKICAgIEBzdGF0aWNtZXRob2QKICAgIGRlZiBkYXRhX2RpcigpIC0+IFBhdGg6CiAgICAgICAgIiIiR2V0IHRoZSBkYXRhIGRpcmVjdG9yeTogbmV4dCB0byBleGUgaWYgZnJvemVuLCBvdGhlcndpc2UgcXVpbGwtY29yZS8iIiIKICAgICAgICBpbXBvcnQgc3lzCiAgICAgICAgaWYgZ2V0YXR0cihzeXMsICdmcm96ZW4nLCBGYWxzZSk6CiAgICAgICAgICAgIHJldHVybiBQYXRoKHN5cy5leGVjdXRhYmxlKS5wYXJlbnQKICAgICAgICBlbHNlOgogICAgICAgICAgICByZXR1cm4gUGF0aChfX2ZpbGVfXykucGFyZW50LnBhcmVudC5wYXJlbnQKCiAgICBkZWYgX19pbml0X18oc2VsZiwgY29uZmlnX3BhdGg6IE9wdGlvbmFsW3N0ciB8IFBhdGhdID0gTm9uZSk6CiAgICAgICAgaWYgY29uZmlnX3BhdGg6CiAgICAgICAgICAgIHNlbGYuY29uZmlnX3BhdGggPSBQYXRoKGNvbmZpZ19wYXRoKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIHNlbGYuY29uZmlnX3BhdGggPSBzZWxmLmRhdGFfZGlyKCkgLyAiY29uZmlnLmpzb24iCgogICAgICAgIHNlbGYuY29uZmlnOiBPcHRpb25hbFtRdWlsbENvbmZpZ10gPSBOb25lCgogICAgZGVmIGxvYWQoc2VsZikgLT4gUXVpbGxDb25maWc6CiAgICAgICAgIiIiTG9hZCBjb25maWd1cmF0aW9uIGZyb20gZmlsZSIiIgogICAgICAgIGlmIHNlbGYuY29uZmlnX3BhdGguZXhpc3RzKCk6CiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIHdpdGggb3BlbihzZWxmLmNvbmZpZ19wYXRoLCAiciIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgICAgICAgICAgICAgZGF0YSA9IGpzb24ubG9hZChmKQoKICAgICAgICAgICAgICAgICMgTWlncmF0aW9uOiByZW5hbWUgb2JzaWRpYW5fdmF1bHRfcGF0aCB0byBub3Rlc19zYXZlX3BhdGggKHYwLjIuMCkKICAgICAgICAgICAgICAgIGlmICJvYnNpZGlhbl92YXVsdF9wYXRoIiBpbiBkYXRhIGFuZCAibm90ZXNfc2F2ZV9wYXRoIiBub3QgaW4gZGF0YToKICAgICAgICAgICAgICAgICAgICBkYXRhWyJub3Rlc19zYXZlX3BhdGgiXSA9IGRhdGEucG9wKCJvYnNpZGlhbl92YXVsdF9wYXRoIikKCiAgICAgICAgICAgICAgICAjIE1pZ3JhdGlvbjogaWYgbm8gcHJvdmlkZXJzIGxpc3QsIGNyZWF0ZSBmcm9tIGxlZ2FjeSBmaWVsZHMKICAgICAgICAgICAgICAgIGlmIG5vdCBkYXRhLmdldCgicHJvdmlkZXJzIikgYW5kIGRhdGEuZ2V0KCJkZWVwc2Vla19hcGlfa2V5Iik6CiAgICAgICAgICAgICAgICAgICAgZGF0YVsicHJvdmlkZXJzIl0gPSBbewogICAgICAgICAgICAgICAgICAgICAgICAiaWQiOiAiZGVmYXVsdCIsCiAgICAgICAgICAgICAgICAgICAgICAgICJuYW1lIjogIkRlZXBTZWVrIiwKICAgICAgICAgICAgICAgICAgICAgICAgInJlbWFyayI6ICLpu5jorqTkvpvlupTllYYiLAogICAgICAgICAgICAgICAgICAgICAgICAid2Vic2l0ZSI6ICJodHRwczovL3BsYXRmb3JtLmRlZXBzZWVrLmNvbSIsCiAgICAgICAgICAgICAgICAgICAgICAgICJhcGlfa2V5IjogZGF0YS5nZXQoImRlZXBzZWVrX2FwaV9rZXkiLCAiIiksCiAgICAgICAgICAgICAgICAgICAgICAgICJnZXRfa2V5X3VybCI6ICJodHRwczovL3BsYXRmb3JtLmRlZXBzZWVrLmNvbS9hcGkta2V5cyIsCiAgICAgICAgICAgICAgICAgICAgICAgICJiYXNlX3VybCI6IGRhdGEuZ2V0KCJkZWVwc2Vla19iYXNlX3VybCIsICJodHRwczovL2FwaS5kZWVwc2Vlay5jb20iKSwKICAgICAgICAgICAgICAgICAgICAgICAgIm1vZGVsIjogZGF0YS5nZXQoImRlZXBzZWVrX21vZGVsIiwgImRlZXBzZWVrLWNoYXQiKSwKICAgICAgICAgICAgICAgICAgICAgICAgImVuYWJsZWQiOiBUcnVlLAogICAgICAgICAgICAgICAgICAgICAgICAiaXNfZnVsbF91cmwiOiBGYWxzZQogICAgICAgICAgICAgICAgICAgIH1dCiAgICAgICAgICAgICAgICAgICAgZGF0YVsiYWN0aXZlX3Byb3ZpZGVyX2lkIl0gPSAiZGVmYXVsdCIKCiAgICAgICAgICAgICAgICBzZWxmLmNvbmZpZyA9IFF1aWxsQ29uZmlnKCoqZGF0YSkKICAgICAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgICAgICAgICAgcHJpbnQoZiJXYXJuaW5nOiBGYWlsZWQgdG8gbG9hZCBjb25maWc6IHtlfSIpCiAgICAgICAgICAgICAgICBzZWxmLmNvbmZpZyA9IFF1aWxsQ29uZmlnKCkKICAgICAgICBlbHNlOgogICAgICAgICAgICBzZWxmLmNvbmZpZyA9IFF1aWxsQ29uZmlnKCkKICAgICAgICAgICAgc2VsZi5zYXZlKCkKCiAgICAgICAgcmV0dXJuIHNlbGYuY29uZmlnCgogICAgZGVmIHNhdmUoc2VsZiwgY29uZmlnOiBPcHRpb25hbFtRdWlsbENvbmZpZ10gPSBOb25lKSAtPiBOb25lOgogICAgICAgICIiIlNhdmUgY29uZmlndXJhdGlvbiB0byBmaWxlIiIiCiAgICAgICAgaWYgY29uZmlnOgogICAgICAgICAgICBzZWxmLmNvbmZpZyA9IGNvbmZpZwoKICAgICAgICBpZiBub3Qgc2VsZi5jb25maWc6CiAgICAgICAgICAgIHJldHVybgoKICAgICAgICBzZWxmLmNvbmZpZ19wYXRoLnBhcmVudC5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCgogICAgICAgIHdpdGggb3BlbihzZWxmLmNvbmZpZ19wYXRoLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgICAgIGpzb24uZHVtcChzZWxmLmNvbmZpZy5tb2RlbF9kdW1wKCksIGYsIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpCgogICAgZGVmIGdldF9hY3RpdmVfcHJvdmlkZXIoc2VsZikgLT4gT3B0aW9uYWxbUHJvdmlkZXJJbmZvXToKICAgICAgICAiIiJHZXQgdGhlIGN1cnJlbnRseSBhY3RpdmUgcHJvdmlkZXIiIiIKICAgICAgICBpZiBub3Qgc2VsZi5jb25maWc6CiAgICAgICAgICAgIHNlbGYubG9hZCgpCgogICAgICAgIGZvciBwIGluIHNlbGYuY29uZmlnLnByb3ZpZGVyczoKICAgICAgICAgICAgaWYgcC5pZCA9PSBzZWxmLmNvbmZpZy5hY3RpdmVfcHJvdmlkZXJfaWQgYW5kIHAuZW5hYmxlZDoKICAgICAgICAgICAgICAgIHJldHVybiBwCgogICAgICAgICMgRmFsbGJhY2sgdG8gZmlyc3QgZW5hYmxlZCBwcm92aWRlcgogICAgICAgIGZvciBwIGluIHNlbGYuY29uZmlnLnByb3ZpZGVyczoKICAgICAgICAgICAgaWYgcC5lbmFibGVkOgogICAgICAgICAgICAgICAgcmV0dXJuIHAKCiAgICAgICAgcmV0dXJuIE5vbmUKCiAgICBkZWYgYWRkX3Byb3ZpZGVyKHNlbGYsIHByb3ZpZGVyOiBQcm92aWRlckluZm8pIC0+IE5vbmU6CiAgICAgICAgIiIiQWRkIGEgbmV3IHByb3ZpZGVyIiIiCiAgICAgICAgaWYgbm90IHNlbGYuY29uZmlnOgogICAgICAgICAgICBzZWxmLmxvYWQoKQogICAgICAgIHNlbGYuY29uZmlnLnByb3ZpZGVycy5hcHBlbmQocHJvdmlkZXIpCiAgICAgICAgaWYgbm90IHNlbGYuY29uZmlnLmFjdGl2ZV9wcm92aWRlcl9pZDoKICAgICAgICAgICAgc2VsZi5jb25maWcuYWN0aXZlX3Byb3ZpZGVyX2lkID0gcHJvdmlkZXIuaWQKICAgICAgICBzZWxmLnNhdmUoKQoKICAgIGRlZiB1cGRhdGVfcHJvdmlkZXIoc2VsZiwgcHJvdmlkZXJfaWQ6IHN0ciwgKiprd2FyZ3MpIC0+IE5vbmU6CiAgICAgICAgIiIiVXBkYXRlIGEgcHJvdmlkZXIiIiIKICAgICAgICBpZiBub3Qgc2VsZi5jb25maWc6CiAgICAgICAgICAgIHNlbGYubG9hZCgpCiAgICAgICAgZm9yIHAgaW4gc2VsZi5jb25maWcucHJvdmlkZXJzOgogICAgICAgICAgICBpZiBwLmlkID09IHByb3ZpZGVyX2lkOgogICAgICAgICAgICAgICAgZm9yIGtleSwgdmFsdWUgaW4ga3dhcmdzLml0ZW1zKCk6CiAgICAgICAgICAgICAgICAgICAgaWYgaGFzYXR0cihwLCBrZXkpOgogICAgICAgICAgICAgICAgICAgICAgICBzZXRhdHRyKHAsIGtleSwgdmFsdWUpCiAgICAgICAgICAgICAgICBicmVhawogICAgICAgIHNlbGYuc2F2ZSgpCgogICAgZGVmIHJlbW92ZV9wcm92aWRlcihzZWxmLCBwcm92aWRlcl9pZDogc3RyKSAtPiBOb25lOgogICAgICAgICIiIlJlbW92ZSBhIHByb3ZpZGVyIiIiCiAgICAgICAgaWYgbm90IHNlbGYuY29uZmlnOgogICAgICAgICAgICBzZWxmLmxvYWQoKQogICAgICAgIHNlbGYuY29uZmlnLnByb3ZpZGVycyA9IFtwIGZvciBwIGluIHNlbGYuY29uZmlnLnByb3ZpZGVycyBpZiBwLmlkICE9IHByb3ZpZGVyX2lkXQogICAgICAgIGlmIHNlbGYuY29uZmlnLmFjdGl2ZV9wcm92aWRlcl9pZCA9PSBwcm92aWRlcl9pZDoKICAgICAgICAgICAgaWYgc2VsZi5jb25maWcucHJvdmlkZXJzOgogICAgICAgICAgICAgICAgc2VsZi5jb25maWcuYWN0aXZlX3Byb3ZpZGVyX2lkID0gc2VsZi5jb25maWcucHJvdmlkZXJzWzBdLmlkCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICBzZWxmLmNvbmZpZy5hY3RpdmVfcHJvdmlkZXJfaWQgPSAiIgogICAgICAgIHNlbGYuc2F2ZSgp
+"""
+Configuration Manager
+Handles all Quill configuration: API keys, cookies, vault path, etc.
+Supports multiple LLM providers
+"""
+
+import json
+import uuid
+from pathlib import Path
+from typing import Optional
+
+from pydantic import BaseModel, Field
+
+
+class ProviderInfo(BaseModel):
+    """Single LLM provider configuration"""
+    id: str = Field(default_factory=lambda: str(uuid.uuid4())[:8])
+    name: str = ""  # Display name, e.g. "DeepSeek"
+    remark: str = ""  # Note/remark
+    website: str = ""  # Official website
+    api_key: str = ""
+    get_key_url: str = ""  # URL to get API key
+    base_url: str = ""  # API base URL
+    model: str = ""  # Model name
+    enabled: bool = True
+    is_full_url: bool = False  # Whether base_url is a full URL
+
+
+class QuillConfig(BaseModel):
+    """Main configuration for Quill"""
+
+    # Obsidian / File settings
+    notes_save_path: str = r"D:\Obsidian Vault\Knowledge Base\Quill KB"
+    obsidian_subfolder: Optional[str] = None
+    open_method: str = "obsidian"  # "obsidian", "ima", "custom"
+    custom_open_path: str = ""  # Custom app path for opening files
+    last_save_dir: str = ""  # Remember last save-as directory
+
+    # LLM Providers (multiple supported)
+    providers: list[ProviderInfo] = Field(default_factory=list)
+    active_provider_id: str = ""  # Currently selected provider
+
+    # Speech recognition settings
+    speech_provider: str = "whisper"  # "whisper" or "siliconflow"
+    whisper_model: str = "small"  # tiny, base, small, medium, large
+    speech_max_duration: int = 0  # Max seconds to process (0 = no limit, full video)
+    whisper_cache_dir: str = ""  # Whisper model cache dir (empty = default ~/.cache/whisper)
+    siliconflow_api_key: str = ""
+
+    # Bilibili settings
+    bilibili_sessdata: str = ""  # Cookie for B站字幕 access
+
+    # Temp/download paths
+    temp_dir: str = ""  # Temp directory for video downloads (empty = D:\...\quill-core\temp)
+
+    # Extraction settings
+    enable_todos: bool = True
+    include_raw_transcript: bool = False
+    max_key_points: int = 15
+    max_quotes: int = 8
+    max_tags: int = 10
+
+    # Display settings
+    recent_notes_count: int = 5  # 0-10, 0=hide recent notes section
+
+    # Custom video player (for preview)
+    custom_player_path: str = ""  # Custom video player exe path (e.g. potplayer)
+
+    # History settings
+    save_history: bool = True
+    history_file: str = "quill_history.json"
+
+    # Legacy fields (for backward compatibility)
+    llm_provider: str = "deepseek"
+    deepseek_api_key: str = ""
+    deepseek_base_url: str = "https://api.deepseek.com"
+    deepseek_model: str = "deepseek-chat"
+    obsidian_exe_path: str = ""
+
+
+class ConfigManager:
+    """Manages configuration loading and saving"""
+
+    @staticmethod
+    def data_dir() -> Path:
+        """Get the data directory: next to exe if frozen, otherwise quill-core/"""
+        import sys
+        if getattr(sys, 'frozen', False):
+            return Path(sys.executable).parent
+        else:
+            return Path(__file__).parent.parent.parent
+
+    def __init__(self, config_path: Optional[str | Path] = None):
+        if config_path:
+            self.config_path = Path(config_path)
+        else:
+            self.config_path = self.data_dir() / "config.json"
+
+        self.config: Optional[QuillConfig] = None
+
+    def load(self) -> QuillConfig:
+        """Load configuration from file"""
+        if self.config_path.exists():
+            try:
+                with open(self.config_path, "r", encoding="utf-8") as f:
+                    data = json.load(f)
+
+                # Migration: rename obsidian_vault_path to notes_save_path (v0.2.0)
+                if "obsidian_vault_path" in data and "notes_save_path" not in data:
+                    data["notes_save_path"] = data.pop("obsidian_vault_path")
+
+                # Migration: if no providers list, create from legacy fields
+                if not data.get("providers") and data.get("deepseek_api_key"):
+                    data["providers"] = [{
+                        "id": "default",
+                        "name": "DeepSeek",
+                        "remark": "默认供应商",
+                        "website": "https://platform.deepseek.com",
+                        "api_key": data.get("deepseek_api_key", ""),
+                        "get_key_url": "https://platform.deepseek.com/api-keys",
+                        "base_url": data.get("deepseek_base_url", "https://api.deepseek.com"),
+                        "model": data.get("deepseek_model", "deepseek-chat"),
+                        "enabled": True,
+                        "is_full_url": False
+                    }]
+                    data["active_provider_id"] = "default"
+
+                self.config = QuillConfig(**data)
+            except Exception as e:
+                print(f"Warning: Failed to load config: {e}")
+                self.config = QuillConfig()
+        else:
+            self.config = QuillConfig()
+            self.save()
+
+        return self.config
+
+    def save(self, config: Optional[QuillConfig] = None) -> None:
+        """Save configuration to file"""
+        if config:
+            self.config = config
+
+        if not self.config:
+            return
+
+        self.config_path.parent.mkdir(parents=True, exist_ok=True)
+
+        with open(self.config_path, "w", encoding="utf-8") as f:
+            json.dump(self.config.model_dump(), f, ensure_ascii=False, indent=2)
+
+    def get_active_provider(self) -> Optional[ProviderInfo]:
+        """Get the currently active provider"""
+        if not self.config:
+            self.load()
+
+        for p in self.config.providers:
+            if p.id == self.config.active_provider_id and p.enabled:
+                return p
+
+        # Fallback to first enabled provider
+        for p in self.config.providers:
+            if p.enabled:
+                return p
+
+        return None
+
+    def add_provider(self, provider: ProviderInfo) -> None:
+        """Add a new provider"""
+        if not self.config:
+            self.load()
+        self.config.providers.append(provider)
+        if not self.config.active_provider_id:
+            self.config.active_provider_id = provider.id
+        self.save()
+
+    def update_provider(self, provider_id: str, **kwargs) -> None:
+        """Update a provider"""
+        if not self.config:
+            self.load()
+        for p in self.config.providers:
+            if p.id == provider_id:
+                for key, value in kwargs.items():
+                    if hasattr(p, key):
+                        setattr(p, key, value)
+                break
+        self.save()
+
+    def remove_provider(self, provider_id: str) -> None:
+        """Remove a provider"""
+        if not self.config:
+            self.load()
+        self.config.providers = [p for p in self.config.providers if p.id != provider_id]
+        if self.config.active_provider_id == provider_id:
+            if self.config.providers:
+                self.config.active_provider_id = self.config.providers[0].id
+            else:
+                self.config.active_provider_id = ""
+        self.save()

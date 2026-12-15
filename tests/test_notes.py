@@ -1,1 +1,249 @@
-IiIiClVuaXQgdGVzdHMgZm9yIHF1aWxsLmtub3dsZWRnZS5ub3RlcwpDb3ZlcnMgbm90ZSBwYXJzaW5nLCBsb2FkaW5nLCBhbmQgbWV0YWRhdGEgZXh0cmFjdGlvbi4KIiIiCgppbXBvcnQgb3MKaW1wb3J0IHRpbWUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgppbXBvcnQgcHl0ZXN0Cgpmcm9tIHF1aWxsLmtub3dsZWRnZS5ub3RlcyBpbXBvcnQgKAogICAgTm90ZU1ldGEsCiAgICBwYXJzZV9ub3RlLAogICAgbG9hZF9ub3RlLAogICAgbG9hZF9hbGxfbm90ZXMsCikKCgojIFNhbXBsZSBub3RlIGNvbnRlbnQgbWF0Y2hpbmcgdGhlIHJlbmRlcmVyIG91dHB1dCBmb3JtYXQKU0FNUExFX05PVEUgPSAiIiIjIOa1i+ivleeslOiusOagh+mimAoKPiDmnaXmupDvvJpodHRwczovL3d3dy5iaWxpYmlsaS5jb20vdmlkZW8vQlYxeHg0MTFjN21ECj4g5L2c6ICF77ya5rWL6K+V5L2c6ICFCj4g6YeH6ZuG5pe26Ze077yaMjAyNi0wMS0xNSAxNDozMAo+IOW5s+WPsO+8mmJpbGliaWxpCgojIyDmkZjopoEKCui/meaYr+S4gOauteaRmOimgeWGheWuue+8jOeUqOS6jua1i+ivleeslOiusOino+aekOWKn+iDveOAggoKIyMg5YWz6ZSu6KaB54K5CgoxLiDnrKzkuIDkuKropoHngrkKMi4g56ys5LqM5Liq6KaB54K5CjMuIOesrOS4ieS4quimgeeCuQoKIyMg6YeR5Y+l5pGY5b2VCgo+IOi/meaYr+S4gOWPpemHkeWPpQoKIyMg5qCH562+Cgoj5rWL6K+VICNQeXRob24gI+efpeivhueuoeeQhgoKIyMg55u45YWz5Li76aKYCgrmioDmnK8sIOe8lueoiwoKLS0tCgoq55SxIFF1aWxsIOiHquWKqOaPkOWPlioKIiIiCgoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KIyBwYXJzZV9ub3RlCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCgpjbGFzcyBUZXN0UGFyc2VOb3RlOgogICAgZGVmIHRlc3RfZXh0cmFjdHNfdGl0bGUoc2VsZik6CiAgICAgICAgbm90ZSA9IHBhcnNlX25vdGUoU0FNUExFX05PVEUpCiAgICAgICAgYXNzZXJ0IG5vdGUudGl0bGUgPT0gIua1i+ivleeslOiusOagh+mimCIKCiAgICBkZWYgdGVzdF9leHRyYWN0c19zb3VyY2VfdXJsKHNlbGYpOgogICAgICAgIG5vdGUgPSBwYXJzZV9ub3RlKFNBTVBMRV9OT1RFKQogICAgICAgIGFzc2VydCBub3RlLnNvdXJjZV91cmwgPT0gImh0dHBzOi8vd3d3LmJpbGliaWxpLmNvbS92aWRlby9CVjF4eDQxMWM3bUQiCgogICAgZGVmIHRlc3RfZXh0cmFjdHNfYXV0aG9yKHNlbGYpOgogICAgICAgIG5vdGUgPSBwYXJzZV9ub3RlKFNBTVBMRV9OT1RFKQogICAgICAgIGFzc2VydCBub3RlLmF1dGhvciA9PSAi5rWL6K+V5L2c6ICFIgoKICAgIGRlZiB0ZXN0X2V4dHJhY3RzX2NhcHR1cmVkX2F0KHNlbGYpOgogICAgICAgIG5vdGUgPSBwYXJzZV9ub3RlKFNBTVBMRV9OT1RFKQogICAgICAgIGFzc2VydCBub3RlLmNhcHR1cmVkX2F0ID09ICIyMDI2LTAxLTE1IDE0OjMwIgoKICAgIGRlZiB0ZXN0X2V4dHJhY3RzX3BsYXRmb3JtKHNlbGYpOgogICAgICAgIG5vdGUgPSBwYXJzZV9ub3RlKFNBTVBMRV9OT1RFKQogICAgICAgIGFzc2VydCBub3RlLnBsYXRmb3JtID09ICJiaWxpYmlsaSIKCiAgICBkZWYgdGVzdF9leHRyYWN0c19zdW1tYXJ5KHNlbGYpOgogICAgICAgIG5vdGUgPSBwYXJzZV9ub3RlKFNBTVBMRV9OT1RFKQogICAgICAgIGFzc2VydCAi5pGY6KaB5YaF5a65IiBpbiBub3RlLnN1bW1hcnkKCiAgICBkZWYgdGVzdF9leHRyYWN0c190YWdzKHNlbGYpOgogICAgICAgIG5vdGUgPSBwYXJzZV9ub3RlKFNBTVBMRV9OT1RFKQogICAgICAgIGFzc2VydCBub3RlLnRhZ3MgPT0gWyLmtYvor5UiLCAiUHl0aG9uIiwgIuefpeivhueuoeeQhiJdCgogICAgZGVmIHRlc3RfaW5jbHVkZV9jb250ZW50KHNlbGYpOgogICAgICAgIG5vdGUgPSBwYXJzZV9ub3RlKFNBTVBMRV9OT1RFLCBpbmNsdWRlX2NvbnRlbnQ9VHJ1ZSkKICAgICAgICBhc3NlcnQgbm90ZS5jb250ZW50ID09IFNBTVBMRV9OT1RFCgogICAgZGVmIHRlc3RfZXhjbHVkZV9jb250ZW50X2J5X2RlZmF1bHQoc2VsZik6CiAgICAgICAgbm90ZSA9IHBhcnNlX25vdGUoU0FNUExFX05PVEUpCiAgICAgICAgYXNzZXJ0IG5vdGUuY29udGVudCA9PSAiIgoKICAgIGRlZiB0ZXN0X2VtcHR5X2NvbnRlbnQoc2VsZik6CiAgICAgICAgbm90ZSA9IHBhcnNlX25vdGUoIiIpCiAgICAgICAgYXNzZXJ0IG5vdGUudGl0bGUgPT0gIiIKICAgICAgICBhc3NlcnQgbm90ZS50YWdzID09IFtdCiAgICAgICAgYXNzZXJ0IG5vdGUuc3VtbWFyeSA9PSAiIgoKICAgIGRlZiB0ZXN0X2ZhbGxzX2JhY2tfdG9fZmlsZW5hbWVfZm9yX3RpdGxlKHNlbGYpOgogICAgICAgIG5vdGUgPSBwYXJzZV9ub3RlKCJubyB0aXRsZSBoZXJlIiwgZmlsZV9wYXRoPSIvcGF0aC90by9ub3RlLm1kIikKICAgICAgICBhc3NlcnQgbm90ZS50aXRsZSA9PSAibm90ZSIKCiAgICBkZWYgdGVzdF9ub190YWdzX3NlY3Rpb25fcmV0dXJuc19lbXB0eShzZWxmKToKICAgICAgICBjb250ZW50ID0gIiMgVGl0bGVcblxuIyMg5pGY6KaBXG5cbuWGheWuuVxuIgogICAgICAgIG5vdGUgPSBwYXJzZV9ub3RlKGNvbnRlbnQpCiAgICAgICAgYXNzZXJ0IG5vdGUudGFncyA9PSBbXQoKICAgIGRlZiB0ZXN0X25vX3RhZ3NfbWFya2VyX3JldHVybnNfZW1wdHkoc2VsZik6CiAgICAgICAgY29udGVudCA9ICIjIFRpdGxlXG5cbiMjIOagh+etvlxuXG7ml6DmoIfnrb5cbiIKICAgICAgICBub3RlID0gcGFyc2Vfbm90ZShjb250ZW50KQogICAgICAgIGFzc2VydCBub3RlLnRhZ3MgPT0gW10KCiAgICBkZWYgdGVzdF9maWxlX3BhdGhfc3RvcmVkKHNlbGYpOgogICAgICAgIG5vdGUgPSBwYXJzZV9ub3RlKFNBTVBMRV9OT1RFLCBmaWxlX3BhdGg9Ii9zb21lL3BhdGgubWQiKQogICAgICAgIGFzc2VydCBub3RlLmZpbGVfcGF0aCA9PSAiL3NvbWUvcGF0aC5tZCIKCiAgICBkZWYgdGVzdF9tb2RpZmllZF90aW1lX3N0b3JlZChzZWxmKToKICAgICAgICBub3RlID0gcGFyc2Vfbm90ZShTQU1QTEVfTk9URSwgbW9kaWZpZWRfdGltZT0xMjM0NTY3ODkwLjApCiAgICAgICAgYXNzZXJ0IG5vdGUubW9kaWZpZWRfdGltZSA9PSAxMjM0NTY3ODkwLjAKCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIE5vdGVNZXRhLnRvX2RpY3QKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KCmNsYXNzIFRlc3ROb3RlTWV0YVRvRGljdDoKICAgIGRlZiB0ZXN0X2NvbnRhaW5zX2FsbF9maWVsZHMoc2VsZik6CiAgICAgICAgbm90ZSA9IE5vdGVNZXRhKAogICAgICAgICAgICBmaWxlX3BhdGg9Ii9wYXRoL25vdGUubWQiLAogICAgICAgICAgICB0aXRsZT0iVGl0bGUiLAogICAgICAgICAgICBwbGF0Zm9ybT0iYmlsaWJpbGkiLAogICAgICAgICAgICB0YWdzPVsiYSIsICJiIl0sCiAgICAgICAgICAgIHN1bW1hcnk9IlN1bW1hcnkiLAogICAgICAgICAgICBzb3VyY2VfdXJsPSJodHRwczovL2V4YW1wbGUuY29tIiwKICAgICAgICAgICAgYXV0aG9yPSJBdXRob3IiLAogICAgICAgICAgICBjYXB0dXJlZF9hdD0iMjAyNi0wMS0xNSIsCiAgICAgICAgICAgIG1vZGlmaWVkX3RpbWU9MTIzNDU2Nzg5MC4wLAogICAgICAgICkKICAgICAgICBkID0gbm90ZS50b19kaWN0KCkKICAgICAgICBhc3NlcnQgZFsiZmlsZV9wYXRoIl0gPT0gIi9wYXRoL25vdGUubWQiCiAgICAgICAgYXNzZXJ0IGRbInRpdGxlIl0gPT0gIlRpdGxlIgogICAgICAgIGFzc2VydCBkWyJwbGF0Zm9ybSJdID09ICJiaWxpYmlsaSIKICAgICAgICBhc3NlcnQgZFsidGFncyJdID09IFsiYSIsICJiIl0KICAgICAgICBhc3NlcnQgZFsic3VtbWFyeSJdID09ICJTdW1tYXJ5IgogICAgICAgIGFzc2VydCBkWyJzb3VyY2VfdXJsIl0gPT0gImh0dHBzOi8vZXhhbXBsZS5jb20iCiAgICAgICAgYXNzZXJ0IGRbImF1dGhvciJdID09ICJBdXRob3IiCiAgICAgICAgYXNzZXJ0IGRbImNhcHR1cmVkX2F0Il0gPT0gIjIwMjYtMDEtMTUiCiAgICAgICAgYXNzZXJ0IGRbIm1vZGlmaWVkX3RpbWUiXSA9PSAxMjM0NTY3ODkwLjAKCiAgICBkZWYgdGVzdF9kb2VzX25vdF9pbmNsdWRlX2NvbnRlbnQoc2VsZik6CiAgICAgICAgbm90ZSA9IE5vdGVNZXRhKGZpbGVfcGF0aD0iL3AubWQiLCBjb250ZW50PSJmdWxsIGNvbnRlbnQiKQogICAgICAgIGQgPSBub3RlLnRvX2RpY3QoKQogICAgICAgIGFzc2VydCAiY29udGVudCIgbm90IGluIGQKCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIGxvYWRfbm90ZSAoZmlsZSBJL08pCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCgpjbGFzcyBUZXN0TG9hZE5vdGU6CiAgICBkZWYgdGVzdF9sb2FkX2V4aXN0aW5nX2ZpbGUoc2VsZiwgdG1wX3BhdGgpOgogICAgICAgIHBhdGggPSB0bXBfcGF0aCAvICJub3RlLm1kIgogICAgICAgIHBhdGgud3JpdGVfdGV4dChTQU1QTEVfTk9URSwgZW5jb2Rpbmc9InV0Zi04IikKCiAgICAgICAgbm90ZSA9IGxvYWRfbm90ZShwYXRoKQogICAgICAgIGFzc2VydCBub3RlLnRpdGxlID09ICLmtYvor5XnrJTorrDmoIfpopgiCiAgICAgICAgYXNzZXJ0IG5vdGUucGxhdGZvcm0gPT0gImJpbGliaWxpIgogICAgICAgIGFzc2VydCBub3RlLmZpbGVfcGF0aCA9PSBzdHIocGF0aCkKICAgICAgICBhc3NlcnQgbm90ZS5tb2RpZmllZF90aW1lID4gMAoKICAgIGRlZiB0ZXN0X2xvYWRfd2l0aF9jb250ZW50KHNlbGYsIHRtcF9wYXRoKToKICAgICAgICBwYXRoID0gdG1wX3BhdGggLyAibm90ZS5tZCIKICAgICAgICBwYXRoLndyaXRlX3RleHQoU0FNUExFX05PVEUsIGVuY29kaW5nPSJ1dGYtOCIpCgogICAgICAgIG5vdGUgPSBsb2FkX25vdGUocGF0aCwgaW5jbHVkZV9jb250ZW50PVRydWUpCiAgICAgICAgYXNzZXJ0IG5vdGUuY29udGVudCA9PSBTQU1QTEVfTk9URQoKICAgIGRlZiB0ZXN0X2xvYWRfbm9uZXhpc3RlbnRfZmlsZShzZWxmKToKICAgICAgICBub3RlID0gbG9hZF9ub3RlKCIvbm9uZXhpc3RlbnQvcGF0aC9ub3RlLm1kIikKICAgICAgICBhc3NlcnQgbm90ZS50aXRsZSA9PSAiIgogICAgICAgIGFzc2VydCBub3RlLnRhZ3MgPT0gW10KCiAgICBkZWYgdGVzdF9sb2FkX2RpcmVjdG9yeV9yZXR1cm5zX2VtcHR5X21ldGEoc2VsZiwgdG1wX3BhdGgpOgogICAgICAgICMgUGF0aCBpcyBhIGRpcmVjdG9yeSwgbm90IGEgZmlsZQogICAgICAgIG5vdGUgPSBsb2FkX25vdGUodG1wX3BhdGgpCiAgICAgICAgYXNzZXJ0IG5vdGUudGl0bGUgPT0gIiIKCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIGxvYWRfYWxsX25vdGVzCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCgpjbGFzcyBUZXN0TG9hZEFsbE5vdGVzOgogICAgZGVmIHRlc3RfbG9hZHNfYWxsX21kX2ZpbGVzKHNlbGYsIHRtcF9wYXRoKToKICAgICAgICAodG1wX3BhdGggLyAibm90ZTEubWQiKS53cml0ZV90ZXh0KCIjIE5vdGUgMVxuIiwgZW5jb2Rpbmc9InV0Zi04IikKICAgICAgICAodG1wX3BhdGggLyAibm90ZTIubWQiKS53cml0ZV90ZXh0KCIjIE5vdGUgMlxuIiwgZW5jb2Rpbmc9InV0Zi04IikKICAgICAgICAodG1wX3BhdGggLyAibm90ZTMubWQiKS53cml0ZV90ZXh0KCIjIE5vdGUgM1xuIiwgZW5jb2Rpbmc9InV0Zi04IikKCiAgICAgICAgbm90ZXMgPSBsb2FkX2FsbF9ub3Rlcyh0bXBfcGF0aCkKICAgICAgICBhc3NlcnQgbGVuKG5vdGVzKSA9PSAzCgogICAgZGVmIHRlc3RfaWdub3Jlc19ub25fbWRfZmlsZXMoc2VsZiwgdG1wX3BhdGgpOgogICAgICAgICh0bXBfcGF0aCAvICJub3RlLm1kIikud3JpdGVfdGV4dCgiIyBOb3RlXG4iLCBlbmNvZGluZz0idXRmLTgiKQogICAgICAgICh0bXBfcGF0aCAvICJyZWFkbWUudHh0Iikud3JpdGVfdGV4dCgidGV4dCIsIGVuY29kaW5nPSJ1dGYtOCIpCiAgICAgICAgKHRtcF9wYXRoIC8gImRhdGEuanNvbiIpLndyaXRlX3RleHQoInt9IiwgZW5jb2Rpbmc9InV0Zi04IikKCiAgICAgICAgbm90ZXMgPSBsb2FkX2FsbF9ub3Rlcyh0bXBfcGF0aCkKICAgICAgICBhc3NlcnQgbGVuKG5vdGVzKSA9PSAxCgogICAgZGVmIHRlc3Rfc29ydGVkX2J5X21vZGlmaWVkX3RpbWVfZGVzYyhzZWxmLCB0bXBfcGF0aCk6CiAgICAgICAgIyBDcmVhdGUgZmlsZXMgd2l0aCBkaWZmZXJlbnQgbXRpbWVzCiAgICAgICAgb2xkID0gdG1wX3BhdGggLyAib2xkLm1kIgogICAgICAgIG5ldyA9IHRtcF9wYXRoIC8gIm5ldy5tZCIKICAgICAgICBvbGQud3JpdGVfdGV4dCgiIyBPbGRcbiIsIGVuY29kaW5nPSJ1dGYtOCIpCiAgICAgICAgbmV3LndyaXRlX3RleHQoIiMgTmV3XG4iLCBlbmNvZGluZz0idXRmLTgiKQoKICAgICAgICAjIFNldCBtdGltZXM6IG9sZCBpcyBvbGRlcgogICAgICAgIG9sZF90aW1lID0gdGltZS50aW1lKCkgLSAxMDAKICAgICAgICBuZXdfdGltZSA9IHRpbWUudGltZSgpCiAgICAgICAgb3MudXRpbWUob2xkLCAob2xkX3RpbWUsIG9sZF90aW1lKSkKICAgICAgICBvcy51dGltZShuZXcsIChuZXdfdGltZSwgbmV3X3RpbWUpKQoKICAgICAgICBub3RlcyA9IGxvYWRfYWxsX25vdGVzKHRtcF9wYXRoKQogICAgICAgIGFzc2VydCBub3Rlc1swXS5maWxlX3BhdGggPT0gc3RyKG5ldykKICAgICAgICBhc3NlcnQgbm90ZXNbMV0uZmlsZV9wYXRoID09IHN0cihvbGQpCgogICAgZGVmIHRlc3RfZW1wdHlfZGlyZWN0b3J5KHNlbGYsIHRtcF9wYXRoKToKICAgICAgICBub3RlcyA9IGxvYWRfYWxsX25vdGVzKHRtcF9wYXRoKQogICAgICAgIGFzc2VydCBub3RlcyA9PSBbXQoKICAgIGRlZiB0ZXN0X25vbmV4aXN0ZW50X2RpcmVjdG9yeShzZWxmKToKICAgICAgICBub3RlcyA9IGxvYWRfYWxsX25vdGVzKCIvbm9uZXhpc3RlbnQvZGlyZWN0b3J5IikKICAgICAgICBhc3NlcnQgbm90ZXMgPT0gW10KCiAgICBkZWYgdGVzdF9za2lwc191bnJlYWRhYmxlX2ZpbGVzKHNlbGYsIHRtcF9wYXRoKToKICAgICAgICAjIENyZWF0ZSBhIHZhbGlkIGZpbGUgYW5kIGEgZmlsZSB0aGF0IHdpbGwgY2F1c2UgcGFyc2UgdG8gZmFpbCBncmFjZWZ1bGx5CiAgICAgICAgKHRtcF9wYXRoIC8gImdvb2QubWQiKS53cml0ZV90ZXh0KCIjIEdvb2QgTm90ZVxuIiwgZW5jb2Rpbmc9InV0Zi04IikKICAgICAgICAjIENyZWF0ZSBhIGZpbGUgd2l0aCBpbnZhbGlkIGVuY29kaW5nIHRoYXQgcmFpc2VzIG9uIHJlYWQKICAgICAgICBiYWQgPSB0bXBfcGF0aCAvICJiYWQubWQiCiAgICAgICAgYmFkLndyaXRlX2J5dGVzKGIiXHhmZlx4ZmVceDAwXHgwMGludmFsaWQiKQoKICAgICAgICBub3RlcyA9IGxvYWRfYWxsX25vdGVzKHRtcF9wYXRoKQogICAgICAgICMgU2hvdWxkIGF0IGxlYXN0IGxvYWQgdGhlIGdvb2Qgbm90ZTsgYmFkIGZpbGUgaXMgc2tpcHBlZAogICAgICAgIHRpdGxlcyA9IFtuLnRpdGxlIGZvciBuIGluIG5vdGVzXQogICAgICAgIGFzc2VydCAiR29vZCBOb3RlIiBpbiB0aXRsZXMK
+"""
+Unit tests for quill.knowledge.notes
+Covers note parsing, loading, and metadata extraction.
+"""
+
+import os
+import time
+from pathlib import Path
+
+import pytest
+
+from quill.knowledge.notes import (
+    NoteMeta,
+    parse_note,
+    load_note,
+    load_all_notes,
+)
+
+
+# Sample note content matching the renderer output format
+SAMPLE_NOTE = """# 测试笔记标题
+
+> 来源：https://www.bilibili.com/video/BV1xx411c7mD
+> 作者：测试作者
+> 采集时间：2026-01-15 14:30
+> 平台：bilibili
+
+## 摘要
+
+这是一段摘要内容，用于测试笔记解析功能。
+
+## 关键要点
+
+1. 第一个要点
+2. 第二个要点
+3. 第三个要点
+
+## 金句摘录
+
+> 这是一句金句
+
+## 标签
+
+#测试 #Python #知识管理
+
+## 相关主题
+
+技术, 编程
+
+---
+
+*由 Quill 自动提取*
+"""
+
+
+# ---------------------------------------------------------------------------
+# parse_note
+# ---------------------------------------------------------------------------
+
+class TestParseNote:
+    def test_extracts_title(self):
+        note = parse_note(SAMPLE_NOTE)
+        assert note.title == "测试笔记标题"
+
+    def test_extracts_source_url(self):
+        note = parse_note(SAMPLE_NOTE)
+        assert note.source_url == "https://www.bilibili.com/video/BV1xx411c7mD"
+
+    def test_extracts_author(self):
+        note = parse_note(SAMPLE_NOTE)
+        assert note.author == "测试作者"
+
+    def test_extracts_captured_at(self):
+        note = parse_note(SAMPLE_NOTE)
+        assert note.captured_at == "2026-01-15 14:30"
+
+    def test_extracts_platform(self):
+        note = parse_note(SAMPLE_NOTE)
+        assert note.platform == "bilibili"
+
+    def test_extracts_summary(self):
+        note = parse_note(SAMPLE_NOTE)
+        assert "摘要内容" in note.summary
+
+    def test_extracts_tags(self):
+        note = parse_note(SAMPLE_NOTE)
+        assert note.tags == ["测试", "Python", "知识管理"]
+
+    def test_include_content(self):
+        note = parse_note(SAMPLE_NOTE, include_content=True)
+        assert note.content == SAMPLE_NOTE
+
+    def test_exclude_content_by_default(self):
+        note = parse_note(SAMPLE_NOTE)
+        assert note.content == ""
+
+    def test_empty_content(self):
+        note = parse_note("")
+        assert note.title == ""
+        assert note.tags == []
+        assert note.summary == ""
+
+    def test_falls_back_to_filename_for_title(self):
+        note = parse_note("no title here", file_path="/path/to/note.md")
+        assert note.title == "note"
+
+    def test_no_tags_section_returns_empty(self):
+        content = "# Title\n\n## 摘要\n\n内容\n"
+        note = parse_note(content)
+        assert note.tags == []
+
+    def test_no_tags_marker_returns_empty(self):
+        content = "# Title\n\n## 标签\n\n无标签\n"
+        note = parse_note(content)
+        assert note.tags == []
+
+    def test_file_path_stored(self):
+        note = parse_note(SAMPLE_NOTE, file_path="/some/path.md")
+        assert note.file_path == "/some/path.md"
+
+    def test_modified_time_stored(self):
+        note = parse_note(SAMPLE_NOTE, modified_time=1234567890.0)
+        assert note.modified_time == 1234567890.0
+
+
+# ---------------------------------------------------------------------------
+# NoteMeta.to_dict
+# ---------------------------------------------------------------------------
+
+class TestNoteMetaToDict:
+    def test_contains_all_fields(self):
+        note = NoteMeta(
+            file_path="/path/note.md",
+            title="Title",
+            platform="bilibili",
+            tags=["a", "b"],
+            summary="Summary",
+            source_url="https://example.com",
+            author="Author",
+            captured_at="2026-01-15",
+            modified_time=1234567890.0,
+        )
+        d = note.to_dict()
+        assert d["file_path"] == "/path/note.md"
+        assert d["title"] == "Title"
+        assert d["platform"] == "bilibili"
+        assert d["tags"] == ["a", "b"]
+        assert d["summary"] == "Summary"
+        assert d["source_url"] == "https://example.com"
+        assert d["author"] == "Author"
+        assert d["captured_at"] == "2026-01-15"
+        assert d["modified_time"] == 1234567890.0
+
+    def test_does_not_include_content(self):
+        note = NoteMeta(file_path="/p.md", content="full content")
+        d = note.to_dict()
+        assert "content" not in d
+
+
+# ---------------------------------------------------------------------------
+# load_note (file I/O)
+# ---------------------------------------------------------------------------
+
+class TestLoadNote:
+    def test_load_existing_file(self, tmp_path):
+        path = tmp_path / "note.md"
+        path.write_text(SAMPLE_NOTE, encoding="utf-8")
+
+        note = load_note(path)
+        assert note.title == "测试笔记标题"
+        assert note.platform == "bilibili"
+        assert note.file_path == str(path)
+        assert note.modified_time > 0
+
+    def test_load_with_content(self, tmp_path):
+        path = tmp_path / "note.md"
+        path.write_text(SAMPLE_NOTE, encoding="utf-8")
+
+        note = load_note(path, include_content=True)
+        assert note.content == SAMPLE_NOTE
+
+    def test_load_nonexistent_file(self):
+        note = load_note("/nonexistent/path/note.md")
+        assert note.title == ""
+        assert note.tags == []
+
+    def test_load_directory_returns_empty_meta(self, tmp_path):
+        # Path is a directory, not a file
+        note = load_note(tmp_path)
+        assert note.title == ""
+
+
+# ---------------------------------------------------------------------------
+# load_all_notes
+# ---------------------------------------------------------------------------
+
+class TestLoadAllNotes:
+    def test_loads_all_md_files(self, tmp_path):
+        (tmp_path / "note1.md").write_text("# Note 1\n", encoding="utf-8")
+        (tmp_path / "note2.md").write_text("# Note 2\n", encoding="utf-8")
+        (tmp_path / "note3.md").write_text("# Note 3\n", encoding="utf-8")
+
+        notes = load_all_notes(tmp_path)
+        assert len(notes) == 3
+
+    def test_ignores_non_md_files(self, tmp_path):
+        (tmp_path / "note.md").write_text("# Note\n", encoding="utf-8")
+        (tmp_path / "readme.txt").write_text("text", encoding="utf-8")
+        (tmp_path / "data.json").write_text("{}", encoding="utf-8")
+
+        notes = load_all_notes(tmp_path)
+        assert len(notes) == 1
+
+    def test_sorted_by_modified_time_desc(self, tmp_path):
+        # Create files with different mtimes
+        old = tmp_path / "old.md"
+        new = tmp_path / "new.md"
+        old.write_text("# Old\n", encoding="utf-8")
+        new.write_text("# New\n", encoding="utf-8")
+
+        # Set mtimes: old is older
+        old_time = time.time() - 100
+        new_time = time.time()
+        os.utime(old, (old_time, old_time))
+        os.utime(new, (new_time, new_time))
+
+        notes = load_all_notes(tmp_path)
+        assert notes[0].file_path == str(new)
+        assert notes[1].file_path == str(old)
+
+    def test_empty_directory(self, tmp_path):
+        notes = load_all_notes(tmp_path)
+        assert notes == []
+
+    def test_nonexistent_directory(self):
+        notes = load_all_notes("/nonexistent/directory")
+        assert notes == []
+
+    def test_skips_unreadable_files(self, tmp_path):
+        # Create a valid file and a file that will cause parse to fail gracefully
+        (tmp_path / "good.md").write_text("# Good Note\n", encoding="utf-8")
+        # Create a file with invalid encoding that raises on read
+        bad = tmp_path / "bad.md"
+        bad.write_bytes(b"\xff\xfe\x00\x00invalid")
+
+        notes = load_all_notes(tmp_path)
+        # Should at least load the good note; bad file is skipped
+        titles = [n.title for n in notes]
+        assert "Good Note" in titles

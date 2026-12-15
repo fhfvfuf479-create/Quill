@@ -1,1 +1,37 @@
-ewogICJub3Rlc19zYXZlX3BhdGgiOiAiRDpcXE9ic2lkaWFuIFZhdWx0XFxLbm93bGVkZ2UgQmFzZVxcUXVpbGwgS0IiLAogICJvYnNpZGlhbl9zdWJmb2xkZXIiOiBudWxsLAogICJvcGVuX21ldGhvZCI6ICJvYnNpZGlhbiIsCiAgImN1c3RvbV9vcGVuX3BhdGgiOiAiIiwKICAicHJvdmlkZXJzIjogWwogICAgewogICAgICAiaWQiOiAiZGVmYXVsdCIsCiAgICAgICJuYW1lIjogIkRlZXBTZWVrIiwKICAgICAgInJlbWFyayI6ICLpu5jorqTkvpvlupTllYYiLAogICAgICAid2Vic2l0ZSI6ICJodHRwczovL3BsYXRmb3JtLmRlZXBzZWVrLmNvbSIsCiAgICAgICJhcGlfa2V5IjogIllPVVJfREVFUFNFRUtfQVBJX0tFWSIsCiAgICAgICJnZXRfa2V5X3VybCI6ICJodHRwczovL3BsYXRmb3JtLmRlZXBzZWVrLmNvbS9hcGkta2V5cyIsCiAgICAgICJiYXNlX3VybCI6ICJodHRwczovL2FwaS5kZWVwc2Vlay5jb20iLAogICAgICAibW9kZWwiOiAiZGVlcHNlZWstY2hhdCIsCiAgICAgICJlbmFibGVkIjogdHJ1ZSwKICAgICAgImlzX2Z1bGxfdXJsIjogZmFsc2UKICAgIH0KICBdLAogICJhY3RpdmVfcHJvdmlkZXJfaWQiOiAiZGVmYXVsdCIsCiAgInNwZWVjaF9wcm92aWRlciI6ICJ3aGlzcGVyIiwKICAid2hpc3Blcl9tb2RlbCI6ICJzbWFsbCIsCiAgInNwZWVjaF9tYXhfZHVyYXRpb24iOiAwLAogICJ3aGlzcGVyX2NhY2hlX2RpciI6ICIiLAogICJzaWxpY29uZmxvd19hcGlfa2V5IjogIiIsCiAgImJpbGliaWxpX3Nlc3NkYXRhIjogIiIsCiAgInRlbXBfZGlyIjogIiIsCiAgImVuYWJsZV90b2RvcyI6IHRydWUsCiAgImluY2x1ZGVfcmF3X3RyYW5zY3JpcHQiOiBmYWxzZSwKICAibWF4X2tleV9wb2ludHMiOiAxNSwKICAibWF4X3F1b3RlcyI6IDgsCiAgIm1heF90YWdzIjogMTAsCiAgInJlY2VudF9ub3Rlc19jb3VudCI6IDQsCiAgImN1c3RvbV9wbGF5ZXJfcGF0aCI6ICIiLAogICJzYXZlX2hpc3RvcnkiOiB0cnVlLAogICJoaXN0b3J5X2ZpbGUiOiAicXVpbGxfaGlzdG9yeS5qc29uIgp9Cg==
+{
+  "notes_save_path": "D:\\Obsidian Vault\\Knowledge Base\\Quill KB",
+  "obsidian_subfolder": null,
+  "open_method": "obsidian",
+  "custom_open_path": "",
+  "providers": [
+    {
+      "id": "default",
+      "name": "DeepSeek",
+      "remark": "默认供应商",
+      "website": "https://platform.deepseek.com",
+      "api_key": "YOUR_DEEPSEEK_API_KEY",
+      "get_key_url": "https://platform.deepseek.com/api-keys",
+      "base_url": "https://api.deepseek.com",
+      "model": "deepseek-chat",
+      "enabled": true,
+      "is_full_url": false
+    }
+  ],
+  "active_provider_id": "default",
+  "speech_provider": "whisper",
+  "whisper_model": "small",
+  "speech_max_duration": 0,
+  "whisper_cache_dir": "",
+  "siliconflow_api_key": "",
+  "bilibili_sessdata": "",
+  "temp_dir": "",
+  "enable_todos": true,
+  "include_raw_transcript": false,
+  "max_key_points": 15,
+  "max_quotes": 8,
+  "max_tags": 10,
+  "recent_notes_count": 4,
+  "custom_player_path": "",
+  "save_history": true,
+  "history_file": "quill_history.json"
+}

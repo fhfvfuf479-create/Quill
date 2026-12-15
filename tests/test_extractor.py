@@ -1,1 +1,259 @@
-IiIiClVuaXQgdGVzdHMgZm9yIHF1aWxsLmV4dHJhY3Rvci5Lbm93bGVkZ2VFeHRyYWN0b3IKVXNlcyBhIG1vY2sgTExNIHByb3ZpZGVyIHRvIGF2b2lkIHJlYWwgQVBJIGNhbGxzLgoiIiIKCmZyb20gZGF0ZXRpbWUgaW1wb3J0IGRhdGV0aW1lCmZyb20gdHlwaW5nIGltcG9ydCBBbnkKCmltcG9ydCBweXRlc3QKCmZyb20gcXVpbGwubW9kZWxzIGltcG9ydCAoCiAgICBFeHRyYWN0ZWROb3RlLAogICAgRXh0cmFjdGlvbkNvbmZpZywKICAgIFByb3ZpZGVyQ29uZmlnLAogICAgU291cmNlSW5mbywKICAgIFNvdXJjZVR5cGUsCikKZnJvbSBxdWlsbC5wcm92aWRlcnMuYmFzZSBpbXBvcnQgQmFzZUxMTVByb3ZpZGVyCmZyb20gcXVpbGwuZXh0cmFjdG9yIGltcG9ydCBLbm93bGVkZ2VFeHRyYWN0b3IKCgpjbGFzcyBNb2NrTExNUHJvdmlkZXIoQmFzZUxMTVByb3ZpZGVyKToKICAgICIiIk1vY2sgTExNIHByb3ZpZGVyIHRoYXQgcmV0dXJucyBhIGZpeGVkIGV4dHJhY3Rpb24gcmVzdWx0LiIiIgoKICAgIGRlZiBfX2luaXRfXyhzZWxmLCBjb25maWc6IFByb3ZpZGVyQ29uZmlnLCByZXN1bHQ6IGRpY3Rbc3RyLCBBbnldIHwgTm9uZSA9IE5vbmUpOgogICAgICAgIHN1cGVyKCkuX19pbml0X18oY29uZmlnKQogICAgICAgIHNlbGYuX3Jlc3VsdCA9IHJlc3VsdCBvciB7CiAgICAgICAgICAgICJzdW1tYXJ5IjogIk1vY2sgc3VtbWFyeSIsCiAgICAgICAgICAgICJrZXlfcG9pbnRzIjogWyJwb2ludCAxIiwgInBvaW50IDIiLCAicG9pbnQgMyJdLAogICAgICAgICAgICAicXVvdGVzIjogWyJxdW90ZSAxIl0sCiAgICAgICAgICAgICJ0YWdzIjogWyJ0YWcxIiwgInRhZzIiXSwKICAgICAgICAgICAgInRvZG9zIjogWyJ0b2RvIDEiXSwKICAgICAgICAgICAgInJlbGF0ZWRfdG9waWNzIjogWyJ0b3BpYyBBIl0sCiAgICAgICAgICAgICJfbWV0YSI6IHsibW9kZWwiOiAibW9jay1tb2RlbCIsICJ0b2tlbnNfdXNlZCI6IDEwMH0sCiAgICAgICAgfQogICAgICAgIHNlbGYubGFzdF9jb250ZW50OiBzdHIgfCBOb25lID0gTm9uZQogICAgICAgIHNlbGYubGFzdF9wcm9tcHQ6IHN0ciB8IE5vbmUgPSBOb25lCiAgICAgICAgc2VsZi5jYWxsX2NvdW50ID0gMAoKICAgIGFzeW5jIGRlZiBleHRyYWN0KHNlbGYsIGNvbnRlbnQ6IHN0ciwgcHJvbXB0X3RlbXBsYXRlOiBzdHIsICoqa3dhcmdzOiBBbnkpIC0+IGRpY3Rbc3RyLCBBbnldOgogICAgICAgIHNlbGYubGFzdF9jb250ZW50ID0gY29udGVudAogICAgICAgIHNlbGYubGFzdF9wcm9tcHQgPSBwcm9tcHRfdGVtcGxhdGUKICAgICAgICBzZWxmLmNhbGxfY291bnQgKz0gMQogICAgICAgIHJldHVybiBzZWxmLl9yZXN1bHQKCiAgICBhc3luYyBkZWYgY2hhdChzZWxmLCBtZXNzYWdlczogbGlzdFtkaWN0W3N0ciwgc3RyXV0sICoqa3dhcmdzOiBBbnkpIC0+IHN0cjoKICAgICAgICByZXR1cm4gIm1vY2sgcmVzcG9uc2UiCgoKZGVmIG1ha2Vfc291cmNlKCkgLT4gU291cmNlSW5mbzoKICAgIHJldHVybiBTb3VyY2VJbmZvKAogICAgICAgIHR5cGU9U291cmNlVHlwZS5WSURFTywKICAgICAgICB1cmw9Imh0dHBzOi8vd3d3LmJpbGliaWxpLmNvbS92aWRlby9CVjF4eDQxMWM3bUQiLAogICAgICAgIHRpdGxlPSJUZXN0IFZpZGVvIiwKICAgICAgICBhdXRob3I9IlRlc3RlciIsCiAgICAgICAgcGxhdGZvcm09ImJpbGliaWxpIiwKICAgICAgICBjYXB0dXJlZF9hdD1kYXRldGltZSgyMDI2LCAxLCAxNSwgMTQsIDMwKSwKICAgICkKCgpkZWYgbWFrZV9leHRyYWN0b3IoCiAgICBtb2NrX3Jlc3VsdDogZGljdFtzdHIsIEFueV0gfCBOb25lID0gTm9uZSwKICAgIGV4dHJhY3Rpb25fY29uZmlnOiBFeHRyYWN0aW9uQ29uZmlnIHwgTm9uZSA9IE5vbmUsCikgLT4gdHVwbGVbS25vd2xlZGdlRXh0cmFjdG9yLCBNb2NrTExNUHJvdmlkZXJdOgogICAgIiIiQnVpbGQgYSBLbm93bGVkZ2VFeHRyYWN0b3Igd2l0aCBhIG1vY2sgcHJvdmlkZXIgaW5qZWN0ZWQuIiIiCiAgICBwcm92aWRlcl9jb25maWcgPSBQcm92aWRlckNvbmZpZyhuYW1lPSJkZWVwc2VlayIsIGFwaV9rZXk9InNrLXRlc3QiKQogICAgbW9jayA9IE1vY2tMTE1Qcm92aWRlcihwcm92aWRlcl9jb25maWcsIHJlc3VsdD1tb2NrX3Jlc3VsdCkKCiAgICBleHRyYWN0b3IgPSBLbm93bGVkZ2VFeHRyYWN0b3IoCiAgICAgICAgcHJvdmlkZXJfY29uZmlnPXByb3ZpZGVyX2NvbmZpZywKICAgICAgICBleHRyYWN0aW9uX2NvbmZpZz1leHRyYWN0aW9uX2NvbmZpZyBvciBFeHRyYWN0aW9uQ29uZmlnKCksCiAgICApCiAgICAjIEluamVjdCB0aGUgbW9jayBwcm92aWRlciAoYnlwYXNzIGZhY3RvcnkpCiAgICBleHRyYWN0b3IucHJvdmlkZXIgPSBtb2NrCiAgICByZXR1cm4gZXh0cmFjdG9yLCBtb2NrCgoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KIyBleHRyYWN0KCkKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KCmNsYXNzIFRlc3RLbm93bGVkZ2VFeHRyYWN0b3JFeHRyYWN0OgogICAgQHB5dGVzdC5tYXJrLmFzeW5jaW8KICAgIGFzeW5jIGRlZiB0ZXN0X3JldHVybnNfZXh0cmFjdGVkX25vdGUoc2VsZik6CiAgICAgICAgZXh0cmFjdG9yLCBfID0gbWFrZV9leHRyYWN0b3IoKQogICAgICAgIG5vdGUgPSBhd2FpdCBleHRyYWN0b3IuZXh0cmFjdCgic29tZSBjb250ZW50IiwgbWFrZV9zb3VyY2UoKSkKICAgICAgICBhc3NlcnQgaXNpbnN0YW5jZShub3RlLCBFeHRyYWN0ZWROb3RlKQoKICAgIEBweXRlc3QubWFyay5hc3luY2lvCiAgICBhc3luYyBkZWYgdGVzdF9wcmVzZXJ2ZXNfc291cmNlX2luZm8oc2VsZik6CiAgICAgICAgZXh0cmFjdG9yLCBfID0gbWFrZV9leHRyYWN0b3IoKQogICAgICAgIHNvdXJjZSA9IG1ha2Vfc291cmNlKCkKICAgICAgICBub3RlID0gYXdhaXQgZXh0cmFjdG9yLmV4dHJhY3QoImNvbnRlbnQiLCBzb3VyY2UpCiAgICAgICAgYXNzZXJ0IG5vdGUuc291cmNlID09IHNvdXJjZQoKICAgIEBweXRlc3QubWFyay5hc3luY2lvCiAgICBhc3luYyBkZWYgdGVzdF9leHRyYWN0c19zdW1tYXJ5KHNlbGYpOgogICAgICAgIGV4dHJhY3RvciwgXyA9IG1ha2VfZXh0cmFjdG9yKG1vY2tfcmVzdWx0PXsic3VtbWFyeSI6ICJNeSBzdW1tYXJ5In0pCiAgICAgICAgbm90ZSA9IGF3YWl0IGV4dHJhY3Rvci5leHRyYWN0KCJjb250ZW50IiwgbWFrZV9zb3VyY2UoKSkKICAgICAgICBhc3NlcnQgbm90ZS5zdW1tYXJ5ID09ICJNeSBzdW1tYXJ5IgoKICAgIEBweXRlc3QubWFyay5hc3luY2lvCiAgICBhc3luYyBkZWYgdGVzdF9leHRyYWN0c19rZXlfcG9pbnRzKHNlbGYpOgogICAgICAgIGV4dHJhY3RvciwgXyA9IG1ha2VfZXh0cmFjdG9yKG1vY2tfcmVzdWx0PXsia2V5X3BvaW50cyI6IFsiYSIsICJiIl19KQogICAgICAgIG5vdGUgPSBhd2FpdCBleHRyYWN0b3IuZXh0cmFjdCgiY29udGVudCIsIG1ha2Vfc291cmNlKCkpCiAgICAgICAgYXNzZXJ0IG5vdGUua2V5X3BvaW50cyA9PSBbImEiLCAiYiJdCgogICAgQHB5dGVzdC5tYXJrLmFzeW5jaW8KICAgIGFzeW5jIGRlZiB0ZXN0X2V4dHJhY3RzX3F1b3RlcyhzZWxmKToKICAgICAgICBleHRyYWN0b3IsIF8gPSBtYWtlX2V4dHJhY3Rvcihtb2NrX3Jlc3VsdD17InF1b3RlcyI6IFsicTEiLCAicTIiXX0pCiAgICAgICAgbm90ZSA9IGF3YWl0IGV4dHJhY3Rvci5leHRyYWN0KCJjb250ZW50IiwgbWFrZV9zb3VyY2UoKSkKICAgICAgICBhc3NlcnQgbm90ZS5xdW90ZXMgPT0gWyJxMSIsICJxMiJdCgogICAgQHB5dGVzdC5tYXJrLmFzeW5jaW8KICAgIGFzeW5jIGRlZiB0ZXN0X2V4dHJhY3RzX3RhZ3Moc2VsZik6CiAgICAgICAgZXh0cmFjdG9yLCBfID0gbWFrZV9leHRyYWN0b3IobW9ja19yZXN1bHQ9eyJ0YWdzIjogWyJ0MSIsICJ0MiJdfSkKICAgICAgICBub3RlID0gYXdhaXQgZXh0cmFjdG9yLmV4dHJhY3QoImNvbnRlbnQiLCBtYWtlX3NvdXJjZSgpKQogICAgICAgIGFzc2VydCBub3RlLnRhZ3MgPT0gWyJ0MSIsICJ0MiJdCgogICAgQHB5dGVzdC5tYXJrLmFzeW5jaW8KICAgIGFzeW5jIGRlZiB0ZXN0X2V4dHJhY3RzX3RvZG9zKHNlbGYpOgogICAgICAgIGV4dHJhY3RvciwgXyA9IG1ha2VfZXh0cmFjdG9yKG1vY2tfcmVzdWx0PXsidG9kb3MiOiBbImRvIHgiXX0pCiAgICAgICAgbm90ZSA9IGF3YWl0IGV4dHJhY3Rvci5leHRyYWN0KCJjb250ZW50IiwgbWFrZV9zb3VyY2UoKSkKICAgICAgICBhc3NlcnQgbm90ZS50b2RvcyA9PSBbImRvIHgiXQoKICAgIEBweXRlc3QubWFyay5hc3luY2lvCiAgICBhc3luYyBkZWYgdGVzdF9leHRyYWN0c19yZWxhdGVkX3RvcGljcyhzZWxmKToKICAgICAgICBleHRyYWN0b3IsIF8gPSBtYWtlX2V4dHJhY3Rvcihtb2NrX3Jlc3VsdD17InJlbGF0ZWRfdG9waWNzIjogWyJydDEiXX0pCiAgICAgICAgbm90ZSA9IGF3YWl0IGV4dHJhY3Rvci5leHRyYWN0KCJjb250ZW50IiwgbWFrZV9zb3VyY2UoKSkKICAgICAgICBhc3NlcnQgbm90ZS5yZWxhdGVkX3RvcGljcyA9PSBbInJ0MSJdCgogICAgQHB5dGVzdC5tYXJrLmFzeW5jaW8KICAgIGFzeW5jIGRlZiB0ZXN0X3Bhc3Nlc19jb250ZW50X3RvX3Byb3ZpZGVyKHNlbGYpOgogICAgICAgIGV4dHJhY3RvciwgbW9jayA9IG1ha2VfZXh0cmFjdG9yKCkKICAgICAgICBhd2FpdCBleHRyYWN0b3IuZXh0cmFjdCgibXkgdGVzdCBjb250ZW50IiwgbWFrZV9zb3VyY2UoKSkKICAgICAgICBhc3NlcnQgbW9jay5sYXN0X2NvbnRlbnQgPT0gIm15IHRlc3QgY29udGVudCIKCiAgICBAcHl0ZXN0Lm1hcmsuYXN5bmNpbwogICAgYXN5bmMgZGVmIHRlc3RfcGFzc2VzX3Byb21wdF90b19wcm92aWRlcihzZWxmKToKICAgICAgICBleHRyYWN0b3IsIG1vY2sgPSBtYWtlX2V4dHJhY3RvcigpCiAgICAgICAgYXdhaXQgZXh0cmFjdG9yLmV4dHJhY3QoImNvbnRlbnQiLCBtYWtlX3NvdXJjZSgpKQogICAgICAgIGFzc2VydCBtb2NrLmxhc3RfcHJvbXB0IGlzIG5vdCBOb25lCiAgICAgICAgYXNzZXJ0ICLlhbPplK7nn6Xor4YiIGluIG1vY2subGFzdF9wcm9tcHQgICMgRGVmYXVsdCBwcm9tcHQgY29udGFpbnMgdGhpcwoKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiMgRXh0cmFjdGlvbkNvbmZpZyBsaW1pdHMKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KCmNsYXNzIFRlc3RFeHRyYWN0aW9uQ29uZmlnTGltaXRzOgogICAgQHB5dGVzdC5tYXJrLmFzeW5jaW8KICAgIGFzeW5jIGRlZiB0ZXN0X2xpbWl0c19rZXlfcG9pbnRzKHNlbGYpOgogICAgICAgIGNvbmZpZyA9IEV4dHJhY3Rpb25Db25maWcobWF4X2tleV9wb2ludHM9MikKICAgICAgICBleHRyYWN0b3IsIF8gPSBtYWtlX2V4dHJhY3RvcigKICAgICAgICAgICAgbW9ja19yZXN1bHQ9eyJrZXlfcG9pbnRzIjogWyJhIiwgImIiLCAiYyIsICJkIl19LAogICAgICAgICAgICBleHRyYWN0aW9uX2NvbmZpZz1jb25maWcsCiAgICAgICAgKQogICAgICAgIG5vdGUgPSBhd2FpdCBleHRyYWN0b3IuZXh0cmFjdCgiY29udGVudCIsIG1ha2Vfc291cmNlKCkpCiAgICAgICAgYXNzZXJ0IGxlbihub3RlLmtleV9wb2ludHMpID09IDIKICAgICAgICBhc3NlcnQgbm90ZS5rZXlfcG9pbnRzID09IFsiYSIsICJiIl0KCiAgICBAcHl0ZXN0Lm1hcmsuYXN5bmNpbwogICAgYXN5bmMgZGVmIHRlc3RfbGltaXRzX3F1b3RlcyhzZWxmKToKICAgICAgICBjb25maWcgPSBFeHRyYWN0aW9uQ29uZmlnKG1heF9xdW90ZXM9MSkKICAgICAgICBleHRyYWN0b3IsIF8gPSBtYWtlX2V4dHJhY3RvcigKICAgICAgICAgICAgbW9ja19yZXN1bHQ9eyJxdW90ZXMiOiBbInExIiwgInEyIiwgInEzIl19LAogICAgICAgICAgICBleHRyYWN0aW9uX2NvbmZpZz1jb25maWcsCiAgICAgICAgKQogICAgICAgIG5vdGUgPSBhd2FpdCBleHRyYWN0b3IuZXh0cmFjdCgiY29udGVudCIsIG1ha2Vfc291cmNlKCkpCiAgICAgICAgYXNzZXJ0IGxlbihub3RlLnF1b3RlcykgPT0gMQoKICAgIEBweXRlc3QubWFyay5hc3luY2lvCiAgICBhc3luYyBkZWYgdGVzdF9saW1pdHNfdGFncyhzZWxmKToKICAgICAgICBjb25maWcgPSBFeHRyYWN0aW9uQ29uZmlnKG1heF90YWdzPTIpCiAgICAgICAgZXh0cmFjdG9yLCBfID0gbWFrZV9leHRyYWN0b3IoCiAgICAgICAgICAgIG1vY2tfcmVzdWx0PXsidGFncyI6IFsidDEiLCAidDIiLCAidDMiXX0sCiAgICAgICAgICAgIGV4dHJhY3Rpb25fY29uZmlnPWNvbmZpZywKICAgICAgICApCiAgICAgICAgbm90ZSA9IGF3YWl0IGV4dHJhY3Rvci5leHRyYWN0KCJjb250ZW50IiwgbWFrZV9zb3VyY2UoKSkKICAgICAgICBhc3NlcnQgbGVuKG5vdGUudGFncykgPT0gMgoKICAgIEBweXRlc3QubWFyay5hc3luY2lvCiAgICBhc3luYyBkZWYgdGVzdF9kaXNhYmxlc190b2Rvc193aGVuX2NvbmZpZ19zYXlzX3NvKHNlbGYpOgogICAgICAgIGNvbmZpZyA9IEV4dHJhY3Rpb25Db25maWcoZW5hYmxlX3RvZG9zPUZhbHNlKQogICAgICAgIGV4dHJhY3RvciwgXyA9IG1ha2VfZXh0cmFjdG9yKAogICAgICAgICAgICBtb2NrX3Jlc3VsdD17InRvZG9zIjogWyJzaG91bGQgYmUgaWdub3JlZCJdfSwKICAgICAgICAgICAgZXh0cmFjdGlvbl9jb25maWc9Y29uZmlnLAogICAgICAgICkKICAgICAgICBub3RlID0gYXdhaXQgZXh0cmFjdG9yLmV4dHJhY3QoImNvbnRlbnQiLCBtYWtlX3NvdXJjZSgpKQogICAgICAgIGFzc2VydCBub3RlLnRvZG9zID09IFtdCgogICAgQHB5dGVzdC5tYXJrLmFzeW5jaW8KICAgIGFzeW5jIGRlZiB0ZXN0X2luY2x1ZGVzX3Jhd190cmFuc2NyaXB0X3doZW5fZW5hYmxlZChzZWxmKToKICAgICAgICBjb25maWcgPSBFeHRyYWN0aW9uQ29uZmlnKGluY2x1ZGVfcmF3X3RyYW5zY3JpcHQ9VHJ1ZSkKICAgICAgICBleHRyYWN0b3IsIF8gPSBtYWtlX2V4dHJhY3RvcihleHRyYWN0aW9uX2NvbmZpZz1jb25maWcpCiAgICAgICAgbm90ZSA9IGF3YWl0IGV4dHJhY3Rvci5leHRyYWN0KCJyYXcgdHJhbnNjcmlwdCB0ZXh0IiwgbWFrZV9zb3VyY2UoKSkKICAgICAgICBhc3NlcnQgbm90ZS5yYXdfdHJhbnNjcmlwdCA9PSAicmF3IHRyYW5zY3JpcHQgdGV4dCIKCiAgICBAcHl0ZXN0Lm1hcmsuYXN5bmNpbwogICAgYXN5bmMgZGVmIHRlc3RfZXhjbHVkZXNfcmF3X3RyYW5zY3JpcHRfYnlfZGVmYXVsdChzZWxmKToKICAgICAgICBleHRyYWN0b3IsIF8gPSBtYWtlX2V4dHJhY3RvcigpCiAgICAgICAgbm90ZSA9IGF3YWl0IGV4dHJhY3Rvci5leHRyYWN0KCJyYXcgdHJhbnNjcmlwdCB0ZXh0IiwgbWFrZV9zb3VyY2UoKSkKICAgICAgICBhc3NlcnQgbm90ZS5yYXdfdHJhbnNjcmlwdCA9PSAiIgoKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiMgTWV0YWRhdGEKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KCmNsYXNzIFRlc3RFeHRyYWN0aW9uTWV0YWRhdGE6CiAgICBAcHl0ZXN0Lm1hcmsuYXN5bmNpbwogICAgYXN5bmMgZGVmIHRlc3RfcmVjb3Jkc19tb2RlbF91c2VkKHNlbGYpOgogICAgICAgIGV4dHJhY3RvciwgXyA9IG1ha2VfZXh0cmFjdG9yKAogICAgICAgICAgICBtb2NrX3Jlc3VsdD17Il9tZXRhIjogeyJtb2RlbCI6ICJkZWVwc2Vlay1jaGF0In19CiAgICAgICAgKQogICAgICAgIG5vdGUgPSBhd2FpdCBleHRyYWN0b3IuZXh0cmFjdCgiY29udGVudCIsIG1ha2Vfc291cmNlKCkpCiAgICAgICAgYXNzZXJ0IG5vdGUubW9kZWxfdXNlZCA9PSAiZGVlcHNlZWstY2hhdCIKCiAgICBAcHl0ZXN0Lm1hcmsuYXN5bmNpbwogICAgYXN5bmMgZGVmIHRlc3RfcmVjb3Jkc190b2tlbnNfdXNlZChzZWxmKToKICAgICAgICBleHRyYWN0b3IsIF8gPSBtYWtlX2V4dHJhY3RvcigKICAgICAgICAgICAgbW9ja19yZXN1bHQ9eyJfbWV0YSI6IHsidG9rZW5zX3VzZWQiOiA1MDB9fQogICAgICAgICkKICAgICAgICBub3RlID0gYXdhaXQgZXh0cmFjdG9yLmV4dHJhY3QoImNvbnRlbnQiLCBtYWtlX3NvdXJjZSgpKQogICAgICAgIGFzc2VydCBub3RlLnRva2Vuc191c2VkID09IDUwMAoKICAgIEBweXRlc3QubWFyay5hc3luY2lvCiAgICBhc3luYyBkZWYgdGVzdF9ub19tZXRhX3JldHVybnNfbm9uZShzZWxmKToKICAgICAgICBleHRyYWN0b3IsIF8gPSBtYWtlX2V4dHJhY3Rvcihtb2NrX3Jlc3VsdD17InN1bW1hcnkiOiAieCJ9KQogICAgICAgIG5vdGUgPSBhd2FpdCBleHRyYWN0b3IuZXh0cmFjdCgiY29udGVudCIsIG1ha2Vfc291cmNlKCkpCiAgICAgICAgYXNzZXJ0IG5vdGUubW9kZWxfdXNlZCBpcyBOb25lCiAgICAgICAgYXNzZXJ0IG5vdGUudG9rZW5zX3VzZWQgaXMgTm9uZQoKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiMgUHJvbXB0IGJ1aWxkaW5nCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCgpjbGFzcyBUZXN0UHJvbXB0QnVpbGRpbmc6CiAgICBAcHl0ZXN0Lm1hcmsuYXN5bmNpbwogICAgYXN5bmMgZGVmIHRlc3RfZGlzYWJsZXNfdG9kb3NfYWRkc19pbnN0cnVjdGlvbihzZWxmKToKICAgICAgICBjb25maWcgPSBFeHRyYWN0aW9uQ29uZmlnKGVuYWJsZV90b2Rvcz1GYWxzZSkKICAgICAgICBleHRyYWN0b3IsIG1vY2sgPSBtYWtlX2V4dHJhY3RvcihleHRyYWN0aW9uX2NvbmZpZz1jb25maWcpCiAgICAgICAgYXdhaXQgZXh0cmFjdG9yLmV4dHJhY3QoImNvbnRlbnQiLCBtYWtlX3NvdXJjZSgpKQogICAgICAgIGFzc2VydCAi5LiN6ZyA6KaB5o+Q5Y+W5b6F5Yqe5LqL6aG5IiBpbiBtb2NrLmxhc3RfcHJvbXB0CgogICAgQHB5dGVzdC5tYXJrLmFzeW5jaW8KICAgIGFzeW5jIGRlZiB0ZXN0X21heF9rZXlfcG9pbnRzX2FkZGVkX3RvX3Byb21wdChzZWxmKToKICAgICAgICBjb25maWcgPSBFeHRyYWN0aW9uQ29uZmlnKG1heF9rZXlfcG9pbnRzPTUpCiAgICAgICAgZXh0cmFjdG9yLCBtb2NrID0gbWFrZV9leHRyYWN0b3IoZXh0cmFjdGlvbl9jb25maWc9Y29uZmlnKQogICAgICAgIGF3YWl0IGV4dHJhY3Rvci5leHRyYWN0KCJjb250ZW50IiwgbWFrZV9zb3VyY2UoKSkKICAgICAgICBhc3NlcnQgIjUiIGluIG1vY2subGFzdF9wcm9tcHQKCiAgICBAcHl0ZXN0Lm1hcmsuYXN5bmNpbwogICAgYXN5bmMgZGVmIHRlc3RfZ2V0X3Byb3ZpZGVyX2luZm8oc2VsZik6CiAgICAgICAgZXh0cmFjdG9yLCBfID0gbWFrZV9leHRyYWN0b3IoKQogICAgICAgIGluZm8gPSBleHRyYWN0b3IuZ2V0X3Byb3ZpZGVyX2luZm8oKQogICAgICAgIGFzc2VydCAicHJvdmlkZXIiIGluIGluZm8KICAgICAgICBhc3NlcnQgIm1vZGVsIiBpbiBpbmZvCg==
+"""
+Unit tests for quill.extractor.KnowledgeExtractor
+Uses a mock LLM provider to avoid real API calls.
+"""
+
+from datetime import datetime
+from typing import Any
+
+import pytest
+
+from quill.models import (
+    ExtractedNote,
+    ExtractionConfig,
+    ProviderConfig,
+    SourceInfo,
+    SourceType,
+)
+from quill.providers.base import BaseLLMProvider
+from quill.extractor import KnowledgeExtractor
+
+
+class MockLLMProvider(BaseLLMProvider):
+    """Mock LLM provider that returns a fixed extraction result."""
+
+    def __init__(self, config: ProviderConfig, result: dict[str, Any] | None = None):
+        super().__init__(config)
+        self._result = result or {
+            "summary": "Mock summary",
+            "key_points": ["point 1", "point 2", "point 3"],
+            "quotes": ["quote 1"],
+            "tags": ["tag1", "tag2"],
+            "todos": ["todo 1"],
+            "related_topics": ["topic A"],
+            "_meta": {"model": "mock-model", "tokens_used": 100},
+        }
+        self.last_content: str | None = None
+        self.last_prompt: str | None = None
+        self.call_count = 0
+
+    async def extract(self, content: str, prompt_template: str, **kwargs: Any) -> dict[str, Any]:
+        self.last_content = content
+        self.last_prompt = prompt_template
+        self.call_count += 1
+        return self._result
+
+    async def chat(self, messages: list[dict[str, str]], **kwargs: Any) -> str:
+        return "mock response"
+
+
+def make_source() -> SourceInfo:
+    return SourceInfo(
+        type=SourceType.VIDEO,
+        url="https://www.bilibili.com/video/BV1xx411c7mD",
+        title="Test Video",
+        author="Tester",
+        platform="bilibili",
+        captured_at=datetime(2026, 1, 15, 14, 30),
+    )
+
+
+def make_extractor(
+    mock_result: dict[str, Any] | None = None,
+    extraction_config: ExtractionConfig | None = None,
+) -> tuple[KnowledgeExtractor, MockLLMProvider]:
+    """Build a KnowledgeExtractor with a mock provider injected."""
+    provider_config = ProviderConfig(name="deepseek", api_key="sk-test")
+    mock = MockLLMProvider(provider_config, result=mock_result)
+
+    extractor = KnowledgeExtractor(
+        provider_config=provider_config,
+        extraction_config=extraction_config or ExtractionConfig(),
+    )
+    # Inject the mock provider (bypass factory)
+    extractor.provider = mock
+    return extractor, mock
+
+
+# ---------------------------------------------------------------------------
+# extract()
+# ---------------------------------------------------------------------------
+
+class TestKnowledgeExtractorExtract:
+    @pytest.mark.asyncio
+    async def test_returns_extracted_note(self):
+        extractor, _ = make_extractor()
+        note = await extractor.extract("some content", make_source())
+        assert isinstance(note, ExtractedNote)
+
+    @pytest.mark.asyncio
+    async def test_preserves_source_info(self):
+        extractor, _ = make_extractor()
+        source = make_source()
+        note = await extractor.extract("content", source)
+        assert note.source == source
+
+    @pytest.mark.asyncio
+    async def test_extracts_summary(self):
+        extractor, _ = make_extractor(mock_result={"summary": "My summary"})
+        note = await extractor.extract("content", make_source())
+        assert note.summary == "My summary"
+
+    @pytest.mark.asyncio
+    async def test_extracts_key_points(self):
+        extractor, _ = make_extractor(mock_result={"key_points": ["a", "b"]})
+        note = await extractor.extract("content", make_source())
+        assert note.key_points == ["a", "b"]
+
+    @pytest.mark.asyncio
+    async def test_extracts_quotes(self):
+        extractor, _ = make_extractor(mock_result={"quotes": ["q1", "q2"]})
+        note = await extractor.extract("content", make_source())
+        assert note.quotes == ["q1", "q2"]
+
+    @pytest.mark.asyncio
+    async def test_extracts_tags(self):
+        extractor, _ = make_extractor(mock_result={"tags": ["t1", "t2"]})
+        note = await extractor.extract("content", make_source())
+        assert note.tags == ["t1", "t2"]
+
+    @pytest.mark.asyncio
+    async def test_extracts_todos(self):
+        extractor, _ = make_extractor(mock_result={"todos": ["do x"]})
+        note = await extractor.extract("content", make_source())
+        assert note.todos == ["do x"]
+
+    @pytest.mark.asyncio
+    async def test_extracts_related_topics(self):
+        extractor, _ = make_extractor(mock_result={"related_topics": ["rt1"]})
+        note = await extractor.extract("content", make_source())
+        assert note.related_topics == ["rt1"]
+
+    @pytest.mark.asyncio
+    async def test_passes_content_to_provider(self):
+        extractor, mock = make_extractor()
+        await extractor.extract("my test content", make_source())
+        assert mock.last_content == "my test content"
+
+    @pytest.mark.asyncio
+    async def test_passes_prompt_to_provider(self):
+        extractor, mock = make_extractor()
+        await extractor.extract("content", make_source())
+        assert mock.last_prompt is not None
+        assert "关键知识" in mock.last_prompt  # Default prompt contains this
+
+
+# ---------------------------------------------------------------------------
+# ExtractionConfig limits
+# ---------------------------------------------------------------------------
+
+class TestExtractionConfigLimits:
+    @pytest.mark.asyncio
+    async def test_limits_key_points(self):
+        config = ExtractionConfig(max_key_points=2)
+        extractor, _ = make_extractor(
+            mock_result={"key_points": ["a", "b", "c", "d"]},
+            extraction_config=config,
+        )
+        note = await extractor.extract("content", make_source())
+        assert len(note.key_points) == 2
+        assert note.key_points == ["a", "b"]
+
+    @pytest.mark.asyncio
+    async def test_limits_quotes(self):
+        config = ExtractionConfig(max_quotes=1)
+        extractor, _ = make_extractor(
+            mock_result={"quotes": ["q1", "q2", "q3"]},
+            extraction_config=config,
+        )
+        note = await extractor.extract("content", make_source())
+        assert len(note.quotes) == 1
+
+    @pytest.mark.asyncio
+    async def test_limits_tags(self):
+        config = ExtractionConfig(max_tags=2)
+        extractor, _ = make_extractor(
+            mock_result={"tags": ["t1", "t2", "t3"]},
+            extraction_config=config,
+        )
+        note = await extractor.extract("content", make_source())
+        assert len(note.tags) == 2
+
+    @pytest.mark.asyncio
+    async def test_disables_todos_when_config_says_so(self):
+        config = ExtractionConfig(enable_todos=False)
+        extractor, _ = make_extractor(
+            mock_result={"todos": ["should be ignored"]},
+            extraction_config=config,
+        )
+        note = await extractor.extract("content", make_source())
+        assert note.todos == []
+
+    @pytest.mark.asyncio
+    async def test_includes_raw_transcript_when_enabled(self):
+        config = ExtractionConfig(include_raw_transcript=True)
+        extractor, _ = make_extractor(extraction_config=config)
+        note = await extractor.extract("raw transcript text", make_source())
+        assert note.raw_transcript == "raw transcript text"
+
+    @pytest.mark.asyncio
+    async def test_excludes_raw_transcript_by_default(self):
+        extractor, _ = make_extractor()
+        note = await extractor.extract("raw transcript text", make_source())
+        assert note.raw_transcript == ""
+
+
+# ---------------------------------------------------------------------------
+# Metadata
+# ---------------------------------------------------------------------------
+
+class TestExtractionMetadata:
+    @pytest.mark.asyncio
+    async def test_records_model_used(self):
+        extractor, _ = make_extractor(
+            mock_result={"_meta": {"model": "deepseek-chat"}}
+        )
+        note = await extractor.extract("content", make_source())
+        assert note.model_used == "deepseek-chat"
+
+    @pytest.mark.asyncio
+    async def test_records_tokens_used(self):
+        extractor, _ = make_extractor(
+            mock_result={"_meta": {"tokens_used": 500}}
+        )
+        note = await extractor.extract("content", make_source())
+        assert note.tokens_used == 500
+
+    @pytest.mark.asyncio
+    async def test_no_meta_returns_none(self):
+        extractor, _ = make_extractor(mock_result={"summary": "x"})
+        note = await extractor.extract("content", make_source())
+        assert note.model_used is None
+        assert note.tokens_used is None
+
+
+# ---------------------------------------------------------------------------
+# Prompt building
+# ---------------------------------------------------------------------------
+
+class TestPromptBuilding:
+    @pytest.mark.asyncio
+    async def test_disables_todos_adds_instruction(self):
+        config = ExtractionConfig(enable_todos=False)
+        extractor, mock = make_extractor(extraction_config=config)
+        await extractor.extract("content", make_source())
+        assert "不需要提取待办事项" in mock.last_prompt
+
+    @pytest.mark.asyncio
+    async def test_max_key_points_added_to_prompt(self):
+        config = ExtractionConfig(max_key_points=5)
+        extractor, mock = make_extractor(extraction_config=config)
+        await extractor.extract("content", make_source())
+        assert "5" in mock.last_prompt
+
+    @pytest.mark.asyncio
+    async def test_get_provider_info(self):
+        extractor, _ = make_extractor()
+        info = extractor.get_provider_info()
+        assert "provider" in info
+        assert "model" in info

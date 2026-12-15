@@ -1,1 +1,464 @@
-IiIiCkJpbGliaWxpIFZpZGVvIEFkYXB0ZXIKRXh0cmFjdHMgc3VidGl0bGVzIGZyb20gQmlsaWJpbGkgdmlkZW9zIHVzaW5nIG9mZmljaWFsIEFQSQpTdXBwb3J0cyBTRVNTREFUQSBjb29raWUgZm9yIHN1YnRpdGxlIGFjY2VzcwpGYWxscyBiYWNrIHRvIFdoaXNwZXIgc3BlZWNoIHJlY29nbml0aW9uIHdoZW4gbm8gc3VidGl0bGVzIGF2YWlsYWJsZQoiIiIKCmltcG9ydCBvcwppbXBvcnQgcmUKaW1wb3J0IHRlbXBmaWxlCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aApmcm9tIHR5cGluZyBpbXBvcnQgT3B0aW9uYWwKZnJvbSB1cmxsaWIucGFyc2UgaW1wb3J0IHVucXVvdGUKCmltcG9ydCBodHRweAppbXBvcnQgcmVxdWVzdHMKCmZyb20gcXVpbGwubW9kZWxzIGltcG9ydCBTb3VyY2VJbmZvLCBTb3VyY2VUeXBlCmZyb20gcXVpbGwuYWRhcHRlcnMuYmFzZSBpbXBvcnQgQmFzZVNvdXJjZUFkYXB0ZXIKCgojIEFkZCBmZm1wZWcgdG8gUEFUSCBmb3IgdGhpcyBzZXNzaW9uIChwcmVmZXIgaW1hZ2Vpby1mZm1wZWcgZm9yIGF1ZGlvIHN1cHBvcnQpCmltcG9ydCBzaHV0aWwgYXMgX3NodXRpbAppbXBvcnQgc3VicHJvY2VzcyBhcyBfc3VicHJvY2VzcwoKZGVmIF9zZXR1cF9mZm1wZWcoKSAtPiBOb25lOgogICAgIiIiRmluZCBhIHdvcmtpbmcgZmZtcGVnIGFuZCBhZGQgaXQgdG8gUEFUSC4iIiIKICAgIHRyeToKICAgICAgICBmcm9tIHF1aWxsLmZmbXBlZ19zZXR1cCBpbXBvcnQgZW5zdXJlX2ZmbXBlZwogICAgICAgIGZmbXBlZ19iaW4gPSBlbnN1cmVfZmZtcGVnKCkKICAgICAgICBpZiBmZm1wZWdfYmluOgogICAgICAgICAgICBfZmZtcGVnX2RpciA9IG9zLnBhdGguZGlybmFtZShmZm1wZWdfYmluKQogICAgICAgICAgICBpZiBfZmZtcGVnX2RpciBub3QgaW4gb3MuZW52aXJvbi5nZXQoIlBBVEgiLCAiIik6CiAgICAgICAgICAgICAgICBvcy5lbnZpcm9uWyJQQVRIIl0gPSBfZmZtcGVnX2RpciArIG9zLnBhdGhzZXAgKyBvcy5lbnZpcm9uLmdldCgiUEFUSCIsICIiKQogICAgICAgICAgICByZXR1cm4KICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgcGFzcwoKICAgICMgRmFsbGJhY2s6IHRyeSBzeXN0ZW0gUEFUSCBhbmQgY2FuZGlkYXRlIGxvY2F0aW9ucwogICAgZmZtcGVnX2JpbiA9IF9zaHV0aWwud2hpY2goImZmbXBlZyIpCiAgICBpZiBub3QgZmZtcGVnX2JpbjoKICAgICAgICBmb3IgX2NhbmRpZGF0ZSBpbiBbCiAgICAgICAgICAgIHIiZDpcVHJhZSBDTlxyZXNvdXJjZXNcYXBwXGJpbiIsCiAgICAgICAgICAgIHIiQzpcUHJvZ3JhbSBGaWxlc1xmZm1wZWdcYmluIiwKICAgICAgICAgICAgciJDOlxmZm1wZWdcYmluIiwKICAgICAgICBdOgogICAgICAgICAgICBfZXhlID0gb3MucGF0aC5qb2luKF9jYW5kaWRhdGUsICJmZm1wZWcuZXhlIikKICAgICAgICAgICAgaWYgb3MucGF0aC5pc2ZpbGUoX2V4ZSk6CiAgICAgICAgICAgICAgICBmZm1wZWdfYmluID0gX2V4ZQogICAgICAgICAgICAgICAgYnJlYWsKCiAgICBpZiBmZm1wZWdfYmluOgogICAgICAgIF9mZm1wZWdfZGlyID0gb3MucGF0aC5kaXJuYW1lKGZmbXBlZ19iaW4pCiAgICAgICAgaWYgX2ZmbXBlZ19kaXIgbm90IGluIG9zLmVudmlyb24uZ2V0KCJQQVRIIiwgIiIpOgogICAgICAgICAgICBvcy5lbnZpcm9uWyJQQVRIIl0gPSBfZmZtcGVnX2RpciArIG9zLnBhdGhzZXAgKyBvcy5lbnZpcm9uLmdldCgiUEFUSCIsICIiKQoKX3NldHVwX2ZmbXBlZygpCgoKY2xhc3MgQmlsaWJpbGlBZGFwdGVyKEJhc2VTb3VyY2VBZGFwdGVyKToKICAgICIiIgogICAgQWRhcHRlciBmb3IgQmlsaWJpbGkgdmlkZW9zCgogICAgU3RyYXRlZ3k6CiAgICAxLiBUcnkgdG8gZ2V0IHN1YnRpdGxlcyB2aWEgQVBJIChpZiBTRVNTREFUQSBjb29raWUgYXZhaWxhYmxlKQogICAgMi4gSWYgbm8gc3VidGl0bGVzLCBkb3dubG9hZCB2aWRlbyBhbmQgdXNlIFdoaXNwZXIgZm9yIHRyYW5zY3JpcHRpb24KICAgICIiIgoKICAgIEFQSV9CQVNFID0gImh0dHBzOi8vYXBpLmJpbGliaWxpLmNvbSIKICAgIERFRkFVTFRfSEVBREVSUyA9IHsKICAgICAgICAiVXNlci1BZ2VudCI6ICJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTIwLjAuMC4wIFNhZmFyaS81MzcuMzYiLAogICAgICAgICJSZWZlcmVyIjogImh0dHBzOi8vd3d3LmJpbGliaWxpLmNvbSIsCiAgICB9CgogICAgZGVmIF9faW5pdF9fKHNlbGYsIHNlc3NkYXRhOiBzdHIgPSAiIiwgc3BlZWNoX3Byb3ZpZGVyPU5vbmUsIG1heF9kdXJhdGlvbjogaW50ID0gNjAwLCBwcm9ncmVzc19jYWxsYmFjaz1Ob25lLCB0ZW1wX2Rpcjogc3RyID0gIiIpOgogICAgICAgICIiIgogICAgICAgIEluaXRpYWxpemUgQmlsaWJpbGkgYWRhcHRlcgoKICAgICAgICBBcmdzOgogICAgICAgICAgICBzZXNzZGF0YTogQmlsaWJpbGkgU0VTU0RBVEEgY29va2llIHZhbHVlIGZvciBzdWJ0aXRsZSBhY2Nlc3MKICAgICAgICAgICAgc3BlZWNoX3Byb3ZpZGVyOiBTcGVlY2ggcmVjb2duaXRpb24gcHJvdmlkZXIgZm9yIGZhbGxiYWNrIHRyYW5zY3JpcHRpb24KICAgICAgICAgICAgbWF4X2R1cmF0aW9uOiBNYXggc2Vjb25kcyB0byBwcm9jZXNzIGZvciB0cmFuc2NyaXB0aW9uICgwID0gbm8gbGltaXQpCiAgICAgICAgICAgIHByb2dyZXNzX2NhbGxiYWNrOiBPcHRpb25hbCBjYWxsYmFjayhwZXJjZW50OiBpbnQpIGZvciBkb3dubG9hZCBwcm9ncmVzcwogICAgICAgICAgICB0ZW1wX2RpcjogQ3VzdG9tIHRlbXAgZGlyZWN0b3J5IGZvciB2aWRlbyBkb3dubG9hZHMgKGVtcHR5ID0gcHJvamVjdCB0ZW1wKQogICAgICAgICIiIgogICAgICAgIHNlbGYuc2Vzc2RhdGEgPSBzZXNzZGF0YQogICAgICAgIHNlbGYuc3BlZWNoX3Byb3ZpZGVyID0gc3BlZWNoX3Byb3ZpZGVyCiAgICAgICAgc2VsZi5tYXhfZHVyYXRpb24gPSBtYXhfZHVyYXRpb24KICAgICAgICBzZWxmLnByb2dyZXNzX2NhbGxiYWNrID0gcHJvZ3Jlc3NfY2FsbGJhY2sKICAgICAgICBzZWxmLnRlbXBfZGlyID0gdGVtcF9kaXIKCiAgICBAY2xhc3NtZXRob2QKICAgIGRlZiBnZXRfc3VwcG9ydGVkX3BsYXRmb3JtcyhjbHMpIC0+IGxpc3Rbc3RyXToKICAgICAgICByZXR1cm4gWyJiaWxpYmlsaSIsICJC56uZIiwgIuWTlOWTqeWTlOWTqSJdCgogICAgQGNsYXNzbWV0aG9kCiAgICBkZWYgZ2V0X3NvdXJjZV90eXBlKGNscykgLT4gU291cmNlVHlwZToKICAgICAgICByZXR1cm4gU291cmNlVHlwZS5WSURFTwoKICAgIGFzeW5jIGRlZiBjYW5faGFuZGxlKHNlbGYsIHVybDogc3RyKSAtPiBib29sOgogICAgICAgICIiIkNoZWNrIGlmIFVSTCBpcyBhIEJpbGliaWxpIGxpbmsiIiIKICAgICAgICByZXR1cm4gImJpbGliaWxpLmNvbSIgaW4gdXJsIG9yICJiMjMudHYiIGluIHVybAoKICAgIGFzeW5jIGRlZiBleHRyYWN0X2NvbnRlbnQoc2VsZiwgdXJsOiBzdHIpIC0+IHR1cGxlW3N0ciwgU291cmNlSW5mb106CiAgICAgICAgIiIiCiAgICAgICAgRXh0cmFjdCB2aWRlbyBjb250ZW50IGZyb20gQmlsaWJpbGkgVVJMCgogICAgICAgIFN0cmF0ZWd5OgogICAgICAgIDEuIEdldCB2aWRlbyBpbmZvICh0aXRsZSwgYXV0aG9yLCBjaWQpCiAgICAgICAgMi4gVHJ5IHRvIGdldCBzdWJ0aXRsZXMgdXNpbmcgU0VTU0RBVEEgY29va2llCiAgICAgICAgMy4gSWYgbm8gc3VidGl0bGUgYW5kIHNwZWVjaF9wcm92aWRlciBhdmFpbGFibGUsIGRvd25sb2FkIGFuZCB0cmFuc2NyaWJlCiAgICAgICAgNC4gSWYgbm8gc3VidGl0bGUgYW5kIG5vIHNwZWVjaF9wcm92aWRlciwgcmV0dXJuIHZpZGVvIGRlc2NyaXB0aW9uCiAgICAgICAgIiIiCiAgICAgICAgIyBSZXNvbHZlIHNob3J0IGxpbmsKICAgICAgICBpZiAiYjIzLnR2IiBpbiB1cmw6CiAgICAgICAgICAgIHVybCA9IGF3YWl0IHNlbGYuX3Jlc29sdmVfc2hvcnRfdXJsKHVybCkKCiAgICAgICAgIyBFeHRyYWN0IEJWIElECiAgICAgICAgYnZfaWQgPSBzZWxmLl9leHRyYWN0X2J2X2lkKHVybCkKICAgICAgICBpZiBub3QgYnZfaWQ6CiAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZiLml6Dms5Xku45VUkzmj5Dlj5ZCVuWPtzoge3VybH0iKQoKICAgICAgICAjIEdldCB2aWRlbyBpbmZvCiAgICAgICAgdmlkZW9faW5mbyA9IGF3YWl0IHNlbGYuX2dldF92aWRlb19pbmZvKGJ2X2lkKQogICAgICAgIHByaW50KGYiICDinJMg6KeG6aKROiB7dmlkZW9faW5mby5nZXQoJ3RpdGxlJyl9IikKICAgICAgICBwcmludChmIiAg4pyTIOS9nOiAhToge3ZpZGVvX2luZm8uZ2V0KCdhdXRob3InKX0iKQoKICAgICAgICAjIFRyeSB0byBnZXQgc3VidGl0bGUKICAgICAgICBzdWJ0aXRsZV90ZXh0ID0gYXdhaXQgc2VsZi5fZ2V0X3N1YnRpdGxlKGJ2X2lkLCB2aWRlb19pbmZvLmdldCgiY2lkIikpCgogICAgICAgIGlmIHN1YnRpdGxlX3RleHQ6CiAgICAgICAgICAgIGNvbnRlbnQgPSBzdWJ0aXRsZV90ZXh0CiAgICAgICAgICAgIHByaW50KGYiICDinJMg6I635Y+W5Yiw5a6M5pW05a2X5bmVICh7bGVuKGNvbnRlbnQpfSDlrZfnrKYpIikKICAgICAgICBlbGlmIHNlbGYuc3BlZWNoX3Byb3ZpZGVyOgogICAgICAgICAgICAjIEZhbGxiYWNrOiBkb3dubG9hZCB2aWRlbyBhbmQgdHJhbnNjcmliZQogICAgICAgICAgICBwcmludChmIiAg4oS5IOaXoOWtl+W5le+8jOS9v+eUqOivremfs+ivhuWIq+i9rOWGmS4uLiIpCiAgICAgICAgICAgIGNvbnRlbnQgPSBhd2FpdCBzZWxmLl90cmFuc2NyaWJlX3ZpZGVvKGJ2X2lkLCB2aWRlb19pbmZvKQogICAgICAgICAgICBpZiBjb250ZW50OgogICAgICAgICAgICAgICAgcHJpbnQoZiIgIOKckyDor63pn7Por4bliKvlrozmiJAgKHtsZW4oY29udGVudCl9IOWtl+espikiKQogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgY29udGVudCA9IHZpZGVvX2luZm8uZ2V0KCJkZXNjIiwgIiIpIG9yIHZpZGVvX2luZm8uZ2V0KCJ0aXRsZSIsICIiKQogICAgICAgICAgICAgICAgcHJpbnQoZiIgIOKaoO+4jyDor63pn7Por4bliKvlpLHotKXvvIzkvb/nlKjop4bpopHmj4/ov7AiKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgICMgTm8gc3VidGl0bGUsIG5vIHNwZWVjaCBwcm92aWRlciAtIGVucmljaCBmYWxsYmFjayBjb250ZW50CiAgICAgICAgICAgIGNvbnRlbnQgPSBhd2FpdCBzZWxmLl9idWlsZF9yaWNoX2Rlc2NyaXB0aW9uKGJ2X2lkLCB2aWRlb19pbmZvKQogICAgICAgICAgICBpZiBzZWxmLnNlc3NkYXRhOgogICAgICAgICAgICAgICAgcHJpbnQoZiIgIOKaoO+4jyDor6Xop4bpopHmsqHmnInlrZfluZXvvIzphY3nva7or63pn7Por4bliKvlj6/oh6rliqjovazlhpkiKQogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgcHJpbnQoZiIgIOKaoO+4jyDmnKrphY3nva5Db29raWXvvIzojrflj5bop4bpopHnroDku4vlkoxBSeaRmOimgSIpCgogICAgICAgIHNvdXJjZV9pbmZvID0gU291cmNlSW5mbygKICAgICAgICAgICAgdHlwZT1Tb3VyY2VUeXBlLlZJREVPLAogICAgICAgICAgICB1cmw9dXJsLAogICAgICAgICAgICB0aXRsZT12aWRlb19pbmZvLmdldCgidGl0bGUiLCAiQuermeinhumikSIpLAogICAgICAgICAgICBhdXRob3I9dmlkZW9faW5mby5nZXQoImF1dGhvciIpLAogICAgICAgICAgICBwbGF0Zm9ybT0iYmlsaWJpbGkiCiAgICAgICAgKQoKICAgICAgICByZXR1cm4gY29udGVudCwgc291cmNlX2luZm8KCiAgICBkZWYgX2dldF9oZWFkZXJzKHNlbGYpIC0+IGRpY3Q6CiAgICAgICAgIiIiR2V0IGhlYWRlcnMgd2l0aCBjb29raWUgaWYgYXZhaWxhYmxlIiIiCiAgICAgICAgaGVhZGVycyA9IHNlbGYuREVGQVVMVF9IRUFERVJTLmNvcHkoKQogICAgICAgIGlmIHNlbGYuc2Vzc2RhdGE6CiAgICAgICAgICAgIHNlc3NkYXRhID0gdW5xdW90ZShzZWxmLnNlc3NkYXRhKSBpZiAiJTJDIiBpbiBzZWxmLnNlc3NkYXRhIGVsc2Ugc2VsZi5zZXNzZGF0YQogICAgICAgICAgICBoZWFkZXJzWyJDb29raWUiXSA9IGYiU0VTU0RBVEE9e3Nlc3NkYXRhfSIKICAgICAgICByZXR1cm4gaGVhZGVycwoKICAgIGFzeW5jIGRlZiBfcmVzb2x2ZV9zaG9ydF91cmwoc2VsZiwgdXJsOiBzdHIpIC0+IHN0cjoKICAgICAgICAiIiJSZXNvbHZlIGIyMy50diBzaG9ydCBVUkwgdG8gZnVsbCBVUkwiIiIKICAgICAgICBhc3luYyB3aXRoIGh0dHB4LkFzeW5jQ2xpZW50KGZvbGxvd19yZWRpcmVjdHM9VHJ1ZSwgdGltZW91dD0xMC4wKSBhcyBjbGllbnQ6CiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIHJlc3BvbnNlID0gYXdhaXQgY2xpZW50LmdldCh1cmwsIGhlYWRlcnM9c2VsZi5fZ2V0X2hlYWRlcnMoKSkKICAgICAgICAgICAgICAgIHJldHVybiBzdHIocmVzcG9uc2UudXJsKQogICAgICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICAgICAgcmV0dXJuIHVybAoKICAgIGRlZiBfZXh0cmFjdF9idl9pZChzZWxmLCB1cmw6IHN0cikgLT4gT3B0aW9uYWxbc3RyXToKICAgICAgICAiIiJFeHRyYWN0IEJWIElEIGZyb20gVVJMIiIiCiAgICAgICAgbWF0Y2ggPSByZS5zZWFyY2gocicvKEJWWzAtOWEtekEtWl0rKScsIHVybCkKICAgICAgICByZXR1cm4gbWF0Y2guZ3JvdXAoMSkgaWYgbWF0Y2ggZWxzZSBOb25lCgogICAgYXN5bmMgZGVmIF9nZXRfdmlkZW9faW5mbyhzZWxmLCBidl9pZDogc3RyKSAtPiBkaWN0OgogICAgICAgICIiIkdldCB2aWRlbyBpbmZvcm1hdGlvbiB1c2luZyBvZmZpY2lhbCBBUEkiIiIKICAgICAgICB1cmwgPSBmIntzZWxmLkFQSV9CQVNFfS94L3dlYi1pbnRlcmZhY2Uvdmlldz9idmlkPXtidl9pZH0iCgogICAgICAgIGFzeW5jIHdpdGggaHR0cHguQXN5bmNDbGllbnQodGltZW91dD0xNS4wKSBhcyBjbGllbnQ6CiAgICAgICAgICAgIHJlc3BvbnNlID0gYXdhaXQgY2xpZW50LmdldCh1cmwsIGhlYWRlcnM9c2VsZi5fZ2V0X2hlYWRlcnMoKSkKICAgICAgICAgICAgZGF0YSA9IHJlc3BvbnNlLmpzb24oKQoKICAgICAgICBpZiBkYXRhLmdldCgiY29kZSIpICE9IDA6CiAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZiLojrflj5bop4bpopHkv6Hmga/lpLHotKU6IHtkYXRhLmdldCgnbWVzc2FnZScsICdVbmtub3duIGVycm9yJyl9IikKCiAgICAgICAgdmlkZW9fZGF0YSA9IGRhdGEuZ2V0KCJkYXRhIiwge30pCiAgICAgICAgcmV0dXJuIHsKICAgICAgICAgICAgInRpdGxlIjogdmlkZW9fZGF0YS5nZXQoInRpdGxlIiwgIiIpLAogICAgICAgICAgICAiYXV0aG9yIjogdmlkZW9fZGF0YS5nZXQoIm93bmVyIiwge30pLmdldCgibmFtZSIsICIiKSwKICAgICAgICAgICAgImRlc2MiOiB2aWRlb19kYXRhLmdldCgiZGVzYyIsICIiKSwKICAgICAgICAgICAgImNpZCI6IHZpZGVvX2RhdGEuZ2V0KCJjaWQiKSwKICAgICAgICAgICAgImR1cmF0aW9uIjogdmlkZW9fZGF0YS5nZXQoImR1cmF0aW9uIiwgMCksCiAgICAgICAgICAgICJhaWQiOiB2aWRlb19kYXRhLmdldCgiYWlkIiksCiAgICAgICAgICAgICJzdGF0IjogdmlkZW9fZGF0YS5nZXQoInN0YXQiLCB7fSksCiAgICAgICAgfQoKICAgIGFzeW5jIGRlZiBfZ2V0X3N1YnRpdGxlKHNlbGYsIGJ2X2lkOiBzdHIsIGNpZDogT3B0aW9uYWxbaW50XSkgLT4gT3B0aW9uYWxbc3RyXToKICAgICAgICAiIiJHZXQgc3VidGl0bGUgdGV4dCBmcm9tIEJpbGliaWxpIHVzaW5nIHYyIEFQSSAobm8gV0JJIHNpZ25hdHVyZSBuZWVkZWQpIiIiCiAgICAgICAgaWYgbm90IGNpZDoKICAgICAgICAgICAgcmV0dXJuIE5vbmUKCiAgICAgICAgIyBVc2UgdjIgQVBJIChub3Qgd2JpL3YyIHdoaWNoIHJlcXVpcmVzIHNpZ25hdHVyZSkKICAgICAgICB1cmwgPSBmIntzZWxmLkFQSV9CQVNFfS94L3BsYXllci92Mj9idmlkPXtidl9pZH0mY2lkPXtjaWR9IgoKICAgICAgICBhc3luYyB3aXRoIGh0dHB4LkFzeW5jQ2xpZW50KHRpbWVvdXQ9MTUuMCkgYXMgY2xpZW50OgogICAgICAgICAgICByZXNwb25zZSA9IGF3YWl0IGNsaWVudC5nZXQodXJsLCBoZWFkZXJzPXNlbGYuX2dldF9oZWFkZXJzKCkpCiAgICAgICAgICAgIGRhdGEgPSByZXNwb25zZS5qc29uKCkKCiAgICAgICAgaWYgZGF0YS5nZXQoImNvZGUiKSAhPSAwOgogICAgICAgICAgICByZXR1cm4gTm9uZQoKICAgICAgICBzdWJ0aXRsZXMgPSBkYXRhLmdldCgiZGF0YSIsIHt9KS5nZXQoInN1YnRpdGxlIiwge30pLmdldCgic3VidGl0bGVzIiwgW10pCgogICAgICAgIGlmIG5vdCBzdWJ0aXRsZXM6CiAgICAgICAgICAgIHJldHVybiBOb25lCgogICAgICAgICMgUHJlZmVyIENoaW5lc2Ugc3VidGl0bGUKICAgICAgICBzdWJ0aXRsZV91cmwgPSBOb25lCiAgICAgICAgZm9yIHN1YiBpbiBzdWJ0aXRsZXM6CiAgICAgICAgICAgIGlmICJ6aCIgaW4gc3ViLmdldCgibGFuIiwgIiIpOgogICAgICAgICAgICAgICAgc3VidGl0bGVfdXJsID0gc3ViLmdldCgic3VidGl0bGVfdXJsIikKICAgICAgICAgICAgICAgIGJyZWFrCgogICAgICAgICMgRmFsbGJhY2sgdG8gZmlyc3Qgc3VidGl0bGUKICAgICAgICBpZiBub3Qgc3VidGl0bGVfdXJsIGFuZCBzdWJ0aXRsZXM6CiAgICAgICAgICAgIHN1YnRpdGxlX3VybCA9IHN1YnRpdGxlc1swXS5nZXQoInN1YnRpdGxlX3VybCIpCgogICAgICAgIGlmIG5vdCBzdWJ0aXRsZV91cmw6CiAgICAgICAgICAgIHJldHVybiBOb25lCgogICAgICAgICMgRW5zdXJlIFVSTCBoYXMgcHJvdG9jb2wKICAgICAgICBpZiBzdWJ0aXRsZV91cmwuc3RhcnRzd2l0aCgiLy8iKToKICAgICAgICAgICAgc3VidGl0bGVfdXJsID0gImh0dHBzOiIgKyBzdWJ0aXRsZV91cmwKCiAgICAgICAgcmV0dXJuIGF3YWl0IHNlbGYuX2Rvd25sb2FkX3N1YnRpdGxlKHN1YnRpdGxlX3VybCkKCiAgICBhc3luYyBkZWYgX2Rvd25sb2FkX3N1YnRpdGxlKHNlbGYsIHN1YnRpdGxlX3VybDogc3RyKSAtPiBzdHI6CiAgICAgICAgIiIiRG93bmxvYWQgYW5kIHBhcnNlIHN1YnRpdGxlIGZpbGUiIiIKICAgICAgICBhc3luYyB3aXRoIGh0dHB4LkFzeW5jQ2xpZW50KHRpbWVvdXQ9MTUuMCkgYXMgY2xpZW50OgogICAgICAgICAgICByZXNwb25zZSA9IGF3YWl0IGNsaWVudC5nZXQoc3VidGl0bGVfdXJsLCBoZWFkZXJzPXNlbGYuX2dldF9oZWFkZXJzKCkpCiAgICAgICAgICAgIGRhdGEgPSByZXNwb25zZS5qc29uKCkKCiAgICAgICAgYm9keSA9IGRhdGEuZ2V0KCJib2R5IiwgW10pCiAgICAgICAgaWYgbm90IGJvZHk6CiAgICAgICAgICAgIHJldHVybiAiIgoKICAgICAgICB0ZXh0cyA9IFtpdGVtLmdldCgiY29udGVudCIsICIiKSBmb3IgaXRlbSBpbiBib2R5IGlmIGl0ZW0uZ2V0KCJjb250ZW50IildCiAgICAgICAgcmV0dXJuICJcbiIuam9pbih0ZXh0cykKCiAgICBhc3luYyBkZWYgX3RyYW5zY3JpYmVfdmlkZW8oc2VsZiwgYnZfaWQ6IHN0ciwgdmlkZW9faW5mbzogZGljdCkgLT4gc3RyOgogICAgICAgICIiIkRvd25sb2FkIHZpZGVvIGFuZCB0cmFuc2NyaWJlIHVzaW5nIHNwZWVjaCByZWNvZ25pdGlvbiIiIgogICAgICAgIGltcG9ydCBzaHV0aWwKICAgICAgICBmcm9tIHV1aWQgaW1wb3J0IHV1aWQ0CiAgICAgICAgdGVtcF9kaXIgPSBOb25lCiAgICAgICAgdHJ5OgogICAgICAgICAgICBpbXBvcnQgZmZtcGVnCgogICAgICAgICAgICAjIEdldCB2aWRlbyBkb3dubG9hZCBVUkwKICAgICAgICAgICAgdmlkZW9fdXJsID0gYXdhaXQgc2VsZi5fZ2V0X3ZpZGVvX2Rvd25sb2FkX3VybChidl9pZCwgdmlkZW9faW5mby5nZXQoImNpZCIpKQogICAgICAgICAgICBpZiBub3QgdmlkZW9fdXJsOgogICAgICAgICAgICAgICAgcmV0dXJuICIiCgogICAgICAgICAgICAjIENyZWF0ZSB0ZW1wIGRpcmVjdG9yeSAoY29uZmlndXJhYmxlIHBhdGgsIGRlZmF1bHRzIHRvIHByb2plY3QgdGVtcCkKICAgICAgICAgICAgaWYgc2VsZi50ZW1wX2RpcjoKICAgICAgICAgICAgICAgIHByb2plY3RfdGVtcCA9IFBhdGgoc2VsZi50ZW1wX2RpcikKICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgIHByb2plY3RfdGVtcCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnQucGFyZW50LnBhcmVudCAvICJ0ZW1wIgogICAgICAgICAgICBwcm9qZWN0X3RlbXAubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgICAgICAgICB0ZW1wX2RpciA9IHByb2plY3RfdGVtcCAvIGYicXVpbGxfdmlkZW9fe3V1aWQ0KCkuaGV4Wzo4XX0iCiAgICAgICAgICAgIHRlbXBfZGlyLm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKCiAgICAgICAgICAgICMgRG93bmxvYWQgdmlkZW8KICAgICAgICAgICAgdmlkZW9fcGF0aCA9IHRlbXBfZGlyIC8gZiJ7YnZfaWR9Lm1wNCIKICAgICAgICAgICAgcHJpbnQoZiIgIOato+WcqOS4i+i9veinhumikS4uLiIpCiAgICAgICAgICAgIHNlbGYuX2Rvd25sb2FkX2ZpbGUodmlkZW9fdXJsLCB2aWRlb19wYXRoKQoKICAgICAgICAgICAgIyBFeHRyYWN0IGF1ZGlvIHdpdGggZHVyYXRpb24gbGltaXQKICAgICAgICAgICAgYXVkaW9fcGF0aCA9IHZpZGVvX3BhdGgud2l0aF9zdWZmaXgoJy5tcDMnKQogICAgICAgICAgICBkdXJhdGlvbiA9IHZpZGVvX2luZm8uZ2V0KCJkdXJhdGlvbiIsIDApCiAgICAgICAgICAgIG1heF9kdXJhdGlvbiA9IGdldGF0dHIoc2VsZiwgJ21heF9kdXJhdGlvbicsIDYwMCkgICMgZGVmYXVsdCAxMCBtaW4KCiAgICAgICAgICAgIGlmIG1heF9kdXJhdGlvbiA+IDAgYW5kIGR1cmF0aW9uID4gbWF4X2R1cmF0aW9uOgogICAgICAgICAgICAgICAgIyBMaW1pdCB0byBmaXJzdCBOIHNlY29uZHMKICAgICAgICAgICAgICAgIG1pbnV0ZXMgPSBtYXhfZHVyYXRpb24gLy8gNjAKICAgICAgICAgICAgICAgIHByaW50KGYiICDmraPlnKjmj5Dlj5bpn7PpopHvvIjliY17bWludXRlc33liIbpkp/vvIkuLi4iKQogICAgICAgICAgICAgICAgc3RyZWFtID0gZmZtcGVnLmlucHV0KHN0cih2aWRlb19wYXRoKSwgdD1tYXhfZHVyYXRpb24pCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICAjIFByb2Nlc3MgZW50aXJlIHZpZGVvCiAgICAgICAgICAgICAgICBwcmludChmIiAg5q2j5Zyo5o+Q5Y+W6Z+z6aKRLi4uIikKICAgICAgICAgICAgICAgIHN0cmVhbSA9IGZmbXBlZy5pbnB1dChzdHIodmlkZW9fcGF0aCkpCgogICAgICAgICAgICAoCiAgICAgICAgICAgICAgICBzdHJlYW0KICAgICAgICAgICAgICAgIC5vdXRwdXQoc3RyKGF1ZGlvX3BhdGgpLCBhY29kZWM9J2xpYm1wM2xhbWUnLCBxPTAsIGFjPTEsIGFyPTE2MDAwKQogICAgICAgICAgICAgICAgLnJ1bihjYXB0dXJlX3N0ZG91dD1UcnVlLCBjYXB0dXJlX3N0ZGVycj1UcnVlLCBvdmVyd3JpdGVfb3V0cHV0PVRydWUpCiAgICAgICAgICAgICkKCiAgICAgICAgICAgICMgVHJhbnNjcmliZQogICAgICAgICAgICBpZiBtYXhfZHVyYXRpb24gPiAwIGFuZCBkdXJhdGlvbiA+IG1heF9kdXJhdGlvbjoKICAgICAgICAgICAgICAgIG1pbnV0ZXMgPSBtYXhfZHVyYXRpb24gLy8gNjAKICAgICAgICAgICAgICAgIHByaW50KGYiICDmraPlnKjor4bliKvor63pn7PvvIjliY17bWludXRlc33liIbpkp/vvIkuLi4iKQogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgcHJpbnQoZiIgIOato+WcqOivhuWIq+ivremfsy4uLiIpCiAgICAgICAgICAgIHRleHQgPSBzZWxmLnNwZWVjaF9wcm92aWRlci50cmFuc2NyaWJlKGF1ZGlvX3BhdGgpCiAgICAgICAgICAgIHJldHVybiB0ZXh0CgogICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICAgICAgcHJpbnQoZiIgIOivremfs+ivhuWIq+Wksei0pToge2V9IikKICAgICAgICAgICAgcmV0dXJuICIiCiAgICAgICAgZmluYWxseToKICAgICAgICAgICAgaWYgdGVtcF9kaXIgYW5kIHRlbXBfZGlyLmV4aXN0cygpOgogICAgICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgICAgIHNodXRpbC5ybXRyZWUodGVtcF9kaXIsIGlnbm9yZV9lcnJvcnM9VHJ1ZSkKICAgICAgICAgICAgICAgICAgICBwcmludChmIiAg4pyTIOW3sua4heeQhuS4tOaXtuaWh+S7tiIpCiAgICAgICAgICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICAgICAgICAgIHBhc3MKCiAgICBhc3luYyBkZWYgX2J1aWxkX3JpY2hfZGVzY3JpcHRpb24oc2VsZiwgYnZfaWQ6IHN0ciwgdmlkZW9faW5mbzogZGljdCkgLT4gc3RyOgogICAgICAgICIiIkJ1aWxkIGEgcmljaCB0ZXh0IGRlc2NyaXB0aW9uIGZyb20gdmlkZW8gaW5mbywgdGFncywgYW5kIEFJIHN1bW1hcnkuIiIiCiAgICAgICAgcGFydHMgPSBbXQogICAgICAgIHRpdGxlID0gdmlkZW9faW5mby5nZXQoInRpdGxlIiwgIiIpCiAgICAgICAgZGVzYyA9IHZpZGVvX2luZm8uZ2V0KCJkZXNjIiwgIiIpCiAgICAgICAgcGFydHMuYXBwZW5kKGYi5qCH6aKYOiB7dGl0bGV9IikKICAgICAgICBpZiBkZXNjOgogICAgICAgICAgICBwYXJ0cy5hcHBlbmQoZiLnroDku4s6IHtkZXNjfSIpCgogICAgICAgICMgR2V0IHRhZ3MKICAgICAgICB0cnk6CiAgICAgICAgICAgIHRhZ3MgPSBhd2FpdCBzZWxmLl9nZXRfdGFncyhidl9pZCkKICAgICAgICAgICAgaWYgdGFnczoKICAgICAgICAgICAgICAgIHBhcnRzLmFwcGVuZChmIuagh+etvjogeycsICcuam9pbih0YWdzKX0iKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgIHBhc3MKCiAgICAgICAgIyBHZXQgQUkgc3VtbWFyeQogICAgICAgIHRyeToKICAgICAgICAgICAgYWlfc3VtbWFyeSA9IGF3YWl0IHNlbGYuX2dldF9haV9zdW1tYXJ5KGJ2X2lkLCB2aWRlb19pbmZvLmdldCgiY2lkIikpCiAgICAgICAgICAgIGlmIGFpX3N1bW1hcnk6CiAgICAgICAgICAgICAgICBwYXJ0cy5hcHBlbmQoZiJBSeaRmOimgTpcbnthaV9zdW1tYXJ5fSIpCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICAgICAgcGFzcwoKICAgICAgICAjIEdldCBjaGFwdGVycy9zZWN0aW9ucyBmcm9tIHZpZGVvIGRlc2NyaXB0aW9uIG9yIEFJCiAgICAgICAgdHJ5OgogICAgICAgICAgICBjaGFwdGVycyA9IGF3YWl0IHNlbGYuX2dldF9jaGFwdGVycyhidl9pZCwgdmlkZW9faW5mby5nZXQoImNpZCIpKQogICAgICAgICAgICBpZiBjaGFwdGVyczoKICAgICAgICAgICAgICAgIGNoYXB0ZXJfdGV4dCA9ICJcbiIuam9pbigKICAgICAgICAgICAgICAgICAgICBmIiAge2krMX0uIHtjaC5nZXQoJ3RpdGxlJywgJycpfSAoe2NoLmdldCgnZHVyYXRpb24nLCAwKX3np5IpIgogICAgICAgICAgICAgICAgICAgIGZvciBpLCBjaCBpbiBlbnVtZXJhdGUoY2hhcHRlcnMpCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBwYXJ0cy5hcHBlbmQoZiLnq6DoioI6XG57Y2hhcHRlcl90ZXh0fSIpCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICAgICAgcGFzcwoKICAgICAgICAjIEdldCBzdGF0IGluZm8KICAgICAgICBzdGF0ID0gdmlkZW9faW5mby5nZXQoInN0YXQiLCB7fSkKICAgICAgICBpZiBzdGF0OgogICAgICAgICAgICB2aWV3cyA9IHN0YXQuZ2V0KCJ2aWV3IiwgMCkKICAgICAgICAgICAgZGFubWFrdSA9IHN0YXQuZ2V0KCJkYW5tYWt1IiwgMCkKICAgICAgICAgICAgbGlrZXMgPSBzdGF0LmdldCgibGlrZSIsIDApCiAgICAgICAgICAgIHBhcnRzLmFwcGVuZChmIuaSreaUvjoge3ZpZXdzfSB8IOW8ueW5lToge2Rhbm1ha3V9IHwg54K56LWeOiB7bGlrZXN9IikKCiAgICAgICAgcmV0dXJuICJcblxuIi5qb2luKHBhcnRzKQoKICAgIGFzeW5jIGRlZiBfZ2V0X3RhZ3Moc2VsZiwgYnZfaWQ6IHN0cikgLT4gbGlzdFtzdHJdOgogICAgICAgICIiIkdldCB2aWRlbyB0YWdzIGZyb20gQmlsaWJpbGkgQVBJLiIiIgogICAgICAgIHVybCA9IGYiaHR0cHM6Ly9hcGkuYmlsaWJpbGkuY29tL3gvdGFnL2FyY2hpdmUvdGFncz9idmlkPXtidl9pZH0iCiAgICAgICAgYXN5bmMgd2l0aCBodHRweC5Bc3luY0NsaWVudCh0aW1lb3V0PTEwLjApIGFzIGNsaWVudDoKICAgICAgICAgICAgcmVzcG9uc2UgPSBhd2FpdCBjbGllbnQuZ2V0KHVybCwgaGVhZGVycz1zZWxmLl9nZXRfaGVhZGVycygpKQogICAgICAgICAgICBkYXRhID0gcmVzcG9uc2UuanNvbigpCiAgICAgICAgaWYgZGF0YS5nZXQoImNvZGUiKSA9PSAwOgogICAgICAgICAgICB0YWdzID0gZGF0YS5nZXQoImRhdGEiLCBbXSkKICAgICAgICAgICAgcmV0dXJuIFt0LmdldCgidGFnX25hbWUiLCAiIikgZm9yIHQgaW4gdGFncyBpZiB0LmdldCgidGFnX25hbWUiKV0KICAgICAgICByZXR1cm4gW10KCiAgICBhc3luYyBkZWYgX2dldF9haV9zdW1tYXJ5KHNlbGYsIGJ2X2lkOiBzdHIsIGNpZDogT3B0aW9uYWxbaW50XSkgLT4gc3RyOgogICAgICAgICIiIkdldCBBSS1nZW5lcmF0ZWQgc3VtbWFyeSBmcm9tIEJpbGliaWxpIChpZiBhdmFpbGFibGUpLiIiIgogICAgICAgIGlmIG5vdCBjaWQ6CiAgICAgICAgICAgIHJldHVybiAiIgogICAgICAgIHVybCA9IGYiaHR0cHM6Ly9hcGkuYmlsaWJpbGkuY29tL3gvd2ViLWludGVyZmFjZS92aWV3L2NvbmNsdXNpb24vZ2V0P2J2aWQ9e2J2X2lkfSZjaWQ9e2NpZH0mdXBfbWlkPTAiCiAgICAgICAgYXN5bmMgd2l0aCBodHRweC5Bc3luY0NsaWVudCh0aW1lb3V0PTEwLjApIGFzIGNsaWVudDoKICAgICAgICAgICAgcmVzcG9uc2UgPSBhd2FpdCBjbGllbnQuZ2V0KHVybCwgaGVhZGVycz1zZWxmLl9nZXRfaGVhZGVycygpKQogICAgICAgICAgICBkYXRhID0gcmVzcG9uc2UuanNvbigpCiAgICAgICAgaWYgZGF0YS5nZXQoImNvZGUiKSA9PSAwOgogICAgICAgICAgICBjb25jbHVzaW9uID0gZGF0YS5nZXQoImRhdGEiLCB7fSkuZ2V0KCJjb25jbHVzaW9uIiwgIiIpCiAgICAgICAgICAgIHJldHVybiBjb25jbHVzaW9uIG9yICIiCiAgICAgICAgcmV0dXJuICIiCgogICAgYXN5bmMgZGVmIF9nZXRfY2hhcHRlcnMoc2VsZiwgYnZfaWQ6IHN0ciwgY2lkOiBPcHRpb25hbFtpbnRdKSAtPiBsaXN0W2RpY3RdOgogICAgICAgICIiIkdldCB2aWRlbyBjaGFwdGVycy9zZWN0aW9ucy4iIiIKICAgICAgICBpZiBub3QgY2lkOgogICAgICAgICAgICByZXR1cm4gW10KICAgICAgICB1cmwgPSBmImh0dHBzOi8vYXBpLmJpbGliaWxpLmNvbS94L3BsYXllci92Mj9idmlkPXtidl9pZH0mY2lkPXtjaWR9IgogICAgICAgIGFzeW5jIHdpdGggaHR0cHguQXN5bmNDbGllbnQodGltZW91dD0xMC4wKSBhcyBjbGllbnQ6CiAgICAgICAgICAgIHJlc3BvbnNlID0gYXdhaXQgY2xpZW50LmdldCh1cmwsIGhlYWRlcnM9c2VsZi5fZ2V0X2hlYWRlcnMoKSkKICAgICAgICAgICAgZGF0YSA9IHJlc3BvbnNlLmpzb24oKQogICAgICAgIGlmIGRhdGEuZ2V0KCJjb2RlIikgPT0gMDoKICAgICAgICAgICAgY2hhcHRlcnMgPSBkYXRhLmdldCgiZGF0YSIsIHt9KS5nZXQoImNoYXB0ZXJfaW5mbyIsIFtdKQogICAgICAgICAgICBpZiBjaGFwdGVyczoKICAgICAgICAgICAgICAgIHJldHVybiBjaGFwdGVycwogICAgICAgICMgQWxzbyB0cnkgd2JpIGNoYXB0ZXIgQVBJCiAgICAgICAgdXJsMiA9IGYiaHR0cHM6Ly9hcGkuYmlsaWJpbGkuY29tL3gvd2ViLWludGVyZmFjZS92aWV3P2J2aWQ9e2J2X2lkfSIKICAgICAgICBhc3luYyB3aXRoIGh0dHB4LkFzeW5jQ2xpZW50KHRpbWVvdXQ9MTAuMCkgYXMgY2xpZW50OgogICAgICAgICAgICByZXNwb25zZSA9IGF3YWl0IGNsaWVudC5nZXQodXJsMiwgaGVhZGVycz1zZWxmLl9nZXRfaGVhZGVycygpKQogICAgICAgICAgICBkYXRhMiA9IHJlc3BvbnNlLmpzb24oKQogICAgICAgIGlmIGRhdGEyLmdldCgiY29kZSIpID09IDA6CiAgICAgICAgICAgICMgUmV0dXJuIHBhcnRzIChtdWx0aS1wYXJ0KSBpbmZvCiAgICAgICAgICAgIHBhZ2VzID0gZGF0YTIuZ2V0KCJkYXRhIiwge30pLmdldCgicGFnZXMiLCBbXSkKICAgICAgICAgICAgaWYgbGVuKHBhZ2VzKSA+IDE6CiAgICAgICAgICAgICAgICByZXR1cm4gWwogICAgICAgICAgICAgICAgICAgIHsidGl0bGUiOiBwLmdldCgicGFydCIsIGYiUHtwWydwYWdlJ119IiksICJkdXJhdGlvbiI6IHAuZ2V0KCJkdXJhdGlvbiIsIDApfQogICAgICAgICAgICAgICAgICAgIGZvciBwIGluIHBhZ2VzCiAgICAgICAgICAgICAgICBdCiAgICAgICAgcmV0dXJuIFtdCgogICAgYXN5bmMgZGVmIF9nZXRfdmlkZW9fZG93bmxvYWRfdXJsKHNlbGYsIGJ2X2lkOiBzdHIsIGNpZDogT3B0aW9uYWxbaW50XSkgLT4gT3B0aW9uYWxbc3RyXToKICAgICAgICAiIiJHZXQgdmlkZW8gZG93bmxvYWQgVVJMIC0gdXNlIGxvd2VzdCBxdWFsaXR5IGZvciBmYXN0ZXIgc3BlZWNoIHJlY29nbml0aW9uIiIiCiAgICAgICAgaWYgbm90IGNpZDoKICAgICAgICAgICAgcmV0dXJuIE5vbmUKCiAgICAgICAgIyBVc2UgcGxheXVybCBBUEkgd2l0aCBsb3dlc3QgcXVhbGl0eSAocW49MTYgPSAzNjBQKSB0byBtaW5pbWl6ZSBkb3dubG9hZCBzaXplCiAgICAgICAgIyBIaWdoZXIgcW4gdmFsdWVzID0gaGlnaGVyIHF1YWxpdHkgPSBsYXJnZXIgZmlsZSA9IHNsb3dlcgogICAgICAgIHVybCA9IGYie3NlbGYuQVBJX0JBU0V9L3gvcGxheWVyL3BsYXl1cmw/YnZpZD17YnZfaWR9JmNpZD17Y2lkfSZxbj0xNiZmbnZhbD0xJmZvdXJrPTAiCgogICAgICAgIGFzeW5jIHdpdGggaHR0cHguQXN5bmNDbGllbnQodGltZW91dD0xNS4wKSBhcyBjbGllbnQ6CiAgICAgICAgICAgIHJlc3BvbnNlID0gYXdhaXQgY2xpZW50LmdldCh1cmwsIGhlYWRlcnM9c2VsZi5fZ2V0X2hlYWRlcnMoKSkKICAgICAgICAgICAgZGF0YSA9IHJlc3BvbnNlLmpzb24oKQoKICAgICAgICBpZiBkYXRhLmdldCgiY29kZSIpICE9IDA6CiAgICAgICAgICAgIHJldHVybiBOb25lCgogICAgICAgIGR1cmwgPSBkYXRhLmdldCgiZGF0YSIsIHt9KS5nZXQoImR1cmwiLCBbXSkKICAgICAgICBpZiBkdXJsOgogICAgICAgICAgICByZXR1cm4gZHVybFswXS5nZXQoInVybCIpCgogICAgICAgIHJldHVybiBOb25lCgogICAgZGVmIF9kb3dubG9hZF9maWxlKHNlbGYsIHVybDogc3RyLCBmaWxlcGF0aDogUGF0aCkgLT4gTm9uZToKICAgICAgICAiIiJEb3dubG9hZCBmaWxlIHRvIHBhdGgsIHJlcG9ydGluZyBwcm9ncmVzcyBpZiBjYWxsYmFjayBpcyBzZXQiIiIKICAgICAgICBoZWFkZXJzID0gc2VsZi5fZ2V0X2hlYWRlcnMoKQogICAgICAgIGhlYWRlcnNbIlJlZmVyZXIiXSA9ICJodHRwczovL3d3dy5iaWxpYmlsaS5jb20iCgogICAgICAgIHJlc3BvbnNlID0gcmVxdWVzdHMuZ2V0KHVybCwgaGVhZGVycz1oZWFkZXJzLCBzdHJlYW09VHJ1ZSwgdGltZW91dD0xMjApCiAgICAgICAgcmVzcG9uc2UucmFpc2VfZm9yX3N0YXR1cygpCgogICAgICAgIHRvdGFsX3NpemUgPSBpbnQocmVzcG9uc2UuaGVhZGVycy5nZXQoIkNvbnRlbnQtTGVuZ3RoIiwgMCkpCiAgICAgICAgZG93bmxvYWRlZCA9IDAKCiAgICAgICAgd2l0aCBvcGVuKGZpbGVwYXRoLCAnd2InKSBhcyBmOgogICAgICAgICAgICBmb3IgY2h1bmsgaW4gcmVzcG9uc2UuaXRlcl9jb250ZW50KGNodW5rX3NpemU9ODE5Mik6CiAgICAgICAgICAgICAgICBpZiBjaHVuazoKICAgICAgICAgICAgICAgICAgICBmLndyaXRlKGNodW5rKQogICAgICAgICAgICAgICAgICAgIGRvd25sb2FkZWQgKz0gbGVuKGNodW5rKQogICAgICAgICAgICAgICAgICAgIGlmIHRvdGFsX3NpemUgPiAwIGFuZCBzZWxmLnByb2dyZXNzX2NhbGxiYWNrOgogICAgICAgICAgICAgICAgICAgICAgICBwY3QgPSBtaW4oaW50KGRvd25sb2FkZWQgKiAxMDAgLyB0b3RhbF9zaXplKSwgMTAwKQogICAgICAgICAgICAgICAgICAgICAgICBzZWxmLnByb2dyZXNzX2NhbGxiYWNrKHBjdCk=
+"""
+Bilibili Video Adapter
+Extracts subtitles from Bilibili videos using official API
+Supports SESSDATA cookie for subtitle access
+Falls back to Whisper speech recognition when no subtitles available
+"""
+
+import os
+import re
+import tempfile
+from pathlib import Path
+from typing import Optional
+from urllib.parse import unquote
+
+import httpx
+import requests
+
+from quill.models import SourceInfo, SourceType
+from quill.adapters.base import BaseSourceAdapter
+
+
+# Add ffmpeg to PATH for this session (prefer imageio-ffmpeg for audio support)
+import shutil as _shutil
+import subprocess as _subprocess
+
+def _setup_ffmpeg() -> None:
+    """Find a working ffmpeg and add it to PATH."""
+    try:
+        from quill.ffmpeg_setup import ensure_ffmpeg
+        ffmpeg_bin = ensure_ffmpeg()
+        if ffmpeg_bin:
+            _ffmpeg_dir = os.path.dirname(ffmpeg_bin)
+            if _ffmpeg_dir not in os.environ.get("PATH", ""):
+                os.environ["PATH"] = _ffmpeg_dir + os.pathsep + os.environ.get("PATH", "")
+            return
+    except Exception:
+        pass
+
+    # Fallback: try system PATH and candidate locations
+    ffmpeg_bin = _shutil.which("ffmpeg")
+    if not ffmpeg_bin:
+        for _candidate in [
+            r"d:\Trae CN\resources\app\bin",
+            r"C:\Program Files\ffmpeg\bin",
+            r"C:\ffmpeg\bin",
+        ]:
+            _exe = os.path.join(_candidate, "ffmpeg.exe")
+            if os.path.isfile(_exe):
+                ffmpeg_bin = _exe
+                break
+
+    if ffmpeg_bin:
+        _ffmpeg_dir = os.path.dirname(ffmpeg_bin)
+        if _ffmpeg_dir not in os.environ.get("PATH", ""):
+            os.environ["PATH"] = _ffmpeg_dir + os.pathsep + os.environ.get("PATH", "")
+
+_setup_ffmpeg()
+
+
+class BilibiliAdapter(BaseSourceAdapter):
+    """
+    Adapter for Bilibili videos
+
+    Strategy:
+    1. Try to get subtitles via API (if SESSDATA cookie available)
+    2. If no subtitles, download video and use Whisper for transcription
+    """
+
+    API_BASE = "https://api.bilibili.com"
+    DEFAULT_HEADERS = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Referer": "https://www.bilibili.com",
+    }
+
+    def __init__(self, sessdata: str = "", speech_provider=None, max_duration: int = 600, progress_callback=None, temp_dir: str = ""):
+        """
+        Initialize Bilibili adapter
+
+        Args:
+            sessdata: Bilibili SESSDATA cookie value for subtitle access
+            speech_provider: Speech recognition provider for fallback transcription
+            max_duration: Max seconds to process for transcription (0 = no limit)
+            progress_callback: Optional callback(percent: int) for download progress
+            temp_dir: Custom temp directory for video downloads (empty = project temp)
+        """
+        self.sessdata = sessdata
+        self.speech_provider = speech_provider
+        self.max_duration = max_duration
+        self.progress_callback = progress_callback
+        self.temp_dir = temp_dir
+
+    @classmethod
+    def get_supported_platforms(cls) -> list[str]:
+        return ["bilibili", "B站", "哔哩哔哩"]
+
+    @classmethod
+    def get_source_type(cls) -> SourceType:
+        return SourceType.VIDEO
+
+    async def can_handle(self, url: str) -> bool:
+        """Check if URL is a Bilibili link"""
+        return "bilibili.com" in url or "b23.tv" in url
+
+    async def extract_content(self, url: str) -> tuple[str, SourceInfo]:
+        """
+        Extract video content from Bilibili URL
+
+        Strategy:
+        1. Get video info (title, author, cid)
+        2. Try to get subtitles using SESSDATA cookie
+        3. If no subtitle and speech_provider available, download and transcribe
+        4. If no subtitle and no speech_provider, return video description
+        """
+        # Resolve short link
+        if "b23.tv" in url:
+            url = await self._resolve_short_url(url)
+
+        # Extract BV ID
+        bv_id = self._extract_bv_id(url)
+        if not bv_id:
+            raise ValueError(f"无法从URL提取BV号: {url}")
+
+        # Get video info
+        video_info = await self._get_video_info(bv_id)
+        print(f"  ✓ 视频: {video_info.get('title')}")
+        print(f"  ✓ 作者: {video_info.get('author')}")
+
+        # Try to get subtitle
+        subtitle_text = await self._get_subtitle(bv_id, video_info.get("cid"))
+
+        if subtitle_text:
+            content = subtitle_text
+            print(f"  ✓ 获取到完整字幕 ({len(content)} 字符)")
+        elif self.speech_provider:
+            # Fallback: download video and transcribe
+            print(f"  ℹ 无字幕，使用语音识别转写...")
+            content = await self._transcribe_video(bv_id, video_info)
+            if content:
+                print(f"  ✓ 语音识别完成 ({len(content)} 字符)")
+            else:
+                content = video_info.get("desc", "") or video_info.get("title", "")
+                print(f"  ⚠️ 语音识别失败，使用视频描述")
+        else:
+            # No subtitle, no speech provider - enrich fallback content
+            content = await self._build_rich_description(bv_id, video_info)
+            if self.sessdata:
+                print(f"  ⚠️ 该视频没有字幕，配置语音识别可自动转写")
+            else:
+                print(f"  ⚠️ 未配置Cookie，获取视频简介和AI摘要")
+
+        source_info = SourceInfo(
+            type=SourceType.VIDEO,
+            url=url,
+            title=video_info.get("title", "B站视频"),
+            author=video_info.get("author"),
+            platform="bilibili"
+        )
+
+        return content, source_info
+
+    def _get_headers(self) -> dict:
+        """Get headers with cookie if available"""
+        headers = self.DEFAULT_HEADERS.copy()
+        if self.sessdata:
+            sessdata = unquote(self.sessdata) if "%2C" in self.sessdata else self.sessdata
+            headers["Cookie"] = f"SESSDATA={sessdata}"
+        return headers
+
+    async def _resolve_short_url(self, url: str) -> str:
+        """Resolve b23.tv short URL to full URL"""
+        async with httpx.AsyncClient(follow_redirects=True, timeout=10.0) as client:
+            try:
+                response = await client.get(url, headers=self._get_headers())
+                return str(response.url)
+            except Exception:
+                return url
+
+    def _extract_bv_id(self, url: str) -> Optional[str]:
+        """Extract BV ID from URL"""
+        match = re.search(r'/(BV[0-9a-zA-Z]+)', url)
+        return match.group(1) if match else None
+
+    async def _get_video_info(self, bv_id: str) -> dict:
+        """Get video information using official API"""
+        url = f"{self.API_BASE}/x/web-interface/view?bvid={bv_id}"
+
+        async with httpx.AsyncClient(timeout=15.0) as client:
+            response = await client.get(url, headers=self._get_headers())
+            data = response.json()
+
+        if data.get("code") != 0:
+            raise ValueError(f"获取视频信息失败: {data.get('message', 'Unknown error')}")
+
+        video_data = data.get("data", {})
+        return {
+            "title": video_data.get("title", ""),
+            "author": video_data.get("owner", {}).get("name", ""),
+            "desc": video_data.get("desc", ""),
+            "cid": video_data.get("cid"),
+            "duration": video_data.get("duration", 0),
+            "aid": video_data.get("aid"),
+            "stat": video_data.get("stat", {}),
+        }
+
+    async def _get_subtitle(self, bv_id: str, cid: Optional[int]) -> Optional[str]:
+        """Get subtitle text from Bilibili using v2 API (no WBI signature needed)"""
+        if not cid:
+            return None
+
+        # Use v2 API (not wbi/v2 which requires signature)
+        url = f"{self.API_BASE}/x/player/v2?bvid={bv_id}&cid={cid}"
+
+        async with httpx.AsyncClient(timeout=15.0) as client:
+            response = await client.get(url, headers=self._get_headers())
+            data = response.json()
+
+        if data.get("code") != 0:
+            return None
+
+        subtitles = data.get("data", {}).get("subtitle", {}).get("subtitles", [])
+
+        if not subtitles:
+            return None
+
+        # Prefer Chinese subtitle
+        subtitle_url = None
+        for sub in subtitles:
+            if "zh" in sub.get("lan", ""):
+                subtitle_url = sub.get("subtitle_url")
+                break
+
+        # Fallback to first subtitle
+        if not subtitle_url and subtitles:
+            subtitle_url = subtitles[0].get("subtitle_url")
+
+        if not subtitle_url:
+            return None
+
+        # Ensure URL has protocol
+        if subtitle_url.startswith("//"):
+            subtitle_url = "https:" + subtitle_url
+
+        return await self._download_subtitle(subtitle_url)
+
+    async def _download_subtitle(self, subtitle_url: str) -> str:
+        """Download and parse subtitle file"""
+        async with httpx.AsyncClient(timeout=15.0) as client:
+            response = await client.get(subtitle_url, headers=self._get_headers())
+            data = response.json()
+
+        body = data.get("body", [])
+        if not body:
+            return ""
+
+        texts = [item.get("content", "") for item in body if item.get("content")]
+        return "\n".join(texts)
+
+    async def _transcribe_video(self, bv_id: str, video_info: dict) -> str:
+        """Download video and transcribe using speech recognition"""
+        import shutil
+        from uuid import uuid4
+        temp_dir = None
+        try:
+            import ffmpeg
+
+            # Get video download URL
+            video_url = await self._get_video_download_url(bv_id, video_info.get("cid"))
+            if not video_url:
+                return ""
+
+            # Create temp directory (configurable path, defaults to project temp)
+            if self.temp_dir:
+                project_temp = Path(self.temp_dir)
+            else:
+                project_temp = Path(__file__).resolve().parent.parent.parent / "temp"
+            project_temp.mkdir(parents=True, exist_ok=True)
+            temp_dir = project_temp / f"quill_video_{uuid4().hex[:8]}"
+            temp_dir.mkdir(parents=True, exist_ok=True)
+
+            # Download video
+            video_path = temp_dir / f"{bv_id}.mp4"
+            print(f"  正在下载视频...")
+            self._download_file(video_url, video_path)
+
+            # Extract audio with duration limit
+            audio_path = video_path.with_suffix('.mp3')
+            duration = video_info.get("duration", 0)
+            max_duration = getattr(self, 'max_duration', 600)  # default 10 min
+
+            if max_duration > 0 and duration > max_duration:
+                # Limit to first N seconds
+                minutes = max_duration // 60
+                print(f"  正在提取音频（前{minutes}分钟）...")
+                stream = ffmpeg.input(str(video_path), t=max_duration)
+            else:
+                # Process entire video
+                print(f"  正在提取音频...")
+                stream = ffmpeg.input(str(video_path))
+
+            (
+                stream
+                .output(str(audio_path), acodec='libmp3lame', q=0, ac=1, ar=16000)
+                .run(capture_stdout=True, capture_stderr=True, overwrite_output=True)
+            )
+
+            # Transcribe
+            if max_duration > 0 and duration > max_duration:
+                minutes = max_duration // 60
+                print(f"  正在识别语音（前{minutes}分钟）...")
+            else:
+                print(f"  正在识别语音...")
+            text = self.speech_provider.transcribe(audio_path)
+            return text
+
+        except Exception as e:
+            print(f"  语音识别失败: {e}")
+            return ""
+        finally:
+            if temp_dir and temp_dir.exists():
+                try:
+                    shutil.rmtree(temp_dir, ignore_errors=True)
+                    print(f"  ✓ 已清理临时文件")
+                except Exception:
+                    pass
+
+    async def _build_rich_description(self, bv_id: str, video_info: dict) -> str:
+        """Build a rich text description from video info, tags, and AI summary."""
+        parts = []
+        title = video_info.get("title", "")
+        desc = video_info.get("desc", "")
+        parts.append(f"标题: {title}")
+        if desc:
+            parts.append(f"简介: {desc}")
+
+        # Get tags
+        try:
+            tags = await self._get_tags(bv_id)
+            if tags:
+                parts.append(f"标签: {', '.join(tags)}")
+        except Exception:
+            pass
+
+        # Get AI summary
+        try:
+            ai_summary = await self._get_ai_summary(bv_id, video_info.get("cid"))
+            if ai_summary:
+                parts.append(f"AI摘要:\n{ai_summary}")
+        except Exception:
+            pass
+
+        # Get chapters/sections from video description or AI
+        try:
+            chapters = await self._get_chapters(bv_id, video_info.get("cid"))
+            if chapters:
+                chapter_text = "\n".join(
+                    f"  {i+1}. {ch.get('title', '')} ({ch.get('duration', 0)}秒)"
+                    for i, ch in enumerate(chapters)
+                )
+                parts.append(f"章节:\n{chapter_text}")
+        except Exception:
+            pass
+
+        # Get stat info
+        stat = video_info.get("stat", {})
+        if stat:
+            views = stat.get("view", 0)
+            danmaku = stat.get("danmaku", 0)
+            likes = stat.get("like", 0)
+            parts.append(f"播放: {views} | 弹幕: {danmaku} | 点赞: {likes}")
+
+        return "\n\n".join(parts)
+
+    async def _get_tags(self, bv_id: str) -> list[str]:
+        """Get video tags from Bilibili API."""
+        url = f"https://api.bilibili.com/x/tag/archive/tags?bvid={bv_id}"
+        async with httpx.AsyncClient(timeout=10.0) as client:
+            response = await client.get(url, headers=self._get_headers())
+            data = response.json()
+        if data.get("code") == 0:
+            tags = data.get("data", [])
+            return [t.get("tag_name", "") for t in tags if t.get("tag_name")]
+        return []
+
+    async def _get_ai_summary(self, bv_id: str, cid: Optional[int]) -> str:
+        """Get AI-generated summary from Bilibili (if available)."""
+        if not cid:
+            return ""
+        url = f"https://api.bilibili.com/x/web-interface/view/conclusion/get?bvid={bv_id}&cid={cid}&up_mid=0"
+        async with httpx.AsyncClient(timeout=10.0) as client:
+            response = await client.get(url, headers=self._get_headers())
+            data = response.json()
+        if data.get("code") == 0:
+            conclusion = data.get("data", {}).get("conclusion", "")
+            return conclusion or ""
+        return ""
+
+    async def _get_chapters(self, bv_id: str, cid: Optional[int]) -> list[dict]:
+        """Get video chapters/sections."""
+        if not cid:
+            return []
+        url = f"https://api.bilibili.com/x/player/v2?bvid={bv_id}&cid={cid}"
+        async with httpx.AsyncClient(timeout=10.0) as client:
+            response = await client.get(url, headers=self._get_headers())
+            data = response.json()
+        if data.get("code") == 0:
+            chapters = data.get("data", {}).get("chapter_info", [])
+            if chapters:
+                return chapters
+        # Also try wbi chapter API
+        url2 = f"https://api.bilibili.com/x/web-interface/view?bvid={bv_id}"
+        async with httpx.AsyncClient(timeout=10.0) as client:
+            response = await client.get(url2, headers=self._get_headers())
+            data2 = response.json()
+        if data2.get("code") == 0:
+            # Return parts (multi-part) info
+            pages = data2.get("data", {}).get("pages", [])
+            if len(pages) > 1:
+                return [
+                    {"title": p.get("part", f"P{p['page']}"), "duration": p.get("duration", 0)}
+                    for p in pages
+                ]
+        return []
+
+    async def _get_video_download_url(self, bv_id: str, cid: Optional[int]) -> Optional[str]:
+        """Get video download URL - use lowest quality for faster speech recognition"""
+        if not cid:
+            return None
+
+        # Use playurl API with lowest quality (qn=16 = 360P) to minimize download size
+        # Higher qn values = higher quality = larger file = slower
+        url = f"{self.API_BASE}/x/player/playurl?bvid={bv_id}&cid={cid}&qn=16&fnval=1&fourk=0"
+
+        async with httpx.AsyncClient(timeout=15.0) as client:
+            response = await client.get(url, headers=self._get_headers())
+            data = response.json()
+
+        if data.get("code") != 0:
+            return None
+
+        durl = data.get("data", {}).get("durl", [])
+        if durl:
+            return durl[0].get("url")
+
+        return None
+
+    def _download_file(self, url: str, filepath: Path) -> None:
+        """Download file to path, reporting progress if callback is set"""
+        headers = self._get_headers()
+        headers["Referer"] = "https://www.bilibili.com"
+
+        response = requests.get(url, headers=headers, stream=True, timeout=120)
+        response.raise_for_status()
+
+        total_size = int(response.headers.get("Content-Length", 0))
+        downloaded = 0
+
+        with open(filepath, 'wb') as f:
+            for chunk in response.iter_content(chunk_size=8192):
+                if chunk:
+                    f.write(chunk)
+                    downloaded += len(chunk)
+                    if total_size > 0 and self.progress_callback:
+                        pct = min(int(downloaded * 100 / total_size), 100)
+                        self.progress_callback(pct)

@@ -1,1 +1,54 @@
-IiIiCkJhc2UgU291cmNlIEFkYXB0ZXIgSW50ZXJmYWNlCkRlZmluZXMgdGhlIGludGVyZmFjZSBmb3IgY29udGVudCBzb3VyY2UgYWRhcHRlcnMKIiIiCgpmcm9tIGFiYyBpbXBvcnQgQUJDLCBhYnN0cmFjdG1ldGhvZApmcm9tIHR5cGluZyBpbXBvcnQgT3B0aW9uYWwKCmZyb20gcXVpbGwubW9kZWxzIGltcG9ydCBTb3VyY2VJbmZvLCBTb3VyY2VUeXBlCgoKY2xhc3MgQmFzZVNvdXJjZUFkYXB0ZXIoQUJDKToKICAgICIiIgogICAgQWJzdHJhY3QgYmFzZSBjbGFzcyBmb3Igc291cmNlIGFkYXB0ZXJzCiAgICBFYWNoIGFkYXB0ZXIgaGFuZGxlcyBhIHNwZWNpZmljIGNvbnRlbnQgc291cmNlIHR5cGUKICAgICIiIgoKICAgIEBhYnN0cmFjdG1ldGhvZAogICAgYXN5bmMgZGVmIGNhbl9oYW5kbGUoc2VsZiwgdXJsOiBzdHIpIC0+IGJvb2w6CiAgICAgICAgIiIiCiAgICAgICAgQ2hlY2sgaWYgdGhpcyBhZGFwdGVyIGNhbiBoYW5kbGUgdGhlIGdpdmVuIFVSTAoKICAgICAgICBBcmdzOgogICAgICAgICAgICB1cmw6IFRoZSBjb250ZW50IFVSTCB0byBjaGVjawoKICAgICAgICBSZXR1cm5zOgogICAgICAgICAgICBUcnVlIGlmIHRoaXMgYWRhcHRlciBjYW4gaGFuZGxlIHRoZSBVUkwKICAgICAgICAiIiIKICAgICAgICBwYXNzCgogICAgQGFic3RyYWN0bWV0aG9kCiAgICBhc3luYyBkZWYgZXh0cmFjdF9jb250ZW50KHNlbGYsIHVybDogc3RyKSAtPiB0dXBsZVtzdHIsIFNvdXJjZUluZm9dOgogICAgICAgICIiIgogICAgICAgIEV4dHJhY3QgcmF3IHRleHQgY29udGVudCBmcm9tIHRoZSBVUkwKCiAgICAgICAgQXJnczoKICAgICAgICAgICAgdXJsOiBUaGUgY29udGVudCBVUkwKCiAgICAgICAgUmV0dXJuczoKICAgICAgICAgICAgVHVwbGUgb2YgKHJhd190ZXh0X2NvbnRlbnQsIHNvdXJjZV9pbmZvKQogICAgICAgICIiIgogICAgICAgIHBhc3MKCiAgICBAY2xhc3NtZXRob2QKICAgIEBhYnN0cmFjdG1ldGhvZAogICAgZGVmIGdldF9zdXBwb3J0ZWRfcGxhdGZvcm1zKGNscykgLT4gbGlzdFtzdHJdOgogICAgICAgICIiIlJldHVybiBsaXN0IG9mIHN1cHBvcnRlZCBwbGF0Zm9ybSBuYW1lcyIiIgogICAgICAgIHBhc3MKCiAgICBAY2xhc3NtZXRob2QKICAgIEBhYnN0cmFjdG1ldGhvZAogICAgZGVmIGdldF9zb3VyY2VfdHlwZShjbHMpIC0+IFNvdXJjZVR5cGU6CiAgICAgICAgIiIiUmV0dXJuIHRoZSBzb3VyY2UgdHlwZSAodmlkZW8vYXJ0aWNsZSkiIiIKICAgICAgICBwYXNz
+"""
+Base Source Adapter Interface
+Defines the interface for content source adapters
+"""
+
+from abc import ABC, abstractmethod
+from typing import Optional
+
+from quill.models import SourceInfo, SourceType
+
+
+class BaseSourceAdapter(ABC):
+    """
+    Abstract base class for source adapters
+    Each adapter handles a specific content source type
+    """
+
+    @abstractmethod
+    async def can_handle(self, url: str) -> bool:
+        """
+        Check if this adapter can handle the given URL
+
+        Args:
+            url: The content URL to check
+
+        Returns:
+            True if this adapter can handle the URL
+        """
+        pass
+
+    @abstractmethod
+    async def extract_content(self, url: str) -> tuple[str, SourceInfo]:
+        """
+        Extract raw text content from the URL
+
+        Args:
+            url: The content URL
+
+        Returns:
+            Tuple of (raw_text_content, source_info)
+        """
+        pass
+
+    @classmethod
+    @abstractmethod
+    def get_supported_platforms(cls) -> list[str]:
+        """Return list of supported platform names"""
+        pass
+
+    @classmethod
+    @abstractmethod
+    def get_source_type(cls) -> SourceType:
+        """Return the source type (video/article)"""
+        pass

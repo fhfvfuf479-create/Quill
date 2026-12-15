@@ -1,1 +1,432 @@
-IiIiClNwbGFzaCBhbmltYXRpb24g4oCUIFNjaGVtZSBDICJNaW5pbWFsIFN0cm9rZSIgdmlhIFFQYWludGVyLgoKUHVyZSBRUGFpbnRlciBpbXBsZW1lbnRhdGlvbiAobm8gUVdlYkVuZ2luZVZpZXcgbmVlZGVkKToKICDigKIgTW9kZXJuIHRoaWNrLXJvdW5kZWQgZ2VvbWV0cmljICJRIiBkcmF3biBhcyBhIHN0cm9rZSAoc3Ryb2tlLWRhc2ggcHJvZ3Jlc3MpCiAg4oCiICJ1aWxsIiB3b3JkbWFyayBsZXR0ZXJzIGZhZGUgaW4gd2l0aCBhIHN0YWdnZXJlZCBkZWxheQogIOKAoiB1bmRlcmxpbmUgc3dlZXAgdW5kZXIgdGhlIHdvcmRtYXJrCiAg4oCiIHRoaW4gcHJvZ3Jlc3MgYmFyIGF0IHRoZSBib3R0b20gKGZhdXggImxvYWRpbmciIGZlZWRiYWNrKQogIOKAoiBicmllZiBnbG93IHB1bHNlIGFmdGVyIHRoZSBRIGZpbmlzaGVzIGRyYXdpbmcKICDigKIgc2hvcnQgZmFkZS1vdXQgYXQgdGhlIGVuZAoKVG90YWwgZHVyYXRpb24g4omIIDIuMyBzLiBDbGljayBhbnl3aGVyZSB0byBza2lwLgpUaW1lbGluZSBpcyBzZWxmLWNvbnRhaW5lZCDigJQgZWFjaCBhbmltYXRpb24gdHJhY2sgKFEgZHJhdywgZ2xvdywKbGV0dGVycywgdW5kZXJsaW5lLCBwcm9ncmVzcyBiYXIsIGZhZGUpIGlzIGRyaXZlbiBkaXJlY3RseSBmcm9tCmVsYXBzZWQgdGltZSBpbiBwYWludEV2ZW50LCBzbyBldmVyeXRoaW5nIHN0YXlzIGluIHN5bmMuCiIiIgoKaW1wb3J0IG1hdGgKaW1wb3J0IHRpbWUKCmZyb20gUHlRdDYuUXRDb3JlIGltcG9ydCBRdCwgUVRpbWVyLCBweXF0U2lnbmFsLCBRUG9pbnRGLCBRUmVjdEYKZnJvbSBQeVF0Ni5RdEd1aSBpbXBvcnQgKAogICAgUVBhaW50ZXIsIFFQZW4sIFFDb2xvciwgUVBhaW50ZXJQYXRoLCBRQnJ1c2gsCiAgICBRRm9udCwgUUd1aUFwcGxpY2F0aW9uLCBRTGluZWFyR3JhZGllbnQsCikKZnJvbSBQeVF0Ni5RdFdpZGdldHMgaW1wb3J0IFFXaWRnZXQKCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIEJyYW5kIGNvbG9yIHNoYXJlZCB3aXRoIGFwcAojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQpCUkFORCA9IFFDb2xvcigyMjMsIDExMSwgNDIpICAgICAgICMgI0RGNkYyQQpCUkFORF9HTE9XID0gUUNvbG9yKDIyMywgMTExLCA0MikgICMgc2FtZSBjb2xvciwgYWxwaGEgYWRqdXN0ZWQgcGVyIGZyYW1lCk1VVEVEX1RFWFQgPSBRQ29sb3IoMTUzLCAxNTMsIDE1MykKQkdfREFSSyA9IFFDb2xvcigxOCwgMTgsIDI2LCAwKSAgICAjIGZ1bGx5IHRyYW5zcGFyZW50IChXQV9UcmFuc2x1Y2VudEJhY2tncm91bmQpCgoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KIyBUaW1lbGluZSBjb25zdGFudHMgKGFsbCBpbiBtcykKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KIyAwIG1zIC0+IFEgc3RhcnRzIGRyYXdpbmcKRFJBV19RX01TICAgICAgID0gMTEwMCAgICMgMS4xIHM6IFEgc3Ryb2tlIGR1cmF0aW9uCkdMT1dfUFVMU0VfTVMgICA9IDIwMCAgICAjIHN0YXJ0cyBhdCBlbmQgb2YgZHJhdywgc2hvcnQgZ2xvdyBwdWxzZQoKIyBMZXR0ZXJzIGZhZGUtaW4gKHN0YWdnZXJlZCkKTEVUVEVSX1NUQVJUX01TICAgPSA5MDAgICMgZmlyc3QgbGV0dGVyICh1KSBiZWdpbnMgZmFkZQpMRVRURVJfU1RBR0dFUl9NUyA9IDE1MCAgIyBlYWNoIG5leHQgbGV0dGVyIG9mZnNldApMRVRURVJfRkFERV9NUyAgICA9IDQyMCAgIyBzaW5nbGUgbGV0dGVyIGZhZGUgbGVuZ3RoCgojIFVuZGVybGluZSBzd2VlcCB1bmRlciAidWlsbCIKVU5ERVJMSU5FX1NUQVJUX01TID0gMTIwMApVTkRFUkxJTkVfTVMgICAgICAgPSA0MjAKCiMgUHJvZ3Jlc3MgYmFyIGZpbGwgKDAg4oaSIDEpCkJBUl9GSUxMX01TID0gMTgwMAoKIyBXaGVuIHRvIHN0YXJ0IGZhZGluZyBvdXQgKGFmdGVyIGV2ZXJ5dGhpbmcgZWxzZSBpcyBkb25lKQpIT0xEX1VOVElMX01TID0gMTkwMApGQURFX01TICAgICAgID0gMzAwCgpUT1RBTF9EVVJBVElPTiA9IEhPTERfVU5USUxfTVMgKyBGQURFX01TICsgMTUwICAjIHNhZmV0eSBtYXJnaW4KCkxFVFRFUlMgPSAoInUiLCAiaSIsICJsIiwgImwiKQoKCmNsYXNzIFNwbGFzaFdpbmRvdyhRV2lkZ2V0KToKICAgICIiIlRyYW5zcGFyZW50IGZyYW1lbGVzcyBzcGxhc2ggd2luZG93IGZvciBTY2hlbWUgQyBhbmltYXRpb24uIiIiCgogICAgZmluaXNoZWQgPSBweXF0U2lnbmFsKCkKCiAgICBkZWYgX19pbml0X18oc2VsZiwgcGFyZW50PU5vbmUpOgogICAgICAgIHN1cGVyKCkuX19pbml0X18ocGFyZW50KQogICAgICAgIHNlbGYuc2V0V2luZG93RmxhZ3MoCiAgICAgICAgICAgIFF0LldpbmRvd1R5cGUuRnJhbWVsZXNzV2luZG93SGludAogICAgICAgICAgICB8IFF0LldpbmRvd1R5cGUuV2luZG93U3RheXNPblRvcEhpbnQKICAgICAgICAgICAgfCBRdC5XaW5kb3dUeXBlLlRvb2wKICAgICAgICApCiAgICAgICAgc2VsZi5zZXRBdHRyaWJ1dGUoUXQuV2lkZ2V0QXR0cmlidXRlLldBX1RyYW5zbHVjZW50QmFja2dyb3VuZCkKICAgICAgICBzZWxmLnNldEZpeGVkU2l6ZSg0ODAsIDM2MCkKICAgICAgICBzZWxmLnNldEN1cnNvcihRdC5DdXJzb3JTaGFwZS5Qb2ludGluZ0hhbmRDdXJzb3IpCgogICAgICAgIHNjcmVlbiA9IFFHdWlBcHBsaWNhdGlvbi5wcmltYXJ5U2NyZWVuKCkuZ2VvbWV0cnkoKQogICAgICAgIHNlbGYubW92ZSgKICAgICAgICAgICAgKHNjcmVlbi53aWR0aCgpIC0gc2VsZi53aWR0aCgpKSAvLyAyLAogICAgICAgICAgICAoc2NyZWVuLmhlaWdodCgpIC0gc2VsZi5oZWlnaHQoKSkgLy8gMiwKICAgICAgICApCgogICAgICAgICMgQnVpbGQgdGhlIG1vZGVybiBnZW9tZXRyaWMgUSAodGhpY2stcm91bmRlZCwgY2lyY2xlICsgdGFpbCkKICAgICAgICAjIERlc2lnbmVkIGluIGEgMTAweDEwMCBwYXRoLWNvb3JkaW5hdGUgc3lzdGVtLgogICAgICAgIHNlbGYuX3FfcGF0aCA9IHNlbGYuX2J1aWxkX21vZGVybl9xX3BhdGgoKQogICAgICAgIHNlbGYuX3FfcGF0aF9sZW5ndGggPSBzZWxmLl9xX3BhdGgubGVuZ3RoKCkKCiAgICAgICAgIyBBbmltYXRpb24gc3RhdGUgKHVwZGF0ZWQgcGVyIHRpY2spCiAgICAgICAgc2VsZi5fc3RhcnRfdGltZSA9IDAKICAgICAgICBzZWxmLl9lbGFwc2VkICAgID0gMAogICAgICAgIHNlbGYuX29wYWNpdHkgICAgPSAxLjAKICAgICAgICBzZWxmLl9zdG9wcGVkICAgID0gRmFsc2UKCiAgICAgICAgIyA2MCBmcHMgdGltZXIKICAgICAgICBzZWxmLl9hbmltX3RpbWVyID0gUVRpbWVyKHNlbGYpCiAgICAgICAgc2VsZi5fYW5pbV90aW1lci5zZXRJbnRlcnZhbCgxNikKICAgICAgICBzZWxmLl9hbmltX3RpbWVyLnRpbWVvdXQuY29ubmVjdChzZWxmLl9vbl90aWNrKQoKICAgICMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiAgICAjIFBhdGggYnVpbGRlcnMKICAgICMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiAgICBAc3RhdGljbWV0aG9kCiAgICBkZWYgX2J1aWxkX21vZGVybl9xX3BhdGgoKSAtPiBRUGFpbnRlclBhdGg6CiAgICAgICAgIiIiR2VvbWV0cmljIG1vZGVybiBRIHdpdGggcm91bmRlZCBjb3JuZXJzLgoKICAgICAgICBDaXJjbGUgY2VudGVyZWQgYXQgKDUwLCA0NikgcmFkaXVzIDMyLAogICAgICAgIHBsdXMgYSBkaWFnb25hbCB0YWlsIGZyb20gYm90dG9tLXJpZ2h0IGRvd24tcmlnaHQuCiAgICAgICAgIiIiCiAgICAgICAgcGF0aCA9IFFQYWludGVyUGF0aCgpCiAgICAgICAgY3gsIGN5LCByID0gNTAuMCwgNDYuMCwgMzIuMAoKICAgICAgICAjIFRvcCAoMTIgbydjbG9jaykKICAgICAgICB4MCwgeTAgPSBjeCwgY3kgLSByCgogICAgICAgICMgVG9wLXJpZ2h0IHF1YWRyYW50CiAgICAgICAgcGF0aC5tb3ZlVG8oeDAsIHkwKQogICAgICAgIHBhdGguY3ViaWNUbyhjeCArIHIgKiAwLjU1LCBjeSAtIHIsCiAgICAgICAgICAgICAgICAgICAgIGN4ICsgciwgICAgICAgIGN5IC0gciAqIDAuNTUsCiAgICAgICAgICAgICAgICAgICAgIGN4ICsgciwgICAgICAgIGN5KQogICAgICAgICMgQm90dG9tLXJpZ2h0IHF1YWRyYW50CiAgICAgICAgcGF0aC5jdWJpY1RvKGN4ICsgciwgICAgICAgIGN5ICsgciAqIDAuNTUsCiAgICAgICAgICAgICAgICAgICAgIGN4ICsgciAqIDAuNTUsIGN5ICsgciwKICAgICAgICAgICAgICAgICAgICAgY3gsICAgICAgICAgICAgY3kgKyByKQogICAgICAgICMgQm90dG9tLWxlZnQgcXVhZHJhbnQKICAgICAgICBwYXRoLmN1YmljVG8oY3ggLSByICogMC41NSwgY3kgKyByLAogICAgICAgICAgICAgICAgICAgICBjeCAtIHIsICAgICAgICBjeSArIHIgKiAwLjU1LAogICAgICAgICAgICAgICAgICAgICBjeCAtIHIsICAgICAgICBjeSkKICAgICAgICAjIFRvcC1sZWZ0IHF1YWRyYW50IChiYWNrIHRvIHN0YXJ0KQogICAgICAgIHBhdGguY3ViaWNUbyhjeCAtIHIsICAgICAgICBjeSAtIHIgKiAwLjU1LAogICAgICAgICAgICAgICAgICAgICBjeCAtIHIgKiAwLjU1LCBjeSAtIHIsCiAgICAgICAgICAgICAgICAgICAgIGN4LCAgICAgICAgICAgIGN5IC0gcikKICAgICAgICBwYXRoLmNsb3NlU3VicGF0aCgpCgogICAgICAgICMgRGlhZ29uYWwgdGFpbCAoZnJvbSBpbnNpZGUgdGhlIGNpcmNsZSdzIGxvd2VyLXJpZ2h0IHRvIG91dHNpZGUpCiAgICAgICAgdGFpbF9zdGFydF94ID0gY3ggKyByICogMC40MgogICAgICAgIHRhaWxfc3RhcnRfeSA9IGN5ICsgciAqIDAuNjIKICAgICAgICB0YWlsX2VuZF94ICAgPSBjeCArIHIgKiAxLjEyCiAgICAgICAgdGFpbF9lbmRfeSAgID0gY3kgKyByICogMS4zMgoKICAgICAgICAjIFVzZSBhIHNob3J0IGxpbmUgKyBhIHRpbnkgY3VydmUgYXQgdGhlIGVuZCBmb3IgInN3ZWVwIiBmZWVsCiAgICAgICAgcGF0aC5tb3ZlVG8odGFpbF9zdGFydF94LCB0YWlsX3N0YXJ0X3kpCiAgICAgICAgcGF0aC5jdWJpY1RvKHRhaWxfc3RhcnRfeCArIDQsIHRhaWxfc3RhcnRfeSArIDYsCiAgICAgICAgICAgICAgICAgICAgIHRhaWxfZW5kX3ggICAtIDQsIHRhaWxfZW5kX3kgICAtIDIsCiAgICAgICAgICAgICAgICAgICAgIHRhaWxfZW5kX3gsICAgICAgIHRhaWxfZW5kX3kpCiAgICAgICAgcmV0dXJuIHBhdGgKCiAgICAjIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQogICAgIyBMaWZlY3ljbGUKICAgICMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiAgICBkZWYgc3RhcnQoc2VsZik6CiAgICAgICAgc2VsZi5fc3RhcnRfdGltZSA9IHNlbGYuX2N1cnJlbnRfbXMoKQogICAgICAgIHNlbGYuX2FuaW1fdGltZXIuc3RhcnQoKQoKICAgIEBzdGF0aWNtZXRob2QKICAgIGRlZiBfY3VycmVudF9tcygpIC0+IGludDoKICAgICAgICByZXR1cm4gaW50KHRpbWUudGltZSgpICogMTAwMCkKCiAgICBkZWYgX29uX3RpY2soc2VsZik6CiAgICAgICAgaWYgc2VsZi5fc3RvcHBlZDoKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgc2VsZi5fZWxhcHNlZCA9IHNlbGYuX2N1cnJlbnRfbXMoKSAtIHNlbGYuX3N0YXJ0X3RpbWUKCiAgICAgICAgIyBDb21wdXRlIGZhZGUgKGdsb2JhbCBvcGFjaXR5KQogICAgICAgIGlmIHNlbGYuX2VsYXBzZWQgPD0gSE9MRF9VTlRJTF9NUzoKICAgICAgICAgICAgc2VsZi5fb3BhY2l0eSA9IDEuMAogICAgICAgIGVsaWYgc2VsZi5fZWxhcHNlZCA8PSBIT0xEX1VOVElMX01TICsgRkFERV9NUzoKICAgICAgICAgICAgdCA9IChzZWxmLl9lbGFwc2VkIC0gSE9MRF9VTlRJTF9NUykgLyBGQURFX01TCiAgICAgICAgICAgIHNlbGYuX29wYWNpdHkgPSBtYXgoMC4wLCAxLjAgLSBzZWxmLl9lYXNlX291dCh0KSkKICAgICAgICBlbHNlOgogICAgICAgICAgICBzZWxmLl9vcGFjaXR5ID0gMC4wCiAgICAgICAgICAgIHNlbGYuX3N0b3BwZWQgPSBUcnVlCiAgICAgICAgICAgIHNlbGYuX2FuaW1fdGltZXIuc3RvcCgpCiAgICAgICAgICAgIHNlbGYuX29uX2ZpbmlzaCgpCiAgICAgICAgICAgIHJldHVybgoKICAgICAgICBzZWxmLnVwZGF0ZSgpCgogICAgIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KICAgICMgVGltZWxpbmUgaGVscGVycyDigJQgY29tcHV0ZSBlYWNoIHRyYWNrIGZyb20gZWxhcHNlZAogICAgIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KICAgIGRlZiBfcV9wcm9ncmVzcyhzZWxmKSAtPiBmbG9hdDoKICAgICAgICAiIiIw4oaSMSBwcm9ncmVzcyBvZiBRIHN0cm9rZSBkcmF3LiIiIgogICAgICAgIGlmIHNlbGYuX2VsYXBzZWQgPj0gRFJBV19RX01TOgogICAgICAgICAgICByZXR1cm4gMS4wCiAgICAgICAgdCA9IHNlbGYuX2VsYXBzZWQgLyBEUkFXX1FfTVMKICAgICAgICAjIHN0cm9uZyBlYXNlLW91dCAoc3RhcnQgZmFzdCwgc2xvdyBuZWFyIHRoZSBlbmQpIGZvciBtb2Rlcm4gZmVlbAogICAgICAgIHJldHVybiBzZWxmLl9lYXNlX291dF9jdWJpYyh0KQoKICAgIGRlZiBfZ2xvd19wdWxzZShzZWxmKSAtPiBmbG9hdDoKICAgICAgICAiIiIw4oaSMeKGkjAgZ2xvdyBpbnRlbnNpdHkgKHNpbmdsZSBzaW5lIHB1bHNlKS4iIiIKICAgICAgICBpZiBzZWxmLl9lbGFwc2VkIDwgRFJBV19RX01TOgogICAgICAgICAgICByZXR1cm4gMC4wCiAgICAgICAgaWYgc2VsZi5fZWxhcHNlZCA+PSBEUkFXX1FfTVMgKyBHTE9XX1BVTFNFX01TOgogICAgICAgICAgICByZXR1cm4gMC4wCiAgICAgICAgdCA9IChzZWxmLl9lbGFwc2VkIC0gRFJBV19RX01TKSAvIEdMT1dfUFVMU0VfTVMKICAgICAgICByZXR1cm4gbWF0aC5zaW4odCAqIG1hdGgucGkpCgogICAgZGVmIF9sZXR0ZXJfYWxwaGEoc2VsZiwgaW5kZXg6IGludCkgLT4gZmxvYXQ6CiAgICAgICAgIiIiQWxwaGEgb2YgdGhlIG50aCBsZXR0ZXIgKHUvaS9sL2wpLiBTdGFnZ2VyZWQgc3RhcnQuIiIiCiAgICAgICAgc3RhcnQgPSBMRVRURVJfU1RBUlRfTVMgKyBpbmRleCAqIExFVFRFUl9TVEFHR0VSX01TCiAgICAgICAgaWYgc2VsZi5fZWxhcHNlZCA8IHN0YXJ0OgogICAgICAgICAgICByZXR1cm4gMC4wCiAgICAgICAgdCA9IChzZWxmLl9lbGFwc2VkIC0gc3RhcnQpIC8gTEVUVEVSX0ZBREVfTVMKICAgICAgICBpZiB0ID49IDEuMDoKICAgICAgICAgICAgcmV0dXJuIDEuMAogICAgICAgIHJldHVybiBzZWxmLl9lYXNlX291dCh0KQoKICAgIGRlZiBfdW5kZXJsaW5lX3Byb2dyZXNzKHNlbGYpIC0+IGZsb2F0OgogICAgICAgICIiIjDihpIxIHByb2dyZXNzIG9mIHRoZSB1bmRlcmxpbmUgc3dlZXAuIiIiCiAgICAgICAgaWYgc2VsZi5fZWxhcHNlZCA8IFVOREVSTElORV9TVEFSVF9NUzoKICAgICAgICAgICAgcmV0dXJuIDAuMAogICAgICAgIHQgPSAoc2VsZi5fZWxhcHNlZCAtIFVOREVSTElORV9TVEFSVF9NUykgLyBVTkRFUkxJTkVfTVMKICAgICAgICBpZiB0ID49IDEuMDoKICAgICAgICAgICAgcmV0dXJuIDEuMAogICAgICAgIHJldHVybiBzZWxmLl9lYXNlX291dF9jdWJpYyh0KQoKICAgIGRlZiBfYmFyX3Byb2dyZXNzKHNlbGYpIC0+IGZsb2F0OgogICAgICAgICIiIjDihpIxIHByb2dyZXNzIG9mIHRoZSBib3R0b20gbG9hZGluZyBiYXIuIiIiCiAgICAgICAgaWYgc2VsZi5fZWxhcHNlZCA+PSBCQVJfRklMTF9NUzoKICAgICAgICAgICAgcmV0dXJuIDEuMAogICAgICAgIHQgPSBzZWxmLl9lbGFwc2VkIC8gQkFSX0ZJTExfTVMKICAgICAgICByZXR1cm4gc2VsZi5fZWFzZV9pbl9vdXQodCkKCiAgICAjIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQogICAgIyBFYXNpbmcKICAgICMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiAgICBAc3RhdGljbWV0aG9kCiAgICBkZWYgX2Vhc2Vfb3V0KHQ6IGZsb2F0KSAtPiBmbG9hdDoKICAgICAgICB0ID0gbWF4KDAuMCwgbWluKDEuMCwgdCkpCiAgICAgICAgcmV0dXJuIDEgLSAoMSAtIHQpICogKDEgLSB0KQoKICAgIEBzdGF0aWNtZXRob2QKICAgIGRlZiBfZWFzZV9vdXRfY3ViaWModDogZmxvYXQpIC0+IGZsb2F0OgogICAgICAgIHQgPSBtYXgoMC4wLCBtaW4oMS4wLCB0KSkKICAgICAgICByZXR1cm4gMSAtIG1hdGgucG93KDEgLSB0LCAzKQoKICAgIEBzdGF0aWNtZXRob2QKICAgIGRlZiBfZWFzZV9pbl9vdXQodDogZmxvYXQpIC0+IGZsb2F0OgogICAgICAgIHQgPSBtYXgoMC4wLCBtaW4oMS4wLCB0KSkKICAgICAgICBpZiB0IDwgMC41OgogICAgICAgICAgICByZXR1cm4gNCAqIHQgKiB0ICogdAogICAgICAgIHJldHVybiAxIC0gbWF0aC5wb3coLTIgKiB0ICsgMiwgMykgLyAyCgogICAgIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KICAgICMgRHJhd2luZwogICAgIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KICAgIGRlZiBwYWludEV2ZW50KHNlbGYsIGV2ZW50KToKICAgICAgICBwYWludGVyID0gUVBhaW50ZXIoc2VsZikKICAgICAgICBwYWludGVyLnNldFJlbmRlckhpbnQoUVBhaW50ZXIuUmVuZGVySGludC5BbnRpYWxpYXNpbmcsIFRydWUpCiAgICAgICAgcGFpbnRlci5zZXRSZW5kZXJIaW50KFFQYWludGVyLlJlbmRlckhpbnQuU21vb3RoUGl4bWFwVHJhbnNmb3JtLCBUcnVlKQogICAgICAgIHBhaW50ZXIuc2V0T3BhY2l0eShzZWxmLl9vcGFjaXR5KQogICAgICAgICMgdHJhbnNwYXJlbnQgYmFja2dyb3VuZCBmaWxsCiAgICAgICAgcGFpbnRlci5maWxsUmVjdChzZWxmLnJlY3QoKSwgUUNvbG9yKDAsIDAsIDAsIDApKQoKICAgICAgICAjIC0tLS0gTGF5b3V0IGNvbnN0YW50cyAod2lkZ2V0IGNvb3JkcykgLS0tLQogICAgICAgIHcsIGggPSBzZWxmLndpZHRoKCksIHNlbGYuaGVpZ2h0KCkKCiAgICAgICAgIyBRICsgdWlsbCBjb21iaW5lZCBncm91cDogd2Ugd2FudCB0aGUgd2hvbGUgZ3JvdXAgY2VudGVyZWQgaW4gd2lkZ2V0LgogICAgICAgICMgRHJhdyB0aGUgUSBhdCBhIGtub3duIHNjYWxlLCB0aGVuIGFwcGVuZCB0aGUgd29yZG1hcmsgYWZ0ZXIgdGhlIHRhaWwuCiAgICAgICAgcV9zY2FsZSA9IDIuNTUgICAgICAgICAgICAgICAgICMgYmlnZ2VyICYgYm9sZGVyCiAgICAgICAgIyBPZmZzZXQgY2hvc2VuIHNvIGdyb3VwIChRICsgNi1weCBnYXAgKyAidWlsbCIgd29yZG1hcmspIGlzIGNlbnRlcmVkCiAgICAgICAgb2Zmc2V0X3ggPSAzNiAgICAgICAgICAgICAgICAgICMgbGVmdCBwYWRkaW5nIG9mIGdyb3VwIHdpdGhpbiB3aWRnZXQKICAgICAgICBvZmZzZXRfeSA9IChoIC0gMTAwICogcV9zY2FsZSkgLy8gMiAtIDQKCiAgICAgICAgIyBDb21wdXRlIGxldHRlciBwb3NpdGlvbnMgZm9yIHdpZGdldC1sZXZlbCBkcmF3VGV4dCBhZnRlciB3ZSByZXN0b3JlCiAgICAgICAgIyBmcm9tIHRoZSBRIHNjYWxlIHRyYW5zZm9ybS4KICAgICAgICBxX3JpZ2h0X3dvcmxkX3ggPSBvZmZzZXRfeCArIDEwMCAqIHFfc2NhbGUgICAjIHJpZ2h0IGVkZ2Ugb2YgMTAwLXVuaXQgYm94CgogICAgICAgICMgU21hbGwgdmlzdWFsIG92ZXJsYXAgc28gUSB0YWlsIGFuZCBsZXR0ZXJzIGxvb2sgY29ubmVjdGVkCiAgICAgICAgd29yZG1hcmtfZ2FwID0gLXFfc2NhbGUgKiA2ICAgICMgbmVnYXRpdmUgPSBzbGlnaHQgb3ZlcmxhcCBvdmVyIHRhaWwKICAgICAgICB1aWxsX3hfbGVmdCA9IHFfcmlnaHRfd29ybGRfeCArIHdvcmRtYXJrX2dhcAoKICAgICAgICAjIEJhc2VsaW5lIHNvIGxldHRlcnMgc2l0IHJvdWdobHkgYXQgdGhlIHZlcnRpY2FsIG1pZGRsZSBvZiBRCiAgICAgICAgd29yZG1hcmtfZm9udF9zaXplID0gMzYKICAgICAgICBiYXNlbGluZV95ID0gb2Zmc2V0X3kgKyA1OCAqIHFfc2NhbGUgICMgfmNlbnRlciBvZiBRIChRIGN5IGlzIDQ2KQogICAgICAgIGxldHRlcl9zcGFjaW5nID0gNAoKICAgICAgICAjIC0tLS0gRHJhdyB0aGUgUSAod2l0aCBwcm9ncmVzcykgLS0tLQogICAgICAgIHBhaW50ZXIuc2F2ZSgpCiAgICAgICAgcGFpbnRlci50cmFuc2xhdGUob2Zmc2V0X3gsIG9mZnNldF95KQogICAgICAgIHBhaW50ZXIuc2NhbGUocV9zY2FsZSwgcV9zY2FsZSkKCiAgICAgICAgZ2xvdyA9IHNlbGYuX2dsb3dfcHVsc2UoKQogICAgICAgIGJhc2VfcGVuX3dpZHRoID0gNi4wIC8gcV9zY2FsZQogICAgICAgIGV4dHJhX3BlbiA9IChnbG93ICogMi4yKSAvIHFfc2NhbGUKCiAgICAgICAgaWYgZ2xvdyA+IDA6CiAgICAgICAgICAgICMgLS0tLSBHbG93IGxheWVyIChvdXRlciwgc29mdCkgLS0tLQogICAgICAgICAgICBnbG93X3JnYiA9IEJSQU5EX0dMT1cKICAgICAgICAgICAgZ2xvd19hbHBoYSA9IG1heCgwLCBtaW4oMS4wLCBnbG93ICogMC41NSkpCiAgICAgICAgICAgIGdsb3dfcGVuID0gUVBlbihRQ29sb3IoZ2xvd19yZ2IucmVkKCksIGdsb3dfcmdiLmdyZWVuKCksIGdsb3dfcmdiLmJsdWUoKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpbnQoMjU1ICogZ2xvd19hbHBoYSkpKQogICAgICAgICAgICBnbG93X3Blbi5zZXRXaWR0aEYoYmFzZV9wZW5fd2lkdGggKyBleHRyYV9wZW4gKyA2LjAgLyBxX3NjYWxlKQogICAgICAgICAgICBnbG93X3Blbi5zZXRDYXBTdHlsZShRdC5QZW5DYXBTdHlsZS5Sb3VuZENhcCkKICAgICAgICAgICAgZ2xvd19wZW4uc2V0Sm9pblN0eWxlKFF0LlBlbkpvaW5TdHlsZS5Sb3VuZEpvaW4pCiAgICAgICAgICAgIHBhaW50ZXIuc2V0UGVuKGdsb3dfcGVuKQogICAgICAgICAgICBzZWxmLl9kcmF3X3BhdGhfcHJvZ3Jlc3MocGFpbnRlciwgc2VsZi5fcV9wcm9ncmVzcygpKQoKICAgICAgICAjIE1haW4gc3Ryb2tlCiAgICAgICAgcGVuID0gUVBlbihCUkFORCkKICAgICAgICBwZW4uc2V0V2lkdGhGKGJhc2VfcGVuX3dpZHRoICsgZXh0cmFfcGVuKQogICAgICAgIHBlbi5zZXRDYXBTdHlsZShRdC5QZW5DYXBTdHlsZS5Sb3VuZENhcCkKICAgICAgICBwZW4uc2V0Sm9pblN0eWxlKFF0LlBlbkpvaW5TdHlsZS5Sb3VuZEpvaW4pCiAgICAgICAgcGFpbnRlci5zZXRQZW4ocGVuKQogICAgICAgIHNlbGYuX2RyYXdfcGF0aF9wcm9ncmVzcyhwYWludGVyLCBzZWxmLl9xX3Byb2dyZXNzKCkpCgogICAgICAgIHBhaW50ZXIucmVzdG9yZSgpCgogICAgICAgICMgLS0tLSBEcmF3ICJ1aWxsIiBsZXR0ZXJzIChzdGFnZ2VyZWQgZmFkZSkgLS0tLQogICAgICAgIGZvbnQgPSBRRm9udCgpCiAgICAgICAgZm9udC5zZXRGYW1pbGllcyhbIlNlZ29lIFVJIiwgIkludGVyIiwgIlBpbmdGYW5nIFNDIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAiTWljcm9zb2Z0IFlhSGVpIFVJIiwgInN5c3RlbS11aSJdKQogICAgICAgIGZvbnQuc2V0UGl4ZWxTaXplKHdvcmRtYXJrX2ZvbnRfc2l6ZSkKICAgICAgICBmb250LnNldFdlaWdodChRRm9udC5XZWlnaHQuRGVtaUJvbGQpCiAgICAgICAgcGFpbnRlci5zZXRGb250KGZvbnQpCiAgICAgICAgZm0gPSBwYWludGVyLmZvbnRNZXRyaWNzKCkKCiAgICAgICAgY3Vyc29yX3ggPSB1aWxsX3hfbGVmdAogICAgICAgIGZvciBpLCBjaCBpbiBlbnVtZXJhdGUoTEVUVEVSUyk6CiAgICAgICAgICAgIGFscGhhID0gc2VsZi5fbGV0dGVyX2FscGhhKGkpCiAgICAgICAgICAgIGlmIGFscGhhIDw9IDAuMDAyOgogICAgICAgICAgICAgICAgY3Vyc29yX3ggKz0gZm0uaG9yaXpvbnRhbEFkdmFuY2UoY2gpICsgbGV0dGVyX3NwYWNpbmcKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGNvbCA9IFFDb2xvcihCUkFORC5yZWQoKSwgQlJBTkQuZ3JlZW4oKSwgQlJBTkQuYmx1ZSgpLCBpbnQoMjU1ICogYWxwaGEpKQogICAgICAgICAgICBwYWludGVyLnNldFBlbihjb2wpCiAgICAgICAgICAgICMgdmVydGljYWwgYW5jaG9yOiBkcmF3VGV4dCB3aXRoIFFSZWN0RiArIEFsaWduVkNlbnRlciBzbyBiYXNlbGluZV95IHdvcmtzCiAgICAgICAgICAgIGNoX3cgPSBmbS5ob3Jpem9udGFsQWR2YW5jZShjaCkKICAgICAgICAgICAgYm94ID0gUVJlY3RGKGN1cnNvcl94LCBiYXNlbGluZV95IC0gd29yZG1hcmtfZm9udF9zaXplICogMC42LAogICAgICAgICAgICAgICAgICAgICAgICAgY2hfdywgd29yZG1hcmtfZm9udF9zaXplICogMS4yKQogICAgICAgICAgICBwYWludGVyLmRyYXdUZXh0KGJveCwgUXQuQWxpZ25tZW50RmxhZy5BbGlnbkxlZnQKICAgICAgICAgICAgICAgICAgICAgICAgICAgICB8IFF0LkFsaWdubWVudEZsYWcuQWxpZ25WQ2VudGVyLCBjaCkKICAgICAgICAgICAgY3Vyc29yX3ggKz0gY2hfdyArIGxldHRlcl9zcGFjaW5nCgogICAgICAgICMgVG90YWwgd29yZG1hcmsgd2lkdGggKGZvciB1bmRlcmxpbmUgc2l6aW5nKQogICAgICAgIHdvcmRtYXJrX3RvdGFsX3cgPSBjdXJzb3JfeCAtIHVpbGxfeF9sZWZ0IC0gbGV0dGVyX3NwYWNpbmcKCiAgICAgICAgIyAtLS0tIFVuZGVybGluZSBzd2VlcCB1bmRlciAidWlsbCIgLS0tLQogICAgICAgIHVwID0gc2VsZi5fdW5kZXJsaW5lX3Byb2dyZXNzKCkKICAgICAgICBpZiB1cCA+IDA6CiAgICAgICAgICAgIHVuZGVyX3N0YXJ0X3ggPSB1aWxsX3hfbGVmdCAtIDQKICAgICAgICAgICAgdW5kZXJfZW5kX3ggICA9IHVpbGxfeF9sZWZ0ICsgd29yZG1hcmtfdG90YWxfdyArIDQKICAgICAgICAgICAgdW5kZXJfZnVsbCAgICA9IHVuZGVyX2VuZF94IC0gdW5kZXJfc3RhcnRfeAogICAgICAgICAgICB1bmRlcl9sZW4gICAgID0gdW5kZXJfZnVsbCAqIHVwCiAgICAgICAgICAgIHVuZGVyX3kgICAgICAgPSBiYXNlbGluZV95ICsgMTYKCiAgICAgICAgICAgICMgc3VidGxlIHRoaWNrZXIgcGFydCArIHNoYXJwIHRyYWlsCiAgICAgICAgICAgIHBlbl91bmRlciA9IFFQZW4oQlJBTkQpCiAgICAgICAgICAgIHBlbl91bmRlci5zZXRXaWR0aEYoMy4wKQogICAgICAgICAgICBwZW5fdW5kZXIuc2V0Q2FwU3R5bGUoUXQuUGVuQ2FwU3R5bGUuUm91bmRDYXApCiAgICAgICAgICAgIHBhaW50ZXIuc2V0UGVuKHBlbl91bmRlcikKICAgICAgICAgICAgcGFpbnRlci5kcmF3TGluZSgKICAgICAgICAgICAgICAgIGludCh1bmRlcl9zdGFydF94KSwgaW50KHVuZGVyX3kpLAogICAgICAgICAgICAgICAgaW50KHVuZGVyX3N0YXJ0X3ggKyB1bmRlcl9sZW4pLCBpbnQodW5kZXJfeSksCiAgICAgICAgICAgICkKCiAgICAgICAgIyAtLS0tIFByb2dyZXNzIGJhciBhdCBib3R0b20gb2Ygd2lkZ2V0IC0tLS0KICAgICAgICBiYXJfdyA9IDI0MAogICAgICAgIGJhcl94ID0gKHcgLSBiYXJfdykgLy8gMgogICAgICAgIGJhcl95ID0gaCAtIDQ4CiAgICAgICAgYmFyX2ggPSAzCgogICAgICAgICMgQmFja2dyb3VuZCB0cmFjayAodmVyeSBzdWJ0bGUpCiAgICAgICAgdHJhY2tfYWxwaGEgPSA5MAogICAgICAgIHBhaW50ZXIuc2V0UGVuKFF0LlBlblN0eWxlLk5vUGVuKQogICAgICAgIHBhaW50ZXIuc2V0QnJ1c2goUUJydXNoKFFDb2xvcigyNTUsIDI1NSwgMjU1LCB0cmFja19hbHBoYSkpKQogICAgICAgIHNlbGYuX2RyYXdfcm91bmRlZF9yZWN0KHBhaW50ZXIsIGJhcl94LCBiYXJfeSwgYmFyX3csIGJhcl9oLCAxLjUpCgogICAgICAgICMgRmlsbGVkIHBhcnQKICAgICAgICBicCA9IHNlbGYuX2Jhcl9wcm9ncmVzcygpCiAgICAgICAgZmlsbF93ID0gbWF4KDAuMCwgYmFyX3cgKiBicCkKICAgICAgICBpZiBmaWxsX3cgPiAwOgogICAgICAgICAgICBwYWludGVyLnNldEJydXNoKFFCcnVzaChCUkFORCkpCiAgICAgICAgICAgIHNlbGYuX2RyYXdfcm91bmRlZF9yZWN0KHBhaW50ZXIsIGJhcl94LCBiYXJfeSwgZmlsbF93LCBiYXJfaCwgMS41KQoKICAgICAgICBwYWludGVyLmVuZCgpCgogICAgIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KICAgICMgRHJhd2luZyBoZWxwZXJzCiAgICAjIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQogICAgZGVmIF9kcmF3X3BhdGhfcHJvZ3Jlc3Moc2VsZiwgcGFpbnRlcjogUVBhaW50ZXIsIHByb2dyZXNzOiBmbG9hdCk6CiAgICAgICAgIiIiRHJhdyB0aGUgUSBwYXRoIHVwIHRvIGBwcm9ncmVzc2AgKDAuLjEpIG9mIGl0cyB0b3RhbCBsZW5ndGguIiIiCiAgICAgICAgaWYgcHJvZ3Jlc3MgPD0gMDoKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgaWYgcHJvZ3Jlc3MgPj0gMS4wOgogICAgICAgICAgICBwYWludGVyLmRyYXdQYXRoKHNlbGYuX3FfcGF0aCkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgdG90YWwgPSBzZWxmLl9xX3BhdGhfbGVuZ3RoCiAgICAgICAgZHJhd19sZW4gPSBwcm9ncmVzcyAqIHRvdGFsCiAgICAgICAgc3RlcCA9IG1heCgxLjAsIHRvdGFsIC8gODAuMCkgICAjIGhpZ2hlciByZXNvbHV0aW9uIGZvciBzbW9vdGggY3VydmVzCgogICAgICAgIHBhcnRpYWwgPSBRUGFpbnRlclBhdGgoKQogICAgICAgIGN1cnJlbnQgPSAwLjAKICAgICAgICBmaXJzdCA9IFRydWUKICAgICAgICB3aGlsZSBjdXJyZW50IDwgZHJhd19sZW46CiAgICAgICAgICAgIHBjdCA9IHNlbGYuX3FfcGF0aC5wZXJjZW50QXRMZW5ndGgoY3VycmVudCkKICAgICAgICAgICAgcHQgPSBzZWxmLl9xX3BhdGgucG9pbnRBdFBlcmNlbnQocGN0KQogICAgICAgICAgICBpZiBmaXJzdDoKICAgICAgICAgICAgICAgIHBhcnRpYWwubW92ZVRvKHB0KQogICAgICAgICAgICAgICAgZmlyc3QgPSBGYWxzZQogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgcGFydGlhbC5saW5lVG8ocHQpCiAgICAgICAgICAgIGN1cnJlbnQgKz0gc3RlcAogICAgICAgICMgZmluYWwgcG9pbnQgZXhhY3RseSBhdCBkcmF3X2xlbgogICAgICAgIHBjdF9lbmQgPSBzZWxmLl9xX3BhdGgucGVyY2VudEF0TGVuZ3RoKGRyYXdfbGVuKQogICAgICAgIHBhcnRpYWwubGluZVRvKHNlbGYuX3FfcGF0aC5wb2ludEF0UGVyY2VudChwY3RfZW5kKSkKICAgICAgICBwYWludGVyLmRyYXdQYXRoKHBhcnRpYWwpCgogICAgQHN0YXRpY21ldGhvZAogICAgZGVmIF9kcmF3X3JvdW5kZWRfcmVjdChwYWludGVyOiBRUGFpbnRlciwgeCwgeSwgdywgaCwgcik6CiAgICAgICAgcCA9IFFQYWludGVyUGF0aCgpCiAgICAgICAgcC5hZGRSb3VuZGVkUmVjdChRUmVjdEYoeCwgeSwgdywgaCksIHIsIHIpCiAgICAgICAgcGFpbnRlci5kcmF3UGF0aChwKQoKICAgICMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiAgICAjIEludGVyYWN0aW9uCiAgICAjIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQogICAgZGVmIG1vdXNlUHJlc3NFdmVudChzZWxmLCBldmVudCk6CiAgICAgICAgIyBDbGljayBhbnl3aGVyZSB0byBza2lwIChncmFjZWZ1bCBmYWRlLW91dCB0aGVuIGNsb3NlKQogICAgICAgIGlmIHNlbGYuX3N0b3BwZWQ6CiAgICAgICAgICAgIHJldHVybgogICAgICAgIHNlbGYuX3N0b3BwZWQgPSBUcnVlCiAgICAgICAgc2VsZi5fYW5pbV90aW1lci5zdG9wKCkKICAgICAgICBzZWxmLl9vbl9maW5pc2goKQoKICAgIGRlZiBfb25fZmluaXNoKHNlbGYpOgogICAgICAgIHNlbGYuZmluaXNoZWQuZW1pdCgpCiAgICAgICAgc2VsZi5jbG9zZSgpCg==
+"""
+Splash animation — Scheme C "Minimal Stroke" via QPainter.
+
+Pure QPainter implementation (no QWebEngineView needed):
+  • Modern thick-rounded geometric "Q" drawn as a stroke (stroke-dash progress)
+  • "uill" wordmark letters fade in with a staggered delay
+  • underline sweep under the wordmark
+  • thin progress bar at the bottom (faux "loading" feedback)
+  • brief glow pulse after the Q finishes drawing
+  • short fade-out at the end
+
+Total duration ≈ 2.3 s. Click anywhere to skip.
+Timeline is self-contained — each animation track (Q draw, glow,
+letters, underline, progress bar, fade) is driven directly from
+elapsed time in paintEvent, so everything stays in sync.
+"""
+
+import math
+import time
+
+from PyQt6.QtCore import Qt, QTimer, pyqtSignal, QPointF, QRectF
+from PyQt6.QtGui import (
+    QPainter, QPen, QColor, QPainterPath, QBrush,
+    QFont, QGuiApplication, QLinearGradient,
+)
+from PyQt6.QtWidgets import QWidget
+
+
+# ---------------------------------------------------------------------------
+# Brand color shared with app
+# ---------------------------------------------------------------------------
+BRAND = QColor(223, 111, 42)       # #DF6F2A
+BRAND_GLOW = QColor(223, 111, 42)  # same color, alpha adjusted per frame
+MUTED_TEXT = QColor(153, 153, 153)
+BG_DARK = QColor(18, 18, 26, 0)    # fully transparent (WA_TranslucentBackground)
+
+
+# ---------------------------------------------------------------------------
+# Timeline constants (all in ms)
+# ---------------------------------------------------------------------------
+# 0 ms -> Q starts drawing
+DRAW_Q_MS       = 1100   # 1.1 s: Q stroke duration
+GLOW_PULSE_MS   = 200    # starts at end of draw, short glow pulse
+
+# Letters fade-in (staggered)
+LETTER_START_MS   = 900  # first letter (u) begins fade
+LETTER_STAGGER_MS = 150  # each next letter offset
+LETTER_FADE_MS    = 420  # single letter fade length
+
+# Underline sweep under "uill"
+UNDERLINE_START_MS = 1200
+UNDERLINE_MS       = 420
+
+# Progress bar fill (0 → 1)
+BAR_FILL_MS = 1800
+
+# When to start fading out (after everything else is done)
+HOLD_UNTIL_MS = 1900
+FADE_MS       = 300
+
+TOTAL_DURATION = HOLD_UNTIL_MS + FADE_MS + 150  # safety margin
+
+LETTERS = ("u", "i", "l", "l")
+
+
+class SplashWindow(QWidget):
+    """Transparent frameless splash window for Scheme C animation."""
+
+    finished = pyqtSignal()
+
+    def __init__(self, parent=None):
+        super().__init__(parent)
+        self.setWindowFlags(
+            Qt.WindowType.FramelessWindowHint
+            | Qt.WindowType.WindowStaysOnTopHint
+            | Qt.WindowType.Tool
+        )
+        self.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
+        self.setFixedSize(480, 360)
+        self.setCursor(Qt.CursorShape.PointingHandCursor)
+
+        screen = QGuiApplication.primaryScreen().geometry()
+        self.move(
+            (screen.width() - self.width()) // 2,
+            (screen.height() - self.height()) // 2,
+        )
+
+        # Build the modern geometric Q (thick-rounded, circle + tail)
+        # Designed in a 100x100 path-coordinate system.
+        self._q_path = self._build_modern_q_path()
+        self._q_path_length = self._q_path.length()
+
+        # Animation state (updated per tick)
+        self._start_time = 0
+        self._elapsed    = 0
+        self._opacity    = 1.0
+        self._stopped    = False
+
+        # 60 fps timer
+        self._anim_timer = QTimer(self)
+        self._anim_timer.setInterval(16)
+        self._anim_timer.timeout.connect(self._on_tick)
+
+    # ------------------------------------------------------------------
+    # Path builders
+    # ------------------------------------------------------------------
+    @staticmethod
+    def _build_modern_q_path() -> QPainterPath:
+        """Geometric modern Q with rounded corners.
+
+        Circle centered at (50, 46) radius 32,
+        plus a diagonal tail from bottom-right down-right.
+        """
+        path = QPainterPath()
+        cx, cy, r = 50.0, 46.0, 32.0
+
+        # Top (12 o'clock)
+        x0, y0 = cx, cy - r
+
+        # Top-right quadrant
+        path.moveTo(x0, y0)
+        path.cubicTo(cx + r * 0.55, cy - r,
+                     cx + r,        cy - r * 0.55,
+                     cx + r,        cy)
+        # Bottom-right quadrant
+        path.cubicTo(cx + r,        cy + r * 0.55,
+                     cx + r * 0.55, cy + r,
+                     cx,            cy + r)
+        # Bottom-left quadrant
+        path.cubicTo(cx - r * 0.55, cy + r,
+                     cx - r,        cy + r * 0.55,
+                     cx - r,        cy)
+        # Top-left quadrant (back to start)
+        path.cubicTo(cx - r,        cy - r * 0.55,
+                     cx - r * 0.55, cy - r,
+                     cx,            cy - r)
+        path.closeSubpath()
+
+        # Diagonal tail (from inside the circle's lower-right to outside)
+        tail_start_x = cx + r * 0.42
+        tail_start_y = cy + r * 0.62
+        tail_end_x   = cx + r * 1.12
+        tail_end_y   = cy + r * 1.32
+
+        # Use a short line + a tiny curve at the end for "sweep" feel
+        path.moveTo(tail_start_x, tail_start_y)
+        path.cubicTo(tail_start_x + 4, tail_start_y + 6,
+                     tail_end_x   - 4, tail_end_y   - 2,
+                     tail_end_x,       tail_end_y)
+        return path
+
+    # ------------------------------------------------------------------
+    # Lifecycle
+    # ------------------------------------------------------------------
+    def start(self):
+        self._start_time = self._current_ms()
+        self._anim_timer.start()
+
+    @staticmethod
+    def _current_ms() -> int:
+        return int(time.time() * 1000)
+
+    def _on_tick(self):
+        if self._stopped:
+            return
+        self._elapsed = self._current_ms() - self._start_time
+
+        # Compute fade (global opacity)
+        if self._elapsed <= HOLD_UNTIL_MS:
+            self._opacity = 1.0
+        elif self._elapsed <= HOLD_UNTIL_MS + FADE_MS:
+            t = (self._elapsed - HOLD_UNTIL_MS) / FADE_MS
+            self._opacity = max(0.0, 1.0 - self._ease_out(t))
+        else:
+            self._opacity = 0.0
+            self._stopped = True
+            self._anim_timer.stop()
+            self._on_finish()
+            return
+
+        self.update()
+
+    # ------------------------------------------------------------------
+    # Timeline helpers — compute each track from elapsed
+    # ------------------------------------------------------------------
+    def _q_progress(self) -> float:
+        """0→1 progress of Q stroke draw."""
+        if self._elapsed >= DRAW_Q_MS:
+            return 1.0
+        t = self._elapsed / DRAW_Q_MS
+        # strong ease-out (start fast, slow near the end) for modern feel
+        return self._ease_out_cubic(t)
+
+    def _glow_pulse(self) -> float:
+        """0→1→0 glow intensity (single sine pulse)."""
+        if self._elapsed < DRAW_Q_MS:
+            return 0.0
+        if self._elapsed >= DRAW_Q_MS + GLOW_PULSE_MS:
+            return 0.0
+        t = (self._elapsed - DRAW_Q_MS) / GLOW_PULSE_MS
+        return math.sin(t * math.pi)
+
+    def _letter_alpha(self, index: int) -> float:
+        """Alpha of the nth letter (u/i/l/l). Staggered start."""
+        start = LETTER_START_MS + index * LETTER_STAGGER_MS
+        if self._elapsed < start:
+            return 0.0
+        t = (self._elapsed - start) / LETTER_FADE_MS
+        if t >= 1.0:
+            return 1.0
+        return self._ease_out(t)
+
+    def _underline_progress(self) -> float:
+        """0→1 progress of the underline sweep."""
+        if self._elapsed < UNDERLINE_START_MS:
+            return 0.0
+        t = (self._elapsed - UNDERLINE_START_MS) / UNDERLINE_MS
+        if t >= 1.0:
+            return 1.0
+        return self._ease_out_cubic(t)
+
+    def _bar_progress(self) -> float:
+        """0→1 progress of the bottom loading bar."""
+        if self._elapsed >= BAR_FILL_MS:
+            return 1.0
+        t = self._elapsed / BAR_FILL_MS
+        return self._ease_in_out(t)
+
+    # ------------------------------------------------------------------
+    # Easing
+    # ------------------------------------------------------------------
+    @staticmethod
+    def _ease_out(t: float) -> float:
+        t = max(0.0, min(1.0, t))
+        return 1 - (1 - t) * (1 - t)
+
+    @staticmethod
+    def _ease_out_cubic(t: float) -> float:
+        t = max(0.0, min(1.0, t))
+        return 1 - math.pow(1 - t, 3)
+
+    @staticmethod
+    def _ease_in_out(t: float) -> float:
+        t = max(0.0, min(1.0, t))
+        if t < 0.5:
+            return 4 * t * t * t
+        return 1 - math.pow(-2 * t + 2, 3) / 2
+
+    # ------------------------------------------------------------------
+    # Drawing
+    # ------------------------------------------------------------------
+    def paintEvent(self, event):
+        painter = QPainter(self)
+        painter.setRenderHint(QPainter.RenderHint.Antialiasing, True)
+        painter.setRenderHint(QPainter.RenderHint.SmoothPixmapTransform, True)
+        painter.setOpacity(self._opacity)
+        # transparent background fill
+        painter.fillRect(self.rect(), QColor(0, 0, 0, 0))
+
+        # ---- Layout constants (widget coords) ----
+        w, h = self.width(), self.height()
+
+        # Q + uill combined group: we want the whole group centered in widget.
+        # Draw the Q at a known scale, then append the wordmark after the tail.
+        q_scale = 2.55                 # bigger & bolder
+        # Offset chosen so group (Q + 6-px gap + "uill" wordmark) is centered
+        offset_x = 36                  # left padding of group within widget
+        offset_y = (h - 100 * q_scale) // 2 - 4
+
+        # Compute letter positions for widget-level drawText after we restore
+        # from the Q scale transform.
+        q_right_world_x = offset_x + 100 * q_scale   # right edge of 100-unit box
+
+        # Small visual overlap so Q tail and letters look connected
+        wordmark_gap = -q_scale * 6    # negative = slight overlap over tail
+        uill_x_left = q_right_world_x + wordmark_gap
+
+        # Baseline so letters sit roughly at the vertical middle of Q
+        wordmark_font_size = 36
+        baseline_y = offset_y + 58 * q_scale  # ~center of Q (Q cy is 46)
+        letter_spacing = 4
+
+        # ---- Draw the Q (with progress) ----
+        painter.save()
+        painter.translate(offset_x, offset_y)
+        painter.scale(q_scale, q_scale)
+
+        glow = self._glow_pulse()
+        base_pen_width = 6.0 / q_scale
+        extra_pen = (glow * 2.2) / q_scale
+
+        if glow > 0:
+            # ---- Glow layer (outer, soft) ----
+            glow_rgb = BRAND_GLOW
+            glow_alpha = max(0, min(1.0, glow * 0.55))
+            glow_pen = QPen(QColor(glow_rgb.red(), glow_rgb.green(), glow_rgb.blue(),
+                                   int(255 * glow_alpha)))
+            glow_pen.setWidthF(base_pen_width + extra_pen + 6.0 / q_scale)
+            glow_pen.setCapStyle(Qt.PenCapStyle.RoundCap)
+            glow_pen.setJoinStyle(Qt.PenJoinStyle.RoundJoin)
+            painter.setPen(glow_pen)
+            self._draw_path_progress(painter, self._q_progress())
+
+        # Main stroke
+        pen = QPen(BRAND)
+        pen.setWidthF(base_pen_width + extra_pen)
+        pen.setCapStyle(Qt.PenCapStyle.RoundCap)
+        pen.setJoinStyle(Qt.PenJoinStyle.RoundJoin)
+        painter.setPen(pen)
+        self._draw_path_progress(painter, self._q_progress())
+
+        painter.restore()
+
+        # ---- Draw "uill" letters (staggered fade) ----
+        font = QFont()
+        font.setFamilies(["Segoe UI", "Inter", "PingFang SC",
+                          "Microsoft YaHei UI", "system-ui"])
+        font.setPixelSize(wordmark_font_size)
+        font.setWeight(QFont.Weight.DemiBold)
+        painter.setFont(font)
+        fm = painter.fontMetrics()
+
+        cursor_x = uill_x_left
+        for i, ch in enumerate(LETTERS):
+            alpha = self._letter_alpha(i)
+            if alpha <= 0.002:
+                cursor_x += fm.horizontalAdvance(ch) + letter_spacing
+                continue
+            col = QColor(BRAND.red(), BRAND.green(), BRAND.blue(), int(255 * alpha))
+            painter.setPen(col)
+            # vertical anchor: drawText with QRectF + AlignVCenter so baseline_y works
+            ch_w = fm.horizontalAdvance(ch)
+            box = QRectF(cursor_x, baseline_y - wordmark_font_size * 0.6,
+                         ch_w, wordmark_font_size * 1.2)
+            painter.drawText(box, Qt.AlignmentFlag.AlignLeft
+                             | Qt.AlignmentFlag.AlignVCenter, ch)
+            cursor_x += ch_w + letter_spacing
+
+        # Total wordmark width (for underline sizing)
+        wordmark_total_w = cursor_x - uill_x_left - letter_spacing
+
+        # ---- Underline sweep under "uill" ----
+        up = self._underline_progress()
+        if up > 0:
+            under_start_x = uill_x_left - 4
+            under_end_x   = uill_x_left + wordmark_total_w + 4
+            under_full    = under_end_x - under_start_x
+            under_len     = under_full * up
+            under_y       = baseline_y + 16
+
+            # subtle thicker part + sharp trail
+            pen_under = QPen(BRAND)
+            pen_under.setWidthF(3.0)
+            pen_under.setCapStyle(Qt.PenCapStyle.RoundCap)
+            painter.setPen(pen_under)
+            painter.drawLine(
+                int(under_start_x), int(under_y),
+                int(under_start_x + under_len), int(under_y),
+            )
+
+        # ---- Progress bar at bottom of widget ----
+        bar_w = 240
+        bar_x = (w - bar_w) // 2
+        bar_y = h - 48
+        bar_h = 3
+
+        # Background track (very subtle)
+        track_alpha = 90
+        painter.setPen(Qt.PenStyle.NoPen)
+        painter.setBrush(QBrush(QColor(255, 255, 255, track_alpha)))
+        self._draw_rounded_rect(painter, bar_x, bar_y, bar_w, bar_h, 1.5)
+
+        # Filled part
+        bp = self._bar_progress()
+        fill_w = max(0.0, bar_w * bp)
+        if fill_w > 0:
+            painter.setBrush(QBrush(BRAND))
+            self._draw_rounded_rect(painter, bar_x, bar_y, fill_w, bar_h, 1.5)
+
+        painter.end()
+
+    # ------------------------------------------------------------------
+    # Drawing helpers
+    # ------------------------------------------------------------------
+    def _draw_path_progress(self, painter: QPainter, progress: float):
+        """Draw the Q path up to `progress` (0..1) of its total length."""
+        if progress <= 0:
+            return
+        if progress >= 1.0:
+            painter.drawPath(self._q_path)
+            return
+        total = self._q_path_length
+        draw_len = progress * total
+        step = max(1.0, total / 80.0)   # higher resolution for smooth curves
+
+        partial = QPainterPath()
+        current = 0.0
+        first = True
+        while current < draw_len:
+            pct = self._q_path.percentAtLength(current)
+            pt = self._q_path.pointAtPercent(pct)
+            if first:
+                partial.moveTo(pt)
+                first = False
+            else:
+                partial.lineTo(pt)
+            current += step
+        # final point exactly at draw_len
+        pct_end = self._q_path.percentAtLength(draw_len)
+        partial.lineTo(self._q_path.pointAtPercent(pct_end))
+        painter.drawPath(partial)
+
+    @staticmethod
+    def _draw_rounded_rect(painter: QPainter, x, y, w, h, r):
+        p = QPainterPath()
+        p.addRoundedRect(QRectF(x, y, w, h), r, r)
+        painter.drawPath(p)
+
+    # ------------------------------------------------------------------
+    # Interaction
+    # ------------------------------------------------------------------
+    def mousePressEvent(self, event):
+        # Click anywhere to skip (graceful fade-out then close)
+        if self._stopped:
+            return
+        self._stopped = True
+        self._anim_timer.stop()
+        self._on_finish()
+
+    def _on_finish(self):
+        self.finished.emit()
+        self.close()

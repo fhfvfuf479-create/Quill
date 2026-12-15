@@ -1,1 +1,73 @@
-aW1wb3J0IG9zLCBzeXMsIHppcGZpbGUsIHVybGxpYi5yZXF1ZXN0LCBzaHV0aWwKCnByb2plY3Rfcm9vdCA9IHInZDpcV29ya2J1ZGR5IEhvbWVcUXVpbGxcUXVpbGwtdjAuMi4wJwpkaXN0X3F1aWxsID0gb3MucGF0aC5qb2luKHByb2plY3Rfcm9vdCwgJ2Rpc3QnLCAnUXVpbGwnKQppbnRlcm5hbF9kaXIgPSBvcy5wYXRoLmpvaW4oZGlzdF9xdWlsbCwgJ19pbnRlcm5hbCcpCnRvb2xzX2RpciA9IG9zLnBhdGguam9pbihpbnRlcm5hbF9kaXIsICd0b29scycpCgpvcy5tYWtlZGlycyhvcy5wYXRoLmpvaW4odG9vbHNfZGlyLCAnZmZtcGVnJyksIGV4aXN0X29rPVRydWUpCm9zLm1ha2VkaXJzKG9zLnBhdGguam9pbih0b29sc19kaXIsICd5dGRscCcpLCBleGlzdF9vaz1UcnVlKQoKIyAxLiBEb3dubG9hZCBGRm1wZWcKcHJpbnQoJz09PSBEb3dubG9hZGluZyBGRm1wZWcgPT09JykKZmZtcGVnX2V4ZSA9IG9zLnBhdGguam9pbih0b29sc19kaXIsICdmZm1wZWcnLCAnZmZtcGVnLmV4ZScpCmlmIG9zLnBhdGguZXhpc3RzKGZmbXBlZ19leGUpOgogICAgcHJpbnQoJ0ZGbXBlZyBhbHJlYWR5IGV4aXN0cywgc2tpcHBpbmcnKQplbHNlOgogICAgZmZtcGVnX3ppcCA9IG9zLnBhdGguam9pbih0b29sc19kaXIsICdmZm1wZWcnLCAnZmZtcGVnLnppcCcpCiAgICBmZm1wZWdfdXJsID0gJ2h0dHBzOi8vd3d3Lmd5YW4uZGV2L2ZmbXBlZy9idWlsZHMvZmZtcGVnLXJlbGVhc2UtZXNzZW50aWFscy56aXAnCiAgICB0cnk6CiAgICAgICAgcHJpbnQoJ0Rvd25sb2FkaW5nIGZmbXBlZy1yZWxlYXNlLWVzc2VudGlhbHMuemlwICgxLTMgbWludXRlcykuLi4nKQogICAgICAgIHVybGxpYi5yZXF1ZXN0LnVybHJldHJpZXZlKGZmbXBlZ191cmwsIGZmbXBlZ196aXApCiAgICAgICAgcHJpbnQoJ0Rvd25sb2FkIGNvbXBsZXRlLCBleHRyYWN0aW5nLi4uJykKICAgICAgICB3aXRoIHppcGZpbGUuWmlwRmlsZShmZm1wZWdfemlwLCAncicpIGFzIHpmOgogICAgICAgICAgICB6Zi5leHRyYWN0YWxsKG9zLnBhdGguam9pbih0b29sc19kaXIsICdmZm1wZWcnKSkKICAgICAgICBmb3VuZCA9IEZhbHNlCiAgICAgICAgZm9yIHJvb3QsIGRpcnMsIGZpbGVzIGluIG9zLndhbGsob3MucGF0aC5qb2luKHRvb2xzX2RpciwgJ2ZmbXBlZycpKToKICAgICAgICAgICAgZm9yIGYgaW4gZmlsZXM6CiAgICAgICAgICAgICAgICBpZiBmLmxvd2VyKCkgPT0gJ2ZmbXBlZy5leGUnIGFuZCAnYmluJyBpbiByb290Lmxvd2VyKCk6CiAgICAgICAgICAgICAgICAgICAgc3JjID0gb3MucGF0aC5qb2luKHJvb3QsIGYpCiAgICAgICAgICAgICAgICAgICAgc2h1dGlsLm1vdmUoc3JjLCBmZm1wZWdfZXhlKQogICAgICAgICAgICAgICAgICAgIGZvdW5kID0gVHJ1ZQogICAgICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgIGlmIGZvdW5kOgogICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICBmb3IgaXRlbSBpbiBvcy5saXN0ZGlyKG9zLnBhdGguam9pbih0b29sc19kaXIsICdmZm1wZWcnKSk6CiAgICAgICAgICAgIGlwID0gb3MucGF0aC5qb2luKG9zLnBhdGguam9pbih0b29sc19kaXIsICdmZm1wZWcnKSwgaXRlbSkKICAgICAgICAgICAgaWYgaXRlbS5lbmRzd2l0aCgnLnppcCcpOgogICAgICAgICAgICAgICAgb3MucmVtb3ZlKGlwKQogICAgICAgICAgICBlbGlmIG9zLnBhdGguaXNkaXIoaXApIGFuZCAnZmZtcGVnLXJlbGVhc2UnIGluIGl0ZW06CiAgICAgICAgICAgICAgICBzaHV0aWwucm10cmVlKGlwLCBpZ25vcmVfZXJyb3JzPVRydWUpCiAgICAgICAgaWYgb3MucGF0aC5leGlzdHMoZmZtcGVnX2V4ZSk6CiAgICAgICAgICAgIHByaW50KGYnRkZtcGVnIHJlYWR5OiB7b3MucGF0aC5nZXRzaXplKGZmbXBlZ19leGUpLy8xMDI0Ly8xMDI0fSBNQicpCiAgICAgICAgZWxzZToKICAgICAgICAgICAgcHJpbnQoJ0VSUk9SOiBmZm1wZWcuZXhlIG5vdCBmb3VuZCcpCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgcHJpbnQoZidGRm1wZWcgZG93bmxvYWQgZmFpbGVkOiB7ZX0nKQogICAgICAgIGltcG9ydCB0cmFjZWJhY2s7IHRyYWNlYmFjay5wcmludF9leGMoKQoKIyAyLiBEb3dubG9hZCB5dC1kbHAKcHJpbnQoJz09PSBEb3dubG9hZGluZyB5dC1kbHAgPT09JykKeXRkbHBfZXhlID0gb3MucGF0aC5qb2luKHRvb2xzX2RpciwgJ3l0ZGxwJywgJ3l0LWRscC5leGUnKQppZiBvcy5wYXRoLmV4aXN0cyh5dGRscF9leGUpOgogICAgcHJpbnQoJ3l0LWRscCBhbHJlYWR5IGV4aXN0cywgc2tpcHBpbmcnKQplbHNlOgogICAgdHJ5OgogICAgICAgIHByaW50KCdEb3dubG9hZGluZyB5dC1kbHAuZXhlLi4uJykKICAgICAgICB1cmxsaWIucmVxdWVzdC51cmxyZXRyaWV2ZSgKICAgICAgICAgICAgJ2h0dHBzOi8vZ2l0aHViLmNvbS95dC1kbHAveXQtZGxwL3JlbGVhc2VzL2xhdGVzdC9kb3dubG9hZC95dC1kbHAuZXhlJywKICAgICAgICAgICAgeXRkbHBfZXhlCiAgICAgICAgKQogICAgICAgIHByaW50KGYneXQtZGxwIHJlYWR5OiB7b3MucGF0aC5nZXRzaXplKHl0ZGxwX2V4ZSkvLzEwMjQvLzEwMjR9IE1CJykKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICBwcmludChmJ3l0LWRscCBkb3dubG9hZCBmYWlsZWQ6IHtlfScpCgojIDMuIFZlcmlmeQpwcmludCgnPT09IFZlcmlmaWNhdGlvbiA9PT0nKQpmb3Igcm9vdCwgZGlycywgZmlsZXMgaW4gb3Mud2Fsayh0b29sc19kaXIpOgogICAgZm9yIGYgaW4gZmlsZXM6CiAgICAgICAgZnAgPSBvcy5wYXRoLmpvaW4ocm9vdCwgZikKICAgICAgICBzaXplID0gb3MucGF0aC5nZXRzaXplKGZwKSAvIDEwMjQgLyAxMDI0CiAgICAgICAgcHJpbnQoZicgIHtvcy5wYXRoLnJlbHBhdGgoZnAsIGRpc3RfcXVpbGwpfSAoe3NpemU6LjFmfSBNQiknKQoKcHJpbnQoJz09PSBBTEwgRE9ORSA9PT0nKQo=
+import os, sys, zipfile, urllib.request, shutil
+
+project_root = r'd:\Workbuddy Home\Quill\Quill-v0.2.0'
+dist_quill = os.path.join(project_root, 'dist', 'Quill')
+internal_dir = os.path.join(dist_quill, '_internal')
+tools_dir = os.path.join(internal_dir, 'tools')
+
+os.makedirs(os.path.join(tools_dir, 'ffmpeg'), exist_ok=True)
+os.makedirs(os.path.join(tools_dir, 'ytdlp'), exist_ok=True)
+
+# 1. Download FFmpeg
+print('=== Downloading FFmpeg ===')
+ffmpeg_exe = os.path.join(tools_dir, 'ffmpeg', 'ffmpeg.exe')
+if os.path.exists(ffmpeg_exe):
+    print('FFmpeg already exists, skipping')
+else:
+    ffmpeg_zip = os.path.join(tools_dir, 'ffmpeg', 'ffmpeg.zip')
+    ffmpeg_url = 'https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip'
+    try:
+        print('Downloading ffmpeg-release-essentials.zip (1-3 minutes)...')
+        urllib.request.urlretrieve(ffmpeg_url, ffmpeg_zip)
+        print('Download complete, extracting...')
+        with zipfile.ZipFile(ffmpeg_zip, 'r') as zf:
+            zf.extractall(os.path.join(tools_dir, 'ffmpeg'))
+        found = False
+        for root, dirs, files in os.walk(os.path.join(tools_dir, 'ffmpeg')):
+            for f in files:
+                if f.lower() == 'ffmpeg.exe' and 'bin' in root.lower():
+                    src = os.path.join(root, f)
+                    shutil.move(src, ffmpeg_exe)
+                    found = True
+                    break
+            if found:
+                break
+        for item in os.listdir(os.path.join(tools_dir, 'ffmpeg')):
+            ip = os.path.join(os.path.join(tools_dir, 'ffmpeg'), item)
+            if item.endswith('.zip'):
+                os.remove(ip)
+            elif os.path.isdir(ip) and 'ffmpeg-release' in item:
+                shutil.rmtree(ip, ignore_errors=True)
+        if os.path.exists(ffmpeg_exe):
+            print(f'FFmpeg ready: {os.path.getsize(ffmpeg_exe)//1024//1024} MB')
+        else:
+            print('ERROR: ffmpeg.exe not found')
+    except Exception as e:
+        print(f'FFmpeg download failed: {e}')
+        import traceback; traceback.print_exc()
+
+# 2. Download yt-dlp
+print('=== Downloading yt-dlp ===')
+ytdlp_exe = os.path.join(tools_dir, 'ytdlp', 'yt-dlp.exe')
+if os.path.exists(ytdlp_exe):
+    print('yt-dlp already exists, skipping')
+else:
+    try:
+        print('Downloading yt-dlp.exe...')
+        urllib.request.urlretrieve(
+            'https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe',
+            ytdlp_exe
+        )
+        print(f'yt-dlp ready: {os.path.getsize(ytdlp_exe)//1024//1024} MB')
+    except Exception as e:
+        print(f'yt-dlp download failed: {e}')
+
+# 3. Verify
+print('=== Verification ===')
+for root, dirs, files in os.walk(tools_dir):
+    for f in files:
+        fp = os.path.join(root, f)
+        size = os.path.getsize(fp) / 1024 / 1024
+        print(f'  {os.path.relpath(fp, dist_quill)} ({size:.1f} MB)')
+
+print('=== ALL DONE ===')

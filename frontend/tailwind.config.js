@@ -1,1 +1,53 @@
-LyoqIEB0eXBlIHtpbXBvcnQoJ3RhaWx3aW5kY3NzJykuQ29uZmlnfSAqLwpleHBvcnQgZGVmYXVsdCB7CiAgY29udGVudDogWwogICAgIi4vaW5kZXguaHRtbCIsCiAgICAiLi9zcmMvKiovKi57anMsdHMsanN4LHRzeH0iLAogIF0sCiAgZGFya01vZGU6ICdjbGFzcycsCiAgdGhlbWU6IHsKICAgIGV4dGVuZDogewogICAgICBjb2xvcnM6IHsKICAgICAgICAvLyBBbWJlciBwcmltYXJ5IHBhbGV0dGUgKG1hdGNoZXMgUXVpbGwgYnJhbmQpCiAgICAgICAgcHJpbWFyeTogewogICAgICAgICAgREVGQVVMVDogJyNERjZGMkEnLAogICAgICAgICAgbGlnaHQ6ICcjRkRGMEU0JywKICAgICAgICAgIGhvdmVyOiAnI0M1NUQxRScsCiAgICAgICAgICBzdWJ0bGU6ICcjRkRGNkVGJywKICAgICAgICB9LAogICAgICAgIC8vIFN1cmZhY2UgY29sb3JzCiAgICAgICAgc3VyZmFjZTogewogICAgICAgICAgREVGQVVMVDogJyNGRkZGRkYnLAogICAgICAgICAgc2Vjb25kYXJ5OiAnI0ZBRkFGOCcsCiAgICAgICAgICB0ZXJ0aWFyeTogJyNGNUY1RjMnLAogICAgICAgIH0sCiAgICAgICAgYm9yZGVyOiB7CiAgICAgICAgICBERUZBVUxUOiAnI0U1RTVFMCcsCiAgICAgICAgICBzdWJ0bGU6ICcjRUVFRUVBJywKICAgICAgICB9LAogICAgICAgIHRleHQ6IHsKICAgICAgICAgIERFRkFVTFQ6ICcjMUExQTFBJywKICAgICAgICAgIHNlY29uZGFyeTogJyM2NjY2NjYnLAogICAgICAgICAgdGVydGlhcnk6ICcjOTk5OTk5JywKICAgICAgICB9LAogICAgICB9LAogICAgICBib3JkZXJSYWRpdXM6IHsKICAgICAgICAneGwnOiAnMTJweCcsCiAgICAgICAgJzJ4bCc6ICcxNnB4JywKICAgICAgfSwKICAgICAgZm9udEZhbWlseTogewogICAgICAgIHNhbnM6IFsnc3lzdGVtLXVpJywgJy1hcHBsZS1zeXN0ZW0nLCAnc2Fucy1zZXJpZiddLAogICAgICB9LAogICAgICBrZXlmcmFtZXM6IHsKICAgICAgICAnZmFkZS1pbic6IHsKICAgICAgICAgICcwJSc6IHsgb3BhY2l0eTogJzAnLCB0cmFuc2Zvcm06ICd0cmFuc2xhdGVZKDhweCknIH0sCiAgICAgICAgICAnMTAwJSc6IHsgb3BhY2l0eTogJzEnLCB0cmFuc2Zvcm06ICd0cmFuc2xhdGVZKDApJyB9LAogICAgICAgIH0sCiAgICAgIH0sCiAgICAgIGFuaW1hdGlvbjogewogICAgICAgICdmYWRlLWluJzogJ2ZhZGUtaW4gMC4ycyBlYXNlLW91dCcsCiAgICAgIH0sCiAgICB9LAogIH0sCiAgcGx1Z2luczogW10sCn0K
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        // Amber primary palette (matches Quill brand)
+        primary: {
+          DEFAULT: '#DF6F2A',
+          light: '#FDF0E4',
+          hover: '#C55D1E',
+          subtle: '#FDF6EF',
+        },
+        // Surface colors
+        surface: {
+          DEFAULT: '#FFFFFF',
+          secondary: '#FAFAF8',
+          tertiary: '#F5F5F3',
+        },
+        border: {
+          DEFAULT: '#E5E5E0',
+          subtle: '#EEEEEA',
+        },
+        text: {
+          DEFAULT: '#1A1A1A',
+          secondary: '#666666',
+          tertiary: '#999999',
+        },
+      },
+      borderRadius: {
+        'xl': '12px',
+        '2xl': '16px',
+      },
+      fontFamily: {
+        sans: ['system-ui', '-apple-system', 'sans-serif'],
+      },
+      keyframes: {
+        'fade-in': {
+          '0%': { opacity: '0', transform: 'translateY(8px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+      },
+      animation: {
+        'fade-in': 'fade-in 0.2s ease-out',
+      },
+    },
+  },
+  plugins: [],
+}

@@ -1,1 +1,45 @@
-IiIiClRhZyBtYW5hZ2VtZW50IC0gY29sbGVjdCBhbmQgY291bnQgdGFncyBmcm9tIGFsbCBub3Rlcy4KUHJvdmlkZXMgdGFnIGNsb3VkIGRhdGEgZm9yIHRoZSBVSS4KIiIiCgpmcm9tIGNvbGxlY3Rpb25zIGltcG9ydCBDb3VudGVyCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKZnJvbSBxdWlsbC5rbm93bGVkZ2Uubm90ZXMgaW1wb3J0IGxvYWRfYWxsX25vdGVzCgoKZGVmIGdldF9hbGxfdGFncyhub3Rlc19kaXI6IHN0ciB8IFBhdGgpIC0+IGxpc3RbZGljdF06CiAgICAiIiIKICAgIEdldCBhbGwgdGFncyBhbmQgdGhlaXIgdXNhZ2UgY291bnRzIGZyb20gbm90ZXMuCgogICAgQXJnczoKICAgICAgICBub3Rlc19kaXI6IERpcmVjdG9yeSBjb250YWluaW5nIC5tZCBmaWxlcwoKICAgIFJldHVybnM6CiAgICAgICAgTGlzdCBvZiB7InRhZyI6IHN0ciwgImNvdW50IjogaW50fSwgc29ydGVkIGJ5IGNvdW50IGRlc2NlbmRpbmcuCiAgICAiIiIKICAgIG5vdGVzID0gbG9hZF9hbGxfbm90ZXMobm90ZXNfZGlyKQogICAgdGFnX2NvdW50ZXI6IENvdW50ZXIgPSBDb3VudGVyKCkKICAgIGZvciBub3RlIGluIG5vdGVzOgogICAgICAgIGZvciB0YWcgaW4gbm90ZS50YWdzOgogICAgICAgICAgICB0YWdfY291bnRlclt0YWddICs9IDEKCiAgICByZXR1cm4gW3sidGFnIjogdGFnLCAiY291bnQiOiBjb3VudH0gZm9yIHRhZywgY291bnQgaW4gdGFnX2NvdW50ZXIubW9zdF9jb21tb24oKV0KCgpkZWYgZ2V0X3RhZ19zdGF0cyhub3Rlc19kaXI6IHN0ciB8IFBhdGgpIC0+IGRpY3Q6CiAgICAiIiIKICAgIEdldCBhZ2dyZWdhdGUgdGFnIHN0YXRpc3RpY3MuCgogICAgUmV0dXJuczoKICAgICAgICBEaWN0IHdpdGggdG90YWxfdGFncywgdG90YWxfdGFnX3VzZXMsIG1vc3RfdXNlZCAodG9wIDUpCiAgICAiIiIKICAgIHRhZ3MgPSBnZXRfYWxsX3RhZ3Mobm90ZXNfZGlyKQogICAgdG90YWxfdGFncyA9IGxlbih0YWdzKQogICAgdG90YWxfdXNlcyA9IHN1bSh0WyJjb3VudCJdIGZvciB0IGluIHRhZ3MpCiAgICByZXR1cm4gewogICAgICAgICJ0b3RhbF90YWdzIjogdG90YWxfdGFncywKICAgICAgICAidG90YWxfdXNlcyI6IHRvdGFsX3VzZXMsCiAgICAgICAgIm1vc3RfdXNlZCI6IHRhZ3NbOjVdLAogICAgfQo=
+"""
+Tag management - collect and count tags from all notes.
+Provides tag cloud data for the UI.
+"""
+
+from collections import Counter
+from pathlib import Path
+
+from quill.knowledge.notes import load_all_notes
+
+
+def get_all_tags(notes_dir: str | Path) -> list[dict]:
+    """
+    Get all tags and their usage counts from notes.
+
+    Args:
+        notes_dir: Directory containing .md files
+
+    Returns:
+        List of {"tag": str, "count": int}, sorted by count descending.
+    """
+    notes = load_all_notes(notes_dir)
+    tag_counter: Counter = Counter()
+    for note in notes:
+        for tag in note.tags:
+            tag_counter[tag] += 1
+
+    return [{"tag": tag, "count": count} for tag, count in tag_counter.most_common()]
+
+
+def get_tag_stats(notes_dir: str | Path) -> dict:
+    """
+    Get aggregate tag statistics.
+
+    Returns:
+        Dict with total_tags, total_tag_uses, most_used (top 5)
+    """
+    tags = get_all_tags(notes_dir)
+    total_tags = len(tags)
+    total_uses = sum(t["count"] for t in tags)
+    return {
+        "total_tags": total_tags,
+        "total_uses": total_uses,
+        "most_used": tags[:5],
+    }

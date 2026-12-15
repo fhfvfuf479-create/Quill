@@ -1,1 +1,138 @@
-aW1wb3J0IHsgdXNlU3RhdGUsIHVzZUVmZmVjdCB9IGZyb20gJ3JlYWN0JwppbXBvcnQgeyBjYWxsLCBjYWxsVm9pZCwgb25TaWduYWwgfSBmcm9tICcuLi9ob29rcy91c2VCYWNrZW5kJwppbXBvcnQgdHlwZSB7IFVwZGF0ZUluZm8gfSBmcm9tICcuLi90eXBlcycKaW1wb3J0IFF1aWxsSWNvbiBmcm9tICcuLi9jb21wb25lbnRzL1F1aWxsSWNvbicKCmV4cG9ydCBkZWZhdWx0IGZ1bmN0aW9uIEFib3V0UGFnZSgpIHsKICBjb25zdCBbdmVyc2lvbiwgc2V0VmVyc2lvbl0gPSB1c2VTdGF0ZSgnJykKICBjb25zdCBbdXBkYXRlSW5mbywgc2V0VXBkYXRlSW5mb10gPSB1c2VTdGF0ZTxVcGRhdGVJbmZvIHwgbnVsbD4obnVsbCkKICBjb25zdCBbdXBkYXRlQ2hlY2tpbmcsIHNldFVwZGF0ZUNoZWNraW5nXSA9IHVzZVN0YXRlKGZhbHNlKQogIGNvbnN0IFt1cGRhdGVFcnJvciwgc2V0VXBkYXRlRXJyb3JdID0gdXNlU3RhdGUoJycpCiAgY29uc3QgW3VwVG9EYXRlLCBzZXRVcFRvRGF0ZV0gPSB1c2VTdGF0ZShmYWxzZSkKCiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIGNhbGw8c3RyaW5nPignZ2V0X3ZlcnNpb24nKS50aGVuKHNldFZlcnNpb24pLmNhdGNoKCgpID0+IHt9KQogIH0sIFtdKQoKICB1c2VFZmZlY3QoKCkgPT4gewogICAgY29uc3Qgb2ZmQXZhaWwgPSBvblNpZ25hbCgndXBkYXRlX2F2YWlsYWJsZScsIChsYXRlc3Q6IHN0cmluZywgdXJsOiBzdHJpbmcpID0+IHsKICAgICAgc2V0VXBkYXRlSW5mbyh7IGxhdGVzdF92ZXJzaW9uOiBsYXRlc3QsIGRvd25sb2FkX3VybDogdXJsIH0pCiAgICAgIHNldFVwZGF0ZUNoZWNraW5nKGZhbHNlKQogICAgICBzZXRVcFRvRGF0ZShmYWxzZSkKICAgIH0pCiAgICBjb25zdCBvZmZObyA9IG9uU2lnbmFsKCdub191cGRhdGUnLCAoKSA9PiB7CiAgICAgIHNldFVwZGF0ZUluZm8obnVsbCkKICAgICAgc2V0VXBkYXRlQ2hlY2tpbmcoZmFsc2UpCiAgICAgIHNldFVwVG9EYXRlKHRydWUpCiAgICB9KQogICAgY29uc3Qgb2ZmRXJyID0gb25TaWduYWwoJ3VwZGF0ZV9jaGVja19lcnJvcicsIChtc2c6IHN0cmluZykgPT4gewogICAgICBzZXRVcGRhdGVFcnJvcihtc2cpCiAgICAgIHNldFVwZGF0ZUNoZWNraW5nKGZhbHNlKQogICAgICBzZXRVcFRvRGF0ZShmYWxzZSkKICAgIH0pCiAgICByZXR1cm4gKCkgPT4gewogICAgICBvZmZBdmFpbCgpCiAgICAgIG9mZk5vKCkKICAgICAgb2ZmRXJyKCkKICAgIH0KICB9LCBbXSkKCiAgY29uc3QgaGFuZGxlQ2hlY2tVcGRhdGUgPSAoKSA9PiB7CiAgICBzZXRVcGRhdGVDaGVja2luZyh0cnVlKQogICAgc2V0VXBkYXRlRXJyb3IoJycpCiAgICBzZXRVcGRhdGVJbmZvKG51bGwpCiAgICBzZXRVcFRvRGF0ZShmYWxzZSkKICAgIGNhbGxWb2lkKCdjaGVja191cGRhdGUnKS5jYXRjaCgoZXJyKSA9PiB7CiAgICAgIHNldFVwZGF0ZUNoZWNraW5nKGZhbHNlKQogICAgICBzZXRVcGRhdGVFcnJvcign6LCD55So5ZCO56uv5aSx6LSl77yaJyArIFN0cmluZyhlcnIpKQogICAgfSkKICB9CgogIHJldHVybiAoCiAgICA8ZGl2IGNsYXNzTmFtZT0ibWF4LXctMnhsIG14LWF1dG8gcC04Ij4KICAgICAgPGgxIGNsYXNzTmFtZT0idGV4dC0yeGwgZm9udC1ib2xkIHRleHQtdGV4dCBtYi02Ij7lhbPkuo48L2gxPgoKICAgICAgey8qIEJyYW5kIGNhcmQgKi99CiAgICAgIDxkaXYgY2xhc3NOYW1lPSJiZy1zdXJmYWNlIGJvcmRlciBib3JkZXItYm9yZGVyIHJvdW5kZWQtMnhsIHAtNiBtYi02Ij4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBpdGVtcy1jZW50ZXIgZ2FwLTQiPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9InctMTQgaC0xNCBiZy1wcmltYXJ5LWxpZ2h0IHJvdW5kZWQtMnhsIGZsZXggaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIj4KICAgICAgICAgICAgPFF1aWxsSWNvbiBzaXplPXsyOH0gY29sb3I9IiNERjZGMkEiIC8+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDxkaXY+CiAgICAgICAgICAgIDxoMiBjbGFzc05hbWU9InRleHQtbGcgZm9udC1zZW1pYm9sZCB0ZXh0LXRleHQiPlF1aWxsPC9oMj4KICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LXhzIHRleHQtdGV4dC10ZXJ0aWFyeSI+55+l6K+G5pGY5b2V5bel5YW3PC9wPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9Im10LTQgcHQtNCBib3JkZXItdCBib3JkZXItYm9yZGVyIj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWJldHdlZW4iPgogICAgICAgICAgICA8cCBjbGFzc05hbWU9InRleHQtc20gdGV4dC10ZXh0LXNlY29uZGFyeSI+CiAgICAgICAgICAgICAg5b2T5YmN54mI5pys77yaPHNwYW4gY2xhc3NOYW1lPSJmb250LW1lZGl1bSB0ZXh0LXRleHQiPnZ7dmVyc2lvbiB8fCAnMC4yLjAnfTwvc3Bhbj4KICAgICAgICAgICAgPC9wPgogICAgICAgICAgICA8YnV0dG9uCiAgICAgICAgICAgICAgb25DbGljaz17KCkgPT4gY2FsbFZvaWQoJ29wZW5fdXJsJywgJ2h0dHBzOi8vZ2l0aHViLmNvbS9TZXJlbmRpcGl0eTEwMy9RdWlsbCcpfQogICAgICAgICAgICAgIGNsYXNzTmFtZT0iaW5saW5lLWZsZXggaXRlbXMtY2VudGVyIGdhcC0xLjUgcHgtMyBweS0xLjUgdGV4dC14cyB0ZXh0LXRleHQtc2Vjb25kYXJ5IGhvdmVyOnRleHQtcHJpbWFyeSBob3ZlcjpiZy1wcmltYXJ5LWxpZ2h0IHJvdW5kZWQtbGcgdHJhbnNpdGlvbi1jb2xvcnMgYm9yZGVyIGJvcmRlci1ib3JkZXIiCiAgICAgICAgICAgID4KICAgICAgICAgICAgICA8c3ZnIGNsYXNzTmFtZT0idy0zLjUgaC0zLjUiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iY3VycmVudENvbG9yIj4KICAgICAgICAgICAgICAgIDxwYXRoIGQ9Ik0xMiAwQzUuMzcgMCAwIDUuMzcgMCAxMmMwIDUuMyAzLjQ0IDkuOCA4LjIgMTEuMzkuNi4xMS44Mi0uMjYuODItLjU4di0yLjAzYy0zLjM0LjczLTQuMDQtMS42MS00LjA0LTEuNjEtLjU1LTEuMzktMS4zMy0xLjc2LTEuMzMtMS43Ni0xLjA5LS43NC4wOC0uNzMuMDgtLjczIDEuMjEuMDggMS44NCAxLjI0IDEuODQgMS4yNCAxLjA3IDEuODMgMi44IDEuMyAzLjQ5Ljk5LjExLS43Ny40Mi0xLjMuNzYtMS42LTIuNjctLjMtNS40Ny0xLjMzLTUuNDctNS45MyAwLTEuMzEuNDctMi4zOCAxLjIzLTMuMjItLjEyLS4zLS41NC0xLjUyLjEyLTMuMTcgMCAwIDEuMDEtLjMyIDMuMyAxLjIzLjk2LS4yNyAxLjk4LS40IDMtLjQxIDEuMDIuMDEgMi4wNC4xNCAzIC40MSAyLjI5LTEuNTUgMy4zLTEuMjMgMy4zLTEuMjMuNjYgMS42NS4yNCAyLjg3LjEyIDMuMTcuNzcuODQgMS4yMyAxLjkxIDEuMjMgMy4yMiAwIDQuNjEtMi44MSA1LjYyLTUuNDkgNS45Mi40My4zNy44MSAxLjEuODEgMi4yMnYzLjI5YzAgLjMyLjIyLjcuODIuNTggNC43Ni0xLjU5IDguMi02LjA5IDguMi0xMS4zOUMyNCA1LjM3IDE4LjYzIDAgMTIgMHoiLz4KICAgICAgICAgICAgICA8L3N2Zz4KICAgICAgICAgICAgICBHaXRIdWIKICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L2Rpdj4KICAgICAgPC9kaXY+CgogICAgICB7LyogVXBkYXRlIGNoZWNrICovfQogICAgICA8ZGl2IGNsYXNzTmFtZT0iYmctc3VyZmFjZSBib3JkZXIgYm9yZGVyLWJvcmRlciByb3VuZGVkLTJ4bCBwLTUgbWItNiI+CiAgICAgICAgPGgzIGNsYXNzTmFtZT0idGV4dC1zbSBmb250LW1lZGl1bSB0ZXh0LXRleHQgbWItMiI+5qOA5p+l5pu05pawPC9oMz4KICAgICAgICA8cCBjbGFzc05hbWU9InRleHQteHMgdGV4dC10ZXh0LXRlcnRpYXJ5IG1iLTQiPgogICAgICAgICAg5LuOIEdpdEh1YiBSZWxlYXNlIOajgOafpeacgOaWsOeJiOacrAogICAgICAgIDwvcD4KICAgICAgICA8YnV0dG9uCiAgICAgICAgICBvbkNsaWNrPXtoYW5kbGVDaGVja1VwZGF0ZX0KICAgICAgICAgIGRpc2FibGVkPXt1cGRhdGVDaGVja2luZ30KICAgICAgICAgIGNsYXNzTmFtZT0icHgtNCBweS0yIGJnLXByaW1hcnkgdGV4dC13aGl0ZSByb3VuZGVkLWxnIHRleHQtc20gaG92ZXI6YmctcHJpbWFyeS1ob3ZlciBkaXNhYmxlZDpvcGFjaXR5LTQwIHRyYW5zaXRpb24tY29sb3JzIgogICAgICAgID4KICAgICAgICAgIHt1cGRhdGVDaGVja2luZyA/ICfmo4Dmn6XkuK0uLi4nIDogJ+ajgOafpeabtOaWsCd9CiAgICAgICAgPC9idXR0b24+CgogICAgICAgIHt1cGRhdGVJbmZvICYmICgKICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtdC00IHAtMyBiZy1ncmVlbi01MCBib3JkZXIgYm9yZGVyLWdyZWVuLTIwMCByb3VuZGVkLWxnIj4KICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LXNtIHRleHQtZ3JlZW4tODAwIj4KICAgICAgICAgICAgICDlj5HnjrDmlrDniYjmnKzvvJp2e3VwZGF0ZUluZm8ubGF0ZXN0X3ZlcnNpb259CiAgICAgICAgICAgIDwvcD4KICAgICAgICAgICAgPGJ1dHRvbgogICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IGNhbGxWb2lkKCdvcGVuX3VybCcsIHVwZGF0ZUluZm8uZG93bmxvYWRfdXJsKX0KICAgICAgICAgICAgICBjbGFzc05hbWU9InRleHQteHMgdGV4dC1wcmltYXJ5IGhvdmVyOnRleHQtcHJpbWFyeS1ob3ZlciBtdC0xIGlubGluZS1ibG9jayIKICAgICAgICAgICAgPgogICAgICAgICAgICAgIOWJjeW+gOS4i+i9vSDihpIKICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICApfQoKICAgICAgICB7dXBUb0RhdGUgJiYgIXVwZGF0ZUluZm8gJiYgIXVwZGF0ZUVycm9yICYmICgKICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtdC00IHAtMyBiZy1ibHVlLTUwIGJvcmRlciBib3JkZXItYmx1ZS0yMDAgcm91bmRlZC1sZyI+CiAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0idGV4dC1zbSB0ZXh0LWJsdWUtODAwIj7lvZPliY3lt7LmmK/mnIDmlrDniYjmnKwg4pyTPC9wPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgKX0KCiAgICAgICAge3VwZGF0ZUVycm9yICYmICgKICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtdC00IHAtMyBiZy1yZWQtNTAgYm9yZGVyIGJvcmRlci1yZWQtMjAwIHJvdW5kZWQtbGciPgogICAgICAgICAgICA8cCBjbGFzc05hbWU9InRleHQteHMgdGV4dC1yZWQtNjAwIj57dXBkYXRlRXJyb3Iuc3RhcnRzV2l0aCgn5qOA5p+l5aSx6LSlJykgPyB1cGRhdGVFcnJvciA6IGDmo4Dmn6XlpLHotKXvvJoke3VwZGF0ZUVycm9yfWB9PC9wPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgKX0KICAgICAgPC9kaXY+CgogICAgICB7LyogUHJvamVjdCBpbmZvICovfQogICAgICA8ZGl2IGNsYXNzTmFtZT0iYmctc3VyZmFjZSBib3JkZXIgYm9yZGVyLWJvcmRlciByb3VuZGVkLTJ4bCBwLTUiPgogICAgICAgIDxoMyBjbGFzc05hbWU9InRleHQtc20gZm9udC1tZWRpdW0gdGV4dC10ZXh0IG1iLTMiPumhueebruS/oeaBrzwvaDM+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9InNwYWNlLXktMiB0ZXh0LXhzIHRleHQtdGV4dC1zZWNvbmRhcnkiPgogICAgICAgICAgPHA+5LuO6KeG6aKR5ZKM5paH56ug5Lit5o+Q5Y+W5YWz6ZSu55+l6K+G77yM6Ieq5Yqo5L+d5a2Y5YiwIE9ic2lkaWFuPC9wPgogICAgICAgICAgPHA+5pSv5oyB77yaQuermSAvIOaKlumfsyAvIFlvdVR1YmUgLyDlvq7kv6HlhazkvJflj7cgLyDnvZHpobXmlofnq6A8L3A+CiAgICAgICAgICA8cCBjbGFzc05hbWU9InB0LTIgYm9yZGVyLXQgYm9yZGVyLWJvcmRlciBtdC0zIHRleHQtdGV4dC10ZXJ0aWFyeSI+CiAgICAgICAgICAgIFBvd2VyZWQgYnkgUHlRdDYgKyBSZWFjdCArIFR5cGVTY3JpcHQKICAgICAgICAgIDwvcD4KICAgICAgICA8L2Rpdj4KICAgICAgPC9kaXY+CiAgICA8L2Rpdj4KICApCn0=
+import { useState, useEffect } from 'react'
+import { call, callVoid, onSignal } from '../hooks/useBackend'
+import type { UpdateInfo } from '../types'
+import QuillIcon from '../components/QuillIcon'
+
+export default function AboutPage() {
+  const [version, setVersion] = useState('')
+  const [updateInfo, setUpdateInfo] = useState<UpdateInfo | null>(null)
+  const [updateChecking, setUpdateChecking] = useState(false)
+  const [updateError, setUpdateError] = useState('')
+  const [upToDate, setUpToDate] = useState(false)
+
+  useEffect(() => {
+    call<string>('get_version').then(setVersion).catch(() => {})
+  }, [])
+
+  useEffect(() => {
+    const offAvail = onSignal('update_available', (latest: string, url: string) => {
+      setUpdateInfo({ latest_version: latest, download_url: url })
+      setUpdateChecking(false)
+      setUpToDate(false)
+    })
+    const offNo = onSignal('no_update', () => {
+      setUpdateInfo(null)
+      setUpdateChecking(false)
+      setUpToDate(true)
+    })
+    const offErr = onSignal('update_check_error', (msg: string) => {
+      setUpdateError(msg)
+      setUpdateChecking(false)
+      setUpToDate(false)
+    })
+    return () => {
+      offAvail()
+      offNo()
+      offErr()
+    }
+  }, [])
+
+  const handleCheckUpdate = () => {
+    setUpdateChecking(true)
+    setUpdateError('')
+    setUpdateInfo(null)
+    setUpToDate(false)
+    callVoid('check_update').catch((err) => {
+      setUpdateChecking(false)
+      setUpdateError('调用后端失败：' + String(err))
+    })
+  }
+
+  return (
+    <div className="max-w-2xl mx-auto p-8">
+      <h1 className="text-2xl font-bold text-text mb-6">关于</h1>
+
+      {/* Brand card */}
+      <div className="bg-surface border border-border rounded-2xl p-6 mb-6">
+        <div className="flex items-center gap-4">
+          <div className="w-14 h-14 bg-primary-light rounded-2xl flex items-center justify-center">
+            <QuillIcon size={28} color="#DF6F2A" />
+          </div>
+          <div>
+            <h2 className="text-lg font-semibold text-text">Quill</h2>
+            <p className="text-xs text-text-tertiary">知识摘录工具</p>
+          </div>
+        </div>
+        <div className="mt-4 pt-4 border-t border-border">
+          <div className="flex items-center justify-between">
+            <p className="text-sm text-text-secondary">
+              当前版本：<span className="font-medium text-text">v{version || '0.2.0'}</span>
+            </p>
+            <button
+              onClick={() => callVoid('open_url', 'https://github.com/Serendipity103/Quill')}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs text-text-secondary hover:text-primary hover:bg-primary-light rounded-lg transition-colors border border-border"
+            >
+              <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.77.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.23-3.22-.12-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23.96-.27 1.98-.4 3-.41 1.02.01 2.04.14 3 .41 2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.87.12 3.17.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58 4.76-1.59 8.2-6.09 8.2-11.39C24 5.37 18.63 0 12 0z"/>
+              </svg>
+              GitHub
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {/* Update check */}
+      <div className="bg-surface border border-border rounded-2xl p-5 mb-6">
+        <h3 className="text-sm font-medium text-text mb-2">检查更新</h3>
+        <p className="text-xs text-text-tertiary mb-4">
+          从 GitHub Release 检查最新版本
+        </p>
+        <button
+          onClick={handleCheckUpdate}
+          disabled={updateChecking}
+          className="px-4 py-2 bg-primary text-white rounded-lg text-sm hover:bg-primary-hover disabled:opacity-40 transition-colors"
+        >
+          {updateChecking ? '检查中...' : '检查更新'}
+        </button>
+
+        {updateInfo && (
+          <div className="mt-4 p-3 bg-green-50 border border-green-200 rounded-lg">
+            <p className="text-sm text-green-800">
+              发现新版本：v{updateInfo.latest_version}
+            </p>
+            <button
+              onClick={() => callVoid('open_url', updateInfo.download_url)}
+              className="text-xs text-primary hover:text-primary-hover mt-1 inline-block"
+            >
+              前往下载 →
+            </button>
+          </div>
+        )}
+
+        {upToDate && !updateInfo && !updateError && (
+          <div className="mt-4 p-3 bg-blue-50 border border-blue-200 rounded-lg">
+            <p className="text-sm text-blue-800">当前已是最新版本 ✓</p>
+          </div>
+        )}
+
+        {updateError && (
+          <div className="mt-4 p-3 bg-red-50 border border-red-200 rounded-lg">
+            <p className="text-xs text-red-600">{updateError.startsWith('检查失败') ? updateError : `检查失败：${updateError}`}</p>
+          </div>
+        )}
+      </div>
+
+      {/* Project info */}
+      <div className="bg-surface border border-border rounded-2xl p-5">
+        <h3 className="text-sm font-medium text-text mb-3">项目信息</h3>
+        <div className="space-y-2 text-xs text-text-secondary">
+          <p>从视频和文章中提取关键知识，自动保存到 Obsidian</p>
+          <p>支持：B站 / 抖音 / YouTube / 微信公众号 / 网页文章</p>
+          <p className="pt-2 border-t border-border mt-3 text-text-tertiary">
+            Powered by PyQt6 + React + TypeScript
+          </p>
+        </div>
+      </div>
+    </div>
+  )
+}
